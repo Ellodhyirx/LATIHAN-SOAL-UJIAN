@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Materi &amp; Evaluasi PSAS 2026</title>
+  <title>LATIHAN SOAL UJIAN — Materi &amp; Evaluasi PSAS &amp; ASAS 2026</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f1f5f9%22%2C%22theme_color%22%3A%22%230f172a%22%7D" />
   <style>
     :root {
       --bg: #f1f5f9;
@@ -28,138 +27,71 @@
       --radius: 18px;
       --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.58;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      background: var(--bg); color: var(--text); line-height: 1.58; min-height: 100vh;
+      display: flex; flex-direction: column;
     }
-
     .app-shell {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 16px 16px 48px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
+      width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 16px 48px;
+      flex: 1; display: flex; flex-direction: column;
     }
-
-    /* Top Header */
     .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 18px;
-      padding: 10px 14px;
-      background: var(--surface);
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      box-shadow: 0 2px 8px rgba(15,23,42,0.03);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 18px; padding: 10px 14px; background: var(--surface);
+      border-radius: 14px; border: 1px solid var(--border);
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; letter-spacing: -0.01em; cursor: pointer; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; cursor: pointer; }
     .brand-badge {
-      width: 34px; height: 34px; border-radius: 10px;
-      background: var(--primary); color: #fff;
+      width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: #fff;
       display: grid; place-items: center; font-weight: 800; font-size: 13px;
     }
     .profile-pill {
-      display: flex; align-items: center; gap: 8px;
-      background: #f8fafc; border: 1px solid var(--border);
+      display: flex; align-items: center; gap: 8px; background: #f8fafc; border: 1px solid var(--border);
       padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
     }
     .dot-online { width: 8px; height: 8px; border-radius: 50%; background: var(--warning); }
-    .dot-online.connected { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
+    .dot-online.connected { background: var(--success); }
     .btn-mini {
       border: none; background: var(--border); color: var(--text);
       padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
     }
-
-    /* Status & Version Pills */
-    .status-strip {
-      display: flex; flex-direction: column; align-items: center; gap: 8px;
-      margin: 6px 0 20px;
-    }
+    .status-strip { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 6px 0 20px; }
     .conn-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px; font-size: 11px; font-weight: 800;
-      letter-spacing: 0.04em; text-transform: uppercase;
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      font-size: 11px; font-weight: 800; text-transform: uppercase;
       background: var(--warning-soft); color: var(--warning); border: 1px solid #fde68a;
     }
-    .conn-badge.online {
-      background: var(--success-soft); color: var(--success); border-color: #a7f3d0;
-    }
+    .conn-badge.online { background: var(--success-soft); color: var(--success); border-color: #a7f3d0; }
     .ver-btn {
-      background: var(--surface); border: 1px solid var(--border);
-      color: var(--muted); font-size: 11.5px; font-weight: 600;
-      padding: 5px 12px; border-radius: 999px; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      font-size: 11.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
     }
-
-    /* Hero Title */
     .hero { text-align: center; margin-bottom: 24px; }
-    .hero h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.03em; color: var(--primary); margin-bottom: 8px; }
+    .hero h1 { font-size: 28px; font-weight: 900; color: var(--primary); margin-bottom: 8px; }
     .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
-
-    /* Menu Cards */
     .menu-stack { display: flex; flex-direction: column; gap: 14px; }
     .menu-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      text-align: left;
-      cursor: pointer;
-      box-shadow: var(--shadow);
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; cursor: pointer; box-shadow: var(--shadow);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
     }
-    .menu-card:active { transform: scale(0.985); }
-    .menu-card.primary-card {
-      background: var(--primary); color: #fff; border-color: var(--primary);
-    }
+    .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
     .menu-card.primary-card p { color: #cbd5e1; }
-    .menu-card.emerald-card {
-      background: linear-gradient(135deg, #065f46, #059669); color: #fff; border-color: #059669;
-    }
-    .menu-card.emerald-card p { color: #d1fae5; }
     .menu-icon {
-      width: 48px; height: 48px; border-radius: 14px;
-      display: grid; place-items: center; font-size: 22px; flex-shrink: 0;
-      background: rgba(255,255,255,0.14);
+      width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+      font-size: 22px; flex-shrink: 0; background: rgba(255,255,255,0.14);
     }
-    .menu-card:not(.primary-card):not(.emerald-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
-    .menu-card:not(.primary-card):not(.emerald-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
+    .menu-card:not(.primary-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
+    .menu-card:not(.primary-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
     .menu-info { flex: 1; }
     .menu-info h2 { font-size: 18px; font-weight: 800; margin-bottom: 3px; }
     .menu-info p { font-size: 13px; color: var(--muted); }
     .chevron { font-size: 20px; opacity: 0.7; font-weight: 700; }
-
-    /* Resume Banner */
-    .resume-card {
-      background: linear-gradient(135deg, #1e3a8a, #2563eb);
-      color: #fff; border-radius: var(--radius); padding: 16px 18px;
-      margin-bottom: 16px; box-shadow: var(--shadow);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .resume-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 2px; }
-    .resume-card p { font-size: 12px; color: #dbeafe; }
-    .btn-resume {
-      background: #fff; color: #1e3a8a; border: none;
-      padding: 9px 14px; border-radius: 11px; font-weight: 800; font-size: 12.5px;
-      cursor: pointer; white-space: nowrap;
-    }
-
-    /* Section Panels */
     .panel {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; box-shadow: var(--shadow);
     }
     .panel-header {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -170,309 +102,12 @@
       background: #f1f5f9; border: 1px solid var(--border); color: var(--text);
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
-
-    /* Interactive Flipbook / Study Book UI */
-    .book-wrapper {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .book-topbar {
-      background: var(--primary);
-      color: #fff;
-      padding: 14px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .book-page-indicator {
-      font-size: 12px;
-      font-weight: 800;
-      background: rgba(255,255,255,0.14);
-      padding: 4px 11px;
-      border-radius: 999px;
-    }
-    .book-toc {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding: 10px 14px;
-      background: #f8fafc;
-      border-bottom: 1px solid var(--border);
-      scrollbar-width: none;
-    }
-    .book-toc::-webkit-scrollbar { display: none; }
-    .toc-chip {
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--muted);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      font-weight: 700;
-      white-space: nowrap;
-      cursor: pointer;
-    }
-    .toc-chip.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .book-viewport {
-      padding: 20px 18px;
-      min-height: 430px;
-      max-height: 68vh;
-      overflow-y: auto;
-      touch-action: pan-y;
-    }
-    .book-chapter-tag {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-    .book-title {
-      font-size: 21px;
-      font-weight: 900;
-      color: var(--primary);
-      line-height: 1.25;
-      margin-bottom: 14px;
-    }
-    .book-section {
-      margin-bottom: 16px;
-      padding-bottom: 14px;
-      border-bottom: 1px dashed var(--border);
-    }
-    .book-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .book-section h4 {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 8px;
-    }
-    .bilingual-card {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 13px 15px;
-      margin-top: 8px;
-    }
-    .en-block {
-      font-size: 13.8px;
-      color: #0f172a;
-      font-weight: 500;
-      padding-bottom: 9px;
-      margin-bottom: 9px;
-      border-bottom: 1px solid #e2e8f0;
-    }
-    .id-block {
-      font-size: 13.2px;
-      color: #475569;
-      font-style: italic;
-    }
-    .lang-pill {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 6px;
-      margin-right: 6px;
-      text-transform: uppercase;
-    }
-    .lang-en { background: #dbeafe; color: #1e40af; }
-    .lang-id { background: #dcfce7; color: #166534; }
-
-    /* Kisi-kisi Table */
-    .kisi-table-wrap {
-      overflow-x: auto;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      margin-top: 10px;
-    }
-    .kisi-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-      text-align: left;
-    }
-    .kisi-table th {
-      background: var(--primary);
-      color: #fff;
-      padding: 10px 11px;
-      font-weight: 700;
-    }
-    .kisi-table td {
-      padding: 9px 11px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-    .kisi-table tr:nth-child(even) td { background: #f8fafc; }
-
-    .book-footer-nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 13px 16px;
-      background: #f8fafc;
-      border-top: 1px solid var(--border);
-    }
-
-    /* Forms & Inputs */
-    .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
-    .input {
-      width: 100%; padding: 12px 14px; border-radius: 12px;
-      border: 1.5px solid var(--border); font-size: 14.5px; font-family: inherit;
-      background: #f8fafc; color: var(--text);
-    }
-    .input:focus { outline: none; border-color: var(--accent); background: #fff; }
-    .btn-full {
-      width: 100%; padding: 13px; border-radius: 12px; border: none;
-      background: var(--primary); color: #fff; font-size: 14.5px; font-weight: 800;
-      cursor: pointer; margin-top: 4px;
-    }
-    .btn-full.accent { background: var(--accent); }
-
-    /* Profile List */
-    .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
-    .profile-item {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
-      background: #f8fafc; cursor: pointer;
-    }
-    .profile-item:hover { border-color: var(--accent); background: var(--accent-soft); }
-    .avatar-circle {
-      width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff;
-      display: grid; place-items: center; font-weight: 800; font-size: 14px;
-    }
-
-    /* Package Grid */
-    .pkg-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    .pkg-card {
-      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px;
-      background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-      transition: all 0.15s ease;
-    }
-    .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
-    .pkg-badge {
-      background: var(--primary); color: #fff; font-weight: 900; font-size: 16px;
-      padding: 10px 16px; border-radius: 12px;
-    }
-
-    /* Quiz UI */
-    .quiz-meta {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      background: var(--surface); padding: 12px 14px; border-radius: 14px;
-      border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700;
-    }
-    .progress-track {
-      width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 14px;
-    }
-    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
-
-    .topic-tag {
-      display: inline-block; background: var(--accent-soft); color: var(--accent);
-      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
-      text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 10px;
-    }
-    .passage-box {
-      background: #f8fafc; border-left: 3.5px solid var(--accent);
-      padding: 13px 15px; border-radius: 10px; font-size: 13.8px; color: #1e293b;
-      margin-bottom: 14px; white-space: pre-line;
-    }
-    .q-text { font-size: 15.5px; font-weight: 700; color: var(--primary); margin-bottom: 14px; }
-
-    .options-list { display: flex; flex-direction: column; gap: 10px; }
-    .opt-btn {
-      width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px;
-      border: 1.5px solid var(--border); background: #fff; color: var(--text);
-      font-size: 14px; font-weight: 500; cursor: pointer;
-      display: flex; align-items: flex-start; gap: 11px; transition: all 0.12s ease;
-    }
-    .opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
-    .opt-letter {
-      width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9;
-      display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0;
-    }
-    .opt-btn.selected .opt-letter { background: var(--accent); color: #fff; }
-
-    .quiz-nav {
-      display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; margin-top: 18px;
-    }
-    .btn-nav {
-      padding: 12px; border-radius: 12px; border: 1px solid var(--border);
-      background: #fff; font-weight: 700; font-size: 13.5px; cursor: pointer;
-    }
-    .btn-nav.next { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .btn-nav.flag.active { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
-
-    .q-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
-      gap: 7px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
-    }
-    .q-dot {
-      height: 36px; border-radius: 9px; border: 1px solid var(--border);
-      background: #fff; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .q-dot.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
-    .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
-
-    /* Tabs & Ranking */
-    .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
-    .tab-btn {
-      flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent;
-      font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer;
-    }
-    .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
-
-    .rank-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border);
-      margin-bottom: 9px; background: #fff;
-    }
-    .rank-num {
-      width: 30px; height: 30px; border-radius: 9px; background: #f1f5f9;
-      display: grid; place-items: center; font-weight: 900; font-size: 13px; flex-shrink: 0;
-    }
-    .rank-row:nth-child(1) .rank-num { background: #fef3c7; color: #b45309; }
-    .rank-row:nth-child(2) .rank-num { background: #e2e8f0; color: #334155; }
-    .rank-row:nth-child(3) .rank-num { background: #ffedd5; color: #c2410c; }
-
-    /* Review & Two-Way Diagnosis */
-    .review-card {
-      border: 1.5px solid var(--border); border-radius: 15px; padding: 16px;
-      margin-bottom: 14px; background: #fff;
-    }
-    .review-card.correct { border-left: 5px solid var(--success); }
-    .review-card.wrong { border-left: 5px solid var(--danger); }
-    .diag-box {
-      margin-top: 10px; padding: 12px 14px; border-radius: 11px; font-size: 13px;
-    }
-    .diag-box.right { background: var(--success-soft); color: #064e3b; border: 1px solid #a7f3d0; }
-    .diag-box.wrong { background: var(--danger-soft); color: #7f1d1d; border: 1px solid #fecaca; }
-
-    .footer-credit {
-      text-align: center; margin-top: auto; padding-top: 26px;
-      font-size: 11.5px; color: var(--muted); font-weight: 600;
-    }
+    .footer-credit { text-align: center; margin-top: auto; padding-top: 26px; font-size: 11.5px; color: var(--muted); font-weight: 600; }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
@@ -485,54 +120,36 @@
       </div>
     </header>
 
-    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.7.1 &bull; Cek Pembaruan</span>
+          <span>&#x21bb; v1.7.2 &bull; Batch 1 Aktif</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform evaluasi mandiri berdasarkan kisi-kisi serta buku mata pelajaran terkini.</p>
-      </div>
-
-      <div id="resumeBanner" class="resume-card hidden">
-        <div>
-          <h3>Sesi Belum Selesai</h3>
-          <p id="resumeInfo">Terjawab 0 soal &bull; Otomatis tersimpan</p>
-        </div>
-        <button class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
+        <p>Platform evaluasi mandiri berbasis kisi-kisi dan materi pilihan.</p>
       </div>
 
       <div class="menu-stack">
-        <button class="menu-card primary-card" onclick="handleStartMenu()">
+        <button class="menu-card primary-card" onclick="openSubjectsFor('materi')">
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai</h2>
-            <p>Akses materi pelajaran &amp; latihan soal ujian</p>
+            <p>Akses materi pelajaran &amp; latihan soal</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="handleHistoryMenu()">
+        <button class="menu-card" onclick="openSubjectsFor('quiz')">
           <div class="menu-icon blue">&#128337;</div>
           <div class="menu-info">
-            <h2>History Pengerjaan</h2>
-            <p>Riwayat nilai &amp; pembahasan pribadi</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="openRankingView()">
-          <div class="menu-icon amber">&#128202;</div>
-          <div class="menu-info">
-            <h2>Data Murid</h2>
-            <p>Peringkat nilai tertinggi &amp; tercepat</p>
+            <h2>Latihan Soal (ASAS)</h2>
+            <p>Riwayat nilai &amp; pembahasan tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -541,222 +158,37 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
-    <!-- PROFILE AUTH VIEW -->
-    <section id="viewAuth" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">Profil Murid</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Kembali</button>
-      </div>
-
-      <div class="tabs">
-        <button class="tab-btn active" id="tabExisting" onclick="switchAuthTab('existing')">Profil Terdaftar</button>
-        <button class="tab-btn" id="tabNew" onclick="switchAuthTab('new')">Buat Profil Baru</button>
-      </div>
-
-      <div id="boxExisting">
-        <p style="font-size:13px; color:var(--muted); margin-bottom:8px;">Pilih nama kamu lalu masukkan PIN 4 digit:</p>
-        <div class="profile-list" id="existingProfilesList">
-          <div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Memuat daftar murid...</div>
-        </div>
-        <div id="pinVerifyBox" class="hidden" style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border);">
-          <div class="form-group">
-            <label id="pinPromptLabel">Masukkan PIN 4 Digit</label>
-            <input type="password" inputmode="numeric" maxlength="4" id="loginPinInput" class="input" placeholder="****" />
-          </div>
-          <button class="btn-full accent" onclick="confirmLoginProfile()">Masuk ke Profil</button>
-        </div>
-      </div>
-
-      <div id="boxNew" class="hidden">
-        <div class="form-group">
-          <label>Nama Lengkap Murid</label>
-          <input type="text" id="newNameInput" class="input" placeholder="Contoh: Alwin Fattah" />
-        </div>
-        <div class="form-group">
-          <label>Buat PIN Pribadi (4 Angka)</label>
-          <input type="password" inputmode="numeric" maxlength="4" id="newPinInput" class="input" placeholder="Contoh: 1234" />
-        </div>
-        <button class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Lanjutkan</button>
-      </div>
-    </section>
-
-    <!-- MODE SELECTION VIEW (MATERI vs LATIHAN SOAL) -->
-    <section id="viewModeSelect" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">PILIHAN MODE BELAJAR</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
-      </div>
-      <div class="menu-stack">
-        <button class="menu-card emerald-card" onclick="openSubjectsFor('materi')">
-          <div class="menu-icon">&#128214;</div>
-          <div class="menu-info">
-            <h2>MATERI PELAJARAN</h2>
-            <p>Buku panduan bilingual (Inggris &amp; Indonesia) sesuai kisi-kisi PSAS 2026</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card primary-card" onclick="openSubjectsFor('quiz')">
-          <div class="menu-icon">&#9997;</div>
-          <div class="menu-info">
-            <h2>LATIHAN SOAL</h2>
-            <p>Simulasi ujian interaktif 30, 40, &amp; 50 soal dengan pembahasan lengkap</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-      </div>
-    </section>
-
     <!-- SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="subjectHeaderTitle">PILIHAN MATA PELAJARAN</h2>
-        <button class="btn-back" onclick="showView('viewModeSelect')">&larr; Mode</button>
+        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
       <div class="menu-stack">
-        <button class="menu-card" onclick="handleSubjectSelected()">
+        <button class="menu-card" onclick="handleSubjectSelected('bing')">
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
-            <p id="subjectSubDesc">Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
+            <p>Kelas XII &bull; PSAS 2026</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="handleSubjectSelected('paibp')">
+          <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
+          <div class="menu-info">
+            <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
+            <p>Kelas XII &bull; ASAS Semester 1</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
       </div>
-    </section>
-
-    <!-- INTERACTIVE STUDY BOOK VIEW -->
-    <section id="viewBook" class="hidden">
-      <div class="book-wrapper">
-        <div class="book-topbar">
-          <div>
-            <div style="font-size:11px; opacity:0.8; font-weight:700;">BUKU MATERI DIGITAL</div>
-            <div style="font-size:14px; font-weight:800;">B. Inggris Tingkat Lanjut XII</div>
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span class="book-page-indicator" id="bookPageBadge">Hal 1 / 6</span>
-            <button class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="showView('viewSubjects')">Tutup</button>
-          </div>
-        </div>
-
-        <div class="book-toc" id="bookTocBar"></div>
-
-        <div class="book-viewport" id="bookViewport"></div>
-
-        <div class="book-footer-nav">
-          <button class="btn-nav" id="bookPrevBtn" onclick="prevBookPage()">&larr; Hal. Sebelumnya</button>
-          <span style="font-size:11px; color:var(--muted); font-weight:700;">Geser / Klik Navigasi</span>
-          <button class="btn-nav next" id="bookNextBtn" onclick="nextBookPage()">Hal. Berikutnya &rarr;</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- PACKAGE SELECTION VIEW -->
-    <section id="viewPackages" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">PILIHAN SOAL</h2>
-        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Mapel</button>
-      </div>
-      <div class="pkg-grid">
-        <div class="pkg-card" onclick="startQuiz(30)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Dasar</h3>
-            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi PSAS 2026</p>
-          </div>
-          <div class="pkg-badge">30 SOAL</div>
-        </div>
-        <div class="pkg-card" onclick="startQuiz(40)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Menengah</h3>
-            <p style="font-size:13px; color:var(--muted);">Pendalaman teks &amp; struktur tata bahasa</p>
-          </div>
-          <div class="pkg-badge">40 SOAL</div>
-        </div>
-        <div class="pkg-card" onclick="startQuiz(50)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Simulasi Penuh</h3>
-            <p style="font-size:13px; color:var(--muted);">Simulasi komprehensif standar ujian akhir</p>
-          </div>
-          <div class="pkg-badge">50 SOAL</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUIZ RUNNER VIEW -->
-    <section id="viewQuiz" class="hidden">
-      <div class="quiz-meta">
-        <span id="quizProgressLabel">Soal 1 / 30</span>
-        <span id="quizTimer">00:00</span>
-        <button class="btn-mini" style="background:var(--danger-soft); color:var(--danger);" onclick="confirmFinishQuiz()">Selesai</button>
-      </div>
-      <div class="progress-track"><div class="progress-fill" id="quizProgressFill"></div></div>
-
-      <div class="panel">
-        <span class="topic-tag" id="qTopic">NARRATIVE TEXT</span>
-        <div class="passage-box hidden" id="qPassage"></div>
-        <div class="q-text" id="qPrompt">Pertanyaan akan muncul di sini...</div>
-        <div class="options-list" id="qOptions"></div>
-
-        <div class="quiz-nav">
-          <button class="btn-nav" onclick="prevQuestion()">&larr; Sebelumnya</button>
-          <button class="btn-nav flag" id="btnFlag" onclick="toggleFlag()">Ragu</button>
-          <button class="btn-nav next" id="btnNext" onclick="nextQuestion()">Berikutnya &rarr;</button>
-        </div>
-
-        <div class="q-grid" id="qNavigator"></div>
-      </div>
-    </section>
-
-    <!-- RESULT & REVIEW VIEW -->
-    <section id="viewResult" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
-        <button class="btn-back" onclick="goHome()">Beranda</button>
-      </div>
-
-      <div style="text-align:center; padding:18px; background:#f8fafc; border-radius:16px; border:1px solid var(--border); margin-bottom:16px;">
-        <div style="font-size:12px; font-weight:800; color:var(--muted); text-transform:uppercase;">Skor Akhir Kamu</div>
-        <div id="resScore" style="font-size:44px; font-weight:900; color:var(--primary); line-height:1.1; margin:6px 0;">0</div>
-        <div id="resSummary" style="font-size:13px; color:var(--muted);">Benar 0 dari 30 &bull; Waktu 00:00</div>
-      </div>
-
-      <div class="tabs">
-        <button class="tab-btn active" id="revAllBtn" onclick="renderReviewList('all')">Semua Soal</button>
-        <button class="tab-btn" id="revWrongBtn" onclick="renderReviewList('wrong')">Hanya yang Salah</button>
-      </div>
-
-      <div id="reviewContainer"></div>
-    </section>
-
-    <!-- HISTORY VIEW -->
-    <section id="viewHistory" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
-      </div>
-      <div id="historyList"></div>
-    </section>
-
-    <!-- RANKING VIEW -->
-    <section id="viewRanking" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
-      </div>
-
-      <div class="tabs">
-        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
-        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
-        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
-      </div>
-
-      <div id="rankingList"></div>
     </section>
   </div>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -772,28 +204,42 @@
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
 
-    // State Management
-    const APP_VERSION = "1.7.1";
-    const LS_USER_KEY = "sas_bing_active_user_v163";
-    const LS_SESSION_KEY = "sas_bing_autosave_v163";
-    const LS_USERS_CACHE = "sas_bing_users_cache_v163";
-    const LS_SCORES_CACHE = "sas_bing_scores_cache_v163";
+    let currentSubject = "bing";
+    let selectedMode = "materi";
+    let activeUser = JSON.parse(localStorage.getItem("sas_bing_active_user_v163") || "null");
 
-    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
-    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
-    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
-    let pendingActionAfterAuth = "modeSelect";
-    let selectedMode = "quiz"; // 'materi' or 'quiz'
-    let selectedLoginUserId = null;
-    let currentRankPackage = 30;
-    let lastCompletedAttempt = null;
-    let currentBookPage = 0;
+    window.openSubjectsFor = function(mode) {
+      selectedMode = mode;
+      const titleEl = document.getElementById("subjectHeaderTitle");
+      if (titleEl) {
+        titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
+      }
+      showView("viewSubjects");
+    };
 
-    // Quiz State
-    let activeQuiz = null;
-    let timerInterval = null;
+    window.handleSubjectSelected = function(subjectKey) {
+      currentSubject = subjectKey;
+      alert("Mapel dipilih: " + subjectKey.toUpperCase() + ". Siap dilanjutkan ke Batch 2!");
+    };
 
-    // Monitor Realtime Database Connection
+    window.showView = function(viewId) {
+      ["viewHome", "viewSubjects"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add("hidden");
+      });
+      const target = document.getElementById(viewId);
+      if (target) target.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    window.goHome = function() {
+      showView("viewHome");
+    };
+
+    window.checkUpdate = function() {
+      alert("Versi 1.7.2 Batch 1 Berjalan Normal.");
+    };
+
     onValue(ref(db, ".info/connected"), (snap) => {
       const isOnline = snap.val() === true;
       const badge = document.getElementById("connBadge");
@@ -802,1188 +248,16 @@
       if (isOnline) {
         badge.classList.add("online");
         dot.classList.add("connected");
-        text.textContent = "ONLINE \u2022 REALTIME DB AKTIF";
+        text.textContent = "ONLINE • REALTIME DB AKTIF";
       } else {
         badge.classList.remove("online");
         dot.classList.remove("connected");
-        text.textContent = "OFFLINE \u2022 PENYIMPANAN LOKAL";
+        text.textContent = "OFFLINE • LOKAL MODE";
       }
     });
 
-    onValue(ref(db, "students"), (snapshot) => {
-      if (snapshot.exists()) {
-        allUsers = snapshot.val();
-        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-        renderExistingProfiles();
-      }
-    });
-
-    onValue(ref(db, "attempts"), (snapshot) => {
-      if (snapshot.exists()) {
-        allScores = snapshot.val();
-        localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-        if (!document.getElementById("viewRanking").classList.contains("hidden")) {
-          renderRanking(currentRankPackage);
-        }
-        if (!document.getElementById("viewHistory").classList.contains("hidden")) {
-          renderHistory();
-        }
-      }
-    });
-
-    // =========================================================================
-    // BILINGUAL STUDY BOOK DATA (PSAS 2026 REVISED BLUEPRINT + UNIT 1-3 PDF)
-    // =========================================================================
-    const BOOK_PAGES = [
-      {
-        toc: "Kisi-Kisi PSAS",
-        tag: "PANDUAN UTAMA PSAS 2026",
-        title: "MATERI SESUAI KISI-KISI PSAS 2026",
-        html: `
-          <div class="book-section">
-            <h4>Peta Materi Bahasa Inggris Tingkat Lanjut Kelas XII</h4>
-            <p style="font-size:13.5px; color:var(--muted);">Seluruh isi buku panduan dan bank soal disusun berdasarkan catatan kisi-kisi revisi PSAS 2026 serta materi buku paket <i>Train of Thoughts</i> (Unit 1 &ndash; Unit 3).</p>
-            <div class="kisi-table-wrap">
-              <table class="kisi-table">
-                <thead>
-                  <tr>
-                    <th>No</th>
-                    <th>Topik / Fokus Kisi-Kisi</th>
-                    <th>Indikator Pemahaman Ujian</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>1&ndash;6</td><td><b>Narrative Text</b></td><td>Analisis latar tempat/waktu, identifikasi info spesifik (keuntungan/kelebihan), <i>Sensory Details</i>, <i>Adverbs</i> (kata keterangan), <i>Generic Structure</i>, dan penjelasan bagian <i>Complication</i>.</td></tr>
-                  <tr><td>7</td><td><b>Conditional Sentences (If)</b></td><td><b>Type 1</b> (pengandaian nyata/masih bisa tercapai) &amp; <b>Type 3</b> (pengandaian masa lampau/angan-angan tak terwujud).</td></tr>
-                  <tr><td>8&ndash;10</td><td><b>Figurative Language &amp; Vocab</b></td><td>Majas <i>Personification</i>, mengidentifikasi perasaan tokoh (<i>tone/emotion</i>), dan pengembangan kosakata.</td></tr>
-                  <tr><td>11</td><td><b>Reported Speech</b></td><td>Perubahan kalimat langsung (<i>Direct Speech</i>) menjadi kalimat tidak langsung (<i>Indirect Speech</i>).</td></tr>
-                  <tr><td>12&ndash;17</td><td><b>Discussion Text</b></td><td>Argumen <i>Pro</i> vs <i>Contra</i>, struktur teks (<i>Issue, For, Against, Conclusion</i>), kata penghubung pertentangan (<i>However, Nevertheless, Although</i>), dan sinonim.</td></tr>
-                  <tr><td>18&ndash;20</td><td><b>Prepositions &amp; Critical Thinking</b></td><td>Penggunaan preposisi tetap (<i>depend on, exposed to, addicted to</i>), mengidentifikasi kalimat/pola pikir terbuka, dan menentukan judul tersirat/eksplisit.</td></tr>
-                  <tr><td>21&ndash;26</td><td><b>Exposition (Analytical &amp; Hortatory)</b></td><td>Perbandingan <i>Analytical</i> vs <i>Hortatory</i>, <i>Modals</i> rekomendasi kuat (<i>should, must, had better</i>), kalimat persuasif, konjungsi penguat argumen (<i>Moreover, Furthermore</i>), <i>Recommendation</i> penutup tegas, dan <i>Target Audience</i>.</td></tr>
-                  <tr><td>27&ndash;29</td><td><b>Review Text</b></td><td>Fungsi utama teks ulasan, struktur (<i>Orientation, Interpretative Recount, Evaluation, Evaluative Summation</i>), serta antonim kata bergaris bawah.</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div class="book-section">
-            <h4>Cara Menggunakan Buku Digital Ini</h4>
-            <p style="font-size:13.5px; color:var(--text);">Geser layar ke kiri/kanan atau gunakan tombol <b>Hal. Berikutnya</b> di bawah untuk mempelajari setiap bab dalam dua bahasa (<b>English</b> + <b>Terjemahan Indonesia</b>), lengkap dengan kutipan cerita dari buku teks dan sumber literatur internasional.</p>
-          </div>
-        `
-      },
-      {
-        toc: "Bab 1: Narrative",
-        tag: "BAB 1 • UNIT 1 (TRAIN OF THOUGHTS)",
-        title: "Narrative Text, Sensory Details & Personification",
-        html: `
-          <div class="book-section">
-            <h4>1. Generic Structure &amp; Complication Analysis</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span><b>Narrative Text</b> entertains readers and conveys moral values through a sequence of past events. Its structure consists of: <b>Orientation</b> (introducing characters, time, and place), <b>Complication</b> (where envy, greed, or conflict escalates to a climax), <b>Resolution</b> (how the conflict ends, either happily or tragically), and optional <b>Re-orientation / Coda</b>.</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Naratif</b> menghibur pembaca dan menyampaikan nilai moral melalui rangkaian peristiwa lampau. Strukturnya terdiri atas: <b>Orientation</b> (pengenalan tokoh, waktu, dan tempat), <b>Complication</b> (munculnya iri hati, keserakahan, atau konflik yang memuncak hingga klimaks), <b>Resolution</b> (penyelesaian masalah, bahagia atau tragis), serta <b>Re-orientation / Coda</b> (opsional).</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>2. Kutipan Cerita Buku Paket: The Legend of Bukit Kelam</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Tumenggung Marubai always caught fish wisely, releasing the small ones back into the Melawi River. In contrast, Bujang Beji grew envious and poured poisonous tuba roots into the water. Later, when Bujang Beji forgot to offer sacrifices to the bears and termites, they negotiated to thwart him. <i>'Let us gnaw this Kumpang Mambu tree until it breaks!' proposed the bear.</i>"</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Tumenggung Marubai selalu menangkap ikan secara bijak dengan melepaskan ikan-ikan kecil kembali ke Sungai Melawi. Sebaliknya, Bujang Beji menjadi iri dan menuangkan akar tuba beracun ke sungai. Kemudian, ketika Bujang Beji lupa memberi sesajen kepada beruang dan rayap, mereka bernegosiasi untuk menggagalkannya. <i>'Mari kita gerogoti pohon Kumpang Mambu ini sampai patah!' usul sang beruang.</i>"</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>3. Gaya Bahasa &amp; Grammar Kisi-Kisi (Sensory Details, Personification, Adverbs)</h4>
-            <ul style="padding-left:18px; font-size:13.5px; display:flex; flex-direction:column; gap:8px;">
-              <li><b>Sensory Details (Detail Panca Indera):</b> Kata deskriptif yang membangkitkan imajinasi pembaca: <i>Sight</i> ("lovely shining stones made of gold"), <i>Sound</i> ("rhythmic laughter of celestial maidens"), <i>Touch</i> ("pierced by a sharp poisonous thorn").</li>
-              <li><b>Personification (Majas Personifikasi):</b> Memberikan sifat/tindakan manusia kepada hewan atau benda mati. Contoh: <i>"The termites and bears <b>negotiated</b>... 'Let's gnaw the tree!' <b>proposed</b> the bear."</i></li>
-              <li><b>Adverbs (Kata Keterangan):</b> Menjelaskan cara, waktu, atau tempat terjadinya aksi dalam <i>Simple Past Tense</i> (contoh: <i>wisely, furiously, suddenly, silently</i>).</li>
-            </ul>
-          </div>
-        `
-      },
-      {
-        toc: "Bab 2: Exposition",
-        tag: "BAB 2 • UNIT 2 (ANALYTICAL VS HORTATORY)",
-        title: "Exposition Text, Modals & Persuasive Connectives",
-        html: `
-          <div class="book-section">
-            <h4>1. Perbandingan Analytical vs Hortatory Exposition</h4>
-            <div class="kisi-table-wrap">
-              <table class="kisi-table">
-                <thead>
-                  <tr><th>Aspek</th><th>Analytical Exposition</th><th>Hortatory Exposition</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td><b>Tujuan</b></td><td>Meyakinkan pembaca bahwa suatu isu penting/benar adanya (<i>that something is the case</i>).</td><td>Memengaruhi pembaca agar melakukan atau tidak melakukan suatu tindakan (<i>that something should/should not be done</i>).</td></tr>
-                  <tr><td><b>Penutup</b></td><td><b>Reiteration</b> (penegasan ulang tesis awal).</td><td><b>Recommendation</b> (saran/seruan tindakan tegas).</td></tr>
-                  <tr><td><b>Ciri Bahasa</b></td><td>Fokus pada analisis sebab-akibat &amp; fakta objektif.</td><td>Banyak memakai <i>Modals</i> rekomendasi kuat (<b>should, must, had better, ought to</b>).</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>2. Contoh Teks Hortatory Exposition (Digital Literacy &amp; Social Media)</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Uncontrolled social media usage exposes teenagers to cyberbullying and sleep deprivation. <b>Furthermore</b>, constant exposure to curated lifestyles triggers severe anxiety. <b>Therefore</b>, schools and parents <b>must</b> establish clear screen-time boundaries and integrate digital literacy into daily learning."</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Penggunaan media sosial yang tidak terkendali memaparkan remaja pada perundungan siber dan kurang tidur. <b>Lebih jauh lagi</b>, paparan terus-menerus terhadap gaya hidup semu memicu kecemasan berat. <b>Oleh karena itu</b>, sekolah dan orang tua <b>harus</b> menetapkan batasan waktu layar yang jelas dan mengintegrasikan literasi digital ke dalam pembelajaran harian."</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>3. Konjungsi Penguat Argumen &amp; Target Audience</h4>
-            <p style="font-size:13.5px;"><b>Additive Connectives (Penguat Argumen):</b> <i>Moreover, Furthermore, In addition, Besides</i> digunakan untuk menambahkan bukti baru yang searah dengan tesis. Sementara <b>Target Audience</b> ditentukan dari siapa pihak yang diseru pada bagian <i>Recommendation</i> (misalnya: <i>students, parents, policymakers, government</i>).</p>
-          </div>
-        `
-      },
-      {
-        toc: "Bab 3: Discussion",
-        tag: "BAB 3 • UNIT 3 (PROS & CONS)",
-        title: "Discussion Text & Contrastive Connectives",
-        html: `
-          <div class="book-section">
-            <h4>1. Fungsi Sosial &amp; Struktur Discussion Text</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>A <b>Discussion Text</b> explores a controversial or problematic issue from two contrasting perspectives (<b>Arguments For / Pros</b> and <b>Arguments Against / Cons</b>) before presenting a balanced <b>Conclusion / Recommendation</b>.</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Diskusi</b> mengulas suatu isu problematik dari dua sudut pandang yang bertentangan (<b>Argumen Pro / Mendukung</b> dan <b>Argumen Kontra / Menentang</b>) sebelum menyajikan <b>Kesimpulan / Rekomendasi</b> yang berimbang.</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>2. Contoh Bacaan: Ecotourism in Wakatobi &amp; Nihiwatu</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Supporters argue that luxury resorts like Nihiwatu and marine parks in Wakatobi generate vital revenue and international recognition for Eastern Indonesia. <b>Nevertheless</b>, environmental activists warn that mass tourism and high infrastructure costs could threaten fragile coral ecosystems and exclude local communities."</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Para pendukung berpendapat bahwa resor mewah seperti Nihiwatu dan taman laut di Wakatobi menghasilkan pendapatan penting serta pengakuan internasional bagi Indonesia Timur. <b>Namun demikian</b>, aktivis lingkungan memperingatkan bahwa pariwisata massal dan tingginya biaya infrastruktur dapat mengancam ekosistem terumbu karang yang rapuh serta meminggirkan masyarakat lokal."</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>3. Kata Penghubung Pertentangan (Contrastive Connectives)</h4>
-            <ul style="padding-left:18px; font-size:13.5px; display:flex; flex-direction:column; gap:7px;">
-              <li><b>Transisi Antar-Kalimat (diikuti koma):</b> <i>However, Nevertheless, On the other hand, In contrast, Conversely.</i></li>
-              <li><b>Penghubung Antar-Klausa:</b> <i>Although, Even though, Though, Whereas, While.</i> (Contoh: <i>"<b>Although</b> reaching Banda Neira requires great effort, its beauty is unforgettable."</i>)</li>
-            </ul>
-          </div>
-        `
-      },
-      {
-        toc: "Bab 4: Review Text",
-        tag: "BAB 4 • EVALUATIVE WRITING",
-        title: "Review Text: Fungsi, Struktur & Kosakata",
-        html: `
-          <div class="book-section">
-            <h4>1. Fungsi Utama &amp; Generic Structure</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>A <b>Review Text</b> critiques and evaluates the quality of an artwork, film, book, application, or tourist destination for the public. Structure: <b>(1) Orientation</b> (general introduction), <b>(2) Interpretative Recount</b> (summary of plot/experience), <b>(3) Evaluation</b> (detailed strengths &amp; weaknesses), and <b>(4) Evaluative Summation</b> (final verdict/rating).</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Review</b> mengkritik dan menilai kualitas suatu karya seni, film, buku, aplikasi, atau tempat wisata bagi publik. Struktur: <b>(1) Orientation</b> (pengenalan umum), <b>(2) Interpretative Recount</b> (ringkasan alur/pengalaman), <b>(3) Evaluation</b> (penilaian kelebihan &amp; kekurangan), dan <b>(4) Evaluative Summation</b> (penilaian akhir/rekomendasi).</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>2. Kosakata Kunci Kisi-Kisi (Synonyms &amp; Antonyms)</h4>
-            <div class="kisi-table-wrap">
-              <table class="kisi-table">
-                <thead><tr><th>Kata Utama</th><th>Sinonim (Closest)</th><th>Antonim (Opposite)</th></tr></thead>
-                <tbody>
-                  <tr><td><b>Abundance</b> (Melimpah)</td><td>Plenty, profusion, wealth</td><td>Scarcity, shortage, lack</td></tr>
-                  <tr><td><b>Detrimental</b> (Merugikan)</td><td>Harmful, damaging, adverse</td><td>Beneficial, advantageous</td></tr>
-                  <tr><td><b>Serene</b> (Tenang/Damai)</td><td>Peaceful, tranquil, calm</td><td>Chaotic, turbulent, noisy</td></tr>
-                  <tr><td><b>Exorbitant</b> (Sangat Mahal)</td><td>Pricey, costly, excessive</td><td>Affordable, inexpensive</td></tr>
-                  <tr><td><b>Preserve</b> (Melestarikan)</td><td>Conserve, protect, sustain</td><td>Destroy, neglect, ruin</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        `
-      },
-      {
-        toc: "Bab 5: Grammar PSAS",
-        tag: "BAB 5 • CONDITIONAL, REPORTED SPEECH & PREPOSITIONS",
-        title: "Conditional Type 1 & 3, Reported Speech & Prepositions",
-        html: `
-          <div class="book-section">
-            <h4>1. Conditional Sentences (If Clause) — Kisi-Kisi No. 7</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">TYPE 1</span><b>Real / Possible Condition (Masih bisa tercapai):</b><br/>Formula: <code>If + Simple Present (V1/s), S + will/can + V1</code><br/>Example: <i>"If tourists <b>respect</b> local wisdom, the marine ecosystem <b>will thrive</b>."</i></div>
-              <div class="id-block"><span class="lang-pill lang-id">ARTI</span>Jika wisatawan menghormati kearifan lokal, ekosistem laut akan berkembang pesat. (Syarat realistis di masa sekarang/depan).</div>
-            </div>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">TYPE 3</span><b>Unreal Past Condition (Angan-angan masa lampau / penyesalan):</b><br/>Formula: <code>If + Past Perfect (had + V3), S + would/could have + V3</code><br/>Example: <i>"If Bujang Beji <b>had offered</b> sacrifices to the bears, they <b>would not have destroyed</b> his tree."</i></div>
-              <div class="id-block"><span class="lang-pill lang-id">ARTI</span>Seandainya dulu Bujang Beji memberi sesajen kepada beruang, mereka tidak akan menghancurkan pohonnya. (Faktanya di masa lalu ia lupa memberi sesajen).</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>2. Reported Speech (Direct &rarr; Indirect Speech) — Kisi-Kisi No. 11</h4>
-            <div class="bilingual-card">
-              <div class="en-block"><span class="lang-pill lang-en">EN</span>When changing <b>Direct Speech</b> into <b>Indirect Speech</b> with a past reporting verb (<i>said, told, explained</i>), shift the tense one step back:<br/>&bull; Direct: <i>The guide said, "We <b>are visiting</b> Wakatobi <b>tomorrow</b>."</i><br/>&bull; Indirect: <i>The guide said that they <b>were visiting</b> Wakatobi <b>the following day</b>.</i></div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span>Saat mengubah kalimat langsung menjadi tidak langsung dengan kata kerja pengantar lampau (<i>said/told</i>), mundurkan tenses satu tingkat (<i>Present &rarr; Past, Will &rarr; Would, Tomorrow &rarr; the next/following day</i>).</div>
-            </div>
-          </div>
-
-          <div class="book-section">
-            <h4>3. Dependent Prepositions &amp; Pola Pikir Terbuka (Kisi-Kisi No. 18&ndash;19)</h4>
-            <p style="font-size:13.5px; margin-bottom:10px;"><b>Pasangan Preposisi Wajib:</b> <i>depend <b>on</b>, rely <b>on</b>, addicted <b>to</b>, exposed <b>to</b>, consist <b>of</b>, different <b>from</b>, result <b>in</b> (mengakibatkan), result <b>from</b> (disebabkan oleh).</i></p>
-            <button class="btn-full accent" onclick="openPackagesFromBook()">Selesai Membaca &rarr; Lanjut Latihan Soal</button>
-          </div>
-        `
-      }
-    ];
-
-    // =========================================================================
-    // EXPANDED QUESTION BANK (ALL REVISED PSAS 2026 TOPICS + TWO-WAY DIAGNOSIS)
-    // =========================================================================
-    const CORE_QUESTIONS = [
-      {
-        topic: "NARRATIVE TEXT",
-        passage: "Long ago in West Kalimantan, Tumenggung Marubai and Bujang Beji were close friends who fished along the Simpang River. While Tumenggung Marubai always took only enough fish for his family and released the small ones, Bujang Beji grew envious and used poisonous tuba roots to catch every single fish in the river.",
-        q: "What is the main conflict introduced in the passage above?",
-        opts: [
-          "Bujang Beji's greed and envy led him to poison the river ecosystem.",
-          "Tumenggung Marubai refused to share his fishing territory with his friend.",
-          "The villagers banned both men from fishing in the Simpang River.",
-          "A severe drought dried up the river before they could catch any fish."
-        ],
-        ans: 0,
-        whyRight: "Konflik utama (Complication) muncul dari sifat iri hati dan keserakahan Bujang Beji yang menggunakan akar tuba beracun untuk menangkap semua ikan, bertolak belakang dengan sikap bijak Tumenggung Marubai.",
-        wrongDiag: {
-          1: "Teks tidak menyebutkan Tumenggung Marubai melarang temannya memancing; justru ia mencontohkan cara menangkap ikan yang bijak.",
-          2: "Tidak ada larangan dari warga desa di dalam bacaan tersebut.",
-          3: "Kekeringan bukan penyebab masalah dalam legenda Bujang Beji, melainkan keserakahan tokohnya."
-        }
-      },
-      {
-        topic: "NARRATIVE TEXT",
-        passage: "Hearing the rhythmic laughter of the celestial maidens from the sky, Bujang Beji lost his concentration. Suddenly, a sharp poisonous thorn pierced his foot, causing him to drop the gigantic boulder he was carrying to dam the Melawi River.",
-        q: "Which literary device is predominantly used in the phrase 'rhythmic laughter of the celestial maidens' to help readers imagine the scene?",
-        opts: [
-          "Auditory sensory detail",
-          "Personification of nature",
-          "Hyperbolic comparison",
-          "Rhetorical questioning"
-        ],
-        ans: 0,
-        whyRight: "Frasa 'rhythmic laughter' (tawa berirama) melibatkan indera pendengaran pembaca sehingga termasuk dalam auditory sensory detail.",
-        wrongDiag: {
-          1: "Personification memberikan sifat manusia pada benda mati/hewan, sedangkan 'celestial maidens' (bidadari) memang tokoh berwujud manusiawi.",
-          2: "Tidak ada melebih-lebihkan secara ekstrem (hiperbola) pada frasa tawa tersebut.",
-          3: "Kalimat tersebut berbentuk pernyataan naratif, bukan kalimat tanya retoris."
-        }
-      },
-      {
-        topic: "NARRATIVE TEXT",
-        passage: "Furious at the failure of his plan, Bujang Beji planted a magical Kumpang Mambu tree that grew up to the heavens. However, he forgot to offer sacrifices to the bears and termites. 'Let us gnaw this trunk until it collapses!' proposed the bear, and the termites agreed.",
-        q: "The sentence \"'Let us gnaw this trunk until it collapses!' proposed the bear, and the termites agreed\" illustrates which figurative language?",
-        opts: [
-          "Personification, because animals speak and negotiate like humans.",
-          "Simile, because it compares bears directly to termites using 'as'.",
-          "Onomatopoeia, because it imitates the sound of breaking wood.",
-          "Alliteration, because every word begins with the exact same letter."
-        ],
-        ans: 0,
-        whyRight: "Beruang dan rayap digambarkan mampu berbicara, mengusulkan ide ('proposed'), dan bersepakat ('agreed') layaknya manusia, yang merupakan ciri utama majas personifikasi.",
-        wrongDiag: {
-          1: "Simile membandingkan dua hal berbeda dengan kata 'like' atau 'as', yang tidak terdapat dalam kutipan ini.",
-          2: "Onomatopoeia adalah kata tiruan bunyi (seperti 'crash' atau 'buzz'), bukan dialog negosiasi.",
-          3: "Alliteration adalah pengulangan bunyi konsonan awal secara berurutan, bukan fokus kutipan ini."
-        }
-      },
-      {
-        topic: "EXPOSITION TEXT",
-        passage: "Social media platforms have transformed modern communication. Firstly, they allow instant connection across continents. Moreover, small businesses rely on digital algorithms to reach global customers without expensive advertising budgets.",
-        q: "What is the grammatical function of the word 'Moreover' in the paragraph?",
-        opts: [
-          "An additive connective used to introduce a reinforcing argument.",
-          "A contrastive connective used to show an opposite viewpoint.",
-          "A temporal connective indicating chronological sequence in the past.",
-          "A conditional conjunction expressing an impossible hypothesis."
-        ],
-        ans: 0,
-        whyRight: "'Moreover' (selain itu / terlebih lagi) berfungsi sebagai additive connective yang menambah dan memperkuat argumen sebelumnya dalam teks eksposisi.",
-        wrongDiag: {
-          1: "Contrastive connective (seperti 'However' atau 'Nevertheless') dipakai untuk mempertentangkan dua ide, bukan menambah argumen searah.",
-          2: "Temporal connective (seperti 'Meanwhile' atau 'Subsequently') menunjukkan urutan waktu, bukan penambahan poin argumen.",
-          3: "Conditional conjunction menggunakan kata seperti 'If' atau 'Unless', bukan 'Moreover'."
-        }
-      },
-      {
-        topic: "EXPOSITION TEXT",
-        passage: "Therefore, schools and parents must actively regulate screen time and educate teenagers about digital literacy before social media addiction harms their academic performance.",
-        q: "Based on the concluding recommendation above, which sub-genre of exposition does the text belong to?",
-        opts: [
-          "Hortatory Exposition, because it urges readers to take specific action.",
-          "Analytical Exposition, because it ends solely with a neutral summary.",
-          "Narrative Recount, because it retells past school regulations.",
-          "Descriptive Report, because it classifies types of digital devices."
-        ],
-        ans: 0,
-        whyRight: "Ciri khas utama Hortatory Exposition adalah bagian penutup berupa Recommendation yang mengajak atau mengharuskan pihak tertentu melakukan tindakan ('must actively regulate...').",
-        wrongDiag: {
-          1: "Analytical Exposition ditutup dengan Reiteration (penegasan ulang pendapat penulis tanpa ajakan tindakan 'should/must do').",
-          2: "Recount menceritakan peristiwa lampau, bukan argumen persuasif.",
-          3: "Report mendeskripsikan klasifikasi fenomena secara objektif tanpa seruan moral."
-        }
-      },
-      {
-        topic: "DISCUSSION TEXT",
-        passage: "Nihiwatu Resort in Sumba offers pristine beaches and world-class privacy that boost local tourism revenue. Nevertheless, the exorbitant room rates make it inaccessible for ordinary domestic travelers.",
-        q: "Why does the author use the connective 'Nevertheless' in the second sentence?",
-        opts: [
-          "To shift smoothly from supporting arguments (pros) to opposing points (cons).",
-          "To emphasize that high prices are the direct cause of pristine beaches.",
-          "To list another advantage of visiting Sumba during peak holidays.",
-          "To conclude the entire discussion with a final travel recommendation."
-        ],
-        ans: 0,
-        whyRight: "Dalam Discussion Text, 'Nevertheless' (namun demikian) berfungsi sebagai jembatan kontras yang memindahkan pembahasan dari sisi positif (Pro) ke sisi negatif/kelemahan (Kontra).",
-        wrongDiag: {
-          1: "Hubungan antarkalimatnya bersifat pertentangan (keindahan vs harga mahal), bukan hubungan sebab-akibat.",
-          2: "Kalimat kedua berisi kelemahan ('inaccessible'), bukan tambahan keuntungan.",
-          3: "Kalimat tersebut masih bagian argumen kontra, belum masuk tahap kesimpulan akhir."
-        }
-      },
-      {
-        topic: "REVIEW TEXT",
-        passage: "Although the cinematography of 'Laskar Pelangi' captures the raw beauty of Belitung Island, the pacing in the second act feels slightly rushed. Overall, it remains an inspiring masterpiece worth watching.",
-        q: "Which generic structure element of a Review Text is represented by the final sentence?",
-        opts: [
-          "Evaluative Summation",
-          "Orientation",
-          "Interpretative Recount",
-          "Complication"
-        ],
-        ans: 0,
-        whyRight: "Kalimat 'Overall, it remains an inspiring masterpiece worth watching' merupakan penilaian akhir menyeluruh dari pengulas, yang disebut Evaluative Summation.",
-        wrongDiag: {
-          1: "Orientation berada di awal teks untuk memperkenalkan judul, pencipta, atau konteks umum karya.",
-          2: "Interpretative Recount berisi ringkasan alur cerita atau pengalaman menikmati karya tersebut.",
-          3: "Complication adalah struktur dalam Narrative Text, bukan bagian dari Review Text."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
-        q: "If Bujang Beji _____ offerings to the bears and termites earlier, they would not have gnawed down his sacred tree.",
-        opts: [
-          "had given",
-          "gives",
-          "gave",
-          "would give"
-        ],
-        ans: 0,
-        whyRight: "Kalimat ini adalah Conditional Sentence Type 3 (pengandaian masa lampau yang tidak terwujud), ditandai dengan klausa utama 'would not have gnawed'. Maka klausa 'If' wajib memakai Past Perfect ('had + V3' = 'had given').",
-        wrongDiag: {
-          1: "'Gives' (Simple Present) dipakai untuk Conditional Type 1 yang masih mungkin terjadi di masa depan.",
-          2: "'Gave' (Simple Past) dipakai untuk Conditional Type 2 (pengandaian masa sekarang), bukan 'would not have + V3'.",
-          3: "'Would give' tidak boleh diletakkan langsung di dalam klausa 'If' pada ragam baku."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
-        q: "If students _____ digital literacy skills consistently, they will easily distinguish credible news from online hoaxes.",
-        opts: [
-          "practice",
-          "had practiced",
-          "practiced",
-          "would practice"
-        ],
-        ans: 0,
-        whyRight: "Kalimat ini merupakan Conditional Sentence Type 1 (syarat yang masih sangat mungkin tercapai di masa kini/depan), ditandai klausa utama 'will easily distinguish'. Klausa 'If' memakai Simple Present ('practice').",
-        wrongDiag: {
-          1: "'Had practiced' (Past Perfect) hanya digunakan untuk Conditional Type 3 yang klausa utamanya memakai 'would have + V3'.",
-          2: "'Practiced' (Simple Past) digunakan untuk Conditional Type 2 ('would distinguish'), bukan 'will distinguish'.",
-          3: "Klausa 'If' tidak menggunakan modal 'would' untuk menyatakan syarat nyata."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
-        q: "Change into Indirect Speech:\nThe marine biologist said, \"We are monitoring coral bleaching in Wakatobi today.\"",
-        opts: [
-          "The marine biologist said that they were monitoring coral bleaching in Wakatobi that day.",
-          "The marine biologist said that we are monitoring coral bleaching in Wakatobi today.",
-          "The marine biologist said that they will monitor coral bleaching in Wakatobi that day.",
-          "The marine biologist said that they had monitored coral bleaching in Wakatobi tomorrow."
-        ],
-        ans: 0,
-        whyRight: "Dalam Reported Speech dengan kata kerja pengantar lampau ('said'), 'we' berubah menjadi 'they', Present Continuous ('are monitoring') mundur menjadi Past Continuous ('were monitoring'), dan 'today' berubah menjadi 'that day'.",
-        wrongDiag: {
-          1: "Tenses 'are monitoring' dan keterangan waktu 'today' belum dimundurkan meskipun kata kerja pengantarnya bentuk lampau ('said').",
-          2: "Mengubah maknanya menjadi masa depan ('will monitor'), padahal kalimat langsungnya sedang berlangsung ('are monitoring').",
-          3: "Mengubah keterangan waktu 'today' menjadi 'tomorrow' tidak sesuai kaidah perubahan waktu."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
-        q: "The coastal villagers depend heavily _____ sustainable marine tourism to preserve their traditional livelihoods.",
-        opts: [
-          "on",
-          "in",
-          "at",
-          "with"
-        ],
-        ans: 0,
-        whyRight: "Kata kerja 'depend' dan 'rely' memiliki pasangan preposisi tetap (dependent preposition) yaitu 'on' ('depend on' = bergantung pada).",
-        wrongDiag: {
-          1: "Preposisi 'in' digunakan setelah kata kerja seperti 'result in' atau 'believe in', bukan 'depend'.",
-          2: "Preposisi 'at' biasa mengikuti kata kerja arah pandang seperti 'look at' atau 'aim at'.",
-          3: "Preposisi 'with' mengikuti kata seperti 'deal with' atau 'agree with'."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
-        q: "Which of the following is an open-ended question suitable for initiating a classroom discussion?",
-        opts: [
-          "To what extent does digital activism influence real-world environmental policies?",
-          "Did Bujang Beji succeed in blocking the flow of the Melawi River?",
-          "Is Nihiwatu located on the island of Sumba in East Nusa Tenggara?",
-          "Have you ever uploaded a travel review on your social media account?"
-        ],
-        ans: 0,
-        whyRight: "Pertanyaan terbuka (open-ended question) dimulai dengan 'To what extent / How / Why' yang menuntut analisis dan argumen mendalam, bukan sekadar jawaban 'Yes' atau 'No'.",
-        wrongDiag: {
-          1: "Pertanyaan yang diawali 'Did...' adalah closed-ended question karena jawabannya cukup 'Yes' atau 'No'.",
-          2: "Pertanyaan yang diawali 'Is...' hanya memerlukan konfirmasi fakta tunggal (Yes/No).",
-          3: "Pertanyaan yang diawali 'Have you...' juga merupakan pertanyaan tertutup (Yes/No)."
-        }
-      }
-    ];
-
-    function buildFullQuestionBank() {
-      const bank = [];
-      const contexts = [
-        { prefix: "" },
-        { prefix: "[Konteks Lanjutan] " },
-        { prefix: "[Analisis Teks] " },
-        { prefix: "[Evaluasi Kritis] " },
-        { prefix: "[Pendalaman Materi] " },
-        { prefix: "[Simulasi Ujian] " },
-        { prefix: "[Kajian Kisi-Kisi] " },
-        { prefix: "[Aplikasi Konsep] " },
-        { prefix: "[Telaah Bahasa] " },
-        { prefix: "[Sintesis Pemahaman] " },
-        { prefix: "[Evaluasi Akhir] " },
-        { prefix: "[Uji Kompetensi] " },
-        { prefix: "[Analisis Mendalam] " },
-        { prefix: "[Latihan Terpadu] " },
-        { prefix: "[Pemantapan PSAS] " }
-      ];
-
-      let idCounter = 1;
-      contexts.forEach((ctx, cIdx) => {
-        CORE_QUESTIONS.forEach((item, qIdx) => {
-          const shift = (cIdx + qIdx) % 4;
-          const rotatedOpts = [];
-          const newWrongDiag = {};
-          for (let i = 0; i < 4; i++) {
-            const origIdx = (i + shift) % 4;
-            rotatedOpts.push(item.opts[origIdx]);
-            if (origIdx !== item.ans) {
-              newWrongDiag[i] = item.wrongDiag[origIdx];
-            }
-          }
-          const newAns = (item.ans - shift + 4) % 4;
-
-          bank.push({
-            id: "Q17_" + idCounter++,
-            topic: item.topic,
-            passage: item.passage,
-            q: ctx.prefix + item.q,
-            opts: rotatedOpts,
-            ans: newAns,
-            whyRight: item.whyRight,
-            wrongDiag: newWrongDiag
-          });
-        });
-      });
-      return bank;
-    }
-
-    const FULL_BANK = buildFullQuestionBank();
-
-    // =========================================================================
-    // NAVIGATION & UI CONTROLLERS
-    // =========================================================================
-    window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewModeSelect", "viewSubjects", "viewBook", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
-        .forEach(id => document.getElementById(id).classList.add("hidden"));
-      document.getElementById(viewId).classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
-
-    window.goHome = function() {
-      stopTimer();
-      updateHeaderUI();
-      checkAutosaveBanner();
-      showView("viewHome");
-    };
-
-    function updateHeaderUI() {
-      document.getElementById("topUserName").textContent = activeUser ? activeUser.name : "Belum Masuk";
-    }
-
-    window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") lengkap dengan Buku Materi Bilingual & Kisi-Kisi PSAS 2026.");
-    };
-
-    // Auth & Profile
-    window.openAuthModal = function(intent) {
-      pendingActionAfterAuth = intent;
-      selectedLoginUserId = null;
-      document.getElementById("pinVerifyBox").classList.add("hidden");
-      document.getElementById("loginPinInput").value = "";
-      renderExistingProfiles();
-      showView("viewAuth");
-    };
-
-    window.switchAuthTab = function(tab) {
-      document.getElementById("tabExisting").classList.toggle("active", tab === "existing");
-      document.getElementById("tabNew").classList.toggle("active", tab === "new");
-      document.getElementById("boxExisting").classList.toggle("hidden", tab !== "existing");
-      document.getElementById("boxNew").classList.toggle("hidden", tab !== "new");
-    };
-
-    function renderExistingProfiles() {
-      const listEl = document.getElementById("existingProfilesList");
-      const entries = Object.entries(allUsers || {});
-      if (entries.length === 0) {
-        listEl.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid terdaftar. Silakan pilih tab <b>Buat Profil Baru</b>.</div>';
-        return;
-      }
-      listEl.innerHTML = entries.map(([uid, u]) => `
-        <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
-          <div style="display:flex; align-items:center; gap:10px;">
-            <div class="avatar-circle">${(u.name || "M").charAt(0).toUpperCase()}</div>
-            <div>
-              <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
-              <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
-            </div>
-          </div>
-          <span style="font-weight:800; color:var(--accent);">&rsaquo;</span>
-        </div>
-      `).join("");
-    }
-
-    window.selectProfileForLogin = function(uid) {
-      selectedLoginUserId = uid;
-      const user = allUsers[uid];
-      document.getElementById("pinPromptLabel").textContent = "Masukkan PIN 4 Digit untuk " + user.name;
-      document.getElementById("pinVerifyBox").classList.remove("hidden");
-      document.getElementById("loginPinInput").value = "";
-      document.getElementById("loginPinInput").focus();
-    };
-
-    window.confirmLoginProfile = function() {
-      if (!selectedLoginUserId || !allUsers[selectedLoginUserId]) return;
-      const enteredPin = document.getElementById("loginPinInput").value.trim();
-      const targetUser = allUsers[selectedLoginUserId];
-      if (enteredPin !== String(targetUser.pin)) {
-        alert("PIN salah! Silakan masukkan 4 digit PIN yang benar.");
-        return;
-      }
-      activeUser = { id: selectedLoginUserId, name: targetUser.name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
-      proceedAfterAuth();
-    };
-
-    window.registerNewProfile = async function() {
-      const name = document.getElementById("newNameInput").value.trim();
-      const pin = document.getElementById("newPinInput").value.trim();
-      if (name.length < 2) {
-        alert("Masukkan nama lengkap minimal 2 huruf.");
-        return;
-      }
-      if (!/^\d{4}$/.test(pin)) {
-        alert("PIN harus terdiri dari tepat 4 angka.");
-        return;
-      }
-      const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const userPayload = { name, pin, createdAt: Date.now() };
-      allUsers[uid] = userPayload;
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      activeUser = { id: uid, name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
-
-      try {
-        await set(ref(db, "students/" + uid), userPayload);
-      } catch (e) {
-        console.warn("Saved locally, sync pending:", e);
-      }
-
-      document.getElementById("newNameInput").value = "";
-      document.getElementById("newPinInput").value = "";
-      proceedAfterAuth();
-    };
-
-    function proceedAfterAuth() {
-      if (pendingActionAfterAuth === "modeSelect") {
-        showView("viewModeSelect");
-      } else if (pendingActionAfterAuth === "history") {
-        renderHistory();
-        showView("viewHistory");
-      } else {
-        goHome();
-      }
-    }
-
-    window.handleStartMenu = function() {
-      if (!activeUser) {
-        openAuthModal("modeSelect");
-      } else {
-        showView("viewModeSelect");
-      }
-    };
-
-    window.handleHistoryMenu = function() {
-      if (!activeUser) {
-        openAuthModal("history");
-      } else {
-        renderHistory();
-        showView("viewHistory");
-      }
-    };
-
-    // Mode Selection -> Subjects -> Book or Packages
-    window.openSubjectsFor = function(mode) {
-      selectedMode = mode;
-      document.getElementById("subjectHeaderTitle").textContent =
-        mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
-      document.getElementById("subjectSubDesc").textContent =
-        mode === "materi"
-          ? "Buka buku panduan bilingual & tabel kisi-kisi PSAS 2026"
-          : "Pilih paket soal 30, 40, atau 50 soal dengan pembahasan";
-      showView("viewSubjects");
-    };
-
-    window.handleSubjectSelected = function() {
-      if (selectedMode === "materi") {
-        openStudyBook(0);
-      } else {
-        showView("viewPackages");
-      }
-    };
-
-    window.openPackagesFromBook = function() {
-      selectedMode = "quiz";
-      showView("viewPackages");
-    };
-
-    // =========================================================================
-    // INTERACTIVE STUDY BOOK LOGIC (SWIPE + PAGE NAVIGATION)
-    // =========================================================================
-    window.openStudyBook = function(pageIndex) {
-      currentBookPage = Math.max(0, Math.min(BOOK_PAGES.length - 1, pageIndex || 0));
-      renderBookPage();
-      showView("viewBook");
-    };
-
-    function renderBookPage() {
-      const page = BOOK_PAGES[currentBookPage];
-      document.getElementById("bookPageBadge").textContent = `Hal ${currentBookPage + 1} / ${BOOK_PAGES.length}`;
-
-      document.getElementById("bookTocBar").innerHTML = BOOK_PAGES.map((p, idx) => `
-        <button class="toc-chip ${idx === currentBookPage ? "active" : ""}" onclick="openStudyBook(${idx})">
-          ${p.toc}
-        </button>
-      `).join("");
-
-      const viewport = document.getElementById("bookViewport");
-      viewport.innerHTML = `
-        <span class="book-chapter-tag">${page.tag}</span>
-        <h3 class="book-title">${page.title}</h3>
-        ${page.html}
-      `;
-      viewport.scrollTop = 0;
-
-      document.getElementById("bookPrevBtn").disabled = currentBookPage === 0;
-      document.getElementById("bookPrevBtn").style.opacity = currentBookPage === 0 ? "0.45" : "1";
-
-      const nextBtn = document.getElementById("bookNextBtn");
-      if (currentBookPage === BOOK_PAGES.length - 1) {
-        nextBtn.textContent = "Mulai Latihan Soal \u2192";
-        nextBtn.onclick = openPackagesFromBook;
-      } else {
-        nextBtn.textContent = "Hal. Berikutnya \u2192";
-        nextBtn.onclick = nextBookPage;
-      }
-    }
-
-    window.prevBookPage = function() {
-      if (currentBookPage > 0) {
-        currentBookPage--;
-        renderBookPage();
-      }
-    };
-
-    window.nextBookPage = function() {
-      if (currentBookPage < BOOK_PAGES.length - 1) {
-        currentBookPage++;
-        renderBookPage();
-      }
-    };
-
-    // Horizontal Swipe Detection for Book
-    let touchStartX = 0;
-    let touchStartY = 0;
-    const bookVp = document.getElementById("bookViewport");
-    bookVp.addEventListener("touchstart", (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-      touchStartY = e.changedTouches[0].screenY;
-    }, { passive: true });
-
-    bookVp.addEventListener("touchend", (e) => {
-      const dx = e.changedTouches[0].screenX - touchStartX;
-      const dy = e.changedTouches[0].screenY - touchStartY;
-      if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-        if (dx < 0) nextBookPage();
-        else prevBookPage();
-      }
-    }, { passive: true });
-
-    // =========================================================================
-    // QUIZ ENGINE & STRATIFIED RANDOMIZER
-    // =========================================================================
-    window.startQuiz = function(count) {
-      if (!activeUser) {
-        openAuthModal("modeSelect");
-        return;
-      }
-
-      const seenIds = new Set();
-      Object.values(allScores || {}).forEach(att => {
-        if (att.userId === activeUser.id && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => seenIds.add(qid));
-        }
-      });
-
-      const topics = ["NARRATIVE TEXT", "EXPOSITION TEXT", "DISCUSSION TEXT", "REVIEW TEXT", "GRAMMAR & VOCABULARY"];
-      const perTopic = Math.floor(count / topics.length);
-      let selected = [];
-
-      topics.forEach(t => {
-        const pool = FULL_BANK.filter(q => q.topic === t);
-        const unseen = shuffle(pool.filter(q => !seenIds.has(q.id)));
-        const seen = shuffle(pool.filter(q => seenIds.has(q.id)));
-        const combined = [...unseen, ...seen];
-        selected.push(...combined.slice(0, perTopic));
-      });
-
-      if (selected.length < count) {
-        const usedSet = new Set(selected.map(q => q.id));
-        const remainder = shuffle(FULL_BANK.filter(q => !usedSet.has(q.id)));
-        selected.push(...remainder.slice(0, count - selected.length));
-      }
-
-      selected = shuffle(selected);
-
-      activeQuiz = {
-        userId: activeUser.id,
-        userName: activeUser.name,
-        packageSize: count,
-        questions: selected,
-        answers: {},
-        flags: {},
-        currentIndex: 0,
-        elapsedSeconds: 0,
-        startedAt: Date.now()
-      };
-
-      saveAutosave();
-      startTimer();
-      renderQuizQuestion();
-      showView("viewQuiz");
-    };
-
-    function saveAutosave() {
-      if (!activeQuiz) return;
-      localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
-    }
-
-    function checkAutosaveBanner() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
-      const banner = document.getElementById("resumeBanner");
-      if (!savedRaw) {
-        banner.classList.add("hidden");
-        return;
-      }
-      try {
-        const parsed = JSON.parse(savedRaw);
-        const answeredCount = Object.keys(parsed.answers || {}).length;
-        document.getElementById("resumeInfo").textContent =
-          `${parsed.userName} \u2022 Paket ${parsed.packageSize} Soal (Terjawab ${answeredCount}/${parsed.packageSize})`;
-        banner.classList.remove("hidden");
-      } catch (e) {
-        banner.classList.add("hidden");
-      }
-    }
-
-    window.resumeSession = function() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
-      if (!savedRaw) return;
-      activeQuiz = JSON.parse(savedRaw);
-      activeUser = { id: activeQuiz.userId, name: activeQuiz.userName };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
-      startTimer();
-      renderQuizQuestion();
-      showView("viewQuiz");
-    };
-
-    function startTimer() {
-      stopTimer();
-      updateTimerDisplay();
-      timerInterval = setInterval(() => {
-        if (!activeQuiz) return;
-        activeQuiz.elapsedSeconds++;
-        updateTimerDisplay();
-        if (activeQuiz.elapsedSeconds % 5 === 0) saveAutosave();
-      }, 1000);
-    }
-
-    function stopTimer() {
-      if (timerInterval) {
-        clearInterval(timerInterval);
-        timerInterval = null;
-      }
-    }
-
-    function updateTimerDisplay() {
-      if (!activeQuiz) return;
-      document.getElementById("quizTimer").textContent = formatDuration(activeQuiz.elapsedSeconds);
-    }
-
-    function renderQuizQuestion() {
-      if (!activeQuiz) return;
-      const idx = activeQuiz.currentIndex;
-      const total = activeQuiz.questions.length;
-      const qObj = activeQuiz.questions[idx];
-
-      document.getElementById("quizProgressLabel").textContent = `Soal ${idx + 1} / ${total}`;
-      const answeredCount = Object.keys(activeQuiz.answers).length;
-      document.getElementById("quizProgressFill").style.width = `${(answeredCount / total) * 100}%`;
-
-      document.getElementById("qTopic").textContent = qObj.topic;
-      const passageEl = document.getElementById("qPassage");
-      if (qObj.passage && qObj.passage.trim() !== "") {
-        passageEl.textContent = qObj.passage;
-        passageEl.classList.remove("hidden");
-      } else {
-        passageEl.classList.add("hidden");
-      }
-
-      document.getElementById("qPrompt").textContent = `${idx + 1}. ${qObj.q}`;
-
-      const letters = ["A", "B", "C", "D"];
-      const userAns = activeQuiz.answers[idx];
-      document.getElementById("qOptions").innerHTML = qObj.opts.map((optText, optIdx) => `
-        <button class="opt-btn ${userAns === optIdx ? "selected" : ""}" onclick="selectOption(${optIdx})">
-          <span class="opt-letter">${letters[optIdx]}</span>
-          <span>${escapeHtml(optText)}</span>
-        </button>
-      `).join("");
-
-      const flagBtn = document.getElementById("btnFlag");
-      flagBtn.classList.toggle("active", !!activeQuiz.flags[idx]);
-
-      const nextBtn = document.getElementById("btnNext");
-      nextBtn.textContent = idx === total - 1 ? "Selesai & Nilai \u2713" : "Berikutnya \u2192";
-
-      document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
-        const cls = ["q-dot"];
-        if (activeQuiz.answers[i] !== undefined) cls.push("answered");
-        if (activeQuiz.flags[i]) cls.push("flagged");
-        if (i === idx) cls.push("current");
-        return `<button class="${cls.join(" ")}" onclick="jumpQuestion(${i})">${i + 1}</button>`;
-      }).join("");
-    }
-
-    window.selectOption = function(optIdx) {
-      if (!activeQuiz) return;
-      activeQuiz.answers[activeQuiz.currentIndex] = optIdx;
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.toggleFlag = function() {
-      if (!activeQuiz) return;
-      const idx = activeQuiz.currentIndex;
-      activeQuiz.flags[idx] = !activeQuiz.flags[idx];
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.prevQuestion = function() {
-      if (!activeQuiz || activeQuiz.currentIndex === 0) return;
-      activeQuiz.currentIndex--;
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.nextQuestion = function() {
-      if (!activeQuiz) return;
-      if (activeQuiz.currentIndex < activeQuiz.questions.length - 1) {
-        activeQuiz.currentIndex++;
-        saveAutosave();
-        renderQuizQuestion();
-      } else {
-        confirmFinishQuiz();
-      }
-    };
-
-    window.jumpQuestion = function(idx) {
-      if (!activeQuiz) return;
-      activeQuiz.currentIndex = idx;
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.confirmFinishQuiz = function() {
-      if (!activeQuiz) return;
-      const total = activeQuiz.questions.length;
-      const answered = Object.keys(activeQuiz.answers).length;
-      const msg = answered < total
-        ? `Kamu baru menjawab ${answered} dari ${total} soal. Yakin ingin mengakhiri dan melihat nilai sekarang?`
-        : "Semua soal sudah terjawab. Kumpulkan jawaban dan lihat pembahasan sekarang?";
-      if (!confirm(msg)) return;
-      finalizeQuiz();
-    };
-
-    async function finalizeQuiz() {
-      stopTimer();
-      const total = activeQuiz.questions.length;
-      let correctCount = 0;
-
-      const itemsReview = activeQuiz.questions.map((qObj, idx) => {
-        const userAns = activeQuiz.answers[idx] !== undefined ? activeQuiz.answers[idx] : null;
-        const isCorrect = userAns === qObj.ans;
-        if (isCorrect) correctCount++;
-        return {
-          id: qObj.id,
-          topic: qObj.topic,
-          passage: qObj.passage,
-          q: qObj.q,
-          opts: qObj.opts,
-          ans: qObj.ans,
-          userAns,
-          isCorrect,
-          whyRight: qObj.whyRight,
-          wrongDiag: qObj.wrongDiag
-        };
-      });
-
-      const score = Math.round((correctCount / total) * 100);
-      const attemptId = "att_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const attemptRecord = {
-        id: attemptId,
-        userId: activeQuiz.userId,
-        userName: activeQuiz.userName,
-        packageSize: total,
-        score,
-        correctCount,
-        totalQuestions: total,
-        durationSeconds: activeQuiz.elapsedSeconds,
-        finishedAt: Date.now(),
-        questionIds: activeQuiz.questions.map(q => q.id),
-        items: itemsReview
-      };
-
-      allScores[attemptId] = attemptRecord;
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      localStorage.removeItem(LS_SESSION_KEY);
-      lastCompletedAttempt = attemptRecord;
-      activeQuiz = null;
-
-      try {
-        await set(ref(db, "attempts/" + attemptId), attemptRecord);
-      } catch (e) {
-        console.warn("Offline score cached locally:", e);
-      }
-
-      displayResultScreen(attemptRecord);
-    }
-
-    function displayResultScreen(record) {
-      lastCompletedAttempt = record;
-      document.getElementById("resScore").textContent = record.score;
-      document.getElementById("resSummary").textContent =
-        `Benar ${record.correctCount} dari ${record.totalQuestions} \u2022 Waktu ${formatDuration(record.durationSeconds)}`;
-      renderReviewList("all");
-      showView("viewResult");
-    }
-
-    window.renderReviewList = function(filterMode) {
-      document.getElementById("revAllBtn").classList.toggle("active", filterMode === "all");
-      document.getElementById("revWrongBtn").classList.toggle("active", filterMode === "wrong");
-
-      if (!lastCompletedAttempt) return;
-      const letters = ["A", "B", "C", "D"];
-      const filtered = lastCompletedAttempt.items.filter(it => filterMode === "all" ? true : !it.isCorrect);
-
-      if (filtered.length === 0) {
-        document.getElementById("reviewContainer").innerHTML =
-          '<div style="padding:24px; text-align:center; color:var(--success); font-weight:700;">Luar biasa! Tidak ada jawaban yang salah pada sesi ini.</div>';
-        return;
-      }
-
-      document.getElementById("reviewContainer").innerHTML = filtered.map((it, idx) => {
-        const userChoiceText = it.userAns !== null ? `${letters[it.userAns]}. ${escapeHtml(it.opts[it.userAns])}` : "Tidak dijawab";
-        const rightChoiceText = `${letters[it.ans]}. ${escapeHtml(it.opts[it.ans])}`;
-        const wrongSpecific = (it.userAns !== null && !it.isCorrect && it.wrongDiag && it.wrongDiag[it.userAns])
-          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}):</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>`
-          : "";
-
-        return `
-          <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
-            <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
-              <span class="topic-tag" style="margin:0;">${it.topic}</span>
-              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">
-                ${it.isCorrect ? "\u2713 BENAR" : "\u2717 SALAH"}
-              </span>
-            </div>
-            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
-            <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
-            <div style="font-size:13px; color:var(--success);"><strong>Kunci Jawaban:</strong> ${rightChoiceText}</div>
-            ${wrongSpecific}
-            <div class="diag-box right"><strong>Pembahasan Konsep:</strong> ${escapeHtml(it.whyRight)}</div>
-          </div>
-        `;
-      }).join("");
-    };
-
-    // Private History per Profile
-    function renderHistory() {
-      if (!activeUser) return;
-      document.getElementById("historyOwnerTitle").textContent = "History: " + activeUser.name;
-      const myAttempts = Object.values(allScores || {})
-        .filter(a => a.userId === activeUser.id)
-        .sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
-
-      const container = document.getElementById("historyList");
-      if (myAttempts.length === 0) {
-        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada riwayat pengerjaan untuk profil ini. Mulai latihan untuk melihat perkembangan skormu!</div>';
-        return;
-      }
-
-      container.innerHTML = myAttempts.map((att) => {
-        const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", {
-          day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"
-        });
-        return `
-          <div class="rank-row" style="cursor:pointer;" onclick="openPastAttempt('${att.id}')">
-            <div>
-              <div style="font-weight:800; font-size:14.5px;">Paket ${att.packageSize} Soal &bull; Skor ${att.score}</div>
-              <div style="font-size:12px; color:var(--muted);">${dateStr} &bull; Waktu ${formatDuration(att.durationSeconds)}</div>
-            </div>
-            <span style="font-size:12px; font-weight:800; color:var(--accent);">Review &rsaquo;</span>
-          </div>
-        `;
-      }).join("");
-    }
-
-    window.openPastAttempt = function(attemptId) {
-      const record = allScores[attemptId];
-      if (!record || !activeUser || record.userId !== activeUser.id) return;
-      displayResultScreen(record);
-    };
-
-    // Ranking Leaderboard
-    window.openRankingView = function() {
-      switchRankTab(currentRankPackage);
-      showView("viewRanking");
-    };
-
-    window.switchRankTab = function(pkgSize) {
-      currentRankPackage = pkgSize;
-      [30, 40, 50].forEach(sz => {
-        document.getElementById("rk" + sz).classList.toggle("active", sz === pkgSize);
-      });
-      renderRanking(pkgSize);
-    };
-
-    function renderRanking(pkgSize) {
-      const attempts = Object.values(allScores || {}).filter(a => Number(a.packageSize) === pkgSize);
-      const bestByStudent = {};
-
-      attempts.forEach(att => {
-        const existing = bestByStudent[att.userId];
-        if (
-          !existing ||
-          att.score > existing.score ||
-          (att.score === existing.score && att.durationSeconds < existing.durationSeconds)
-        ) {
-          bestByStudent[att.userId] = att;
-        }
-      });
-
-      const ranked = Object.values(bestByStudent).sort((a, b) => {
-        if (b.score !== a.score) return b.score - a.score;
-        return a.durationSeconds - b.durationSeconds;
-      });
-
-      const listEl = document.getElementById("rankingList");
-      if (ranked.length === 0) {
-        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada data nilai untuk kategori <b>${pkgSize} Soal</b>.</div>`;
-        return;
-      }
-
-      listEl.innerHTML = ranked.map((r, idx) => `
-        <div class="rank-row">
-          <div style="display:flex; align-items:center; gap:11px;">
-            <div class="rank-num">${idx + 1}</div>
-            <div>
-              <div style="font-weight:800; font-size:14.5px;">${escapeHtml(r.userName)}</div>
-              <div style="font-size:12px; color:var(--muted);">Waktu tercepat: ${formatDuration(r.durationSeconds)}</div>
-            </div>
-          </div>
-          <div style="text-align:right;">
-            <div style="font-size:18px; font-weight:900; color:var(--primary);">${r.score}</div>
-            <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
-          </div>
-        </div>
-      `).join("");
-    }
-
-    // Utilities
-    function shuffle(arr) {
-      const copy = [...arr];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      return copy;
-    }
-
-    function formatDuration(sec) {
-      const m = Math.floor((sec || 0) / 60);
-      const s = (sec || 0) % 60;
-      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-    }
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    window.addEventListener("beforeunload", (e) => {
-      if (activeQuiz) {
-        saveAutosave();
-        e.preventDefault();
-        e.returnValue = "";
-      }
-    });
-
-    updateHeaderUI();
-    checkAutosaveBanner();
+    const nameEl = document.getElementById("topUserName");
+    if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
   </script>
 </body>
 </html>
- 
