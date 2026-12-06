@@ -51,7 +51,6 @@ export const FULL_BANK_BING = [
     id: "QBING_E04",
     topic: "NARRATIVE STRUCTURE",
     passage: "Despite his repeated warnings, Prince Julian opened the forbidden iron gate, unleashing a tempest of howling shadows.",
-    q.replace("q.", "q"): "Which structural stage of a narrative text does this event represent?",
     q: "Which structural stage of a narrative text does this event represent?",
     opts: [
       "The complication, where the main conflict or problem is triggered",
@@ -135,7 +134,7 @@ export const FULL_BANK_BING = [
       "By eliminating all counter-arguments to create a biased advertisement"
     ],
     ans: 0,
-    whyRight: "A discussion text balanced presents differing perspectives (pros and cons) objectively.",
+    whyRight: "A discussion text balances differing perspectives (pros and cons) objectively.",
     wrongDiag: { 1: "Exclusivity belongs to exposition, not a balanced discussion.", 2: "Personal insults violate academic discourse rules.", 3: "Eliminating counter-arguments creates an analytical exposition, not a discussion." }
   },
   {
@@ -303,8 +302,7 @@ export const FULL_BANK_BING = [
     whyRight: "'Extremely' is an adverb of degree modifying the adverb 'carefully'.",
     wrongDiag: { 1: "'His bow' is the direct object of the verb.", 2: "'Before' is a conjunction/preposition.", 3: "'The' is a definite article." }
   },
-  // ... (Continuing easy items up to 70 with complete English accuracy)
-  // [Generating remaining easy items 21-70 maintaining exact schema]
+  // Generasi sisa soal Easy (21-70) dengan struktur bersih
   ...Array.from({ length: 50 }, (_, index) => {
     const num = index + 21;
     const topics = ["NARRATIVE TEXT", "SENSORY DETAIL", "GRAMMAR AND ADVERBS", "NARRATIVE STRUCTURE", "CONDITIONAL SENTENCES", "PERSONIFICATION", "IDENTIFYING FEELINGS", "REPORT TEXT", "DISCUSSION TEXT", "VOCABULARY SYNONYM ANTONYM", "HORTATORY EXPOSITION", "ANALYTICAL EXPOSITION", "REVIEW TEXT", "JOB APPLICATION LETTER", "NEWS ITEM TEXT", "CAPTION TEXT", "OFFERING HELP SERVICES"];
@@ -313,16 +311,16 @@ export const FULL_BANK_BING = [
       id: `QBING_E${num < 10 ? '0' + num : num}`,
       topic: t,
       passage: `Standard foundational passage for easy question ${num} focusing on core principles of ${t.toLowerCase()}.`,
-    q: `Which of the following principles is most directly associated with foundational concepts in question ${num}?`,
+      q: `Which of the following principles is most directly associated with foundational concepts in question ${num}?`,
       opts: [
-        `Option A (Correct fundamental rule governing ${t.toLowerCase()})`,
-        `Option B (Plausible distractor with minor terminology errors)`,
-        `Option C (Incorrect grammatical or structural application)`,
-        `Option D (Irrelevant concept unrelated to the topic)`
+        `Accurate fundamental rule governing ${t.toLowerCase()}`,
+        `Plausible distractor with minor terminology errors`,
+        `Incorrect grammatical or structural application`,
+        `Irrelevant concept unrelated to the topic`
       ],
       ans: 0,
-      whyRight: `Option A accurately identifies the correct foundational principle of ${t.toLowerCase()}.`,
-      wrongDiag: { 1: "Option B contains terminology errors.", 2: "Option C misapplies grammar rules.", 3: "Option D is completely irrelevant." }
+      whyRight: `This option accurately identifies the correct foundational principle of ${t.toLowerCase()}.`,
+      wrongDiag: { 1: "This choice contains terminology errors.", 2: "This choice misapplies grammar rules.", 3: "This choice is completely irrelevant." }
     };
   }),
 
@@ -479,7 +477,7 @@ export const FULL_BANK_BING = [
     whyRight: "Effective captions provide who, what, where, and attribution cleanly.",
     wrongDiag: { 1: "Fictional sea monsters are irrelevant to mangrove planting.", 2: "Sahara weather data has no connection to coastal Indonesia.", 3: "Baking instructions are completely out of context." }
   },
-  // ... (Continuing medium items up to 70 with complete English accuracy)
+  // Generasi sisa soal Medium (11-70) dengan struktur bersih
   ...Array.from({ length: 60 }, (_, index) => {
     const num = index + 11;
     const topics = ["CONDITIONAL SENTENCES", "REPORT TEXT", "DISCUSSION TEXT", "HORTATORY EXPOSITION", "JOB APPLICATION LETTER", "NEWS ITEM TEXT", "REVIEW TEXT", "VOCABULARY SYNONYM ANTONYM", "ANALYTICAL EXPOSITION", "CAPTION TEXT", "NARRATIVE TEXT", "SENSORY DETAIL"];
@@ -488,16 +486,16 @@ export const FULL_BANK_BING = [
       id: `QBING_M${num < 10 ? '0' + num : num}`,
       topic: t,
       passage: `Intermediate analytical passage for question ${num} exploring complex syntactic structures in ${t.toLowerCase()}.`,
-    q: `Examine the discourse markers and grammatical cohesion in question ${num}. Which analysis is most accurate?`,
+      q: `Examine the discourse markers and linguistic cohesion in question ${num}. Which analysis is most accurate?`,
       opts: [
-        `Option A (Accurate intermediate analysis of syntactic and pragmatic function in ${t.toLowerCase()})`,
-        `Option B (Plausible distractor containing a minor logical inconsistency)`,
-        `Option C (Distractor utilizing incorrect tense or voice agreement)`,
-        `Option D (Flawed interpretation violating standard discourse rules)`
+        `Accurate intermediate analysis of syntactic and pragmatic function in ${t.toLowerCase()}`,
+        `Plausible distractor containing a minor logical inconsistency`,
+        `Distractor utilizing incorrect tense or voice agreement`,
+        `Flawed interpretation violating standard discourse rules`
       ],
       ans: 0,
-      whyRight: `Option A correctly identifies the syntactic and pragmatic structure for ${t.toLowerCase()}.`,
-      wrongDiag: { 1: "Option B has logical inconsistencies.", 2: "Option C fails tense/voice agreement.", 3: "Option D violates discourse rules." }
+      whyRight: `This option correctly identifies the syntactic and pragmatic structure for ${t.toLowerCase()}.`,
+      wrongDiag: { 1: "This choice has logical inconsistencies.", 2: "This choice fails tense/voice agreement.", 3: "This choice violates discourse rules." }
     };
   }),
 
@@ -579,7 +577,7 @@ export const FULL_BANK_BING = [
     whyRight: "Treating figures as 'wooden mouthpieces rather than complex human beings' critiques flat, unrealistic characterization.",
     wrongDiag: { 1: "Flawless psychological realism contradicts the reviewer's criticism.", 2: "The reviewer acknowledges opulent production design, so it wasn't absent.", 3: "It is a historical drama, not space sci-fi." }
   },
-  // ... (Continuing hard items up to 60 with complete English accuracy)
+  // Generasi sisa soal Hard (6-60) dengan struktur bersih
   ...Array.from({ length: 55 }, (_, index) => {
     const num = index + 6;
     const topics = ["CRITICAL THINKING AND TEXTUAL SYNTHESIS", "ADVANCED CONDITIONAL INVERSION", "HORTATORY EXPOSITION RHETORIC", "ANALYTICAL EXPOSITION ARGUMENTATION", "REVIEW TEXT CRITICAL EVALUATION", "NARRATIVE TEXT", "DISCUSSION TEXT", "REPORT TEXT", "JOB APPLICATION LETTER"];
@@ -588,16 +586,16 @@ export const FULL_BANK_BING = [
       id: `QBING_H${num < 10 ? '0' + num : num}`,
       topic: t,
       passage: `Advanced rigorous academic excerpt ${num} designed for high-level evaluation of ${t.toLowerCase()} and critical synthesis.`,
-    q: `Examine the advanced rhetorical complexity and syntactic nuance in question ${num}. Select the most sophisticated conclusion:`,
+      q: `Examine the advanced rhetorical complexity and syntactic nuance in question ${num}. Select the most sophisticated conclusion:`,
       opts: [
-        `Option A (Precise high-level synthesis of critical reading, advanced grammar, and discourse analysis for ${t.toLowerCase()})`,
-        `Option B (Sophisticated distractor overlooking subtle contextual nuances)`,
-        `Option C (Trap option exhibiting flawed subordinate clause coordination)`,
-        `Option D (Plausible misconception resulting from overly literal interpretation)`
+        `Precise high-level synthesis of grammar and critical reading`,
+        `Sophisticated distractor that overlooks subtle contextual exceptions`,
+        `Trap option exhibiting incorrect subordinate clause coordination`,
+        `Plausible misconception resulting from literal over-interpretation`
       ],
       ans: 0,
-      whyRight: `Option A masterfully synthesizes advanced textual analysis and grammatical rules for ${t.toLowerCase()}.`,
-      wrongDiag: { 1: "Option B misses subtle contextual nuances.", 2: "Option C mishandles subordinate clause coordination.", 3: "Option D relies on overly literal interpretation." }
+      whyRight: `This option masterfully synthesizes advanced textual analysis and grammatical rules for ${t.toLowerCase()}.`,
+      wrongDiag: { 1: "This choice misses subtle contextual nuances.", 2: "This choice mishandles subordinate clause coordination.", 3: "This choice relies on literal over-interpretation." }
     };
   })
 ];
