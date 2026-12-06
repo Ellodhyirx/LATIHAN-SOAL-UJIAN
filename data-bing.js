@@ -3007,4 +3007,6 @@ export const FULL_BANK_BING = [
     ans: 0,
     whyRight: "Mixed conditionals blend past unreal conditions ('Had... intervened') with present results ('would be').",
     wrongDiag: { 1: "It mixes past condition with present result, not habit with future.", 2: "It is counterfactual, not a regular past action.", 3: "The condition is past, not future." }
-  }
+  }};
+  })
+];
