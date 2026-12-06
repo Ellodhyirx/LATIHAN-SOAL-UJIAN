@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.8.9)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.8.9a)</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -143,13 +143,13 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.8.9 (ES Modules)</span>
+          <span>&#x21bb; v1.8.9a (ES Modules)</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif (200 Soal per Mapel).</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -165,7 +165,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
+            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout (30/40/50 Soal)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -273,7 +273,7 @@
         <div class="hub-card" onclick="openCurrentPackages()">
           <div style="display:flex; align-items:center; gap:14px;">
             <div class="menu-icon amber">&#128337;</div>
-            <div><h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT</h3></div>
+            <div><h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT (200 BANK SOAL)</h3></div>
           </div>
           <span class="chevron">&rsaquo;</span>
         </div>
@@ -295,11 +295,11 @@
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Ringkas</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(40)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Standar</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(50)">
@@ -381,7 +381,7 @@
   </div>
 
   <script type="module">
-    // 1. Impor Modul Wajib di Bagian Paling Atas
+    // 1. Impor Modul Wajib & 200 Bank Soal Eksternal
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
     
@@ -430,18 +430,18 @@
     window.openCurrentPackages = function() {
       const pkgTitle = document.getElementById("pkgSubjectTitle");
       if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
+        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA (200 BANK SOAL)";
         else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
+        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT (200 BANK SOAL)";
       }
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.8.9";
-    const LS_USER_KEY = "sas_bing_active_user_v189";
-    const LS_SESSION_KEY = "sas_bing_autosave_v189";
-    const LS_USERS_CACHE = "sas_bing_users_cache_v189";
-    const LS_SCORES_CACHE = "sas_bing_scores_cache_v189";
+    const APP_VERSION = "1.8.9a";
+    const LS_USER_KEY = "sas_bing_active_user_v189a";
+    const LS_SESSION_KEY = "sas_bing_autosave_v189a";
+    const LS_USERS_CACHE = "sas_bing_users_cache_v189a";
+    const LS_SCORES_CACHE = "sas_bing_scores_cache_v189a";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -777,45 +777,9 @@
       if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
 
-      const seenIds = new Set();
-      Object.values(allScores || {}).forEach(att => {
-        if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => seenIds.add(qid));
-        }
-      });
-
-      const unseenGlobal = activeSourceBank.filter(q => !seenIds.has(q.id));
-      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
-
-      const topics = [...new Set(activeSourceBank.map(q => q.topic))];
-      const perTopic = Math.max(1, Math.floor(count / topics.length));
-      let selected = [];
-      const usedIds = new Set();
-
-      topics.forEach(t => {
-        const pool = activeSourceBank.filter(q => q.topic === t);
-        const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.id)));
-        const seen = shuffle(pool.filter(q => effectiveSeen.has(q.id)));
-        const picked = [...unseen, ...seen].slice(0, perTopic);
-        picked.forEach(item => {
-          if (selected.length < count && !usedIds.has(item.id)) {
-            selected.push(item);
-            usedIds.add(item.id);
-          }
-        });
-      });
-
-      if (selected.length < count) {
-        const remainingUnseen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && !effectiveSeen.has(q.id)));
-        const remainingSeen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && effectiveSeen.has(q.id)));
-        const fillers = [...remainingUnseen, ...remainingSeen];
-        for (let i = 0; i < fillers.length && selected.length < count; i++) {
-          selected.push(fillers[i]);
-          usedIds.add(fillers[i].id);
-        }
-      }
-
-      selected = shuffle(selected);
+      // Ambil soal dengan pengacakan penuh dari bank soal 200 soal
+      const shuffledAll = shuffle([...activeSourceBank]);
+      let selected = shuffledAll.slice(0, count);
 
       activeQuiz = {
         userId: activeUser.id,
