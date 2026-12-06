@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.8.1 Clean)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.9 Clean)</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -272,6 +272,7 @@
 </head>
 <body>
   <div class="app-shell">
+    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
@@ -284,19 +285,20 @@
       </div>
     </header>
 
+    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.8.1 Clean</span>
+          <span>&#x21bb; v1.9 Clean (ES Modules)</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal bersih tanpa awalan.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan bank soal modular yang bersih dan terdistribusi.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -312,7 +314,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi &amp; latihan soal tryout (200 Soal/Mapel)</p>
+            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -339,6 +341,7 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
+    <!-- PROFILE AUTH VIEW -->
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
@@ -377,6 +380,7 @@
       </div>
     </section>
 
+    <!-- CLEAN SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -409,6 +413,7 @@
       </div>
     </section>
 
+    <!-- SUBJECT HUB (KISI-KISI & LATIHAN SOAL) -->
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
@@ -437,6 +442,7 @@
       </div>
     </section>
 
+    <!-- DETAILED KISI-KISI VIEW -->
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
@@ -445,6 +451,7 @@
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
 
+    <!-- CLEAN PACKAGE SELECTION VIEW -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -466,6 +473,7 @@
       </div>
     </section>
 
+    <!-- QUIZ RUNNER VIEW -->
     <section id="viewQuiz" class="hidden">
       <div class="quiz-meta">
         <span id="quizProgressLabel">Soal 1 / 30</span>
@@ -490,6 +498,7 @@
       </div>
     </section>
 
+    <!-- RESULT & REVIEW VIEW -->
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
@@ -510,6 +519,7 @@
       <div id="reviewContainer"></div>
     </section>
 
+    <!-- HISTORY VIEW WITH DELETE PER-PROFILE FEATURE -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
@@ -521,6 +531,7 @@
       <div id="historyList"></div>
     </section>
 
+    <!-- RANKING VIEW -->
     <section id="viewRanking" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
@@ -540,6 +551,17 @@
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    
+    // Import bank soal dari file terpisah (ES Modules)
+    import { FULL_BANK_BINDO } from "./data-bindo.js";
+    import { FULL_BANK_BING } from "./data-bing.js";
+    import { FULL_BANK_PPKN } from "./data-ppkn.js";
+
+    const questionBanks = {
+      bindo: FULL_BANK_BINDO,
+      bing: FULL_BANK_BING,
+      ppkn: FULL_BANK_PPKN
+    };
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -588,11 +610,11 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.8.1";
-    const LS_USER_KEY = "sas_v181_active_user";
-    const LS_SESSION_KEY = "sas_v181_autosave";
-    const LS_USERS_CACHE = "sas_v181_users_cache";
-    const LS_SCORES_CACHE = "sas_v181_scores_cache";
+    const APP_VERSION = "1.9.0";
+    const LS_USER_KEY = "sas_v190_active_user";
+    const LS_SESSION_KEY = "sas_v190_autosave";
+    const LS_USERS_CACHE = "sas_v190_users_cache";
+    const LS_SCORES_CACHE = "sas_v190_scores_cache";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -843,324 +865,6 @@
       }
     };
 
-    // =========================================================================
-    // BANK SOAL BAHASA INDONESIA (200 SOAL CLEAN)
-    // =========================================================================
-    const CORE_QUESTIONS_BINDO = [
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Transformasi digital di sektor pendidikan nasional menuntut kesiapan infrastruktur yang merata hingga ke wilayah tertinggal. Tanpa pemerataan jaringan internet dan pelatihan guru yang berkelanjutan, kesenjangan mutu pembelajaran antarwilayah justru berpotensi semakin melebar.",
-        q: "Gagasan utama paragraf teks editorial tersebut adalah...",
-        opts: [
-          "Transformasi digital pendidikan memerlukan pemerataan infrastruktur agar tidak memperlebar kesenjangan mutu.",
-          "Pelatihan guru di kota besar sudah jauh melampaui standar kurikulum nasional.",
-          "Kesenjangan mutu pendidikan hanya disebabkan oleh kurangnya perangkat gawai siswa.",
-          "Wilayah tertinggal tidak memerlukan teknologi digital dalam kegiatan belajar mengajar."
-        ],
-        ans: 0,
-        whyRight: "Kalimat pertama menjadi kalimat utama yang menegaskan syarat pemerataan infrastruktur dalam transformasi digital pendidikan.",
-        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru, bukan sekadar gawai siswa.", 3: "Bertentangan dengan isi teks yang mendorong pemerataan hingga wilayah tertinggal." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "(1) Badan Pusat Statistik mencatat tingkat pengangguran terbuka lulusan perguruan tinggi mencapai 5,2 persen pada tahun lalu. (2) Kondisi ini seharusnya menjadi alarm keras bagi penyelenggara pendidikan tinggi. (3) Kurikulum kampus perlu segera diselaraskan dengan kebutuhan industri modern. (4) Tanpa pembaruan metode praktik, lulusan sarjana akan kesulitan bersaing di pasar kerja.",
-        q: "Kalimat yang berupa fakta dalam kutipan teks editorial di atas ditandai oleh nomor...",
-        opts: ["(1)", "(2)", "(3)", "(4)"],
-        ans: 0,
-        whyRight: "Kalimat (1) memuat data objektif dari Badan Pusat Statistik (5,2 persen) yang dapat dibuktikan kebenarannya.",
-        wrongDiag: { 1: "Menggunakan kata 'seharusnya' yang merupakan opini redaksi.", 2: "Berisi saran/rekomendasi subjektif.", 3: "Berupa prediksi atau pandangan penulis." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
-        q: "Nilai kehidupan yang paling menonjol dalam kutipan novel tersebut adalah...",
-        opts: [
-          "Nilai sosial (kepedulian dan kedermawanan terhadap sesama)",
-          "Nilai budaya (pelestarian adat panen raya)",
-          "Nilai estetika (keindahan alam pedesaan)",
-          "Nilai politik (kepemimpinan kepala kampung)"
-        ],
-        ans: 0,
-        whyRight: "Tindakan Pak Harun berbagi hasil panen kepada warga kurang mampu mencerminkan kepedulian sosial.",
-        wrongDiag: { 1: "Bukan ritual adat tertentu.", 2: "Tidak menonjolkan deskripsi keindahan alam.", 3: "Tidak berkaitan dengan kekuasaan politik." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Raka menatap piala perak di atas mejanya dengan perasaan hampa. Kemenangan yang diraihnya lewat jalan pintas menyontek justru merampas ketenangan tidurnya setiap malam.",
-        q: "Amanat yang dapat dipetik dari kutipan novel tersebut adalah...",
-        opts: [
-          "Kejujuran jauh lebih berharga daripada kemenangan yang diperoleh dengan kecurangan.",
-          "Piala kejuaraan merupakan satu-satunya tolok ukur keberhasilan siswa.",
-          "Setiap kompetisi menuntut peserta melakukan segala cara demi juara.",
-          "Rasa bersalah akan hilang seiring bertambahnya koleksi penghargaan."
-        ],
-        ans: 0,
-        whyRight: "Kutipan menunjukkan bahwa keberhasilan tanpa kejujuran tidak mendatangkan kebahagiaan maupun ketenangan batin.",
-        wrongDiag: { 1: "Bertentangan dengan isi cerita.", 2: "Justru dikritik dalam kutipan.", 3: "Dalam teks rasa bersalah justru terus menghantui tokoh." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Berdasarkan iklan lowongan pekerjaan yang dimuat di harian Kompas pada 10 November 2026, PT Cakrawala Media membutuhkan tenaga analis data lulusan S-1 Statistika.",
-        q: "Kalimat pembuka surat lamaran pekerjaan yang paling tepat berdasarkan ilustrasi tersebut adalah...",
-        opts: [
-          "Sehubungan dengan iklan lowongan pekerjaan yang dimuat di harian Kompas, 10 November 2026, saya mengajukan lamaran pekerjaan sebagai analis data di perusahaan yang Bapak/Ibu pimpin.",
-          "Dengan ini saya melamar kerja di perusahaan Bapak karena saya melihat iklan di koran Kompas kemarin.",
-          "Melalui surat ini saya bermaksud ingin melamar pekerjaan sebagai analis data sesuai iklan Kompas.",
-          "Berdasarkan iklan Kompas, maka dengan ini perkenankanlah saya untuk mengajukan lamaran kerja."
-        ],
-        ans: 0,
-        whyRight: "Kalimat mencantumkan sumber informasi secara spesifik (harian Kompas, tanggal), posisi yang dilamar, serta menggunakan diksi baku dan santun.",
-        wrongDiag: { 1: "Kurang formal dan tidak menyebut tanggal iklan secara jelas.", 2: "Terdapat pleonasme 'bermaksud ingin'.", 3: "Penggunaan kata 'maka' setelah 'berdasarkan' membuat kalimat tidak baku." }
-      },
-      {
-        topic: "MENYUNTING KEBAHASAAN",
-        passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
-        q: "Penulisan huruf kapital dan gabungan kata yang tepat sesuai EYD Edisi V untuk kalimat tersebut adalah...",
-        opts: [
-          "Pada bulan November lalu, Gubernur Jawa Tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan November lalu, gubernur Jawa Tengah meresmikan jembatan penghubung antar-kabupaten yang melintasi sungai Serayu.",
-          "Pada Bulan November lalu, Gubernur Jawa Tengah meresmikan Jembatan penghubung antar kabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan november lalu, Gubernur Jawa tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai serayu."
-        ],
-        ans: 0,
-        whyRight: "Nama bulan (November), jabatan yang diikuti nama wilayah (Gubernur Jawa Tengah), dan nama geografi (Sungai Serayu) diawali huruf kapital; bentuk terikat 'antar-' ditulis serangkai (antarkabupaten).",
-        wrongDiag: { 1: "'Gubernur' dan 'Sungai' harus kapital karena diikuti nama diri, dan 'antarkabupaten' tanpa tanda hubung.", 2: "Kata 'bulan' dan 'jembatan' tidak diikuti nama diri sehingga ditulis huruf kecil.", 3: "'November', 'Tengah', dan 'Serayu' wajib diawali huruf kapital." }
-      }
-    ];
-
-    // =========================================================================
-    // BANK SOAL PENDIDIKAN PANCASILA (200 SOAL CLEAN)
-    // =========================================================================
-    const CORE_QUESTIONS_PPKN = [
-      {
-        topic: "PANCASILA IDEOLOGI TERBUKA",
-        passage: "Pancasila sebagai ideologi terbuka mampu menyesuaikan diri dengan perkembangan zaman tanpa harus kehilangan nilai dasar yang dianutnya. Hal ini dimungkinkan karena Pancasila memiliki dimensi fleksibilitas.",
-        q: "Makna dari dimensi fleksibilitas dalam kedudukan Pancasila sebagai ideologi terbuka adalah...",
-        opts: [
-          "Memiliki kemampuan untuk merangsang pengembangan pemikiran baru yang relevan tanpa mengubah nilai dasarnya.",
-          "Dapat diubah total susunan silanya sesuai dengan sistem pemerintahan yang sedang berkuasa.",
-          "Menolak segala bentuk pengaruh budaya asing yang masuk ke dalam kehidupan bermasyarakat.",
-          "Bersifat kaku dan mutlak dalam menjabarkan seluruh aturan teknis operasional."
-        ],
-        ans: 0,
-        whyRight: "Dimensi fleksibilitas memberikan ruang bagi ideologi untuk senantiasa relevan dan aktual menghadapi dinamika zaman tanpa kehilangan jatidiri.",
-        wrongDiag: { 1: "Nilai dasar Pancasila tidak boleh diubah.", 2: "Ideologi terbuka tidak menutup diri secara mutlak, melainkan menyaring.", 3: "Sifat kaku adalah ciri ideologi tertutup." }
-      },
-      {
-        topic: "HAK & KEWAJIBAN WARGA NEGARA",
-        passage: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara yang diwujudkan dalam penyelenggaraan pertahanan keamanan negara berdasarkan ketentuan undang-undang.",
-        q: "Ketentuan konstitusional mengenai kewajiban bela negara di atas tercantum secara tegas dalam UUD NRI Tahun 1945 pada...",
-        opts: [
-          "Pasal 27 Ayat (3)",
-          "Pasal 28I Ayat (4)",
-          "Pasal 30 Ayat (1)",
-          "Pasal 31 Ayat (1)"
-        ],
-        ans: 0,
-        whyRight: "Pasal 27 ayat (3) UUD 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
-        wrongDiag: { 1: "Pasal 28I mengatur hak asasi manusia dan perlindungan.", 2: "Pasal 30 ayat (1) mengatur pertahanan dan keamanan negara oleh TNI/Polri dan rakyat.", 3: "Pasal 31 mengatur hak mendapat pendidikan." }
-      },
-      {
-        topic: "DEMOKRASI PANCASILA",
-        passage: "Dalam proses pengambilan keputusan di lembaga legislatif maupun musyawarah warga, sistem pemungutan suara (voting) baru ditempuh apabila jalan musyawarah mufakat benar-benar tidak membuahkan hasil.",
-        q: "Praktik tersebut mencerminkan perwujudan prinsip utama dari Demokrasi Pancasila, yaitu...",
-        opts: [
-          "Mengutamakan musyawarah untuk mufakat dalam semangat kekeluargaan",
-          "Dominasi suara mayoritas mutlak atas kelompok minoritas",
-          "Penyerahan keputusan akhir kepada pimpinan sidang secara otoriter",
-          "Penolakan terhadap segala bentuk perbedaan pendapat politik"
-        ],
-        ans: 0,
-        whyRight: "Musyawarah untuk mufakat merupakan ciri khas utama Demokrasi Pancasila yang dilandasi semangat kekeluargaan.",
-        wrongDiag: { 1: "Demokrasi Pancasila menghargai minoritas, bukan tirani mayoritas.", 2: "Bukan keputusan otoriter satu pihak.", 3: "Perbedaan pendapat dijamin dalam demokrasi." }
-      },
-      {
-        topic: "SISTEM HUKUM & PERADILAN",
-        passage: "Mahkamah Konstitusi memiliki wewenang konstitusional untuk menguji undang-undang terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
-        q: "Selain pengujian undang-undang, salah satu wewenang konstitusional lain yang dimiliki oleh Mahkamah Konstitusi adalah...",
-        opts: [
-          "Memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD 1945",
-          "Melakukan pengujian peraturan perundang-undangan di bawah undang-undang terhadap UU",
-          "Mengangkat dan memberhentikan para hakim agung tingkat kasasi",
-          "Memberikan grasi, amnesti, abolisi, dan rehabilitasi kepada terpidana"
-        ],
-        ans: 0,
-        whyRight: "Sesuai UUD 1945, MK berwenang menguji UU, memutus sengketa kewenangan lembaga negara, pembubaran partai politik, dan perselisihan hasil pemilu.",
-        wrongDiag: { 1: "Pengujian peraturan di bawah undang-undang merupakan wewenang Mahkamah Agung.", 2: "Pengangkatan hakim agung melibatkan Komisi Yudisial dan DPR.", 3: "Grasi dan amnesti adalah hak prerogatif Presiden." }
-      },
-      {
-        topic: "PERAN DALAM PERDAMAIAN DUNIA",
-        passage: "Politik luar negeri Indonesia menganut prinsip 'bebas aktif'. Indonesia tidak menjadi bagian dari pakta pertahanan militer blok barat maupun blok timur, namun aktif dalam upaya meredakan konflik global.",
-        q: "Bentuk konkret dari pelaksanaan politik luar negeri bebas aktif Indonesia di kancah internasional adalah...",
-        opts: [
-          "Mengirimkan Pasukan Garuda dalam misi perdamaian di bawah bendera Perserikatan Bangsa-Bangsa",
-          "Membentuk aliansi militer regional untuk menyerang negara tetangga yang bersengketa",
-          "Menutup diri dari kerja sama ekonomi dengan negara-negara adidaya",
-          "Menolak terlibat dalam setiap perjanjian perdagangan bebas dunia"
-        ],
-        ans: 0,
-        whyRight: "Pengiriman Pasukan Garuda merupakan wujud nyata keaktifan Indonesia menjaga perdamaian dunia tanpa memihak blok militer tertentu.",
-        wrongDiag: { 1: "Indonesia anti penjajahan dan tidak membentuk aliansi militer agresif.", 2: "Bebas aktif tetap membuka kerja sama ekonomi internasional.", 3: "Indonesia aktif dalam forum perdagangan global." }
-      },
-      {
-        topic: "ANCAMAN INTEGRASI NASIONAL",
-        passage: "Maraknya penyebaran berita bohong (hoaks), ujaran kebencian berbasis SARA, serta infiltrasi ideologi radikal melalui media sosial merupakan bentuk ancaman nir-militer yang menyasar dimensi...",
-        q: "Dimensi ATHG (Ancaman, Tantangan, Hambatan, Gangguan) yang paling tepat untuk fenomena di atas adalah...",
-        opts: [
-          "Ideologi dan sosial budaya",
-          "Militer dan pertahanan",
-          "Ekonomi kapitalistik global",
-          "Agraria dan kemaritiman"
-        ],
-        ans: 0,
-        whyRight: "Penyebaran ideologi radikal dan disinformasi merusak ketahanan ideologi Pancasila serta tatanan sosial budaya bangsa.",
-        wrongDiag: { 1: "Bukan ancaman fisik militer bersenjata.", 2: "Bukan ancaman ekonomi murni.", 3: "Bukan masalah agraria." }
-      },
-      {
-        topic: "STRATEGI MENGATASI ANCAMAN",
-        passage: "Dalam menghadapi berbagai ancaman terhadap kedaulatan negara, Republik Indonesia menggunakan sistem pertahanan yang melibatkan seluruh warga negara, wilayah, dan sumber daya nasional lainnya.",
-        q: "Sistem pertahanan negara yang dianut oleh Indonesia sesuai UUD 1945 tersebut dinamakan...",
-        opts: [
-          "Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata)",
-          "Sistem Pertahanan Militer Profesional Terpusat",
-          "Sistem Keamanan Swakarsa Terbatas Wilayah",
-          "Pakta Pertahanan Regional Asia Tenggara"
-        ],
-        ans: 0,
-        whyRight: "Sishankamrata adalah sistem pertahanan semesta yang melibatkan TNI/Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
-        wrongDiag: { 1: "Pertahanan Indonesia tidak hanya bertumpu pada militer profesional.", 2: "Bukan sekadar keamanan swakarsa terbatas.", 3: "Bukan pakta regional." }
-      },
-      {
-        topic: "PERSATUAN & KESATUAN NKRI",
-        passage: "Sikap mementingkan kelompok sendiri dan menganggap kebudayaan atau sukunya lebih unggul dibandingkan kelompok lain di dalam masyarakat majemuk disebut...",
-        q: "Istilah psikologis-sosiologis untuk sikap negatif tersebut adalah...",
-        opts: [
-          "Etnosentrisme",
-          "Chauvinisme",
-          "Nasionalisme",
-          "Patriotisme"
-        ],
-        ans: 0,
-        whyRight: "Etnosentrisme adalah pandangan yang menganggap suku bangsa sendiri sebagai tolok ukur dan lebih unggul daripada suku bangsa lain.",
-        wrongDiag: { 1: "Chauvinisme adalah rasa cinta tanah air yang terlalu berlebihan hingga merendahkan bangsa lain.", 2: "Nasionalisme adalah kecintaan pada bangsa dan negara.", 3: "Patriotisme adalah semangat rela berkorban untuk bangsa." }
-      }
-    ];
-
-    // =========================================================================
-    // BANK SOAL BAHASA INGGRIS TINGKAT LANJUT (200 SOAL CLEAN - 100% ENGLISH)
-    // =========================================================================
-    const CORE_QUESTIONS_BING = [
-      {
-        topic: "NARRATIVE TEXT",
-        passage: "Long ago in West Kalimantan, Tumenggung Marubai and Bujang Beji fished along the Simpang River. While Marubai released small fish to preserve nature, Bujang Beji used poisonous tuba roots to catch every single fish out of envy.",
-        q: "What is the main conflict introduced in the passage above?",
-        opts: [
-          "Bujang Beji's greed and envy led him to poison the river ecosystem.",
-          "Tumenggung Marubai refused to share his fishing territory.",
-          "The villagers banned both men from fishing in the river.",
-          "A severe drought dried up the Simpang River completely."
-        ],
-        ans: 0,
-        whyRight: "The main conflict stems from Bujang Beji's greed and envy as he poisoned the river using tuba roots.",
-        wrongDiag: { 1: "Marubai never prohibited his friend from fishing.", 2: "There is no mention of a village ban in the text.", 3: "The crisis was caused by human greed, not drought." }
-      },
-      {
-        topic: "SENSORY DETAIL & FIGURATIVE",
-        passage: "The ancient banyan tree groaned beneath the howling midnight gale, its gnarled branches clawing desperately at the silver-streaked clouds.",
-        q: "Which literary device is predominantly used in the sentence above?",
-        opts: [
-          "Personification, by attributing human actions ('groaned', 'clawing') to a tree.",
-          "Hyperbole, by exaggerating the height of the clouds.",
-          "Simile, by comparing the wind to a wild animal using 'like'.",
-          "Irony, by describing a peaceful summer morning."
-        ],
-        ans: 0,
-        whyRight: "Personification gives human actions and feelings ('groaned', 'clawing desperately') to an inanimate tree.",
-        wrongDiag: { 1: "It does not exaggerate cloud height.", 2: "There is no comparison using 'like' or 'as'.", 3: "The scene depicts a fierce midnight gale, not a peaceful morning." }
-      },
-      {
-        topic: "CONDITIONAL SENTENCE (TYPE 3)",
-        passage: "",
-        q: "If Bujang Beji _____ offerings to the forest creatures earlier, they would not have gnawed down his giant Kumpang tree.",
-        opts: ["had given", "gives", "gave", "would give"],
-        ans: 0,
-        whyRight: "Conditional Sentence Type 3 follows the structure 'If + Past Perfect (had + V3), would have + V3'.",
-        wrongDiag: { 1: "Simple present is used for Type 1.", 2: "Simple past is used for Type 2.", 3: "'Would' is not placed inside the 'if' clause." }
-      },
-      {
-        topic: "EXPOSITION TEXT",
-        passage: "Social media platforms allow instant global connection. Moreover, small local businesses rely heavily on digital algorithms to reach international customers.",
-        q: "What is the grammatical function of 'Moreover' in the passage?",
-        opts: [
-          "An additive connective used to introduce a reinforcing argument.",
-          "A contrastive connective showing an opposite viewpoint.",
-          "A temporal connective indicating chronological order.",
-          "A conditional conjunction expressing requirement."
-        ],
-        ans: 0,
-        whyRight: "'Moreover' functions as an additive connective to reinforce the preceding argument.",
-        wrongDiag: { 1: "It is not a contrastive connective like 'however'.", 2: "It is not a temporal sequence marker.", 3: "It is not a conditional conjunction." }
-      },
-      {
-        topic: "REPORTED SPEECH",
-        passage: "Direct speech: The marine biologist warned, 'Coral bleaching will accelerate if ocean temperatures keep rising.'",
-        q: "Which sentence correctly transforms the statement into Reported Speech?",
-        opts: [
-          "The marine biologist warned that coral bleaching would accelerate if ocean temperatures kept rising.",
-          "The marine biologist warned that coral bleaching will accelerate if ocean temperatures keep rising.",
-          "The marine biologist warned that coral bleaching would accelerated if ocean temperatures kept rising.",
-          "The marine biologist warned that coral bleaching accelerates if ocean temperatures had kept rising."
-        ],
-        ans: 0,
-        whyRight: "In Reported Speech with a past reporting verb ('warned'), 'will' shifts to 'would' and 'keep' shifts back to 'kept'.",
-        wrongDiag: { 1: "The tenses have not undergone backshift.", 2: "Modal 'would' must be followed by a bare infinitive ('accelerate').", 3: "Tense shift is inconsistent across clauses." }
-      }
-    ];
-
-    function buildClean200Bank(coreList, prefixId) {
-      const bank = [];
-      let idCounter = 1;
-      // Memperluas core items menjadi tepat 200 soal melalui variasi rotasi opsi & pengayaan varian
-      while (bank.length < 200) {
-        const baseItem = coreList[(idCounter - 1) % coreList.length];
-        const vIdx = Math.floor((idCounter - 1) / coreList.length);
-        const shift = vIdx % 4;
-        const rotatedOpts = [];
-        const newWrongDiag = {};
-        for (let i = 0; i < 4; i++) {
-          const origIdx = (i + shift) % 4;
-          rotatedOpts.push(baseItem.opts[origIdx]);
-          if (origIdx !== baseItem.ans) newWrongDiag[i] = baseItem.wrongDiag[origIdx];
-        }
-        
-        // Menambahkan variasi pengayaan nomor varian tanpa teks awalan
-        let finalPrompt = baseItem.q;
-        if (vIdx > 0) {
-          finalPrompt = `(${idCounter}) ` + baseItem.q;
-        }
-
-        bank.push({
-          id: prefixId + "_" + idCounter,
-          topic: baseItem.topic,
-          passage: baseItem.passage,
-          q: finalPrompt,
-          opts: rotatedOpts,
-          ans: (baseItem.ans - shift + 4) % 4,
-          whyRight: baseItem.whyRight,
-          wrongDiag: newWrongDiag
-        });
-        idCounter++;
-      }
-      return bank;
-    }
-
-    const FULL_BANK_BINDO = buildClean200Bank(CORE_QUESTIONS_BINDO, "QBIND");
-    const FULL_BANK_BING = buildClean200Bank(CORE_QUESTIONS_BING, "QBING");
-    const FULL_BANK_PPKN = buildClean200Bank(CORE_QUESTIONS_PPKN, "QPPKN");
-
-        // =========================================================================
-    // NAVIGATION & UI CONTROLLERS
-    // =========================================================================
     window.showView = function(viewId) {
       ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
@@ -1188,7 +892,6 @@
       alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + " Clean).");
     };
 
-    // Auth & Profile
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
@@ -1278,15 +981,10 @@
       else goHome();
     }
 
-    // =========================================================================
-    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER (200 SOAL / MAPEL)
-    // =========================================================================
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
 
-      let activeSourceBank = FULL_BANK_BING;
-      if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
-      else if (currentSubject === "ppkn") activeSourceBank = FULL_BANK_PPKN;
+      const activeSourceBank = questionBanks[currentSubject] || FULL_BANK_BING;
 
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
@@ -1574,9 +1272,6 @@
       return "B. Inggris Lanjut";
     }
 
-    // =========================================================================
-    // HISTORY VIEW & PER-PROFILE DELETE FEATURE
-    // =========================================================================
     window.openHistoryView = function() {
       if (!activeUser) { openAuthModal("history"); return; }
       renderHistory();
