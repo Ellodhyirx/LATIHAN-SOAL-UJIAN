@@ -772,34 +772,8 @@
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
 
-    // [v1.7.2] Variabel State Mata Pelajaran Aktif
-    let currentSubject = "bing"; // 'bing' atau 'paibp'
-
-    window.openSubjectsFor = function(mode) {
-      selectedMode = mode;
-      const titleEl = document.getElementById("subjectHeaderTitle");
-      if (titleEl) {
-        titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
-      }
-      showView("viewSubjects");
-    };
-
-    window.handleSubjectSelected = function(subjectKey) {
-      currentSubject = subjectKey;
-      if (selectedMode === "materi") {
-        if (currentSubject === "paibp") {
-          openStudyBookPaibp(0);
-        } else {
-          openStudyBook(0);
-        }
-      } else {
-        showView("viewPackages");
-      }
-    };
-
     // State Management
-    const APP_VERSION = "1.7.2";
-    const LS_USER_KEY = "sas_bing_active_user_v163";
+    const APP_VERSION = "1.7.1";
     const LS_USER_KEY = "sas_bing_active_user_v163";
     const LS_SESSION_KEY = "sas_bing_autosave_v163";
     const LS_USERS_CACHE = "sas_bing_users_cache_v163";
@@ -2012,3 +1986,4 @@
   </script>
 </body>
 </html>
+ 
