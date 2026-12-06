@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Latihan Ujian">
-    <title>LATIHAN SOAL UJIAN - Versi 1.6.1</title>
+    <title>LATIHAN SOAL UJIAN - Versi 1.6.2</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,7 +59,7 @@
                 </div>
                 <div class="flex items-center space-x-2">
                     <span class="font-extrabold text-sm sm:text-base tracking-tight text-slate-900">LATIHAN SOAL UJIAN</span>
-                    <span class="hidden sm:inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-500 text-[10px] font-bold">v1.6.1</span>
+                    <span class="hidden sm:inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-500 text-[10px] font-bold">v1.6.2</span>
                 </div>
             </button>
 
@@ -79,9 +79,9 @@
                 <!-- Lencana Profil Aktif -->
                 <div id="ui-student-chip" class="hidden items-center space-x-2 pl-3 pr-1.5 py-1 rounded-full bg-slate-100 border border-slate-200">
                     <span class="w-2 h-2 rounded-full bg-blue-600"></span>
-                    <span id="ui-student-name" class="text-xs font-bold text-slate-800 max-w-[110px] sm:max-w-[160px] truncate">Murid</span>
+                    <span id="ui-student-name" class="text-xs font-bold text-slate-800 max-w-[100px] sm:max-w-[150px] truncate">Murid</span>
                     <button onclick="logoutStudentProfile()" class="px-2 py-0.5 rounded-full bg-white hover:bg-rose-50 text-[11px] font-semibold text-slate-500 hover:text-rose-600 border border-slate-200 transition" title="Ganti Profil">
-                        Ganti Profil
+                        Ganti
                     </button>
                 </div>
 
@@ -102,16 +102,22 @@
     <main id="screen-home" class="flex-grow flex flex-col items-center justify-between max-w-4xl w-full mx-auto px-4 sm:px-6 pt-10 pb-6">
         <div class="w-full my-auto">
             <div class="text-center max-w-xl mx-auto mb-10">
-                <!-- Bar Status Cloud Sync & Cek Pembaruan -->
+                <!-- Bar Status Realtime Database & Cek Pembaruan -->
                 <div class="inline-flex flex-wrap items-center justify-center gap-2 mb-4">
                     <div id="cloud-status-badge" class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold tracking-wide">
                         <span id="cloud-status-dot" class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                        <span id="cloud-status-text">MENGHUBUNGKAN CLOUD...</span>
+                        <span id="cloud-status-text">MENGHUBUNGKAN REALTIME DB...</span>
                     </div>
                     <button onclick="manualCheckForUpdates()" id="btn-check-update" class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-600 text-[11px] font-bold transition">
                         <svg class="w-3 h-3 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
-                        <span id="check-update-label">v1.6.1 • Cek Pembaruan</span>
+                        <span id="check-update-label">v1.6.2 • Cek Pembaruan</span>
                     </button>
+                </div>
+
+                <!-- Peringatan Rules RTDB jika izin tulis/baca belum terbuka -->
+                <div id="rtdb-rules-warning" class="hidden mb-4 p-3 rounded-2xl bg-rose-50 border border-rose-200 text-left text-xs text-rose-800">
+                    <p class="font-bold">⚠️ Izin Realtime Database Tertutup (Permission Denied)</p>
+                    <p class="mt-0.5">Buka Firebase Console &rarr; Realtime Database &rarr; tab <strong>Rules</strong>, lalu ubah <code>".read": true</code> dan <code>".write": true</code> kemudian klik <strong>Publish</strong> agar semua perangkat bisa sinkron.</p>
                 </div>
 
                 <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-slate-900 mb-3">
@@ -180,7 +186,7 @@
 
         <!-- Footer -->
         <footer class="mt-12 pt-4 text-center">
-            <p class="text-[11px] font-medium text-slate-400 tracking-wide">by Ellodhyirx with prompt Gemini • v1.6.1</p>
+            <p class="text-[11px] font-medium text-slate-400 tracking-wide">by Ellodhyirx with prompt Gemini • v1.6.2</p>
         </footer>
     </main>
 
@@ -614,16 +620,16 @@
     </div>
 
     <!-- ==========================================
-         SCRIPT UTAMA: FIREBASE SDK v13.4.0 & ENGINE SOAL
+         SCRIPT UTAMA: FIREBASE REALTIME DATABASE v13.4.0
          ========================================== -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-        import { getFirestore, doc, setDoc, getDoc, deleteDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+        import { getDatabase, ref, set, get, remove, onValue } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
         // ============================================================
         // 1. KONFIGURASI PWA & VERSI APLIKASI
         // ============================================================
-        const APP_VERSION = "1.6.1";
+        const APP_VERSION = "1.6.2";
 
         try {
             const manifestData = {
@@ -649,11 +655,12 @@
         } catch (e) {}
 
         // ============================================================
-        // 2. KONFIGURASI FIREBASE MILIKMU (SDK v13.4.0)
+        // 2. KONFIGURASI FIREBASE REALTIME DATABASE (v13.4.0)
         // ============================================================
         const firebaseConfig = {
             apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
             authDomain: "latihan-soal-ujian.firebaseapp.com",
+            databaseURL: "https://latihan-soal-ujian-default-rtdb.firebaseio.com/",
             projectId: "latihan-soal-ujian",
             storageBucket: "latihan-soal-ujian.firebasestorage.app",
             messagingSenderId: "320358239269",
@@ -661,25 +668,25 @@
             measurementId: "G-4VY5N4WBK6"
         };
 
-        let db = null;
-        let useCloud = false;
+        let rtdb = null;
+        let useRealtimeDB = false;
 
         try {
             const app = initializeApp(firebaseConfig);
-            db = getFirestore(app);
-            useCloud = true;
+            rtdb = getDatabase(app);
+            useRealtimeDB = true;
         } catch (err) {
-            useCloud = false;
+            useRealtimeDB = false;
         }
 
         // Kunci Penyimpanan Lokal (Fallback & Autosave Cepat)
-        const LOCAL_STUDENTS_KEY = 'lsu_v161_students';
-        const LOCAL_ATTEMPTS_KEY = 'lsu_v161_attempts';
-        const LOCAL_ACTIVE_PREFIX = 'lsu_v161_active_';
-        const LOCAL_SESSION_STUDENT_KEY = 'lsu_v161_logged_student';
+        const LOCAL_STUDENTS_KEY = 'lsu_v162_students';
+        const LOCAL_ATTEMPTS_KEY = 'lsu_v162_attempts';
+        const LOCAL_ACTIVE_PREFIX = 'lsu_v162_active_';
+        const LOCAL_SESSION_STUDENT_KEY = 'lsu_v162_logged_student';
 
         // ============================================================
-        // 3. KUMPULAN SOAL INTI KISI-KISI + PEMBAHASAN DUA ARAH
+        // 3. BANK SOAL INTI + PEMBAHASAN DUA ARAH
         // ============================================================
         const CORE_QUESTIONS = [
             // --- NARRATIVE TEXT ---
@@ -1800,7 +1807,6 @@
             const fullBank = [...CORE_QUESTIONS];
             let nextId = fullBank.length + 1;
 
-            // --- A. Variasi Narrative Text ---
             const narrativeScenarios = [
                 {
                     title: "The Whispering Mangrove of Belitung",
@@ -2028,7 +2034,6 @@
                 });
             }
 
-            // --- B. Variasi Exposition Text ---
             const expositionTopics = [
                 {
                     topic: "digital privacy awareness among teenagers",
@@ -2168,7 +2173,6 @@
                 }
             }
 
-            // --- C. Variasi Discussion Text ---
             const discussionIssues = [
                 {
                     issue: "whether artificial intelligence writing assistants should be permitted in high school assignments",
@@ -2289,7 +2293,6 @@
                 }
             }
 
-            // --- D. Variasi Review Text ---
             const reviewItems = [
                 {
                     work: "'Echoes of Nusantara', a 2025 historical podcast series produced by Studio Merdeka",
@@ -2398,7 +2401,6 @@
                 }
             }
 
-            // --- E. Variasi Grammar & Vocabulary ---
             const grammarTemplates = [
                 {
                     q: "Select the correct modal verb: 'In the past, traditional fishermen __________ navigate by reading star constellations and ocean swells.'",
@@ -2513,7 +2515,7 @@
         const BANK_SOAL = buildCombined360Bank();
 
         // ============================================================
-        // 5. STATE GLOBAL & SINKRONISASI REAL-TIME
+        // 5. STATE GLOBAL & SINKRONISASI REALTIME DATABASE
         // ============================================================
         const CATEGORIES = ["Narrative Text", "Exposition Text", "Discussion Text", "Review Text", "Grammar & Vocab"];
 
@@ -2534,7 +2536,7 @@
         let activeReviewAttempt = null;
 
         // ============================================================
-        // 6. PENYIMPANAN LOKAL, CLOUD SYNC & DETEKSI UPDATE
+        // 6. PENYIMPANAN LOKAL, REALTIME DB SYNC & DETEKSI UPDATE
         // ============================================================
         function getLocalStudents() {
             try { return JSON.parse(localStorage.getItem(LOCAL_STUDENTS_KEY) || '[]'); } catch (e) { return []; }
@@ -2549,7 +2551,7 @@
             try { localStorage.setItem(LOCAL_ATTEMPTS_KEY, JSON.stringify(list)); } catch (e) {}
         }
 
-        function updateCloudStatusUI(online) {
+        function updateCloudStatusUI(online, labelOverride) {
             const badge = document.getElementById('cloud-status-badge');
             const dot = document.getElementById('cloud-status-dot');
             const txt = document.getElementById('cloud-status-text');
@@ -2558,11 +2560,20 @@
             if (online) {
                 badge.className = "inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold tracking-wide";
                 dot.className = "w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
-                txt.textContent = "ONLINE • CLOUD SYNC AKTIF";
+                txt.textContent = labelOverride || "ONLINE • REALTIME DB AKTIF";
             } else {
                 badge.className = "inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold tracking-wide";
                 dot.className = "w-2 h-2 rounded-full bg-amber-500";
-                txt.textContent = "OFFLINE • LOKAL";
+                txt.textContent = labelOverride || "OFFLINE • PENYIMPANAN LOKAL";
+            }
+        }
+
+        function showRtdbPermissionWarning(err) {
+            const warnEl = document.getElementById('rtdb-rules-warning');
+            if (!warnEl) return;
+            if (err && (String(err.code).includes('PERMISSION_DENIED') || String(err.message).toLowerCase().includes('permission'))) {
+                warnEl.classList.remove('hidden');
+                updateCloudStatusUI(false, "RTDB PERMISSION DENIED");
             }
         }
 
@@ -2599,13 +2610,12 @@
 
             let foundNewer = false;
 
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    const metaRef = doc(db, 'app_meta', 'release');
-                    const snap = await getDoc(metaRef);
+                    const snap = await get(ref(rtdb, 'app_meta/release'));
                     if (snap.exists()) {
-                        const data = snap.data();
-                        if (data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
+                        const data = snap.val();
+                        if (data && data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
                             foundNewer = true;
                             showUpdateNotification(data.latestVersion, data.releaseNotes || '');
                         }
@@ -2628,14 +2638,14 @@
             }
 
             if (lbl) {
-                lbl.textContent = foundNewer ? "Pembaruan Ditemukan!" : "v1.6.1 • Sudah Terbaru";
+                lbl.textContent = foundNewer ? "Pembaruan Ditemukan!" : `v${APP_VERSION} • Sudah Terbaru`;
                 setTimeout(() => {
-                    if (lbl && !foundNewer) lbl.textContent = "v1.6.1 • Cek Pembaruan";
+                    if (lbl && !foundNewer) lbl.textContent = `v${APP_VERSION} • Cek Pembaruan`;
                 }, 3000);
             }
         };
 
-        async function initCloudSync() {
+        async function initRealtimeDatabaseSync() {
             allStudents = getLocalStudents();
             allAttempts = getLocalAttempts();
             restoreLoggedStudentFromDevice();
@@ -2643,27 +2653,41 @@
             checkHomeResumeBanner();
             if (currentScreen === 'screen-leaderboard') renderLeaderboardTable();
 
-            if (!useCloud || !db) {
+            if (!useRealtimeDB || !rtdb) {
                 updateCloudStatusUI(false);
                 return;
             }
 
             try {
-                // Listener real-time koleksi 'students'
-                const studentsCol = collection(db, 'students');
-                onSnapshot(studentsCol, (snapshot) => {
-                    updateCloudStatusUI(true);
-                    const cloudList = [];
-                    snapshot.forEach(docSnap => {
-                        cloudList.push({ id: docSnap.id, ...docSnap.data() });
-                    });
+                // 1. Monitor status koneksi Firebase Realtime Database (.info/connected)
+                const connectedRef = ref(rtdb, '.info/connected');
+                onValue(connectedRef, (snap) => {
+                    const isConnected = snap.val() === true;
+                    updateCloudStatusUI(isConnected);
+                });
 
+                // 2. Sinkronisasi real-time node 'students'
+                const studentsRef = ref(rtdb, 'students');
+                onValue(studentsRef, (snapshot) => {
+                    document.getElementById('rtdb-rules-warning')?.classList.add('hidden');
+                    updateCloudStatusUI(true);
+
+                    const rawVal = snapshot.val() || {};
+                    const cloudList = Object.entries(rawVal).map(([key, val]) => ({
+                        id: key,
+                        ...val,
+                        seenIds: Array.isArray(val.seenIds) ? val.seenIds : []
+                    }));
+
+                    // Unggah profil lokal jika belum tercatat di Realtime Database
                     const cloudIds = new Set(cloudList.map(s => s.id));
                     allStudents.forEach(async (localStu) => {
                         if (!cloudIds.has(localStu.id)) {
                             try {
-                                await setDoc(doc(db, 'students', localStu.id), localStu);
-                            } catch (e) {}
+                                await set(ref(rtdb, `students/${localStu.id}`), localStu);
+                            } catch (e) {
+                                showRtdbPermissionWarning(e);
+                            }
                         }
                     });
 
@@ -2681,25 +2705,29 @@
                     }
                     refreshStudentDropdown();
                     if (currentScreen === 'screen-leaderboard') renderLeaderboardTable();
-                }, () => {
-                    updateCloudStatusUI(false);
+                }, (err) => {
+                    showRtdbPermissionWarning(err);
                 });
 
-                // Listener real-time koleksi 'exam_results'
-                const attemptsCol = collection(db, 'exam_results');
-                onSnapshot(attemptsCol, (snapshot) => {
-                    updateCloudStatusUI(true);
-                    const cloudAttempts = [];
-                    snapshot.forEach(docSnap => {
-                        cloudAttempts.push({ id: docSnap.id, ...docSnap.data() });
-                    });
+                // 3. Sinkronisasi real-time node 'exam_results'
+                const attemptsRef = ref(rtdb, 'exam_results');
+                onValue(attemptsRef, (snapshot) => {
+                    const rawVal = snapshot.val() || {};
+                    const cloudAttempts = Object.entries(rawVal).map(([key, val]) => ({
+                        id: key,
+                        ...val,
+                        questionIds: Array.isArray(val.questionIds) ? val.questionIds : [],
+                        userAnswers: val.userAnswers || {}
+                    }));
 
                     const cloudAttIds = new Set(cloudAttempts.map(a => a.id));
                     allAttempts.forEach(async (localAtt) => {
                         if (!cloudAttIds.has(localAtt.id)) {
                             try {
-                                await setDoc(doc(db, 'exam_results', localAtt.id), localAtt);
-                            } catch (e) {}
+                                await set(ref(rtdb, `exam_results/${localAtt.id}`), localAtt);
+                            } catch (e) {
+                                showRtdbPermissionWarning(e);
+                            }
                         }
                     });
 
@@ -2714,15 +2742,15 @@
                     if (currentScreen === 'screen-leaderboard') {
                         renderLeaderboardTable();
                     }
-                }, () => {
-                    updateCloudStatusUI(false);
+                }, (err) => {
+                    showRtdbPermissionWarning(err);
                 });
 
-                // Listener pembaruan versi otomatis
-                onSnapshot(doc(db, 'app_meta', 'release'), (snap) => {
+                // 4. Listener pembaruan versi otomatis di node 'app_meta/release'
+                onValue(ref(rtdb, 'app_meta/release'), (snap) => {
                     if (snap.exists()) {
-                        const data = snap.data();
-                        if (data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
+                        const data = snap.val();
+                        if (data && data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
                             showUpdateNotification(data.latestVersion, data.releaseNotes || '');
                         }
                     }
@@ -2738,10 +2766,12 @@
             else allStudents.push(studentObj);
             setLocalStudents(allStudents);
 
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    await setDoc(doc(db, 'students', studentObj.id), studentObj);
-                } catch (e) {}
+                    await set(ref(rtdb, `students/${studentObj.id}`), studentObj);
+                } catch (e) {
+                    showRtdbPermissionWarning(e);
+                }
             }
         }
 
@@ -2749,10 +2779,12 @@
             allAttempts.unshift(attemptObj);
             setLocalAttempts(allAttempts);
 
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    await setDoc(doc(db, 'exam_results', attemptObj.id), attemptObj);
-                } catch (e) {}
+                    await set(ref(rtdb, `exam_results/${attemptObj.id}`), attemptObj);
+                } catch (e) {
+                    showRtdbPermissionWarning(e);
+                }
             }
         }
 
@@ -2778,9 +2810,9 @@
             pill.classList.remove('hidden');
             pill.classList.add('flex');
 
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    await setDoc(doc(db, 'active_sessions', currentStudent.id), payload);
+                    await set(ref(rtdb, `active_sessions/${currentStudent.id}`), payload);
                 } catch (e) {}
             }
         }
@@ -2792,12 +2824,12 @@
                 if (raw) localData = JSON.parse(raw);
             } catch (e) {}
 
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    const snap = await getDoc(doc(db, 'active_sessions', studentId));
+                    const snap = await get(ref(rtdb, `active_sessions/${studentId}`));
                     if (snap.exists()) {
-                        const cloudData = snap.data();
-                        if (!localData || (cloudData.updatedAt && cloudData.updatedAt > (localData.updatedAt || ''))) {
+                        const cloudData = snap.val();
+                        if (cloudData && (!localData || (cloudData.updatedAt && cloudData.updatedAt > (localData.updatedAt || '')))) {
                             return cloudData;
                         }
                     }
@@ -2809,9 +2841,9 @@
         async function clearActiveSessionForStudent(studentId) {
             try { localStorage.removeItem(LOCAL_ACTIVE_PREFIX + studentId); } catch (e) {}
             checkHomeResumeBanner();
-            if (useCloud && db) {
+            if (useRealtimeDB && rtdb) {
                 try {
-                    await deleteDoc(doc(db, 'active_sessions', studentId));
+                    await remove(ref(rtdb, `active_sessions/${studentId}`));
                 } catch (e) {}
             }
         }
@@ -3860,7 +3892,7 @@
         window.closeModal = function (id) { document.getElementById(id).classList.add('hidden'); };
 
         window.onload = function () {
-            initCloudSync();
+            initRealtimeDatabaseSync();
             showScreen('screen-home');
         };
     </script>
