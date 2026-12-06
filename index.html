@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.9 Clean)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.9.1 Clean)</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -292,7 +292,7 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.9 Clean (ES Modules)</span>
+          <span>&#x21bb; v1.9.1 Clean (ES Modules)</span>
         </button>
       </div>
 
@@ -610,11 +610,11 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.9.0";
-    const LS_USER_KEY = "sas_v190_active_user";
-    const LS_SESSION_KEY = "sas_v190_autosave";
-    const LS_USERS_CACHE = "sas_v190_users_cache";
-    const LS_SCORES_CACHE = "sas_v190_scores_cache";
+    const APP_VERSION = "1.9.1";
+    const LS_USER_KEY = "sas_v191_active_user";
+    const LS_SESSION_KEY = "sas_v191_autosave";
+    const LS_USERS_CACHE = "sas_v191_users_cache";
+    const LS_SCORES_CACHE = "sas_v191_scores_cache";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -632,14 +632,16 @@
       const badge = document.getElementById("connBadge");
       const text = document.getElementById("connText");
       const dot = document.getElementById("topDot");
-      if (isOnline) {
-        badge.classList.add("online");
-        dot.classList.add("connected");
-        text.textContent = "ONLINE • REALTIME DB AKTIF";
-      } else {
-        badge.classList.remove("online");
-        dot.classList.remove("connected");
-        text.textContent = "OFFLINE • PENYIMPANAN LOKAL";
+      if (badge && text && dot) {
+        if (isOnline) {
+          badge.classList.add("online");
+          dot.classList.add("connected");
+          text.textContent = "ONLINE • REALTIME DB AKTIF";
+        } else {
+          badge.classList.remove("online");
+          dot.classList.remove("connected");
+          text.textContent = "OFFLINE • PENYIMPANAN LOKAL";
+        }
       }
     });
 
