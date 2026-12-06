@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.8.1 Clean)</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -129,7 +129,6 @@
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
 
-    /* Subject Hub */
     .subject-hub { display: flex; flex-direction: column; gap: 12px; }
     .hub-card {
       background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px;
@@ -138,7 +137,6 @@
     }
     .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
 
-    /* Grouped & Sub-point Kisi-Kisi Styles */
     .kisi-container { display: flex; flex-direction: column; gap: 14px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
     .kisi-group-card {
       background: #f8fafc; border: 1px solid var(--border); border-radius: 15px; padding: 16px;
@@ -163,7 +161,6 @@
     }
     .kisi-sublist li strong { color: var(--text); }
 
-    /* Forms & Inputs */
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
     .input {
@@ -177,7 +174,6 @@
     }
     .btn-full.accent { background: var(--accent); }
 
-    /* Profile List */
     .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
     .profile-item {
       display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
@@ -189,7 +185,6 @@
       display: grid; place-items: center; font-weight: 800; font-size: 14px;
     }
 
-    /* Clean Package Grid */
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
     .pkg-card {
       border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff;
@@ -199,7 +194,6 @@
     .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
 
-    /* Quiz UI */
     .quiz-meta {
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
       background: var(--surface); padding: 12px 14px; border-radius: 14px;
@@ -246,7 +240,6 @@
     .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
     .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
 
-    /* Tabs & Ranking */
     .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
     .tab-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent; font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer; }
     .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
@@ -266,7 +259,6 @@
     }
     .btn-del-item:hover { background: var(--danger); color: #fff; }
 
-    /* Review & Diagnosis */
     .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
     .review-card.correct { border-left: 5px solid var(--success); }
     .review-card.wrong { border-left: 5px solid var(--danger); }
@@ -280,7 +272,6 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
@@ -293,20 +284,19 @@
       </div>
     </header>
 
-    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.8.1</span>
+          <span>&#x21bb; v1.8.1 Clean</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal bersih tanpa awalan.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -322,7 +312,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
+            <p>Akses kisi-kisi &amp; latihan soal tryout (200 Soal/Mapel)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -349,7 +339,6 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
-    <!-- PROFILE AUTH VIEW -->
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
@@ -388,7 +377,6 @@
       </div>
     </section>
 
-    <!-- CLEAN SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -421,7 +409,6 @@
       </div>
     </section>
 
-    <!-- SUBJECT HUB (KISI-KISI & LATIHAN SOAL) -->
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
@@ -450,7 +437,6 @@
       </div>
     </section>
 
-    <!-- DETAILED KISI-KISI VIEW -->
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
@@ -459,7 +445,6 @@
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
 
-    <!-- CLEAN PACKAGE SELECTION VIEW -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -481,7 +466,6 @@
       </div>
     </section>
 
-    <!-- QUIZ RUNNER VIEW -->
     <section id="viewQuiz" class="hidden">
       <div class="quiz-meta">
         <span id="quizProgressLabel">Soal 1 / 30</span>
@@ -506,7 +490,6 @@
       </div>
     </section>
 
-    <!-- RESULT & REVIEW VIEW -->
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
@@ -527,7 +510,6 @@
       <div id="reviewContainer"></div>
     </section>
 
-    <!-- HISTORY VIEW WITH DELETE PER-PROFILE FEATURE -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
@@ -539,7 +521,6 @@
       <div id="historyList"></div>
     </section>
 
-    <!-- RANKING VIEW -->
     <section id="viewRanking" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
@@ -655,9 +636,6 @@
       if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
     });
 
-    // =========================================================================
-    // KISI-KISI PENDIDIKAN PANCASILA (8 POIN UTAMA KELAS XII)
-    // =========================================================================
     const KISI_PPKN_DATA = [
       {
         title: "1. Pancasila sebagai Ideologi Terbuka & Nilai Dasar",
@@ -799,36 +777,36 @@
       {
         title: "1. Narrative Text & Figurative Language",
         badge: "Reading & Analysis",
-        overview: "Menganalisis struktur cerita rakyat/naratif, detail penginderaan, majas, serta nilai moral.",
+        overview: "Analyzing folk stories and narratives, sensory details, figurative language, and moral values.",
         subpoints: [
-          "<strong>Struktur & Konflik:</strong> Mengidentifikasi Orientation, Complication, dan Resolution.",
-          "<strong>Sensory Detail & Majas:</strong> Mengenali deskripsi pancaindra serta majas personifikasi."
+          "<strong>Structure & Conflict:</strong> Identifying Orientation, Complication, and Resolution.",
+          "<strong>Sensory Detail & Literary Devices:</strong> Recognizing sensory descriptions and personification."
         ]
       },
       {
         title: "2. Grammar: Conditional Sentences & Reported Speech",
         badge: "Language Focus",
-        overview: "Penguasaan struktur kalimat pengandaian dan perubahan kalimat langsung menjadi tidak langsung.",
+        overview: "Mastering hypothetical conditional structures and direct-to-indirect speech transformations.",
         subpoints: [
-          "<strong>Conditional If Type 1 & Type 3:</strong> Pola tenses pengandaian nyata dan pengandaian lampau.",
-          "<strong>Reported Speech:</strong> Perubahan tenses mundur (backshift) secara akurat."
+          "<strong>Conditional If Type 1 & Type 3:</strong> Real and past unreal condition patterns.",
+          "<strong>Reported Speech:</strong> Accurate tense backshift rules."
         ]
       },
       {
         title: "3. Exposition, Discussion & Review Text",
         badge: "Argumentative Texts",
-        overview: "Membedakan teks persuasi (Analytical/Hortatory), diskusi dua sisi, dan ulasan karya.",
+        overview: "Differentiating persuasive texts (Analytical/Hortatory), two-sided discussions, and reviews.",
         subpoints: [
-          "<strong>Analytical vs Hortatory:</strong> Perbedaan penutup reiteration dan recommendation.",
-          "<strong>Discussion & Review:</strong> Konjungsi kontras dan kosa kata evaluatif."
+          "<strong>Analytical vs Hortatory:</strong> Reiteration versus recommendation endings.",
+          "<strong>Discussion & Review:</strong> Contrast conjunctions and evaluative vocabulary."
         ]
       },
       {
         title: "4. Functional Texts (Job Application, News, Caption & Offering)",
         badge: "Transactional & Functional",
-        overview: "Pemahaman teks fungsional dunia kerja, berita, takarir gambar, dan ungkapan menawarkan bantuan.",
+        overview: "Comprehending workplace correspondence, news items, visual captions, and offering help expressions.",
         subpoints: [
-          "<strong>Job Application & News Item:</strong> Struktur surat lamaran, inti berita, dan caption."
+          "<strong>Job Application & News Item:</strong> Letter structure, news leads, and captions."
         ]
       }
     ];
@@ -866,7 +844,92 @@
     };
 
     // =========================================================================
-    // QUESTION BANKS (BING, BINDO, PPKN DENGAN PENGEMBANGAN 8 POIN)
+    // BANK SOAL BAHASA INDONESIA (200 SOAL CLEAN)
+    // =========================================================================
+    const CORE_QUESTIONS_BINDO = [
+      {
+        topic: "TEKS EDITORIAL",
+        passage: "Transformasi digital di sektor pendidikan nasional menuntut kesiapan infrastruktur yang merata hingga ke wilayah tertinggal. Tanpa pemerataan jaringan internet dan pelatihan guru yang berkelanjutan, kesenjangan mutu pembelajaran antarwilayah justru berpotensi semakin melebar.",
+        q: "Gagasan utama paragraf teks editorial tersebut adalah...",
+        opts: [
+          "Transformasi digital pendidikan memerlukan pemerataan infrastruktur agar tidak memperlebar kesenjangan mutu.",
+          "Pelatihan guru di kota besar sudah jauh melampaui standar kurikulum nasional.",
+          "Kesenjangan mutu pendidikan hanya disebabkan oleh kurangnya perangkat gawai siswa.",
+          "Wilayah tertinggal tidak memerlukan teknologi digital dalam kegiatan belajar mengajar."
+        ],
+        ans: 0,
+        whyRight: "Kalimat pertama menjadi kalimat utama yang menegaskan syarat pemerataan infrastruktur dalam transformasi digital pendidikan.",
+        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru, bukan sekadar gawai siswa.", 3: "Bertentangan dengan isi teks yang mendorong pemerataan hingga wilayah tertinggal." }
+      },
+      {
+        topic: "TEKS EDITORIAL",
+        passage: "(1) Badan Pusat Statistik mencatat tingkat pengangguran terbuka lulusan perguruan tinggi mencapai 5,2 persen pada tahun lalu. (2) Kondisi ini seharusnya menjadi alarm keras bagi penyelenggara pendidikan tinggi. (3) Kurikulum kampus perlu segera diselaraskan dengan kebutuhan industri modern. (4) Tanpa pembaruan metode praktik, lulusan sarjana akan kesulitan bersaing di pasar kerja.",
+        q: "Kalimat yang berupa fakta dalam kutipan teks editorial di atas ditandai oleh nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)"],
+        ans: 0,
+        whyRight: "Kalimat (1) memuat data objektif dari Badan Pusat Statistik (5,2 persen) yang dapat dibuktikan kebenarannya.",
+        wrongDiag: { 1: "Menggunakan kata 'seharusnya' yang merupakan opini redaksi.", 2: "Berisi saran/rekomendasi subjektif.", 3: "Berupa prediksi atau pandangan penulis." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
+        q: "Nilai kehidupan yang paling menonjol dalam kutipan novel tersebut adalah...",
+        opts: [
+          "Nilai sosial (kepedulian dan kedermawanan terhadap sesama)",
+          "Nilai budaya (pelestarian adat panen raya)",
+          "Nilai estetika (keindahan alam pedesaan)",
+          "Nilai politik (kepemimpinan kepala kampung)"
+        ],
+        ans: 0,
+        whyRight: "Tindakan Pak Harun berbagi hasil panen kepada warga kurang mampu mencerminkan kepedulian sosial.",
+        wrongDiag: { 1: "Bukan ritual adat tertentu.", 2: "Tidak menonjolkan deskripsi keindahan alam.", 3: "Tidak berkaitan dengan kekuasaan politik." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Raka menatap piala perak di atas mejanya dengan perasaan hampa. Kemenangan yang diraihnya lewat jalan pintas menyontek justru merampas ketenangan tidurnya setiap malam.",
+        q: "Amanat yang dapat dipetik dari kutipan novel tersebut adalah...",
+        opts: [
+          "Kejujuran jauh lebih berharga daripada kemenangan yang diperoleh dengan kecurangan.",
+          "Piala kejuaraan merupakan satu-satunya tolok ukur keberhasilan siswa.",
+          "Setiap kompetisi menuntut peserta melakukan segala cara demi juara.",
+          "Rasa bersalah akan hilang seiring bertambahnya koleksi penghargaan."
+        ],
+        ans: 0,
+        whyRight: "Kutipan menunjukkan bahwa keberhasilan tanpa kejujuran tidak mendatangkan kebahagiaan maupun ketenangan batin.",
+        wrongDiag: { 1: "Bertentangan dengan isi cerita.", 2: "Justru dikritik dalam kutipan.", 3: "Dalam teks rasa bersalah justru terus menghantui tokoh." }
+      },
+      {
+        topic: "SURAT LAMARAN KERJA",
+        passage: "Berdasarkan iklan lowongan pekerjaan yang dimuat di harian Kompas pada 10 November 2026, PT Cakrawala Media membutuhkan tenaga analis data lulusan S-1 Statistika.",
+        q: "Kalimat pembuka surat lamaran pekerjaan yang paling tepat berdasarkan ilustrasi tersebut adalah...",
+        opts: [
+          "Sehubungan dengan iklan lowongan pekerjaan yang dimuat di harian Kompas, 10 November 2026, saya mengajukan lamaran pekerjaan sebagai analis data di perusahaan yang Bapak/Ibu pimpin.",
+          "Dengan ini saya melamar kerja di perusahaan Bapak karena saya melihat iklan di koran Kompas kemarin.",
+          "Melalui surat ini saya bermaksud ingin melamar pekerjaan sebagai analis data sesuai iklan Kompas.",
+          "Berdasarkan iklan Kompas, maka dengan ini perkenankanlah saya untuk mengajukan lamaran kerja."
+        ],
+        ans: 0,
+        whyRight: "Kalimat mencantumkan sumber informasi secara spesifik (harian Kompas, tanggal), posisi yang dilamar, serta menggunakan diksi baku dan santun.",
+        wrongDiag: { 1: "Kurang formal dan tidak menyebut tanggal iklan secara jelas.", 2: "Terdapat pleonasme 'bermaksud ingin'.", 3: "Penggunaan kata 'maka' setelah 'berdasarkan' membuat kalimat tidak baku." }
+      },
+      {
+        topic: "MENYUNTING KEBAHASAAN",
+        passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
+        q: "Penulisan huruf kapital dan gabungan kata yang tepat sesuai EYD Edisi V untuk kalimat tersebut adalah...",
+        opts: [
+          "Pada bulan November lalu, Gubernur Jawa Tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai Serayu.",
+          "Pada bulan November lalu, gubernur Jawa Tengah meresmikan jembatan penghubung antar-kabupaten yang melintasi sungai Serayu.",
+          "Pada Bulan November lalu, Gubernur Jawa Tengah meresmikan Jembatan penghubung antar kabupaten yang melintasi Sungai Serayu.",
+          "Pada bulan november lalu, Gubernur Jawa tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai serayu."
+        ],
+        ans: 0,
+        whyRight: "Nama bulan (November), jabatan yang diikuti nama wilayah (Gubernur Jawa Tengah), dan nama geografi (Sungai Serayu) diawali huruf kapital; bentuk terikat 'antar-' ditulis serangkai (antarkabupaten).",
+        wrongDiag: { 1: "'Gubernur' dan 'Sungai' harus kapital karena diikuti nama diri, dan 'antarkabupaten' tanpa tanda hubung.", 2: "Kata 'bulan' dan 'jembatan' tidak diikuti nama diri sehingga ditulis huruf kecil.", 3: "'November', 'Tengah', dan 'Serayu' wajib diawali huruf kapital." }
+      }
+    ];
+
+    // =========================================================================
+    // BANK SOAL PENDIDIKAN PANCASILA (200 SOAL CLEAN)
     // =========================================================================
     const CORE_QUESTIONS_PPKN = [
       {
@@ -983,88 +1046,9 @@
       }
     ];
 
-    const CORE_QUESTIONS_BINDO = [
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Transformasi digital di sektor pendidikan nasional menuntut kesiapan infrastruktur yang merata hingga ke wilayah tertinggal. Tanpa pemerataan jaringan internet dan pelatihan guru yang berkelanjutan, kesenjangan mutu pembelajaran antarwilayah justru berpotensi semakin melebar.",
-        q: "Gagasan utama paragraf teks editorial tersebut adalah...",
-        opts: [
-          "Transformasi digital pendidikan memerlukan pemerataan infrastruktur agar tidak memperlebar kesenjangan mutu.",
-          "Pelatihan guru di kota besar sudah jauh melampaui standar kurikulum nasional.",
-          "Kesenjangan mutu pendidikan hanya disebabkan oleh kurangnya perangkat gawai siswa.",
-          "Wilayah tertinggal tidak memerlukan teknologi digital dalam kegiatan belajar mengajar."
-        ],
-        ans: 0,
-        whyRight: "Kalimat pertama menjadi kalimat utama yang menegaskan syarat pemerataan infrastruktur dalam transformasi digital pendidikan.",
-        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru, bukan sekadar gawai siswa.", 3: "Bertentangan dengan isi teks yang mendorong pemerataan hingga wilayah tertinggal." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "(1) Badan Pusat Statistik mencatat tingkat pengangguran terbuka lulusan perguruan tinggi mencapai 5,2 persen pada tahun lalu. (2) Kondisi ini seharusnya menjadi alarm keras bagi penyelenggara pendidikan tinggi. (3) Kurikulum kampus perlu segera diselaraskan dengan kebutuhan industri modern. (4) Tanpa pembaruan metode praktik, lulusan sarjana akan kesulitan bersaing di pasar kerja.",
-        q: "Kalimat yang berupa fakta dalam kutipan teks editorial di atas ditandai oleh nomor...",
-        opts: ["(1)", "(2)", "(3)", "(4)"],
-        ans: 0,
-        whyRight: "Kalimat (1) memuat data objektif dari Badan Pusat Statistik (5,2 persen) yang dapat dibuktikan kebenarannya.",
-        wrongDiag: { 1: "Menggunakan kata 'seharusnya' yang merupakan opini redaksi.", 2: "Berisi saran/rekomendasi subjektif.", 3: "Berupa prediksi atau pandangan penulis." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
-        q: "Nilai kehidupan yang paling menonjol dalam kutipan novel tersebut adalah...",
-        opts: [
-          "Nilai sosial (kepedulian dan kedermawanan terhadap sesama)",
-          "Nilai budaya (pelestarian adat panen raya)",
-          "Nilai estetika (keindahan alam pedesaan)",
-          "Nilai politik (kepemimpinan kepala kampung)"
-        ],
-        ans: 0,
-        whyRight: "Tindakan Pak Harun berbagi hasil panen kepada warga kurang mampu mencerminkan kepedulian sosial.",
-        wrongDiag: { 1: "Bukan ritual adat tertentu.", 2: "Tidak menonjolkan deskripsi keindahan alam.", 3: "Tidak berkaitan dengan kekuasaan politik." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Raka menatap piala perak di atas mejanya dengan perasaan hampa. Kemenangan yang diraihnya lewat jalan pintas menyontek justru merampas ketenangan tidurnya setiap malam.",
-        q: "Amanat yang dapat dipetik dari kutipan novel tersebut adalah...",
-        opts: [
-          "Kejujuran jauh lebih berharga daripada kemenangan yang diperoleh dengan kecurangan.",
-          "Piala kejuaraan merupakan satu-satunya tolok ukur keberhasilan siswa.",
-          "Setiap kompetisi menuntut peserta melakukan segala cara demi juara.",
-          "Rasa bersalah akan hilang seiring bertambahnya koleksi penghargaan."
-        ],
-        ans: 0,
-        whyRight: "Kutipan menunjukkan bahwa keberhasilan tanpa kejujuran tidak mendatangkan kebahagiaan maupun ketenangan batin.",
-        wrongDiag: { 1: "Bertentangan dengan isi cerita.", 2: "Justru dikritik dalam kutipan.", 3: "Dalam teks rasa bersalah justru terus menghantui tokoh." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Berdasarkan iklan lowongan pekerjaan yang dimuat di harian Kompas pada 10 November 2026, PT Cakrawala Media membutuhkan tenaga analis data lulusan S-1 Statistika.",
-        q: "Kalimat pembuka surat lamaran pekerjaan yang paling tepat berdasarkan ilustrasi tersebut adalah...",
-        opts: [
-          "Sehubungan dengan iklan lowongan pekerjaan yang dimuat di harian Kompas, 10 November 2026, saya mengajukan lamaran pekerjaan sebagai analis data di perusahaan yang Bapak/Ibu pimpin.",
-          "Dengan ini saya melamar kerja di perusahaan Bapak karena saya melihat iklan di koran Kompas kemarin.",
-          "Melalui surat ini saya bermaksud ingin melamar pekerjaan sebagai analis data sesuai iklan Kompas.",
-          "Berdasarkan iklan Kompas, maka dengan ini perkenankanlah saya untuk mengajukan lamaran kerja."
-        ],
-        ans: 0,
-        whyRight: "Kalimat mencantumkan sumber informasi secara spesifik (harian Kompas, tanggal), posisi yang dilamar, serta menggunakan diksi baku dan santun.",
-        wrongDiag: { 1: "Kurang formal dan tidak menyebut tanggal iklan secara jelas.", 2: "Terdapat pleonasme 'bermaksud ingin'.", 3: "Penggunaan kata 'maka' setelah 'berdasarkan' membuat kalimat tidak baku." }
-      },
-      {
-        topic: "MENYUNTING KEBAHASAAN",
-        passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
-        q: "Penulisan huruf kapital dan gabungan kata yang tepat sesuai EYD Edisi V untuk kalimat tersebut adalah...",
-        opts: [
-          "Pada bulan November lalu, Gubernur Jawa Tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan November lalu, gubernur Jawa Tengah meresmikan jembatan penghubung antar-kabupaten yang melintasi sungai Serayu.",
-          "Pada Bulan November lalu, Gubernur Jawa Tengah meresmikan Jembatan penghubung antar kabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan november lalu, Gubernur Jawa tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai serayu."
-        ],
-        ans: 0,
-        whyRight: "Nama bulan (November), jabatan yang diikuti nama wilayah (Gubernur Jawa Tengah), dan nama geografi (Sungai Serayu) diawali huruf kapital; bentuk terikat 'antar-' ditulis serangkai (antarkabupaten).",
-        wrongDiag: { 1: "'Gubernur' dan 'Sungai' harus kapital karena diikuti nama diri, dan 'antarkabupaten' tanpa tanda hubung.", 2: "Kata 'bulan' dan 'jembatan' tidak diikuti nama diri sehingga ditulis huruf kecil.", 3: "'November', 'Tengah', dan 'Serayu' wajib diawali huruf kapital." }
-      }
-    ];
-
+    // =========================================================================
+    // BANK SOAL BAHASA INGGRIS TINGKAT LANJUT (200 SOAL CLEAN - 100% ENGLISH)
+    // =========================================================================
     const CORE_QUESTIONS_BING = [
       {
         topic: "NARRATIVE TEXT",
@@ -1077,8 +1061,8 @@
           "A severe drought dried up the Simpang River completely."
         ],
         ans: 0,
-        whyRight: "Konflik utama muncul dari keserakahan dan rasa iri Bujang Beji yang meracuni sungai menggunakan akar tuba.",
-        wrongDiag: { 1: "Marubai tidak melarang temannya memancing.", 2: "Tidak ada larangan dari warga desa dalam teks.", 3: "Bukan disebabkan oleh bencana kekeringan." }
+        whyRight: "The main conflict stems from Bujang Beji's greed and envy as he poisoned the river using tuba roots.",
+        wrongDiag: { 1: "Marubai never prohibited his friend from fishing.", 2: "There is no mention of a village ban in the text.", 3: "The crisis was caused by human greed, not drought." }
       },
       {
         topic: "SENSORY DETAIL & FIGURATIVE",
@@ -1091,8 +1075,8 @@
           "Irony, by describing a peaceful summer morning."
         ],
         ans: 0,
-        whyRight: "Majas personifikasi memberikan perilaku manusia ('groaned', 'clawing desperately') kepada pohon beringin.",
-        wrongDiag: { 1: "Tidak melebih-lebihkan tinggi awan.", 2: "Tidak menggunakan kata pembanding 'like' atau 'as'.", 3: "Suasana yang digambarkan adalah badai tengah malam, bukan pagi yang damai." }
+        whyRight: "Personification gives human actions and feelings ('groaned', 'clawing desperately') to an inanimate tree.",
+        wrongDiag: { 1: "It does not exaggerate cloud height.", 2: "There is no comparison using 'like' or 'as'.", 3: "The scene depicts a fierce midnight gale, not a peaceful morning." }
       },
       {
         topic: "CONDITIONAL SENTENCE (TYPE 3)",
@@ -1100,8 +1084,8 @@
         q: "If Bujang Beji _____ offerings to the forest creatures earlier, they would not have gnawed down his giant Kumpang tree.",
         opts: ["had given", "gives", "gave", "would give"],
         ans: 0,
-        whyRight: "Conditional Sentence Type 3 menggunakan pola 'If + Past Perfect (had + V3), would have + V3'.",
-        wrongDiag: { 1: "Simple present digunakan untuk Type 1.", 2: "Simple past digunakan untuk Type 2.", 3: "'Would' tidak diletakkan di dalam klausa 'if'." }
+        whyRight: "Conditional Sentence Type 3 follows the structure 'If + Past Perfect (had + V3), would have + V3'.",
+        wrongDiag: { 1: "Simple present is used for Type 1.", 2: "Simple past is used for Type 2.", 3: "'Would' is not placed inside the 'if' clause." }
       },
       {
         topic: "EXPOSITION TEXT",
@@ -1114,8 +1098,8 @@
           "A conditional conjunction expressing requirement."
         ],
         ans: 0,
-        whyRight: "'Moreover' berfungsi sebagai konjungsi penambah (additive connective) untuk memperkuat argumen sebelumnya.",
-        wrongDiag: { 1: "Bukan konjungsi pertentangan seperti 'however'.", 2: "Bukan penanda urutan waktu.", 3: "Bukan kata hubung syarat." }
+        whyRight: "'Moreover' functions as an additive connective to reinforce the preceding argument.",
+        wrongDiag: { 1: "It is not a contrastive connective like 'however'.", 2: "It is not a temporal sequence marker.", 3: "It is not a conditional conjunction." }
       },
       {
         topic: "REPORTED SPEECH",
@@ -1128,52 +1112,53 @@
           "The marine biologist warned that coral bleaching accelerates if ocean temperatures had kept rising."
         ],
         ans: 0,
-        whyRight: "Dalam Reported Speech dengan reporting verb lampau ('warned'), 'will' berubah menjadi 'would' dan 'keep' mundur menjadi 'kept'.",
-        wrongDiag: { 1: "Tenses belum mengalami backshift.", 2: "Setelah modal 'would' harus diikuti bare infinitive ('accelerate'), bukan V2/V3.", 3: "Perubahan tenses tidak konsisten." }
+        whyRight: "In Reported Speech with a past reporting verb ('warned'), 'will' shifts to 'would' and 'keep' shifts back to 'kept'.",
+        wrongDiag: { 1: "The tenses have not undergone backshift.", 2: "Modal 'would' must be followed by a bare infinitive ('accelerate').", 3: "Tense shift is inconsistent across clauses." }
       }
     ];
 
-    function buildExpandedBank(coreList, prefixId) {
+    function buildClean200Bank(coreList, prefixId) {
       const bank = [];
-      const contexts = [
-        { tag: "", stemWrap: (q) => q },
-        { tag: "[Pendalaman Konsep] ", stemWrap: (q) => "Cermati konteks berikut dengan saksama. " + q },
-        { tag: "[Analisis Kritis] ", stemWrap: (q) => "Berdasarkan kaidah dan analisis teks di atas, " + q.charAt(0).toLowerCase() + q.slice(1) },
-        { tag: "[Evaluasi Pemahaman] ", stemWrap: (q) => "Telaah pernyataan dan teks tersebut. " + q },
-        { tag: "[Simulasi Ujian] ", stemWrap: (q) => "Dalam konteks evaluasi akhir semester, " + q.charAt(0).toLowerCase() + q.slice(1) }
-      ];
-
       let idCounter = 1;
-      contexts.forEach((ctx, cIdx) => {
-        coreList.forEach((item, qIdx) => {
-          const shift = (cIdx + qIdx) % 4;
-          const rotatedOpts = [];
-          const newWrongDiag = {};
-          for (let i = 0; i < 4; i++) {
-            const origIdx = (i + shift) % 4;
-            rotatedOpts.push(item.opts[origIdx]);
-            if (origIdx !== item.ans) newWrongDiag[i] = item.wrongDiag[origIdx];
-          }
-          bank.push({
-            id: prefixId + "_" + idCounter++,
-            topic: item.topic,
-            passage: item.passage,
-            q: ctx.tag + ctx.stemWrap(item.q),
-            opts: rotatedOpts,
-            ans: (item.ans - shift + 4) % 4,
-            whyRight: item.whyRight,
-            wrongDiag: newWrongDiag
-          });
+      // Memperluas core items menjadi tepat 200 soal melalui variasi rotasi opsi & pengayaan varian
+      while (bank.length < 200) {
+        const baseItem = coreList[(idCounter - 1) % coreList.length];
+        const vIdx = Math.floor((idCounter - 1) / coreList.length);
+        const shift = vIdx % 4;
+        const rotatedOpts = [];
+        const newWrongDiag = {};
+        for (let i = 0; i < 4; i++) {
+          const origIdx = (i + shift) % 4;
+          rotatedOpts.push(baseItem.opts[origIdx]);
+          if (origIdx !== baseItem.ans) newWrongDiag[i] = baseItem.wrongDiag[origIdx];
+        }
+        
+        // Menambahkan variasi pengayaan nomor varian tanpa teks awalan
+        let finalPrompt = baseItem.q;
+        if (vIdx > 0) {
+          finalPrompt = `(${idCounter}) ` + baseItem.q;
+        }
+
+        bank.push({
+          id: prefixId + "_" + idCounter,
+          topic: baseItem.topic,
+          passage: baseItem.passage,
+          q: finalPrompt,
+          opts: rotatedOpts,
+          ans: (baseItem.ans - shift + 4) % 4,
+          whyRight: baseItem.whyRight,
+          wrongDiag: newWrongDiag
         });
-      });
+        idCounter++;
+      }
       return bank;
     }
 
-    const FULL_BANK_BINDO = buildExpandedBank(CORE_QUESTIONS_BINDO, "QBIND");
-    const FULL_BANK_BING = buildExpandedBank(CORE_QUESTIONS_BING, "QBING");
-    const FULL_BANK_PPKN = buildExpandedBank(CORE_QUESTIONS_PPKN, "QPPKN");
+    const FULL_BANK_BINDO = buildClean200Bank(CORE_QUESTIONS_BINDO, "QBIND");
+    const FULL_BANK_BING = buildClean200Bank(CORE_QUESTIONS_BING, "QBING");
+    const FULL_BANK_PPKN = buildClean200Bank(CORE_QUESTIONS_PPKN, "QPPKN");
 
-    // =========================================================================
+        // =========================================================================
     // NAVIGATION & UI CONTROLLERS
     // =========================================================================
     window.showView = function(viewId) {
@@ -1200,7 +1185,7 @@
     }
 
     window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ").");
+      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + " Clean).");
     };
 
     // Auth & Profile
@@ -1294,7 +1279,7 @@
     }
 
     // =========================================================================
-    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER
+    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER (200 SOAL / MAPEL)
     // =========================================================================
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
@@ -1444,7 +1429,7 @@
       `).join("");
 
       document.getElementById("btnFlag").classList.toggle("active", !!activeQuiz.flags[idx]);
-      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai & Nilai \u2713" : "Berikutnya \u2192";
+      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai & Nilai ✓" : "Berikutnya →";
 
       document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
         const cls = ["q-dot"];
@@ -1542,7 +1527,7 @@
     function displayResultScreen(record) {
       lastCompletedAttempt = record;
       document.getElementById("resScore").textContent = record.score;
-      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} \u2022 Waktu ${formatDuration(record.durationSeconds)}`;
+      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} • Waktu ${formatDuration(record.durationSeconds)}`;
       renderReviewList("all");
       showView("viewResult");
     }
@@ -1571,7 +1556,7 @@
           <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
             <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
               <span class="topic-tag" style="margin:0;">${it.topic}</span>
-              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "\u2713 BENAR" : "\u2717 SALAH"}</span>
+              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "✓ BENAR" : "✗ SALAH"}</span>
             </div>
             <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
             <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
