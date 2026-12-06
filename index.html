@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -36,12 +37,12 @@
 </head>
 <body class="min-h-screen flex flex-col justify-between">
 
-    <!-- Update Notification Banner (Appears automatically when remote version increases) -->
+    <!-- Update Notification Banner -->
     <div id="update-banner" class="hidden bg-blue-600 text-white px-4 py-2.5 text-xs sm:text-sm font-semibold shadow-md z-50">
         <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center space-x-2">
                 <span class="px-2 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold uppercase">Update Tersedia</span>
-                <span id="update-banner-text">Pembaruan versi terbaru aplikasi & materi sudah tersedia!</span>
+                <span id="update-banner-text">Pembaruan versi terbaru aplikasi sudah tersedia!</span>
             </div>
             <button onclick="applyAppUpdateNow()" class="px-3.5 py-1.5 rounded-xl bg-white text-blue-700 hover:bg-blue-50 font-extrabold text-xs shadow-xs transition">
                 Perbarui Sekarang
@@ -49,7 +50,7 @@
         </div>
     </div>
 
-    <!-- Minimalist Top Navigation Bar -->
+    <!-- Top Navigation Bar -->
     <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-30">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
             <button onclick="navigateHomeSafe()" class="flex items-center space-x-2.5 text-left group focus:outline-none">
@@ -103,9 +104,9 @@
             <div class="text-center max-w-xl mx-auto mb-10">
                 <!-- Sync & Update Status Bar -->
                 <div class="inline-flex flex-wrap items-center justify-center gap-2 mb-4">
-                    <div id="cloud-status-badge" class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold tracking-wide">
-                        <span id="cloud-status-dot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                        <span id="cloud-status-text">SINKRONISASI REAL-TIME AKTIF</span>
+                    <div id="cloud-status-badge" class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold tracking-wide">
+                        <span id="cloud-status-dot" class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                        <span id="cloud-status-text">MENGHUBUNGKAN CLOUD...</span>
                     </div>
                     <button onclick="manualCheckForUpdates()" id="btn-check-update" class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-600 text-[11px] font-bold transition">
                         <svg class="w-3 h-3 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
@@ -119,6 +120,25 @@
                 <p class="text-sm sm:text-base text-slate-500">
                     Platform evaluasi mandiri berdasarkan kisi-kisi serta buku mata pelajaran terkini.
                 </p>
+            </div>
+
+            <!-- Resume Unfinished Session Banner (If any exists on this device) -->
+            <div id="home-resume-banner" class="hidden mb-6 bg-amber-50 border-2 border-amber-300 rounded-3xl p-5 sm:p-6 shadow-xs">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded-full bg-amber-200 text-amber-900 text-[11px] font-extrabold uppercase">Lanjutkan Sesi Terakhir</span>
+                        <h3 id="home-resume-title" class="text-base font-extrabold text-slate-900 mt-1">Sesi tertunda ditemukan</h3>
+                        <p class="text-xs text-slate-700 mt-0.5">Progres jawaban, tanda ragu-ragu, dan waktu pengerjaanmu masih tersimpan aman.</p>
+                    </div>
+                    <div class="flex items-center space-x-2 shrink-0">
+                        <button onclick="discardSavedSession()" class="px-3.5 py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-100 text-amber-900 text-xs font-bold transition">
+                            Hapus Sesi
+                        </button>
+                        <button onclick="resumeSavedExam()" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-xs transition">
+                            Lanjutkan Sekarang
+                        </button>
+                    </div>
+                </div>
             </div>
 
             <!-- 3 Clean Action Cards -->
@@ -158,7 +178,7 @@
             </div>
         </div>
 
-        <!-- Subtle Footer Credit -->
+        <!-- Footer Credit -->
         <footer class="mt-12 pt-4 text-center">
             <p class="text-[11px] font-medium text-slate-400 tracking-wide">by Ellodhyirx with prompt Gemini</p>
         </footer>
@@ -267,7 +287,7 @@
             <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 mt-1">PILIHAN SOAL</h2>
         </div>
 
-        <!-- Resume Unfinished Session Banner (If any exists for active student) -->
+        <!-- Resume Unfinished Session Banner -->
         <div id="set-resume-card" class="hidden mb-6 bg-amber-50 border-2 border-amber-300 rounded-3xl p-5 sm:p-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
@@ -510,7 +530,7 @@
                         <span id="review-date-text" class="text-xs text-slate-500 font-medium"></span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">Hasil Evaluasi & Pembahasan</h2>
-                    <p class="text-xs sm:text-sm text-slate-500 mt-1">Dilengkapi penjelasan jawaban benar serta analisis penyebab kekeliruan dan contoh kalimat untuk opsi salah.</p>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">Dilengkapi penjelasan jawaban benar serta diagnosis kekeliruan dan contoh kalimat untuk opsi salah.</p>
                 </div>
 
                 <div class="flex items-center space-x-5 bg-slate-50 px-6 py-4 rounded-2xl border border-slate-200 shrink-0">
@@ -594,20 +614,17 @@
     </div>
 
     <!-- ==========================================
-         FIREBASE CLOUD + 360-POOL ENGINE SCRIPT
+         FIREBASE FIRESTORE + 360-POOL ENGINE SCRIPT
          ========================================== -->
     <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, setDoc, getDoc, deleteDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getFirestore, doc, setDoc, getDoc, deleteDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
         // ============================================================
-        // 1. PWA MANIFEST & APP VERSION CONFIG (ONE PERMANENT LINK)
+        // 1. PWA MANIFEST & APP VERSION CONFIG
         // ============================================================
         const APP_VERSION = "1.6.0";
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'latihan-soal-ujian-ellodhyirx-v16';
 
-        // Inject dynamic Web App Manifest so friends can "Add to Home Screen / Install App"
         try {
             const manifestData = {
                 name: "LATIHAN SOAL UJIAN",
@@ -632,30 +649,23 @@
         } catch (e) {}
 
         // ============================================================
-        // 2. AUTO-CONNECTED FIREBASE CONFIGURATION (CROSS-DEVICE SYNC)
+        // 2. YOUR ACTIVE FIREBASE CONFIGURATION (CROSS-DEVICE SYNC)
         // ============================================================
-        const DEFAULT_PUBLIC_FIREBASE = {
-            apiKey: "AIzaSyDemoPublicKeyForCrossDeviceSync2026",
-            authDomain: "latihan-soal-ujian-sync.firebaseapp.com",
-            projectId: "latihan-soal-ujian-sync",
-            storageBucket: "latihan-soal-ujian-sync.appspot.com",
-            messagingSenderId: "849201948271",
-            appId: "1:849201948271:web:9f8e7d6c5b4a3f2e1d"
+        const firebaseConfig = {
+            apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
+            authDomain: "latihan-soal-ujian.firebaseapp.com",
+            projectId: "latihan-soal-ujian",
+            storageBucket: "latihan-soal-ujian.firebasestorage.app",
+            messagingSenderId: "320358239269",
+            appId: "1:320358239269:web:33b0a49d25df3fa04303cc"
         };
 
         let db = null;
-        let auth = null;
-        let firebaseUser = null;
         let useCloud = false;
 
         try {
-            const configToUse = (typeof __firebase_config !== 'undefined' && __firebase_config)
-                ? JSON.parse(__firebase_config)
-                : DEFAULT_PUBLIC_FIREBASE;
-
-            const app = initializeApp(configToUse);
+            const app = initializeApp(firebaseConfig);
             db = getFirestore(app);
-            auth = getAuth(app);
             useCloud = true;
         } catch (err) {
             useCloud = false;
@@ -668,8 +678,7 @@
         const LOCAL_SESSION_STUDENT_KEY = 'lsu_v16_logged_student';
 
         // ============================================================
-        // 3. COMBINED 360-QUESTION BANK (90 + 120 + 150 POOL)
-        //    Base Core Curriculum Items + Structured Parameterized Variants
+        // 3. CORE CURRICULUM QUESTIONS + TWO-WAY EXPLANATIONS
         // ============================================================
         const CORE_QUESTIONS = [
             // --- NARRATIVE TEXT ---
@@ -688,9 +697,9 @@
                 correctIndex: 1,
                 correctExplanation: "Fungsi sosial Narrative Text (legenda rakyat) adalah menghibur pembaca (to entertain/amuse) melalui konflik antartokoh sekaligus menyampaikan pesan moral (moral value) tentang pentingnya menjaga kelestarian alam dan menghindari keserakahan.",
                 wrongAnalysis: [
-                    "Opsi A keliru karena teks ini bukan teks persuasi komersial (Hortatory Exposition). Contoh kalimat persuasi: 'Fishermen should use traditional woven traps to protect river ecosystems.'",
+                    "Opsi A keliru karena teks ini bukan teks persuasi komersial (Hortatory Exposition). Contoh kalimat persuasi: 'Fishermen should use traditional woven traps to protect river ecosystems.' (Para nelayan sebaiknya menggunakan perangkap anyaman tradisional untuk melindungi ekosistem sungai.)",
                     "Konfirmasi: Opsi B adalah jawaban yang tepat.",
-                    "Opsi C keliru karena tidak ada penjelasan ilmiah mengenai akar tuba (Explanation Text). Contoh Explanation Text: 'Tuba roots contain rotenone, a natural compound that inhibits cellular respiration in fish.'",
+                    "Opsi C keliru karena tidak ada penjelasan ilmiah mengenai akar tuba (Explanation Text). Contoh Explanation Text: 'Tuba roots contain rotenone, a natural compound that inhibits cellular respiration in fish.' (Akar tuba mengandung rotenon, senyawa alami yang menghambat respirasi sel pada ikan.)",
                     "Opsi D keliru karena teks tidak membahas ukuran geografis sungai secara faktual (Report Text).",
                     "Opsi E keliru karena teks menggunakan latar cerita rakyat masa lampau ('lived'), bukan berita jurnalistik (News Item)."
                 ]
@@ -733,9 +742,9 @@
                 correctExplanation: "Personification (majas personifikasi) memberikan sifat, pikiran, atau tindakan manusia kepada hewan atau benda mati—dalam teks ini beruang dan rayap digambarkan bernegosiasi dan mengusulkan rencana layaknya manusia.",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena Hyperbole adalah majas melebih-lebihkan secara ekstrem. Contoh Hyperbole: 'The bamboo grew so tall that it pierced the sun.'",
-                    "Opsi C keliru karena Simile membandingkan dua hal secara eksplisit memakai kata 'like' atau 'as'. Contoh Simile: 'The bamboo snapped like a dry twig.'",
-                    "Opsi D keliru karena Onomatopoeia adalah kata yang menirukan bunyi asli. Contoh Onomatopoeia: 'Crash! Crunch! The heavy trunk hit the ground.'",
+                    "Opsi B keliru karena Hyperbole adalah majas melebih-lebihkan secara ekstrem. Contoh Hyperbole: 'The bamboo grew so tall that it pierced the sun.' (Bambu itu tumbuh begitu tinggi hingga menembus matahari.)",
+                    "Opsi C keliru karena Simile membandingkan dua hal secara eksplisit memakai kata 'like' atau 'as'. Contoh Simile: 'The bamboo snapped like a dry twig.' (Bambu itu patah seperti ranting kering.)",
+                    "Opsi D keliru karena Onomatopoeia adalah kata yang menirukan bunyi asli. Contoh Onomatopoeia: 'Crash! Crunch! The heavy trunk hit the ground.' (Brak! Batang berat itu menghantam tanah.)",
                     "Opsi E keliru karena Alliteration adalah pengulangan bunyi konsonan awal berdekatan."
                 ]
             },
@@ -955,7 +964,7 @@
                 correctExplanation: "'Moreover' (lebih-lebih / selain itu) adalah additive connective yang berfungsi menambahkan argumen baru yang sejalan untuk semakin menguatkan tesis penulis.",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena kata hubung pertentangan adalah 'However' atau 'Nevertheless'.",
+                    "Opsi B keliru karena kata hubung pertentangan adalah 'However' atau 'Nevertheless'. Contoh: 'Social media boosts sales; however, algorithms change frequently.'",
                     "Opsi C keliru karena kata hubung sebab-akibat adalah 'Therefore' atau 'Consequently'.",
                     "Opsi D keliru karena 'Moreover' tidak menunjukkan urutan waktu lampau.",
                     "Opsi E keliru karena kata hubung konsesif adalah 'Although' atau 'Even though'."
@@ -977,7 +986,7 @@
                 correctExplanation: "'Consequently' (akibatnya) menunjukkan hubungan sebab-akibat (causal connective), sehingga bersinonim langsung dengan 'As a result' atau 'Therefore'.",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'Nevertheless' (namun demikian) menyatakan pertentangan, bukan akibat.",
+                    "Opsi B keliru karena 'Nevertheless' (namun demikian) menyatakan pertentangan, bukan akibat. Contoh: 'The app is free; nevertheless, it contains many ads.'",
                     "Opsi C keliru karena 'On the other hand' (di sisi lain) dipakai untuk membandingkan sudut pandang berlawanan dalam Discussion Text.",
                     "Opsi D keliru karena 'Although' (meskipun) adalah subordinating conjunction pertentangan.",
                     "Opsi E keliru karena 'Meanwhile' (sementara itu) menunjukkan dua kejadian berlangsung bersamaan secara waktu."
@@ -1177,7 +1186,7 @@
                 correctExplanation: "Kalimat pertama berisi nilai positif (suasana tenang dan dukungan kesehatan), sedangkan kalimat kedua berisi kelemahan (harga yang tidak terjangkau). Kata hubung pertentangan di awal kalimat diikuti koma yang tepat adalah 'Nevertheless,' (namun demikian).",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'Furthermore,' (selain itu) dipakai untuk menambahkan poin positif yang searah.",
+                    "Opsi B keliru karena 'Furthermore,' (selain itu) dipakai untuk menambahkan poin positif yang searah. Contoh: 'The resort creates jobs. Furthermore, it trains local youth.'",
                     "Opsi C keliru karena 'Consequently,' (akibatnya) menunjukkan hubungan sebab-akibat.",
                     "Opsi D keliru karena 'In addition,' berfungsi menambah informasi sejalan, bukan mempertentangkan.",
                     "Opsi E keliru karena 'Therefore,' (oleh karena itu) hanya digunakan untuk menarik kesimpulan akibat."
@@ -1202,7 +1211,7 @@
                     "Opsi B keliru secara tata bahasa karena 'However' adalah conjunctive adverb yang harus diikuti tanda koma ('However, snorkeling...') dan tidak menghubungkan dua klausa dalam satu kalimat.",
                     "Opsi C keliru karena 'Therefore' bermakna 'oleh karena itu' (sebab-akibat), bukan pertentangan.",
                     "Opsi D keliru karena 'Moreover' bermakna 'selain itu' (penambahan), bukan pertentangan.",
-                    "Opsi E keliru secara tata bahasa karena 'Despite' adalah preposisi yang hanya boleh diikuti frasa benda/gerund tanpa kata kerja ber-tense."
+                    "Opsi E keliru secara tata bahasa karena 'Despite' adalah preposisi yang hanya boleh diikuti frasa benda/gerund tanpa kata kerja ber-tense (contoh: 'Despite generating vital income, snorkeling...')."
                 ]
             },
             {
@@ -1287,7 +1296,7 @@
                 correctExplanation: "'Despite' (meskipun / terlepas dari) adalah preposisi pertentangan yang wajib diikuti frasa kata benda ('rising global demand...'), bukan klausa lengkap.",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'Although' harus diikuti klausa yang memiliki subjek dan kata kerja ber-tense.",
+                    "Opsi B keliru karena 'Although' harus diikuti klausa yang memiliki subjek dan kata kerja ber-tense (contoh: 'Although global demand is rising...').",
                     "Opsi C keliru karena 'Whereas' juga harus diikuti klausa lengkap.",
                     "Opsi D keliru karena 'However' adalah conjunctive adverb yang diikuti tanda koma.",
                     "Opsi E keliru karena 'Even though' hanya boleh diikuti klausa lengkap."
@@ -1577,7 +1586,7 @@
                 correctExplanation: "Kalimat ini berbentuk Conditional Sentence Type 2 (pengandaian yang ditandai klausa hasil 'would decrease'), sehingga klausa pengandaian menggunakan bentuk lampau/hipotetis 'would' (untuk kesediaan) atau Simple Past.",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'will' digunakan pada Conditional Sentence Type 1 untuk rencana/kemungkinan nyata di masa depan (contoh: 'If communities protect mangroves today, erosion will decrease.').",
+                    "Opsi B keliru karena 'will' digunakan pada Conditional Sentence Type 1 untuk rencana/kemungkinan nyata di masa depan (contoh: 'If communities protect mangroves today, erosion will decrease.' — Jika masyarakat melindungi bakau hari ini, erosi akan berkurang.)",
                     "Opsi C keliru karena 'can' adalah bentuk present (masa kini), sedangkan klausa hasil memakai bentuk lampau 'would decrease'.",
                     "Opsi D keliru karena 'shall' dipakai untuk tawaran atau masa depan Type 1, bukan pengandaian Type 2.",
                     "Opsi E keliru karena 'must' menyatakan keharusan mutlak masa kini, tidak selaras dengan struktur pengandaian 'would decrease'."
@@ -1599,7 +1608,7 @@
                 correctExplanation: "Frasa waktu 'Centuries ago' menunjukkan masa lampau (past time), sehingga modal kemampuan yang tepat adalah bentuk lampau dari 'can', yaitu 'could' + V1 ('could cross').",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'can' hanya dipakai untuk kemampuan pada masa sekarang (present). Contoh: 'Modern ships can navigate using satellite GPS.'",
+                    "Opsi B keliru karena 'can' hanya dipakai untuk kemampuan pada masa sekarang (present). Contoh: 'Modern ships can navigate using satellite GPS.' (Kapal modern dapat bernavigasi menggunakan GPS satelit.)",
                     "Opsi C keliru karena 'will' menyatakan masa depan (future), bertentangan dengan 'Centuries ago'.",
                     "Opsi D keliru karena 'may' menyatakan izin atau kemungkinan masa sekarang/depan.",
                     "Opsi E keliru karena 'must' menyatakan keharusan/kesimpulan saat ini, bukan kemampuan pelaut di masa lalu."
@@ -1665,7 +1674,7 @@
                 correctExplanation: "Kolokasi preposisi tetap dalam bahasa Inggris adalah 'addicted to' (kecanduan terhadap) dan 'exposed to' (terpapar oleh).",
                 wrongAnalysis: [
                     "Konfirmasi: Opsi A adalah jawaban yang tepat.",
-                    "Opsi B keliru karena 'addicted' selalu berpasangan dengan 'to', bukan 'with' (contoh: 'addicted to gaming').",
+                    "Opsi B keliru karena 'addicted' selalu berpasangan dengan 'to', bukan 'with' (contoh: 'addicted to gaming' — kecanduan bermain gim).",
                     "Opsi C keliru karena preposisi 'on' dipakai untuk 'dependent on' atau 'rely on', bukan 'addicted on'.",
                     "Opsi D keliru karena 'addicted for' dan 'exposed in' tidak baku secara tata bahasa.",
                     "Opsi E keliru karena 'addicted at' tidak digunakan dalam bahasa Inggris standar."
@@ -1785,13 +1794,12 @@
 
         // ============================================================
         // 4. EXPANDED CURRICULUM GENERATOR -> 360 UNIQUE QUESTIONS POOL
-        //    Combines 90 + 120 + 150 = 360 distinct items across 5 domains
         // ============================================================
         function buildCombined360Bank() {
             const fullBank = [...CORE_QUESTIONS];
             let nextId = fullBank.length + 1;
 
-            // --- A. Narrative Text Variations (62 additional -> 72 total) ---
+            // --- A. Narrative Text Variations ---
             const narrativeScenarios = [
                 {
                     title: "The Whispering Mangrove of Belitung",
@@ -1936,7 +1944,6 @@
             ];
 
             narrativeScenarios.forEach((sc) => {
-                // Q1: Sensory detail
                 fullBank.push({
                     id: nextId++,
                     category: "Narrative Text",
@@ -1953,7 +1960,6 @@
                         `Opsi E keliru karena ${sc.wrongSensory4} tidak disebutkan dalam kalimat.`
                     ]
                 });
-                // Q2: Personification
                 fullBank.push({
                     id: nextId++,
                     category: "Narrative Text",
@@ -1970,7 +1976,6 @@
                         "Opsi E keliru karena 'appeared' tidak memberikan sifat manusia pada alam."
                     ]
                 });
-                // Q3: Orientation vs Resolution vs Moral
                 fullBank.push({
                     id: nextId++,
                     category: "Narrative Text",
@@ -1995,7 +2000,6 @@
                 });
             });
 
-            // Additional 32 Narrative structure/title items to reach 72 Narrative items
             const narrativeStructures = [
                 { stage: "Orientation", snippet: "Long ago, in a peaceful valley in South Sulawesi, lived a humble weaver named Tenri who crafted silk sarongs.", why: "Memperkenalkan tokoh ('Tenri'), waktu ('Long ago'), dan latar tempat ('South Sulawesi') sebelum konflik muncul." },
                 { stage: "Complication", snippet: "Suddenly, a greedy merchant stole Tenri's golden loom and threatened to burn her workshop if she protested.", why: "Memunculkan masalah/konflik utama saat alat tenun emas dicuri oleh pedagang serakah." },
@@ -2023,7 +2027,7 @@
                 });
             }
 
-            // --- B. Exposition Text Variations (62 additional -> 72 total) ---
+            // --- B. Exposition Text Variations ---
             const expositionTopics = [
                 {
                     topic: "digital privacy awareness among teenagers",
@@ -2094,7 +2098,7 @@
                             "Additive connective: it introduces an additional supporting argument reinforcing the first claim.",
                             "Contrastive connective: it refutes the first sentence with an opposing viewpoint.",
                             "Temporal connective: it marks a flashback to an earlier historical decade.",
-                            "Conditional marker: it expresses an impossible wish in the past.",
+                            "Conditional marker: it expresses an unreal wish in the past.",
                             "Narrative coda: it concludes a fictional legend."
                         ],
                         correctIndex: 0,
@@ -2163,7 +2167,7 @@
                 }
             }
 
-            // --- C. Discussion Text Variations (62 additional -> 72 total) ---
+            // --- C. Discussion Text Variations ---
             const discussionIssues = [
                 {
                     issue: "whether artificial intelligence writing assistants should be permitted in high school assignments",
@@ -2284,7 +2288,7 @@
                 }
             }
 
-            // --- D. Review Text Variations (62 additional -> 72 total) ---
+            // --- D. Review Text Variations ---
             const reviewItems = [
                 {
                     work: "'Echoes of Nusantara', a 2025 historical podcast series produced by Studio Merdeka",
@@ -2393,7 +2397,7 @@
                 }
             }
 
-            // --- E. Grammar & Vocabulary Variations (62 additional -> 72 total) ---
+            // --- E. Grammar & Vocabulary Variations ---
             const grammarTemplates = [
                 {
                     q: "Select the correct modal verb: 'In the past, traditional fishermen __________ navigate by reading star constellations and ocean swells.'",
@@ -2502,13 +2506,13 @@
                 });
             }
 
-            return fullBank; // Exactly 50 + 62*5 = 360 unique items!
+            return fullBank; // 360 unique items!
         }
 
         const BANK_SOAL = buildCombined360Bank();
 
         // ============================================================
-        // 5. GLOBAL STATE & DATA SYNCHRONIZATION (CLOUD + LOCAL)
+        // 5. GLOBAL STATE & DATA SYNCHRONIZATION (FIRESTORE + LOCAL)
         // ============================================================
         const CATEGORIES = ["Narrative Text", "Exposition Text", "Discussion Text", "Review Text", "Grammar & Vocab"];
 
@@ -2554,11 +2558,11 @@
             if (online) {
                 badge.className = "inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold tracking-wide";
                 dot.className = "w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
-                txt.textContent = "SINKRONISASI REAL-TIME AKTIF";
+                txt.textContent = "ONLINE • CLOUD SYNC AKTIF";
             } else {
                 badge.className = "inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold tracking-wide";
                 dot.className = "w-2 h-2 rounded-full bg-amber-500";
-                txt.textContent = "MODE PENYIMPANAN LOKAL PERANGKAT";
+                txt.textContent = "MODE OFFLINE (LOKAL PERANGKAT)";
             }
         }
 
@@ -2595,10 +2599,9 @@
 
             let foundNewer = false;
 
-            // 1. Check cloud version metadata if connected
-            if (useCloud && firebaseUser && db) {
+            if (useCloud && db) {
                 try {
-                    const metaRef = doc(db, 'artifacts', appId, 'public', 'data', 'app_meta', 'release');
+                    const metaRef = doc(db, 'app_meta', 'release');
                     const snap = await getDoc(metaRef);
                     if (snap.exists()) {
                         const data = snap.data();
@@ -2610,7 +2613,6 @@
                 } catch (e) {}
             }
 
-            // 2. Check remote HTML file header/version on permanent hosting (Vercel / GitHub Pages)
             if (!foundNewer && window.location.protocol.startsWith('http')) {
                 try {
                     const res = await fetch(window.location.pathname + '?nocache=' + Date.now(), { cache: 'no-store' });
@@ -2638,62 +2640,38 @@
             allAttempts = getLocalAttempts();
             restoreLoggedStudentFromDevice();
             refreshStudentDropdown();
+            checkHomeResumeBanner();
             if (currentScreen === 'screen-leaderboard') renderLeaderboardTable();
 
-            if (!useCloud || !auth || !db) {
+            if (!useCloud || !db) {
                 updateCloudStatusUI(false);
                 return;
             }
 
             try {
-                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-                    await signInWithCustomToken(auth, __initial_auth_token);
-                } else {
-                    await signInAnonymously(auth);
-                }
-            } catch (err) {
-                updateCloudStatusUI(false);
-                return;
-            }
-
-            onAuthStateChanged(auth, (user) => {
-                if (!user) return;
-                firebaseUser = user;
-                updateCloudStatusUI(true);
-
-                // Listen to app_meta release document for instant one-link update push
-                try {
-                    const metaRef = doc(db, 'artifacts', appId, 'public', 'data', 'app_meta', 'release');
-                    onSnapshot(metaRef, (snap) => {
-                        if (snap.exists()) {
-                            const data = snap.data();
-                            if (data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
-                                showUpdateNotification(data.latestVersion, data.releaseNotes || '');
-                            }
-                        }
-                    }, () => {});
-                } catch (e) {}
-
-                // Sync any offline-created local students to cloud
-                allStudents.forEach(async (localStu) => {
-                    try {
-                        const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'students', localStu.id);
-                        const snap = await getDoc(docRef);
-                        if (!snap.exists()) {
-                            await setDoc(docRef, localStu);
-                        }
-                    } catch (e) {}
-                });
-
-                // Real-time listener for all students across devices
-                const studentsCol = collection(db, 'artifacts', appId, 'public', 'data', 'students');
+                // Real-time listener on 'students' collection
+                const studentsCol = collection(db, 'students');
                 onSnapshot(studentsCol, (snapshot) => {
+                    updateCloudStatusUI(true);
                     const cloudList = [];
                     snapshot.forEach(docSnap => {
                         cloudList.push({ id: docSnap.id, ...docSnap.data() });
                     });
-                    allStudents = cloudList;
-                    setLocalStudents(cloudList);
+
+                    // Merge any offline-only students up to cloud
+                    const cloudIds = new Set(cloudList.map(s => s.id));
+                    allStudents.forEach(async (localStu) => {
+                        if (!cloudIds.has(localStu.id)) {
+                            try {
+                                await setDoc(doc(db, 'students', localStu.id), localStu);
+                            } catch (e) {}
+                        }
+                    });
+
+                    if (cloudList.length > 0 || allStudents.length === 0) {
+                        allStudents = cloudList;
+                        setLocalStudents(cloudList);
+                    }
 
                     if (currentStudent) {
                         const updated = allStudents.find(s => s.id === currentStudent.id);
@@ -2708,23 +2686,52 @@
                     updateCloudStatusUI(false);
                 });
 
-                // Real-time listener for all attempts across devices
-                const attemptsCol = collection(db, 'artifacts', appId, 'public', 'data', 'attempts');
+                // Real-time listener on 'exam_results' collection
+                const attemptsCol = collection(db, 'exam_results');
                 onSnapshot(attemptsCol, (snapshot) => {
+                    updateCloudStatusUI(true);
                     const cloudAttempts = [];
                     snapshot.forEach(docSnap => {
                         cloudAttempts.push({ id: docSnap.id, ...docSnap.data() });
                     });
-                    allAttempts = cloudAttempts;
-                    setLocalAttempts(cloudAttempts);
+
+                    // Push any offline-only attempts up to cloud
+                    const cloudAttIds = new Set(cloudAttempts.map(a => a.id));
+                    allAttempts.forEach(async (localAtt) => {
+                        if (!cloudAttIds.has(localAtt.id)) {
+                            try {
+                                await setDoc(doc(db, 'exam_results', localAtt.id), localAtt);
+                            } catch (e) {}
+                        }
+                    });
+
+                    if (cloudAttempts.length > 0 || allAttempts.length === 0) {
+                        allAttempts = cloudAttempts;
+                        setLocalAttempts(cloudAttempts);
+                    }
+
                     if (currentScreen === 'screen-history' && currentStudent) {
                         renderPersonalHistoryScreen();
                     }
                     if (currentScreen === 'screen-leaderboard') {
                         renderLeaderboardTable();
                     }
+                }, () => {
+                    updateCloudStatusUI(false);
+                });
+
+                // Listen to release metadata for auto-update banner
+                onSnapshot(doc(db, 'app_meta', 'release'), (snap) => {
+                    if (snap.exists()) {
+                        const data = snap.data();
+                        if (data.latestVersion && compareSemver(data.latestVersion, APP_VERSION) > 0) {
+                            showUpdateNotification(data.latestVersion, data.releaseNotes || '');
+                        }
+                    }
                 }, () => {});
-            });
+            } catch (err) {
+                updateCloudStatusUI(false);
+            }
         }
 
         async function upsertStudentProfile(studentObj) {
@@ -2733,10 +2740,9 @@
             else allStudents.push(studentObj);
             setLocalStudents(allStudents);
 
-            if (useCloud && firebaseUser && db) {
+            if (useCloud && db) {
                 try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'students', studentObj.id);
-                    await setDoc(docRef, studentObj);
+                    await setDoc(doc(db, 'students', studentObj.id), studentObj);
                 } catch (e) {}
             }
         }
@@ -2745,10 +2751,9 @@
             allAttempts.unshift(attemptObj);
             setLocalAttempts(allAttempts);
 
-            if (useCloud && firebaseUser && db) {
+            if (useCloud && db) {
                 try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'attempts', attemptObj.id);
-                    await setDoc(docRef, attemptObj);
+                    await setDoc(doc(db, 'exam_results', attemptObj.id), attemptObj);
                 } catch (e) {}
             }
         }
@@ -2757,6 +2762,7 @@
             if (currentScreen !== 'screen-exam' || !currentStudent || examQuestions.length === 0) return;
             const payload = {
                 studentId: currentStudent.id,
+                studentName: currentStudent.name,
                 questionCount: activeQuestionCount,
                 questionIds: examQuestions.map(q => q.id),
                 answers: examAnswers,
@@ -2774,10 +2780,9 @@
             pill.classList.remove('hidden');
             pill.classList.add('flex');
 
-            if (useCloud && firebaseUser && db) {
+            if (useCloud && db) {
                 try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'active_sessions', currentStudent.id);
-                    await setDoc(docRef, payload);
+                    await setDoc(doc(db, 'active_sessions', currentStudent.id), payload);
                 } catch (e) {}
             }
         }
@@ -2789,10 +2794,9 @@
                 if (raw) localData = JSON.parse(raw);
             } catch (e) {}
 
-            if (useCloud && firebaseUser && db) {
+            if (useCloud && db) {
                 try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'active_sessions', studentId);
-                    const snap = await getDoc(docRef);
+                    const snap = await getDoc(doc(db, 'active_sessions', studentId));
                     if (snap.exists()) {
                         const cloudData = snap.data();
                         if (!localData || (cloudData.updatedAt && cloudData.updatedAt > (localData.updatedAt || ''))) {
@@ -2806,11 +2810,30 @@
 
         async function clearActiveSessionForStudent(studentId) {
             try { localStorage.removeItem(LOCAL_ACTIVE_PREFIX + studentId); } catch (e) {}
-            if (useCloud && firebaseUser && db) {
+            checkHomeResumeBanner();
+            if (useCloud && db) {
                 try {
-                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'active_sessions', studentId);
-                    await deleteDoc(docRef);
+                    await deleteDoc(doc(db, 'active_sessions', studentId));
                 } catch (e) {}
+            }
+        }
+
+        async function checkHomeResumeBanner() {
+            const banner = document.getElementById('home-resume-banner');
+            if (!banner) return;
+            if (!currentStudent) {
+                banner.classList.add('hidden');
+                return;
+            }
+            const saved = await loadActiveSessionForStudent(currentStudent.id);
+            if (saved && Array.isArray(saved.questionIds) && [30, 40, 50].includes(saved.questionIds.length)) {
+                const totalQ = saved.questionIds.length;
+                const answeredCnt = Object.keys(saved.answers || {}).length;
+                const qNo = (saved.currentIndex || 0) + 1;
+                document.getElementById('home-resume-title').textContent = `${currentStudent.name} • Paket ${totalQ} Soal (Terjawab ${answeredCnt}/${totalQ}, Nomor ${qNo})`;
+                banner.classList.remove('hidden');
+            } else {
+                banner.classList.add('hidden');
             }
         }
 
@@ -2836,6 +2859,7 @@
             chip.classList.remove('hidden');
             chip.classList.add('flex');
             document.getElementById('ui-student-name').textContent = student.name;
+            checkHomeResumeBanner();
         }
 
         window.logoutStudentProfile = function () {
@@ -2847,6 +2871,7 @@
             try { localStorage.removeItem(LOCAL_SESSION_STUDENT_KEY); } catch (e) {}
             document.getElementById('ui-student-chip').classList.add('hidden');
             document.getElementById('ui-student-chip').classList.remove('flex');
+            checkHomeResumeBanner();
             showScreen('screen-home');
         };
 
@@ -2856,6 +2881,10 @@
             });
             document.getElementById(screenId).classList.remove('hidden');
             currentScreen = screenId;
+
+            if (screenId === 'screen-home') {
+                checkHomeResumeBanner();
+            }
 
             const isExam = screenId === 'screen-exam';
             document.getElementById('ui-autosave-pill').classList.toggle('hidden', !isExam);
@@ -3062,8 +3091,6 @@
         }
 
         function drawBalancedQuestionsForStudent(student, count) {
-            // Stratified distribution across all 5 categories:
-            // 30 -> 6 per category | 40 -> 8 per category | 50 -> 10 per category
             const perCategory = count === 50 ? 10 : count === 40 ? 8 : 6;
             let seenSet = new Set(Array.isArray(student.seenIds) ? student.seenIds : []);
             if (seenSet.size >= BANK_SOAL.length) {
@@ -3100,6 +3127,7 @@
             if (!currentStudent) return;
             await clearActiveSessionForStudent(currentStudent.id);
             document.getElementById('set-resume-card').classList.add('hidden');
+            document.getElementById('home-resume-banner').classList.add('hidden');
         };
 
         window.resumeSavedExam = async function () {
@@ -3161,7 +3189,6 @@
             }
         }
 
-        // Exit & Back Guards
         window.addEventListener('beforeunload', (e) => {
             if (currentScreen === 'screen-exam') {
                 saveActiveSessionAutosave();
@@ -3841,3 +3868,4 @@
     </script>
 </body>
 </html>
+```
