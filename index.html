@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f1f5f9%22%2C%22theme_color%22%3A%22%230f172a%22%7D" />
   <style>
     :root {
       --bg: #f1f5f9;
@@ -27,20 +28,24 @@
       --radius: 18px;
       --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
       background: var(--bg); color: var(--text); line-height: 1.58; min-height: 100vh;
       display: flex; flex-direction: column;
     }
+
     .app-shell {
       width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 16px 48px;
       flex: 1; display: flex; flex-direction: column;
     }
+
     .topbar {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       margin-bottom: 18px; padding: 10px 14px; background: var(--surface);
       border-radius: 14px; border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(15,23,42,0.03);
     }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; cursor: pointer; }
     .brand-badge {
@@ -52,11 +57,12 @@
       padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
     }
     .dot-online { width: 8px; height: 8px; border-radius: 50%; background: var(--warning); }
-    .dot-online.connected { background: var(--success); }
+    .dot-online.connected { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
     .btn-mini {
       border: none; background: var(--border); color: var(--text);
       padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
     }
+
     .status-strip { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 6px 0 20px; }
     .conn-badge {
       display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
@@ -68,15 +74,18 @@
       background: var(--surface); border: 1px solid var(--border); color: var(--muted);
       font-size: 11.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
     }
+
     .hero { text-align: center; margin-bottom: 24px; }
     .hero h1 { font-size: 28px; font-weight: 900; color: var(--primary); margin-bottom: 8px; }
     .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
+
     .menu-stack { display: flex; flex-direction: column; gap: 14px; }
     .menu-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 20px; cursor: pointer; box-shadow: var(--shadow);
+      padding: 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
     }
+    .menu-card:active { transform: scale(0.985); }
     .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
     .menu-card.primary-card p { color: #cbd5e1; }
     .menu-icon {
@@ -89,6 +98,19 @@
     .menu-info h2 { font-size: 18px; font-weight: 800; margin-bottom: 3px; }
     .menu-info p { font-size: 13px; color: var(--muted); }
     .chevron { font-size: 20px; opacity: 0.7; font-weight: 700; }
+
+    .resume-card {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: var(--radius);
+      padding: 16px 18px; margin-bottom: 16px; box-shadow: var(--shadow);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .resume-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 2px; }
+    .resume-card p { font-size: 12px; color: #dbeafe; }
+    .btn-resume {
+      background: #fff; color: #1e3a8a; border: none; padding: 9px 14px; border-radius: 11px;
+      font-weight: 800; font-size: 12.5px; cursor: pointer; white-space: nowrap;
+    }
+
     .panel {
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 20px; box-shadow: var(--shadow);
@@ -102,12 +124,173 @@
       background: #f1f5f9; border: 1px solid var(--border); color: var(--text);
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
+
+    /* Study Book UI */
+    .book-wrapper {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .book-topbar {
+      background: var(--primary); color: #fff; padding: 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .book-page-indicator {
+      font-size: 12px; font-weight: 800; background: rgba(255,255,255,0.14);
+      padding: 4px 11px; border-radius: 999px;
+    }
+    .book-toc {
+      display: flex; gap: 6px; overflow-x: auto; padding: 10px 14px;
+      background: #f8fafc; border-bottom: 1px solid var(--border); scrollbar-width: none;
+    }
+    .book-toc::-webkit-scrollbar { display: none; }
+    .toc-chip {
+      border: 1px solid var(--border); background: #fff; color: var(--muted);
+      padding: 6px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      white-space: nowrap; cursor: pointer;
+    }
+    .toc-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .book-viewport { padding: 20px 18px; min-height: 430px; max-height: 68vh; overflow-y: auto; }
+    .book-chapter-tag {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      text-transform: uppercase; margin-bottom: 8px;
+    }
+    .book-title { font-size: 21px; font-weight: 900; color: var(--primary); line-height: 1.25; margin-bottom: 14px; }
+    .book-section { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px dashed var(--border); }
+    .book-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .book-section h4 { font-size: 15px; font-weight: 800; color: var(--primary); margin-bottom: 8px; }
+    .bilingual-card {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 13px;
+      padding: 13px 15px; margin-top: 8px;
+    }
+    .en-block { font-size: 13.8px; color: #0f172a; font-weight: 500; padding-bottom: 9px; margin-bottom: 9px; border-bottom: 1px solid #e2e8f0; }
+    .id-block { font-size: 13.2px; color: #475569; font-style: italic; }
+    .lang-pill { display: inline-block; font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 6px; margin-right: 6px; text-transform: uppercase; }
+    .lang-en { background: #dbeafe; color: #1e40af; }
+    .lang-id { background: #dcfce7; color: #166534; }
+
+    .kisi-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; margin-top: 10px; }
+    .kisi-table { width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; }
+    .kisi-table th { background: var(--primary); color: #fff; padding: 10px 11px; font-weight: 700; }
+    .kisi-table td { padding: 9px 11px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .kisi-table tr:nth-child(even) td { background: #f8fafc; }
+
+    .book-footer-nav {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 13px 16px; background: #f8fafc; border-top: 1px solid var(--border);
+    }
+
+    /* Forms & Inputs */
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
+    .input {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border);
+      font-size: 14.5px; font-family: inherit; background: #f8fafc; color: var(--text);
+    }
+    .input:focus { outline: none; border-color: var(--accent); background: #fff; }
+    .btn-full {
+      width: 100%; padding: 13px; border-radius: 12px; border: none; background: var(--primary);
+      color: #fff; font-size: 14.5px; font-weight: 800; cursor: pointer; margin-top: 4px;
+    }
+    .btn-full.accent { background: var(--accent); }
+
+    /* Profile List */
+    .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
+    .profile-item {
+      display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
+      border-radius: 12px; border: 1px solid var(--border); background: #f8fafc; cursor: pointer;
+    }
+    .profile-item:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .avatar-circle {
+      width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff;
+      display: grid; place-items: center; font-weight: 800; font-size: 14px;
+    }
+
+    /* Package Grid */
+    .pkg-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .pkg-card {
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; background: #fff;
+      cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+    }
+    .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 16px; padding: 10px 16px; border-radius: 12px; }
+
+    /* Quiz UI */
+    .quiz-meta {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: var(--surface); padding: 12px 14px; border-radius: 14px;
+      border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700;
+    }
+    .progress-track { width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+
+    .topic-tag {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      text-transform: uppercase; margin-bottom: 10px;
+    }
+    .passage-box {
+      background: #f8fafc; border-left: 3.5px solid var(--accent); padding: 13px 15px;
+      border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line;
+    }
+    .q-text { font-size: 15.5px; font-weight: 700; color: var(--primary); margin-bottom: 14px; }
+
+    .options-list { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px;
+      border: 1.5px solid var(--border); background: #fff; color: var(--text);
+      font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: flex-start; gap: 11px;
+    }
+    .opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+    .opt-letter {
+      width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9;
+      display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0;
+    }
+    .opt-btn.selected .opt-letter { background: var(--accent); color: #fff; }
+
+    .quiz-nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; margin-top: 18px; }
+    .btn-nav { padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 13.5px; cursor: pointer; }
+    .btn-nav.next { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-nav.flag.active { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
+
+    .q-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+      gap: 7px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
+    }
+    .q-dot { height: 36px; border-radius: 9px; border: 1px solid var(--border); background: #fff; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .q-dot.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
+    .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
+
+    /* Tabs & Ranking */
+    .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
+    .tab-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent; font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer; }
+    .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+
+    .rank-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); margin-bottom: 9px; background: #fff;
+    }
+    .rank-num { width: 30px; height: 30px; border-radius: 9px; background: #f1f5f9; display: grid; place-items: center; font-weight: 900; font-size: 13px; flex-shrink: 0; }
+    .rank-row:nth-child(1) .rank-num { background: #fef3c7; color: #b45309; }
+    .rank-row:nth-child(2) .rank-num { background: #e2e8f0; color: #334155; }
+    .rank-row:nth-child(3) .rank-num { background: #ffedd5; color: #c2410c; }
+
+    /* Review & Diagnosis */
+    .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
+    .review-card.correct { border-left: 5px solid var(--success); }
+    .review-card.wrong { border-left: 5px solid var(--danger); }
+    .diag-box { margin-top: 10px; padding: 12px 14px; border-radius: 11px; font-size: 13px; }
+    .diag-box.right { background: var(--success-soft); color: #064e3b; border: 1px solid #a7f3d0; }
+    .diag-box.wrong { background: var(--danger-soft); color: #7f1d1d; border: 1px solid #fecaca; }
+
     .footer-credit { text-align: center; margin-top: auto; padding-top: 26px; font-size: 11.5px; color: var(--muted); font-weight: 600; }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
   <div class="app-shell">
+    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
@@ -120,19 +303,28 @@
       </div>
     </header>
 
+    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.7.2 &bull; Batch 1 Aktif</span>
+          <span>&#x21bb; v1.7.2 &bull; B. Inggris &amp; PAIBP Aktif</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform evaluasi mandiri berbasis kisi-kisi dan materi pilihan.</p>
+        <p>Platform evaluasi mandiri berdasarkan kisi-kisi serta buku mata pelajaran terkini.</p>
+      </div>
+
+      <div id="resumeBanner" class="resume-card hidden">
+        <div>
+          <h3>Sesi Belum Selesai</h3>
+          <p id="resumeInfo">Terjawab 0 soal &bull; Otomatis tersimpan</p>
+        </div>
+        <button class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
       </div>
 
       <div class="menu-stack">
@@ -149,7 +341,25 @@
           <div class="menu-icon blue">&#128337;</div>
           <div class="menu-info">
             <h2>Latihan Soal (ASAS)</h2>
-            <p>Riwayat nilai &amp; pembahasan tryout</p>
+            <p>Uji kemampuan &amp; pembahasan tryout</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="openHistoryView()">
+          <div class="menu-icon blue">&#128221;</div>
+          <div class="menu-info">
+            <h2>History Nilai</h2>
+            <p>Riwayat pengerjaan soal pribadi</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="openRankingView()">
+          <div class="menu-icon amber">&#128202;</div>
+          <div class="menu-info">
+            <h2>Data Murid</h2>
+            <p>Peringkat nilai tertinggi &amp; tercepat</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -157,6 +367,45 @@
 
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
+
+    <!-- PROFILE AUTH VIEW -->
+    <section id="viewAuth" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title">Profil Murid</h2>
+        <button class="btn-back" onclick="goHome()">&larr; Kembali</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" id="tabExisting" onclick="switchAuthTab('existing')">Profil Terdaftar</button>
+        <button class="tab-btn" id="tabNew" onclick="switchAuthTab('new')">Buat Profil Baru</button>
+      </div>
+
+      <div id="boxExisting">
+        <p style="font-size:13px; color:var(--muted); margin-bottom:8px;">Pilih nama kamu lalu masukkan PIN 4 digit:</p>
+        <div class="profile-list" id="existingProfilesList">
+          <div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Memuat daftar murid...</div>
+        </div>
+        <div id="pinVerifyBox" class="hidden" style="margin-top:14px; padding-top:14px; border-top:1px solid var(--border);">
+          <div class="form-group">
+            <label id="pinPromptLabel">Masukkan PIN 4 Digit</label>
+            <input type="password" inputmode="numeric" maxlength="4" id="loginPinInput" class="input" placeholder="****" />
+          </div>
+          <button class="btn-full accent" onclick="confirmLoginProfile()">Masuk ke Profil</button>
+        </div>
+      </div>
+
+      <div id="boxNew" class="hidden">
+        <div class="form-group">
+          <label>Nama Lengkap Murid</label>
+          <input type="text" id="newNameInput" class="input" placeholder="Contoh: Alwin Fattah" />
+        </div>
+        <div class="form-group">
+          <label>Buat PIN Pribadi (4 Angka)</label>
+          <input type="password" inputmode="numeric" maxlength="4" id="newPinInput" class="input" placeholder="Contoh: 1234" />
+        </div>
+        <button class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Lanjutkan</button>
+      </div>
+    </section>
 
     <!-- SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
@@ -169,7 +418,7 @@
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
-            <p>Kelas XII &bull; PSAS 2026</p>
+            <p>Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -178,17 +427,144 @@
           <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
-            <p>Kelas XII &bull; ASAS Semester 1</p>
+            <p>Kelas XII &bull; ASAS Semester 1 (Kisi-Kisi &amp; Materi Terperinci)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
       </div>
     </section>
+
+    <!-- INTERACTIVE STUDY BOOK VIEW -->
+    <section id="viewBook" class="hidden">
+      <div class="book-wrapper">
+        <div class="book-topbar">
+          <div>
+            <div style="font-size:11px; opacity:0.8; font-weight:700;">BUKU MATERI DIGITAL</div>
+            <div style="font-size:14px; font-weight:800;" id="bookHeaderSubTitle">Modul Pembelajaran</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="book-page-indicator" id="bookPageBadge">Hal 1 / 6</span>
+            <button class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="showView('viewSubjects')">Tutup</button>
+          </div>
+        </div>
+
+        <div class="book-toc" id="bookTocBar"></div>
+        <div class="book-viewport" id="bookViewport"></div>
+
+        <div class="book-footer-nav">
+          <button class="btn-nav" id="bookPrevBtn" onclick="prevBookPage()">&larr; Hal. Sebelumnya</button>
+          <span style="font-size:11px; color:var(--muted); font-weight:700;">Navigasi Halaman</span>
+          <button class="btn-nav next" id="bookNextBtn" onclick="nextBookPage()">Hal. Berikutnya &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGE SELECTION VIEW -->
+    <section id="viewPackages" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
+        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Mapel</button>
+      </div>
+      <div class="pkg-grid">
+        <div class="pkg-card" onclick="startQuiz(30)">
+          <div>
+            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Dasar</h3>
+            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi ujian</p>
+          </div>
+          <div class="pkg-badge">30 SOAL</div>
+        </div>
+        <div class="pkg-card" onclick="startQuiz(40)">
+          <div>
+            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Menengah</h3>
+            <p style="font-size:13px; color:var(--muted);">Pendalaman teks &amp; materi komprehensif</p>
+          </div>
+          <div class="pkg-badge">40 SOAL</div>
+        </div>
+        <div class="pkg-card" onclick="startQuiz(50)">
+          <div>
+            <h3 style="font-size:17px; font-weight:800;">Paket Simulasi Penuh</h3>
+            <p style="font-size:13px; color:var(--muted);">Simulasi komprehensif standar ujian akhir</p>
+          </div>
+          <div class="pkg-badge">50 SOAL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ RUNNER VIEW -->
+    <section id="viewQuiz" class="hidden">
+      <div class="quiz-meta">
+        <span id="quizProgressLabel">Soal 1 / 30</span>
+        <span id="quizTimer">00:00</span>
+        <button class="btn-mini" style="background:var(--danger-soft); color:var(--danger);" onclick="confirmFinishQuiz()">Selesai</button>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="quizProgressFill"></div></div>
+
+      <div class="panel">
+        <span class="topic-tag" id="qTopic">MATERI UJIAN</span>
+        <div class="passage-box hidden" id="qPassage"></div>
+        <div class="q-text" id="qPrompt">Pertanyaan akan muncul di sini...</div>
+        <div class="options-list" id="qOptions"></div>
+
+        <div class="quiz-nav">
+          <button class="btn-nav" onclick="prevQuestion()">&larr; Sebelumnya</button>
+          <button class="btn-nav flag" id="btnFlag" onclick="toggleFlag()">Ragu</button>
+          <button class="btn-nav next" id="btnNext" onclick="nextQuestion()">Berikutnya &rarr;</button>
+        </div>
+
+        <div class="q-grid" id="qNavigator"></div>
+      </div>
+    </section>
+
+    <!-- RESULT & REVIEW VIEW -->
+    <section id="viewResult" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
+        <button class="btn-back" onclick="goHome()">Beranda</button>
+      </div>
+
+      <div style="text-align:center; padding:18px; background:#f8fafc; border-radius:16px; border:1px solid var(--border); margin-bottom:16px;">
+        <div style="font-size:12px; font-weight:800; color:var(--muted); text-transform:uppercase;">Skor Akhir Kamu</div>
+        <div id="resScore" style="font-size:44px; font-weight:900; color:var(--primary); line-height:1.1; margin:6px 0;">0</div>
+        <div id="resSummary" style="font-size:13px; color:var(--muted);">Benar 0 dari 30 &bull; Waktu 00:00</div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" id="revAllBtn" onclick="renderReviewList('all')">Semua Soal</button>
+        <button class="tab-btn" id="revWrongBtn" onclick="renderReviewList('wrong')">Hanya yang Salah</button>
+      </div>
+
+      <div id="reviewContainer"></div>
+    </section>
+
+    <!-- HISTORY VIEW -->
+    <section id="viewHistory" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
+        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+      </div>
+      <div id="historyList"></div>
+    </section>
+
+    <!-- RANKING VIEW -->
+    <section id="viewRanking" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
+        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
+        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
+        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
+      </div>
+
+      <div id="rankingList"></div>
+    </section>
   </div>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -204,9 +580,9 @@
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
 
-    let currentSubject = "bing";
-    let selectedMode = "materi";
-    let activeUser = JSON.parse(localStorage.getItem("sas_bing_active_user_v163") || "null");
+    // [v1.7.2] State Penanda Mata Pelajaran & Handler Utama
+    let currentSubject = "bing"; // 'bing' atau 'paibp'
+    let selectedMode = "materi"; // 'materi' atau 'quiz'
 
     window.openSubjectsFor = function(mode) {
       selectedMode = mode;
@@ -219,27 +595,42 @@
 
     window.handleSubjectSelected = function(subjectKey) {
       currentSubject = subjectKey;
-      alert("Mapel dipilih: " + subjectKey.toUpperCase() + ". Siap dilanjutkan ke Batch 2!");
+      if (selectedMode === "materi") {
+        if (currentSubject === "paibp") {
+          openStudyBookPaibp(0);
+        } else {
+          openStudyBook(0);
+        }
+      } else {
+        const pkgTitle = document.getElementById("pkgSubjectTitle");
+        if (pkgTitle) {
+          pkgTitle.textContent = subjectKey === "paibp" ? "PAKET SOAL • PAIBP XII" : "PAKET SOAL • B. INGGRIS XII";
+        }
+        showView("viewPackages");
+      }
     };
 
-    window.showView = function(viewId) {
-      ["viewHome", "viewSubjects"].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.classList.add("hidden");
-      });
-      const target = document.getElementById(viewId);
-      if (target) target.classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
+    // State Management
+    const APP_VERSION = "1.7.2";
+    const LS_USER_KEY = "sas_bing_active_user_v163";
+    const LS_SESSION_KEY = "sas_bing_autosave_v163";
+    const LS_USERS_CACHE = "sas_bing_users_cache_v163";
+    const LS_SCORES_CACHE = "sas_bing_scores_cache_v163";
 
-    window.goHome = function() {
-      showView("viewHome");
-    };
+    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
+    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
+    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
+    let pendingActionAfterAuth = "modeSelect";
+    let selectedLoginUserId = null;
+    let currentRankPackage = 30;
+    let lastCompletedAttempt = null;
+    let currentBookPage = 0;
+    let currentPaibpBookPage = 0;
 
-    window.checkUpdate = function() {
-      alert("Versi 1.7.2 Batch 1 Berjalan Normal.");
-    };
+    let activeQuiz = null;
+    let timerInterval = null;
 
+    // Monitor Realtime Database Connection
     onValue(ref(db, ".info/connected"), (snap) => {
       const isOnline = snap.val() === true;
       const badge = document.getElementById("connBadge");
@@ -252,12 +643,943 @@
       } else {
         badge.classList.remove("online");
         dot.classList.remove("connected");
-        text.textContent = "OFFLINE • LOKAL MODE";
+        text.textContent = "OFFLINE • PENYIMPANAN LOKAL";
       }
     });
 
-    const nameEl = document.getElementById("topUserName");
-    if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
+    onValue(ref(db, "students"), (snapshot) => {
+      if (snapshot.exists()) {
+        allUsers = snapshot.val();
+        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        renderExistingProfiles();
+      }
+    });
+
+    onValue(ref(db, "attempts"), (snapshot) => {
+      if (snapshot.exists()) {
+        allScores = snapshot.val();
+        localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+        if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
+        if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
+      }
+    });
+
+    // =========================================================================
+    // STUDY BOOK DATA: BAHASA INGGRIS
+    // =========================================================================
+    const BOOK_PAGES = [
+      {
+        toc: "Kisi-Kisi PSAS",
+        tag: "PANDUAN UTAMA PSAS 2026",
+        title: "MATERI SESUAI KISI-KISI PSAS 2026",
+        html: `
+          <div class="book-section">
+            <h4>Peta Materi Bahasa Inggris Tingkat Lanjut Kelas XII</h4>
+            <p style="font-size:13.5px; color:var(--muted);">Disusun berdasarkan kisi-kisi revisi PSAS 2026 serta materi buku paket Train of Thoughts (Unit 1 &ndash; Unit 3).</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 1: Narrative",
+        tag: "BAB 1 • UNIT 1",
+        title: "Narrative Text, Sensory Details & Personification",
+        html: `
+          <div class="book-section">
+            <h4>1. Generic Structure &amp; Complication Analysis</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span><b>Narrative Text</b> entertains readers and conveys moral values through past events: Orientation, Complication, Resolution, and Re-orientation.</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Naratif</b> menghibur pembaca dan menyampaikan nilai moral melalui peristiwa lampau: Orientation, Complication, Resolution, dan Re-orientation.</div>
+            </div>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 2: Exposition",
+        tag: "BAB 2 • UNIT 2",
+        title: "Exposition Text, Modals & Persuasive Connectives",
+        html: `
+          <div class="book-section">
+            <h4>1. Analytical vs Hortatory Exposition</h4>
+            <p style="font-size:13.5px;">Analytical berfokus pada argumen objektif &amp; reiterasi. Hortatory berfokus pada rekomendasi kuat (should/must) dan ajakan bertindak.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 3: Discussion",
+        tag: "BAB 3 • UNIT 3",
+        title: "Discussion Text & Contrastive Connectives",
+        html: `
+          <div class="book-section">
+            <h4>1. Pros and Cons Analysis</h4>
+            <p style="font-size:13.5px;">Menilai isu kontroversial dari dua sudut pandang (Pro &amp; Kontra) menggunakan kata penghubung pertentangan seperti However, Nevertheless, dan Although.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 4: Grammar",
+        tag: "BAB 4 • CONDITIONAL & REPORTED",
+        title: "Conditional Type 1 & 3, Reported Speech",
+        html: `
+          <div class="book-section">
+            <h4>1. Ringkasan Tata Bahasa Utama</h4>
+            <p style="font-size:13.5px;">Conditional Type 1 (Real present/future) dan Type 3 (Unreal past with had + V3), serta perubahan kalimat langsung ke tidak langsung.</p>
+            <button class="btn-full accent" onclick="openPackagesFromBook()" style="margin-top:12px;">Selesai Membaca &rarr; Lanjut Latihan Soal</button>
+          </div>
+        `
+      }
+    ];
+
+    window.openStudyBook = function(pageIndex) {
+      currentBookPage = Math.max(0, Math.min(BOOK_PAGES.length - 1, pageIndex || 0));
+      document.getElementById("bookHeaderSubTitle").textContent = "B. Inggris Tingkat Lanjut XII";
+      renderBookPage();
+      showView("viewBook");
+    };
+
+    function renderBookPage() {
+      const page = BOOK_PAGES[currentBookPage];
+      document.getElementById("bookPageBadge").textContent = `Hal ${currentBookPage + 1} / ${BOOK_PAGES.length}`;
+      document.getElementById("bookTocBar").innerHTML = BOOK_PAGES.map((p, idx) => `
+        <button class="toc-chip ${idx === currentBookPage ? "active" : ""}" onclick="openStudyBook(${idx})">${p.toc}</button>
+      `).join("");
+
+      const viewport = document.getElementById("bookViewport");
+      viewport.innerHTML = `<span class="book-chapter-tag">${page.tag}</span><h3 class="book-title">${page.title}</h3>${page.html}`;
+      viewport.scrollTop = 0;
+
+      document.getElementById("bookPrevBtn").disabled = currentBookPage === 0;
+      document.getElementById("bookPrevBtn").style.opacity = currentBookPage === 0 ? "0.45" : "1";
+      const nextBtn = document.getElementById("bookNextBtn");
+      if (currentBookPage === BOOK_PAGES.length - 1) {
+        nextBtn.textContent = "Mulai Latihan Soal \u2192";
+        nextBtn.onclick = openPackagesFromBook;
+      } else {
+        nextBtn.textContent = "Hal. Berikutnya \u2192";
+        nextBtn.onclick = nextBookPage;
+      }
+    }
+
+    window.openPackagesFromBook = function() {
+      selectedMode = "quiz";
+      showView("viewPackages");
+    };
+
+    // =========================================================================
+    // STUDY BOOK DATA: PAIBP
+    // =========================================================================
+    const BOOK_PAGES_PAIBP = [
+      {
+        toc: "Kisi-Kisi ASAS",
+        tag: "PANDUAN UTAMA ASAS PAIBP 2026",
+        title: "KISI-KISI ASAS PAI KELAS XII SEMESTER 1",
+        html: `
+          <div class="book-section">
+            <h4>Peta Materi &amp; Sebaran Indikator Soal</h4>
+            <div class="kisi-table-wrap">
+              <table class="kisi-table">
+                <thead><tr><th>Lingkup Materi</th><th>Elemen CP</th><th>Indikator &amp; Fokus Soal</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Q.S. Ali-Imran 190–191</b></td><td>Al-Qur'an &amp; Akidah</td><td>Karakter Ulul Albab, tafsir penciptaan langit dan bumi, serta tanda kekuasaan Allah.</td></tr>
+                  <tr><td><b>Musyawarah &amp; Demokrasi</b></td><td>Akhlak</td><td>Penerapan Q.S. Ali-Imran: 159 (lemah lembut, pemaaf, musyawarah, tawakal).</td></tr>
+                  <tr><td><b>Nafsu &amp; Hari Akhir</b></td><td>Akidah &amp; Akhlak</td><td>Macam-macam nafsu (ammarah, lawwamah, mutmainnah), tahapan hari akhir, dan muhasabah.</td></tr>
+                  <tr><td><b>Hukum Waris Islam</b></td><td>Fikih</td><td>Ilmu faraid, bagian ahli waris (dzawil furudh), asabah, dan hitungan waris sederhana.</td></tr>
+                  <tr><td><b>Integritas &amp; Etika Kerja</b></td><td>Akhlak</td><td>Etos kerja profesional (itqan), penolakan gratifikasi/suap, dan anti kecurangan.</td></tr>
+                  <tr><td><b>Pernikahan dalam Islam</b></td><td>Munakahat</td><td>Tujuan keluarga sakinah, mawaddah, rahmah (Q.S. Ar-Rum: 21), rukun, dan syarat nikah.</td></tr>
+                  <tr><td><b>Sejarah Islam Nusantara</b></td><td>Sejarah Peradaban</td><td>Teori masuknya Islam, strategi dakwah, dan peran strategis Wali Songo di Jawa.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 1: Ulul Albab",
+        tag: "BAB 1 • Q.S. ALI-IMRAN: 190-191",
+        title: "Berpikir Kritis dan Karakter Ulul Albab",
+        html: `
+          <div class="book-section">
+            <h4>1. Teks Ayat &amp; Makna Inti</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">ARAB</span>إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ</div>
+              <div class="id-block"><span class="lang-pill lang-id">ARTI</span>"Sesungguhnya dalam penciptaan langit dan bumi, dan pergantian malam dan siang terdapat tanda-tanda bagi orang-orang yang berakal (Ulul Albab)." (Q.S. Ali-Imran: 190)</div>
+            </div>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 2: Demokrasi",
+        tag: "BAB 2 • Q.S. ALI-IMRAN: 159",
+        title: "Demokrasi dan Sikap Lemah Lembut dalam Musyawarah",
+        html: `
+          <div class="book-section">
+            <h4>1. Kandungan Utama Q.S. Ali-Imran: 159</h4>
+            <p style="font-size:13.5px;">Ayat ini menegaskan pentingnya: bersikap lemah lembut, memaafkan kesalahan, memohonkan ampun, bermusyawarah mufakat, serta bertawakal kepada Allah.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 3: Hari Akhir",
+        tag: "BAB 3 • AKIDAH & KONTROL DIRI",
+        title: "Macam-Macam Nafsu, Hari Akhir & Tanggung Jawab",
+        html: `
+          <div class="book-section">
+            <h4>1. Tiga Tingkatan Nafsu Manusia</h4>
+            <ul style="padding-left:18px; font-size:13.5px;">
+              <li><b>Nafsu Ammarah:</b> Dorongan kuat menuju keburukan/maksiat.</li>
+              <li><b>Nafsu Lawwamah:</b> Jiwa yang mulai sadar dan mencela diri saat berbuat salah.</li>
+              <li><b>Nafsu Mutmainnah:</b> Jiwa yang tenang, tenteram, dan patuh pada ridai Allah.</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 4: Waris",
+        tag: "BAB 4 • FIKIH MAWARIS",
+        title: "Ketentuan Hukum Waris Islam (Ilmu Faraid)",
+        html: `
+          <div class="book-section">
+            <h4>1. Ketentuan Pokok Faraid</h4>
+            <p style="font-size:13.5px;">Selesaikan biaya jenazah, utang, dan wasiat sebelum harta dibagikan. Perbandingan bagian anak laki-laki dan perempuan adalah 2 : 1.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 5: Etika Kerja",
+        tag: "BAB 5 • AKHLAK PROFESIONAL",
+        title: "Integritas, Etos Kerja & Anti Gratifikasi",
+        html: `
+          <div class="book-section">
+            <h4>1. Etos Kerja Islami &amp; Antikorupsi</h4>
+            <p style="font-size:13.5px;">Bekerja menuntut profesionalisme (itqan). Pegawai berintegritas wajib menolak suap dan gratifikasi ilegal.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 6: Pernikahan",
+        tag: "BAB 6 • FIKIH MUNAKAHAT",
+        title: "Pernikahan dalam Islam",
+        html: `
+          <div class="book-section">
+            <h4>1. Keluarga Sakinah</h4>
+            <p style="font-size:13.5px;">Pernikahan bertujuan mewujudkan keluarga sakinah, mawaddah, wa rahmah berdasarkan Q.S. Ar-Rum: 21.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 7: Sejarah Islam",
+        tag: "BAB 7 • SEJARAH PERADABAN",
+        title: "Perkembangan Islam di Nusantara & Wali Songo",
+        html: `
+          <div class="book-section">
+            <h4>1. Strategi Dakwah Damai</h4>
+            <p style="font-size:13.5px;">Islam masuk melalui perdagangan dan tasawuf. Wali Songo berdakwah dengan memadukan kearifan lokal secara damai.</p>
+            <button class="btn-full accent" onclick="openPaibpPackagesFromBook()" style="margin-top:12px;">Selesai Membaca &rarr; Lanjut Latihan Soal PAIBP</button>
+          </div>
+        `
+      }
+    ];
+
+    window.openStudyBookPaibp = function(pageIndex) {
+      currentPaibpBookPage = Math.max(0, Math.min(BOOK_PAGES_PAIBP.length - 1, pageIndex || 0));
+      document.getElementById("bookHeaderSubTitle").textContent = "PAI & Budi Pekerti XII";
+      renderPaibpBookPage();
+      showView("viewBook");
+    };
+
+    function renderPaibpBookPage() {
+      const page = BOOK_PAGES_PAIBP[currentPaibpBookPage];
+      document.getElementById("bookPageBadge").textContent = `Hal ${currentPaibpBookPage + 1} / ${BOOK_PAGES_PAIBP.length}`;
+      document.getElementById("bookTocBar").innerHTML = BOOK_PAGES_PAIBP.map((p, idx) => `
+        <button class="toc-chip ${idx === currentPaibpBookPage ? "active" : ""}" onclick="openStudyBookPaibp(${idx})">${p.toc}</button>
+      `).join("");
+
+      const viewport = document.getElementById("bookViewport");
+      viewport.innerHTML = `<span class="book-chapter-tag">${page.tag}</span><h3 class="book-title">${page.title}</h3>${page.html}`;
+      viewport.scrollTop = 0;
+
+      document.getElementById("bookPrevBtn").disabled = currentPaibpBookPage === 0;
+      document.getElementById("bookPrevBtn").style.opacity = currentPaibpBookPage === 0 ? "0.45" : "1";
+      const nextBtn = document.getElementById("bookNextBtn");
+      if (currentPaibpBookPage === BOOK_PAGES_PAIBP.length - 1) {
+        nextBtn.textContent = "Mulai Latihan Soal PAIBP \u2192";
+        nextBtn.onclick = openPaibpPackagesFromBook;
+      } else {
+        nextBtn.textContent = "Hal. Berikutnya \u2192";
+        nextBtn.onclick = nextBookPage;
+      }
+    }
+
+    window.openPaibpPackagesFromBook = function() {
+      selectedMode = "quiz";
+      showView("viewPackages");
+    };
+
+    window.prevBookPage = function() {
+      if (currentSubject === "paibp") {
+        if (currentPaibpBookPage > 0) { currentPaibpBookPage--; renderPaibpBookPage(); }
+      } else {
+        if (currentBookPage > 0) { currentBookPage--; renderBookPage(); }
+      }
+    };
+
+    window.nextBookPage = function() {
+      if (currentSubject === "paibp") {
+        if (currentPaibpBookPage < BOOK_PAGES_PAIBP.length - 1) { currentPaibpBookPage++; renderPaibpBookPage(); }
+      } else {
+        if (currentBookPage < BOOK_PAGES.length - 1) { currentBookPage++; renderBookPage(); }
+      }
+    };
+
+    // =========================================================================
+    // QUESTION BANK: BAHASA INGGRIS & PAIBP
+    // =========================================================================
+    const CORE_QUESTIONS = [
+      {
+        topic: "NARRATIVE TEXT",
+        passage: "Long ago in West Kalimantan, Tumenggung Marubai and Bujang Beji fished along the Simpang River. While Marubai released small fish, Bujang Beji used poisonous tuba roots to catch every single fish.",
+        q: "What is the main conflict introduced in the passage above?",
+        opts: [
+          "Bujang Beji's greed and envy led him to poison the river ecosystem.",
+          "Tumenggung Marubai refused to share his fishing territory.",
+          "The villagers banned both men from fishing.",
+          "A severe drought dried up the river."
+        ],
+        ans: 0,
+        whyRight: "Konflik utama muncul dari keserakahan Bujang Beji yang merusak ekosistem sungai.",
+        wrongDiag: { 1: "Marubai tidak melarang temannya.", 2: "Tidak ada larangan warga.", 3: "Bukan karena kekeringan." }
+      },
+      {
+        topic: "EXPOSITION TEXT",
+        passage: "Social media platforms allow instant connection. Moreover, small businesses rely on digital algorithms to reach global customers.",
+        q: "What is the grammatical function of 'Moreover'?",
+        opts: [
+          "An additive connective used to introduce a reinforcing argument.",
+          "A contrastive connective showing an opposite viewpoint.",
+          "A temporal connective indicating sequence.",
+          "A conditional conjunction."
+        ],
+        ans: 0,
+        whyRight: "'Moreover' berfungsi sebagai penambah dan penguat argumen.",
+        wrongDiag: { 1: "Bukan pertentangan.", 2: "Bukan urutan waktu.", 3: "Bukan syarat." }
+      },
+      {
+        topic: "DISCUSSION TEXT",
+        passage: "Nihiwatu Resort offers pristine beaches and tourism revenue. Nevertheless, exorbitant room rates make it inaccessible for ordinary travelers.",
+        q: "Why does the author use 'Nevertheless'?",
+        opts: [
+          "To shift smoothly from supporting arguments (pros) to opposing points (cons).",
+          "To emphasize high prices cause pristine beaches.",
+          "To list another advantage.",
+          "To conclude with a final recommendation."
+        ],
+        ans: 0,
+        whyRight: "Menghubungkan sisi positif (pro) ke sisi negatif (kontra).",
+        wrongDiag: { 1: "Bukan sebab akibat harga.", 2: "Bukan keuntungan.", 3: "Belum kesimpulan akhir." }
+      },
+      {
+        topic: "GRAMMAR",
+        passage: "",
+        q: "If Bujang Beji _____ offerings to the bears and termites earlier, they would not have gnawed down his tree.",
+        opts: ["had given", "gives", "gave", "would give"],
+        ans: 0,
+        whyRight: "Conditional Type 3 menggunakan klausa 'had + V3'.",
+        wrongDiag: { 1: "Untuk Type 1.", 2: "Untuk Type 2.", 3: "Salah struktur." }
+      }
+    ];
+
+    function buildBank(coreList, prefixId) {
+      const bank = [];
+      const prefixes = ["", "[Analisis] ", "[Uji Pemahaman] ", "[Evaluasi] "];
+      let idCounter = 1;
+      prefixes.forEach((pref, pIdx) => {
+        coreList.forEach((item, qIdx) => {
+          const shift = (pIdx + qIdx) % 4;
+          const rotatedOpts = [];
+          const newWrongDiag = {};
+          for (let i = 0; i < 4; i++) {
+            const origIdx = (i + shift) % 4;
+            rotatedOpts.push(item.opts[origIdx]);
+            if (origIdx !== item.ans) newWrongDiag[i] = item.wrongDiag[origIdx];
+          }
+          bank.push({
+            id: prefixId + "_" + idCounter++,
+            topic: item.topic,
+            passage: item.passage,
+            q: pref + item.q,
+            opts: rotatedOpts,
+            ans: (item.ans - shift + 4) % 4,
+            whyRight: item.whyRight,
+            wrongDiag: newWrongDiag
+          });
+        });
+      });
+      return bank;
+    }
+
+    const FULL_BANK = buildBank(CORE_QUESTIONS, "Q17");
+
+    const CORE_QUESTIONS_PAIBP = [
+      {
+        topic: "Q.S. ALI-IMRAN 190-191",
+        passage: "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ",
+        q: "Berdasarkan ayat di atas, siapakah yang dimaksud dengan 'Ulul Albab'?",
+        opts: [
+          "Orang-orang yang senantiasa berzikir dan berpikir kritis terhadap ciptaan Allah.",
+          "Golongan manusia yang hanya beribadah ritual tanpa sains.",
+          "Para ahli astronomi modern.",
+          "Kelompok yang mengasingkan diri."
+        ],
+        ans: 0,
+        whyRight: "Ulul Albab adalah orang berakal yang memadukan zikir dan tafakur.",
+        wrongDiag: { 1: "Tidak hanya ritual.", 2: "Bukan istilah khusus astronom modern.", 3: "Tidak mengasingkan diri." }
+      },
+      {
+        topic: "MUSYAWARAH & DEMOKRASI",
+        passage: "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ...",
+        q: "Sikap utama dalam Q.S. Ali-Imran ayat 159 saat menghadapi perbedaan adalah...",
+        opts: [
+          "Lemah lembut, pemaaf, memohonkan ampun, dan bermusyawarah.",
+          "Menolak dialog dan memberi sanksi berat.",
+          "Menyerahkan pada mayoritas mutlak.",
+          "Menjauhkan diri."
+        ],
+        ans: 0,
+        whyRight: "Ayat memerintahkan kelembutan, pemaafan, dan musyawarah.",
+        wrongDiag: { 1: "Nabi tidak bersikap keras.", 2: "Musyawarah mencari mufakat.", 3: "Islam mengajarkan persaudaraan." }
+      },
+      {
+        topic: "HUKUM WARIS ISLAM",
+        passage: "Harta bersih Rp 24.000.000. Ahli waris: Istri dan Anak Laki-laki.",
+        q: "Berapa bagian harta warisan yang diterima oleh sang Istri?",
+        opts: [
+          "Rp 3.000.000 (1/8 bagian karena ada anak)",
+          "Rp 6.000.000 (1/4 bagian)",
+          "Rp 12.000.000 (1/2 bagian)",
+          "Rp 4.000.000 (1/6 bagian)"
+        ],
+        ans: 0,
+        whyRight: "Adanya anak membuat bagian istri menjadi 1/8 (1/8 x 24 juta = 3 juta).",
+        wrongDiag: { 1: "1/4 jika tanpa anak.", 2: "Bukan hak istri.", 3: "Bagian orang tua." }
+      },
+      {
+        topic: "ETIKA KERJA & INTEGRITAS",
+        passage: "",
+        q: "Menolak pemberian hadiah/uang dari rekanan proyek demi menghindari konflik kepentingan mencerminkan...",
+        opts: [
+          "Penolakan gratifikasi dan menjunjung integritas kerja.",
+          "Menghambat birokrasi.",
+          "Penyalahgunaan wewenang.",
+          "Sikap berlebihan."
+        ],
+        ans: 0,
+        whyRight: "Menolak pemberian terkait jabatan adalah wujud penolakan gratifikasi.",
+        wrongDiag: { 1: "Bukan menghambat.", 2: "Justru mencegah penyalahgunaan.", 3: "Sikap sudah tepat." }
+      }
+    ];
+
+    const FULL_BANK_PAIBP = buildBank(CORE_QUESTIONS_PAIBP, "QPAI");
+
+    // =========================================================================
+    // NAVIGATION & UI CONTROLLERS
+    // =========================================================================
+    window.showView = function(viewId) {
+      ["viewHome", "viewAuth", "viewSubjects", "viewBook", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+        .forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.classList.add("hidden");
+        });
+      const target = document.getElementById(viewId);
+      if (target) target.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    window.goHome = function() {
+      stopTimer();
+      updateHeaderUI();
+      checkAutosaveBanner();
+      showView("viewHome");
+    };
+
+    function updateHeaderUI() {
+      const nameEl = document.getElementById("topUserName");
+      if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
+    }
+
+    window.checkUpdate = function() {
+      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") lengkap dengan Modul B. Inggris & PAIBP 2026.");
+    };
+
+    // Auth & Profile
+    window.openAuthModal = function(intent) {
+      pendingActionAfterAuth = intent;
+      selectedLoginUserId = null;
+      const pinBox = document.getElementById("pinVerifyBox");
+      if (pinBox) pinBox.classList.add("hidden");
+      const pinInput = document.getElementById("loginPinInput");
+      if (pinInput) pinInput.value = "";
+      renderExistingProfiles();
+      showView("viewAuth");
+    };
+
+    window.switchAuthTab = function(tab) {
+      document.getElementById("tabExisting").classList.toggle("active", tab === "existing");
+      document.getElementById("tabNew").classList.toggle("active", tab === "new");
+      document.getElementById("boxExisting").classList.toggle("hidden", tab !== "existing");
+      document.getElementById("boxNew").classList.toggle("hidden", tab !== "new");
+    };
+
+    function renderExistingProfiles() {
+      const listEl = document.getElementById("existingProfilesList");
+      if (!listEl) return;
+      const entries = Object.entries(allUsers || {});
+      if (entries.length === 0) {
+        listEl.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid terdaftar. Silakan buat profil baru.</div>';
+        return;
+      }
+      listEl.innerHTML = entries.map(([uid, u]) => `
+        <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="avatar-circle">${(u.name || "M").charAt(0).toUpperCase()}</div>
+            <div>
+              <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
+              <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
+            </div>
+          </div>
+          <span style="font-weight:800; color:var(--accent);">&rsaquo;</span>
+        </div>
+      `).join("");
+    }
+
+    window.selectProfileForLogin = function(uid) {
+      selectedLoginUserId = uid;
+      const user = allUsers[uid];
+      document.getElementById("pinPromptLabel").textContent = "Masukkan PIN 4 Digit untuk " + user.name;
+      document.getElementById("pinVerifyBox").classList.remove("hidden");
+      const pinInput = document.getElementById("loginPinInput");
+      pinInput.value = "";
+      pinInput.focus();
+    };
+
+    window.confirmLoginProfile = function() {
+      if (!selectedLoginUserId || !allUsers[selectedLoginUserId]) return;
+      const enteredPin = document.getElementById("loginPinInput").value.trim();
+      const targetUser = allUsers[selectedLoginUserId];
+      if (enteredPin !== String(targetUser.pin)) {
+        alert("PIN salah! Masukkan 4 digit PIN yang benar.");
+        return;
+      }
+      activeUser = { id: selectedLoginUserId, name: targetUser.name };
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      updateHeaderUI();
+      proceedAfterAuth();
+    };
+
+    window.registerNewProfile = async function() {
+      const name = document.getElementById("newNameInput").value.trim();
+      const pin = document.getElementById("newPinInput").value.trim();
+      if (name.length < 2) { alert("Masukkan nama lengkap minimal 2 huruf."); return; }
+      if (!/^\d{4}$/.test(pin)) { alert("PIN harus tepat 4 angka."); return; }
+      const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
+      const userPayload = { name, pin, createdAt: Date.now() };
+      allUsers[uid] = userPayload;
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      activeUser = { id: uid, name };
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      updateHeaderUI();
+
+      try { await set(ref(db, "students/" + uid), userPayload); } catch (e) { console.warn("Sync pending:", e); }
+      document.getElementById("newNameInput").value = "";
+      document.getElementById("newPinInput").value = "";
+      proceedAfterAuth();
+    };
+
+    function proceedAfterAuth() {
+      if (pendingActionAfterAuth === "modeSelect") showView("viewSubjects");
+      else if (pendingActionAfterAuth === "history") { renderHistory(); showView("viewHistory"); }
+      else goHome();
+    }
+
+    // =========================================================================
+    // QUIZ ENGINE & STRATIFIED RANDOMIZER
+    // =========================================================================
+    window.startQuiz = function(count) {
+      if (!activeUser) { openAuthModal("modeSelect"); return; }
+
+      const activeSourceBank = (currentSubject === "paibp") ? FULL_BANK_PAIBP : FULL_BANK;
+      const seenIds = new Set();
+      Object.values(allScores || {}).forEach(att => {
+        if (att.userId === activeUser.id && Array.isArray(att.questionIds)) {
+          att.questionIds.forEach(qid => seenIds.add(qid));
+        }
+      });
+
+      const topics = [...new Set(activeSourceBank.map(q => q.topic))];
+      const perTopic = Math.floor(count / topics.length);
+      let selected = [];
+
+      topics.forEach(t => {
+        const pool = activeSourceBank.filter(q => q.topic === t);
+        const unseen = shuffle(pool.filter(q => !seenIds.has(q.id)));
+        const seen = shuffle(pool.filter(q => seenIds.has(q.id)));
+        selected.push(...[...unseen, ...seen].slice(0, perTopic));
+      });
+
+      while (selected.length < count) {
+        const extra = shuffle(activeSourceBank);
+        selected.push(...extra.slice(0, count - selected.length));
+      }
+
+      selected = shuffle(selected);
+
+      activeQuiz = {
+        userId: activeUser.id,
+        userName: activeUser.name,
+        subject: currentSubject,
+        packageSize: count,
+        questions: selected,
+        answers: {},
+        flags: {},
+        currentIndex: 0,
+        elapsedSeconds: 0,
+        startedAt: Date.now()
+      };
+
+      saveAutosave();
+      startTimer();
+      renderQuizQuestion();
+      showView("viewQuiz");
+    };
+
+    function saveAutosave() {
+      if (activeQuiz) localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
+    }
+
+    function checkAutosaveBanner() {
+      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
+      const banner = document.getElementById("resumeBanner");
+      if (!banner) return;
+      if (!savedRaw) { banner.classList.add("hidden"); return; }
+      try {
+        const parsed = JSON.parse(savedRaw);
+        const answeredCount = Object.keys(parsed.answers || {}).length;
+        document.getElementById("resumeInfo").textContent = `${parsed.userName} • Paket ${parsed.packageSize} Soal (Terjawab ${answeredCount}/${parsed.packageSize})`;
+        banner.classList.remove("hidden");
+      } catch (e) { banner.classList.add("hidden"); }
+    }
+
+    window.resumeSession = function() {
+      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
+      if (!savedRaw) return;
+      activeQuiz = JSON.parse(savedRaw);
+      currentSubject = activeQuiz.subject || "bing";
+      activeUser = { id: activeQuiz.userId, name: activeQuiz.userName };
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      updateHeaderUI();
+      startTimer();
+      renderQuizQuestion();
+      showView("viewQuiz");
+    };
+
+    function startTimer() {
+      stopTimer();
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        if (!activeQuiz) return;
+        activeQuiz.elapsedSeconds++;
+        updateTimerDisplay();
+        if (activeQuiz.elapsedSeconds % 5 === 0) saveAutosave();
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    }
+
+    function updateTimerDisplay() {
+      const tm = document.getElementById("quizTimer");
+      if (tm && activeQuiz) tm.textContent = formatDuration(activeQuiz.elapsedSeconds);
+    }
+
+    function renderQuizQuestion() {
+      if (!activeQuiz) return;
+      const idx = activeQuiz.currentIndex;
+      const total = activeQuiz.questions.length;
+      const qObj = activeQuiz.questions[idx];
+
+      document.getElementById("quizProgressLabel").textContent = `Soal ${idx + 1} / ${total}`;
+      const answeredCount = Object.keys(activeQuiz.answers).length;
+      document.getElementById("quizProgressFill").style.width = `${(answeredCount / total) * 100}%`;
+
+      document.getElementById("qTopic").textContent = qObj.topic;
+      const passageEl = document.getElementById("qPassage");
+      if (qObj.passage && qObj.passage.trim() !== "") {
+        passageEl.textContent = qObj.passage;
+        passageEl.classList.remove("hidden");
+      } else {
+        passageEl.classList.add("hidden");
+      }
+
+      document.getElementById("qPrompt").textContent = `${idx + 1}. ${qObj.q}`;
+
+      const letters = ["A", "B", "C", "D"];
+      const userAns = activeQuiz.answers[idx];
+      document.getElementById("qOptions").innerHTML = qObj.opts.map((optText, optIdx) => `
+        <button class="opt-btn ${userAns === optIdx ? "selected" : ""}" onclick="selectOption(${optIdx})">
+          <span class="opt-letter">${letters[optIdx]}</span>
+          <span>${escapeHtml(optText)}</span>
+        </button>
+      `).join("");
+
+      document.getElementById("btnFlag").classList.toggle("active", !!activeQuiz.flags[idx]);
+      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai & Nilai \u2713" : "Berikutnya \u2192";
+
+      document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
+        const cls = ["q-dot"];
+        if (activeQuiz.answers[i] !== undefined) cls.push("answered");
+        if (activeQuiz.flags[i]) cls.push("flagged");
+        if (i === idx) cls.push("current");
+        return `<button class="${cls.join(" ")}" onclick="jumpQuestion(${i})">${i + 1}</button>`;
+      }).join("");
+    }
+
+    window.selectOption = function(optIdx) {
+      if (!activeQuiz) return;
+      activeQuiz.answers[activeQuiz.currentIndex] = optIdx;
+      saveAutosave();
+      renderQuizQuestion();
+    };
+
+    window.toggleFlag = function() {
+      if (!activeQuiz) return;
+      activeQuiz.flags[activeQuiz.currentIndex] = !activeQuiz.flags[activeQuiz.currentIndex];
+      saveAutosave();
+      renderQuizQuestion();
+    };
+
+    window.prevQuestion = function() {
+      if (!activeQuiz || activeQuiz.currentIndex === 0) return;
+      activeQuiz.currentIndex--;
+      saveAutosave();
+      renderQuizQuestion();
+    };
+
+    window.nextQuestion = function() {
+      if (!activeQuiz) return;
+      if (activeQuiz.currentIndex < activeQuiz.questions.length - 1) {
+        activeQuiz.currentIndex++;
+        saveAutosave();
+        renderQuizQuestion();
+      } else {
+        confirmFinishQuiz();
+      }
+    };
+
+    window.jumpQuestion = function(idx) {
+      if (!activeQuiz) return;
+      activeQuiz.currentIndex = idx;
+      saveAutosave();
+      renderQuizQuestion();
+    };
+
+    window.confirmFinishQuiz = function() {
+      if (!activeQuiz) return;
+      const total = activeQuiz.questions.length;
+      const answered = Object.keys(activeQuiz.answers).length;
+      const msg = answered < total ? `Baru dijawab ${answered} dari ${total} soal. Yakin ingin mengakhiri sekarang?` : "Semua soal sudah terjawab. Kumpulkan jawaban sekarang?";
+      if (!confirm(msg)) return;
+      finalizeQuiz();
+    };
+
+    async function finalizeQuiz() {
+      stopTimer();
+      const total = activeQuiz.questions.length;
+      let correctCount = 0;
+
+      const itemsReview = activeQuiz.questions.map((qObj, idx) => {
+        const userAns = activeQuiz.answers[idx] !== undefined ? activeQuiz.answers[idx] : null;
+        const isCorrect = userAns === qObj.ans;
+        if (isCorrect) correctCount++;
+        return {
+          id: qObj.id, topic: qObj.topic, passage: qObj.passage, q: qObj.q,
+          opts: qObj.opts, ans: qObj.ans, userAns, isCorrect,
+          whyRight: qObj.whyRight, wrongDiag: qObj.wrongDiag
+        };
+      });
+
+      const score = Math.round((correctCount / total) * 100);
+      const attemptId = "att_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
+      const attemptRecord = {
+        id: attemptId, userId: activeQuiz.userId, userName: activeQuiz.userName,
+        subject: activeQuiz.subject || "bing",
+        packageSize: total, score, correctCount, totalQuestions: total,
+        durationSeconds: activeQuiz.elapsedSeconds, finishedAt: Date.now(),
+        questionIds: activeQuiz.questions.map(q => q.id), items: itemsReview
+      };
+
+      allScores[attemptId] = attemptRecord;
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.removeItem(LS_SESSION_KEY);
+      lastCompletedAttempt = attemptRecord;
+      activeQuiz = null;
+
+      try { await set(ref(db, "attempts/" + attemptId), attemptRecord); } catch (e) { console.warn("Offline cached:", e); }
+      displayResultScreen(attemptRecord);
+    }
+
+    function displayResultScreen(record) {
+      lastCompletedAttempt = record;
+      document.getElementById("resScore").textContent = record.score;
+      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} \u2022 Waktu ${formatDuration(record.durationSeconds)}`;
+      renderReviewList("all");
+      showView("viewResult");
+    }
+
+    window.renderReviewList = function(filterMode) {
+      document.getElementById("revAllBtn").classList.toggle("active", filterMode === "all");
+      document.getElementById("revWrongBtn").classList.toggle("active", filterMode === "wrong");
+
+      if (!lastCompletedAttempt) return;
+      const letters = ["A", "B", "C", "D"];
+      const filtered = lastCompletedAttempt.items.filter(it => filterMode === "all" ? true : !it.isCorrect);
+      const container = document.getElementById("reviewContainer");
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--success); font-weight:700;">Luar biasa! Tidak ada jawaban yang salah.</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map((it, idx) => {
+        const userChoiceText = it.userAns !== null ? `${letters[it.userAns]}. ${escapeHtml(it.opts[it.userAns])}` : "Tidak dijawab";
+        const rightChoiceText = `${letters[it.ans]}. ${escapeHtml(it.opts[it.ans])}`;
+        const wrongSpecific = (it.userAns !== null && !it.isCorrect && it.wrongDiag && it.wrongDiag[it.userAns])
+          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}):</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>` : "";
+
+        return `
+          <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
+            <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+              <span class="topic-tag" style="margin:0;">${it.topic}</span>
+              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "\u2713 BENAR" : "\u2717 SALAH"}</span>
+            </div>
+            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
+            <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
+            <div style="font-size:13px; color:var(--success);"><strong>Kunci Jawaban:</strong> ${rightChoiceText}</div>
+            ${wrongSpecific}
+            <div class="diag-box right"><strong>Pembahasan Konsep:</strong> ${escapeHtml(it.whyRight)}</div>
+          </div>
+        `;
+      }).join("");
+    };
+
+    window.openHistoryView = function() {
+      if (!activeUser) { openAuthModal("history"); return; }
+      renderHistory();
+      showView("viewHistory");
+    };
+
+    function renderHistory() {
+      if (!activeUser) return;
+      document.getElementById("historyOwnerTitle").textContent = "History: " + activeUser.name;
+      const myAttempts = Object.values(allScores || {}).filter(a => a.userId === activeUser.id).sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
+      const container = document.getElementById("historyList");
+
+      if (myAttempts.length === 0) {
+        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada riwayat pengerjaan untuk profil ini.</div>';
+        return;
+      }
+
+      container.innerHTML = myAttempts.map(att => {
+        const subjBadge = att.subject === "paibp" ? "PAIBP" : "B. Inggris";
+        const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+        return `
+          <div class="rank-row" style="cursor:pointer;" onclick="openPastAttempt('${att.id}')">
+            <div>
+              <div style="font-weight:800; font-size:14.5px;">[${subjBadge}] Paket ${att.packageSize} Soal &bull; Skor ${att.score}</div>
+              <div style="font-size:12px; color:var(--muted);">${dateStr} &bull; Waktu ${formatDuration(att.durationSeconds)}</div>
+            </div>
+            <span style="font-size:12px; font-weight:800; color:var(--accent);">Review &rsaquo;</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.openPastAttempt = function(attemptId) {
+      const record = allScores[attemptId];
+      if (record && activeUser && record.userId === activeUser.id) displayResultScreen(record);
+    };
+
+    window.openRankingView = function() {
+      switchRankTab(currentRankPackage);
+      showView("viewRanking");
+    };
+
+    window.switchRankTab = function(pkgSize) {
+      currentRankPackage = pkgSize;
+      [30, 40, 50].forEach(sz => document.getElementById("rk" + sz).classList.toggle("active", sz === pkgSize));
+      renderRanking(pkgSize);
+    };
+
+    function renderRanking(pkgSize) {
+      const attempts = Object.values(allScores || {}).filter(a => Number(a.packageSize) === pkgSize);
+      const bestByStudent = {};
+      attempts.forEach(att => {
+        const existing = bestByStudent[att.userId];
+        if (!existing || att.score > existing.score || (att.score === existing.score && att.durationSeconds < existing.durationSeconds)) {
+          bestByStudent[att.userId] = att;
+        }
+      });
+      const ranked = Object.values(bestByStudent).sort((a, b) => b.score !== a.score ? b.score - a.score : a.durationSeconds - b.durationSeconds);
+      const listEl = document.getElementById("rankingList");
+
+      if (ranked.length === 0) {
+        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada data nilai untuk kategori <b>${pkgSize} Soal</b>.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = ranked.map((r, idx) => {
+        const subjBadge = r.subject === "paibp" ? "PAIBP" : "B. Inggris";
+        return `
+          <div class="rank-row">
+            <div style="display:flex; align-items:center; gap:11px;">
+              <div class="rank-num">${idx + 1}</div>
+              <div>
+                <div style="font-weight:800; font-size:14.5px;">${escapeHtml(r.userName)} <span style="font-size:11px; color:var(--accent);">(${subjBadge})</span></div>
+                <div style="font-size:12px; color:var(--muted);">Waktu: ${formatDuration(r.durationSeconds)}</div>
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:18px; font-weight:900; color:var(--primary);">${r.score}</div>
+              <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function formatDuration(sec) {
+      const m = Math.floor((sec || 0) / 60);
+      const s = (sec || 0) % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    window.addEventListener("beforeunload", (e) => {
+      if (activeQuiz) { saveAutosave(); e.preventDefault(); e.returnValue = ""; }
+    });
+
+    updateHeaderUI();
+    checkAutosaveBanner();
   </script>
 </body>
 </html>
