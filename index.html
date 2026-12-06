@@ -3,308 +3,127 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.9.1 Clean)</title>
+  <title>LATIHAN SOAL UJIAN — PSAS &amp; ASAS 2026 (v1.9.0 Clean)</title>
   <meta name="theme-color" content="#0f172a" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f1f5f9%22%2C%22theme_color%22%3A%22%230f172a%22%7D" />
   <style>
     :root {
-      --bg: #f1f5f9;
-      --surface: #ffffff;
-      --primary: #0f172a;
-      --primary-hover: #1e293b;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-      --success: #059669;
-      --success-soft: #ecfdf5;
-      --warning: #d97706;
-      --warning-soft: #fffbeb;
-      --danger: #dc2626;
-      --danger-soft: #fef2f2;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --radius: 18px;
-      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+      --bg: #f1f5f9; --surface: #ffffff; --primary: #0f172a; --accent: #2563eb;
+      --accent-soft: #eff6ff; --success: #059669; --success-soft: #ecfdf5;
+      --warning: #d97706; --warning-soft: #fffbeb; --danger: #dc2626;
+      --danger-soft: #fef2f2; --text: #0f172a; --muted: #64748b; --border: #e2e8f0;
+      --radius: 18px; --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.58; min-height: 100vh;
-      display: flex; flex-direction: column;
-    }
-
-    .app-shell {
-      width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 16px 48px;
-      flex: 1; display: flex; flex-direction: column;
-    }
-
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      margin-bottom: 18px; padding: 10px 14px; background: var(--surface);
-      border-radius: 14px; border: 1px solid var(--border);
-      box-shadow: 0 2px 8px rgba(15,23,42,0.03);
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.58; min-height: 100vh; display: flex; flex-direction: column; }
+    .app-shell { width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 16px 48px; flex: 1; display: flex; flex-direction: column; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; padding: 10px 14px; background: var(--surface); border-radius: 14px; border: 1px solid var(--border); }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; cursor: pointer; }
-    .brand-badge {
-      width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: #fff;
-      display: grid; place-items: center; font-weight: 800; font-size: 13px;
-    }
-    .profile-pill {
-      display: flex; align-items: center; gap: 8px; background: #f8fafc; border: 1px solid var(--border);
-      padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
-    }
+    .brand-badge { width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 13px; }
+    .profile-pill { display: flex; align-items: center; gap: 8px; background: #f8fafc; border: 1px solid var(--border); padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
     .dot-online { width: 8px; height: 8px; border-radius: 50%; background: var(--warning); }
     .dot-online.connected { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
-    .btn-mini {
-      border: none; background: var(--border); color: var(--text);
-      padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
-    }
-
+    .btn-mini { border: none; background: var(--border); color: var(--text); padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer; }
     .status-strip { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 6px 0 20px; }
-    .conn-badge {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-      font-size: 11px; font-weight: 800; text-transform: uppercase;
-      background: var(--warning-soft); color: var(--warning); border: 1px solid #fde68a;
-    }
+    .conn-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 11px; font-weight: 800; text-transform: uppercase; background: var(--warning-soft); color: var(--warning); border: 1px solid #fde68a; }
     .conn-badge.online { background: var(--success-soft); color: var(--success); border-color: #a7f3d0; }
-    .ver-btn {
-      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
-      font-size: 11.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
-    }
-
     .hero { text-align: center; margin-bottom: 24px; }
     .hero h1 { font-size: 28px; font-weight: 900; color: var(--primary); margin-bottom: 8px; }
     .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
-
     .menu-stack { display: flex; flex-direction: column; gap: 12px; }
-    .menu-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 18px 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
-      display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .menu-card:hover { border-color: var(--accent); }
-    .menu-card:active { transform: scale(0.985); }
+    .menu-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: space-between; gap: 14px; }
     .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
     .menu-card.primary-card p { color: #cbd5e1; }
-    .menu-icon {
-      width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
-      font-size: 20px; flex-shrink: 0; background: rgba(255,255,255,0.14);
-    }
+    .menu-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-size: 20px; flex-shrink: 0; background: rgba(255,255,255,0.14); }
     .menu-card:not(.primary-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
     .menu-card:not(.primary-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
-    .menu-card:not(.primary-card) .menu-icon.red { background: var(--danger-soft); color: var(--danger); }
-    .menu-card:not(.primary-card) .menu-icon.green { background: var(--success-soft); color: var(--success); }
     .menu-info { flex: 1; }
     .menu-info h2 { font-size: 16.5px; font-weight: 800; line-height: 1.3; }
     .menu-info p { font-size: 13px; color: var(--muted); margin-top: 3px; }
     .chevron { font-size: 20px; opacity: 0.65; font-weight: 700; }
-
-    .resume-card {
-      background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: var(--radius);
-      padding: 16px 18px; margin-bottom: 16px; box-shadow: var(--shadow);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .resume-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 2px; }
-    .resume-card p { font-size: 12px; color: #dbeafe; }
-    .btn-resume {
-      background: #fff; color: #1e3a8a; border: none; padding: 9px 14px; border-radius: 11px;
-      font-weight: 800; font-size: 12.5px; cursor: pointer; white-space: nowrap;
-    }
-
-    .panel {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 20px; box-shadow: var(--shadow);
-    }
-    .panel-header {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
-    }
+    .resume-card { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: var(--radius); padding: 16px 18px; margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .btn-resume { background: #fff; color: #1e3a8a; border: none; padding: 9px 14px; border-radius: 11px; font-weight: 800; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+    .panel-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
     .panel-title { font-size: 17px; font-weight: 800; }
-    .btn-back {
-      background: #f1f5f9; border: 1px solid var(--border); color: var(--text);
-      padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
-    }
-
-    .subject-hub { display: flex; flex-direction: column; gap: 12px; }
-    .hub-card {
-      background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px;
-      padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-      transition: all 0.15s ease;
-    }
-    .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
-
-    .kisi-container { display: flex; flex-direction: column; gap: 14px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
-    .kisi-group-card {
-      background: #f8fafc; border: 1px solid var(--border); border-radius: 15px; padding: 16px;
-    }
-    .kisi-group-header {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dashed #cbd5e1;
-    }
-    .kisi-group-header h4 { font-size: 15px; font-weight: 800; color: var(--primary); }
-    .kisi-tag {
-      display: inline-block; background: var(--accent-soft); color: var(--accent);
-      font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
-    }
-    .kisi-tag.red { background: var(--danger-soft); color: var(--danger); }
-    .kisi-overview { font-size: 13px; color: #334155; font-weight: 600; margin-bottom: 10px; }
-    .kisi-sublist { list-style: none; display: flex; flex-direction: column; gap: 7px; }
-    .kisi-sublist li {
-      position: relative; padding-left: 16px; font-size: 13px; color: var(--muted); line-height: 1.5;
-    }
-    .kisi-sublist li::before {
-      content: "•"; position: absolute; left: 2px; top: 0; color: var(--accent); font-weight: 900;
-    }
-    .kisi-sublist li strong { color: var(--text); }
-
+    .btn-back { background: #f1f5f9; border: 1px solid var(--border); color: var(--text); padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
-    .input {
-      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border);
-      font-size: 14.5px; font-family: inherit; background: #f8fafc; color: var(--text);
-    }
-    .input:focus { outline: none; border-color: var(--accent); background: #fff; }
-    .btn-full {
-      width: 100%; padding: 13px; border-radius: 12px; border: none; background: var(--primary);
-      color: #fff; font-size: 14.5px; font-weight: 800; cursor: pointer; margin-top: 4px;
-    }
+    .input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border); font-size: 14.5px; background: #f8fafc; color: var(--text); }
+    .btn-full { width: 100%; padding: 13px; border-radius: 12px; border: none; background: var(--primary); color: #fff; font-size: 14.5px; font-weight: 800; cursor: pointer; margin-top: 4px; }
     .btn-full.accent { background: var(--accent); }
-
     .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
-    .profile-item {
-      display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
-      border-radius: 12px; border: 1px solid var(--border); background: #f8fafc; cursor: pointer;
-    }
-    .profile-item:hover { border-color: var(--accent); background: var(--accent-soft); }
-    .avatar-circle {
-      width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff;
-      display: grid; place-items: center; font-weight: 800; font-size: 14px;
-    }
-
+    .profile-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: #f8fafc; cursor: pointer; }
+    .avatar-circle { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
-    .pkg-card {
-      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff;
-      cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-      transition: all 0.15s ease;
-    }
-    .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
-
-    .quiz-meta {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      background: var(--surface); padding: 12px 14px; border-radius: 14px;
-      border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700;
-    }
+    .quiz-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700; }
     .progress-track { width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
     .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
-
-    .topic-tag {
-      display: inline-block; background: var(--accent-soft); color: var(--accent);
-      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
-      text-transform: uppercase; margin-bottom: 10px;
-    }
-    .passage-box {
-      background: #f8fafc; border-left: 3.5px solid var(--accent); padding: 13px 15px;
-      border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line;
-    }
+    .topic-tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; margin-bottom: 10px; }
+    .passage-box { background: #f8fafc; border-left: 3.5px solid var(--accent); padding: 13px 15px; border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line; }
     .q-text { font-size: 15.5px; font-weight: 700; color: var(--primary); margin-bottom: 14px; }
-
     .options-list { display: flex; flex-direction: column; gap: 10px; }
-    .opt-btn {
-      width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px;
-      border: 1.5px solid var(--border); background: #fff; color: var(--text);
-      font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: flex-start; gap: 11px;
-    }
+    .opt-btn { width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px; border: 1.5px solid var(--border); background: #fff; color: var(--text); font-size: 14px; cursor: pointer; display: flex; align-items: flex-start; gap: 11px; }
     .opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
-    .opt-letter {
-      width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9;
-      display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0;
-    }
+    .opt-letter { width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9; display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0; }
     .opt-btn.selected .opt-letter { background: var(--accent); color: #fff; }
-
     .quiz-nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; margin-top: 18px; }
     .btn-nav { padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 13.5px; cursor: pointer; }
     .btn-nav.next { background: var(--primary); color: #fff; border-color: var(--primary); }
     .btn-nav.flag.active { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
-
-    .q-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
-      gap: 7px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
-    }
+    .q-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 7px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
     .q-dot { height: 36px; border-radius: 9px; border: 1px solid var(--border); background: #fff; font-size: 12px; font-weight: 700; cursor: pointer; }
     .q-dot.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
     .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
     .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
-
     .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
     .tab-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent; font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer; }
     .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
-
-    .rank-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); margin-bottom: 9px; background: #fff;
-    }
+    .rank-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); margin-bottom: 9px; background: #fff; }
     .rank-num { width: 30px; height: 30px; border-radius: 9px; background: #f1f5f9; display: grid; place-items: center; font-weight: 900; font-size: 13px; flex-shrink: 0; }
-    .rank-row:nth-child(1) .rank-num { background: #fef3c7; color: #b45309; }
-    .rank-row:nth-child(2) .rank-num { background: #e2e8f0; color: #334155; }
-    .rank-row:nth-child(3) .rank-num { background: #ffedd5; color: #c2410c; }
-
-    .btn-del-item {
-      border: 1px solid #fecaca; background: var(--danger-soft); color: var(--danger);
-      padding: 6px 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; cursor: pointer;
-    }
-    .btn-del-item:hover { background: var(--danger); color: #fff; }
-
+    .btn-del-item { border: 1px solid #fecaca; background: var(--danger-soft); color: var(--danger); padding: 6px 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; cursor: pointer; }
     .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
     .review-card.correct { border-left: 5px solid var(--success); }
     .review-card.wrong { border-left: 5px solid var(--danger); }
     .diag-box { margin-top: 10px; padding: 12px 14px; border-radius: 11px; font-size: 13px; }
     .diag-box.right { background: var(--success-soft); color: #064e3b; border: 1px solid #a7f3d0; }
     .diag-box.wrong { background: var(--danger-soft); color: #7f1d1d; border: 1px solid #fecaca; }
-
     .footer-credit { text-align: center; margin-top: auto; padding-top: 26px; font-size: 11.5px; color: var(--muted); font-weight: 600; }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
         <span>LATIHAN SOAL UJIAN</span>
       </div>
-      <div class="profile-pill" id="topProfilePill">
+      <div class="profile-pill">
         <span class="dot-online" id="topDot"></span>
         <span id="topUserName">Belum Masuk</span>
         <button class="btn-mini" onclick="openAuthModal('modeSelect')">Ganti</button>
       </div>
     </header>
 
-    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
-        <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.9.1 Clean (ES Modules)</span>
-        </button>
+        <button class="btn-mini" style="background:var(--surface); border:1px solid var(--border); color:var(--muted); padding:5px 12px; border-radius:999px;" onclick="alert('v1.9.0 Clean - ES Modules Active')">v1.9.0 Clean</button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan bank soal modular yang bersih dan terdistribusi.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan bank soal modular berkapasitas besar.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
         <div>
           <h3>Sesi Belum Selesai</h3>
-          <p id="resumeInfo">Terjawab 0 soal &bull; Otomatis tersimpan</p>
+          <p id="resumeInfo">Terjawab 0 soal • Otomatis tersimpan</p>
         </div>
         <button class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
       </div>
@@ -314,7 +133,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
+            <p>Akses kisi-kisi &amp; latihan tryout soal</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -341,18 +160,15 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
-    <!-- PROFILE AUTH VIEW -->
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
         <button class="btn-back" onclick="goHome()">&larr; Kembali</button>
       </div>
-
       <div class="tabs">
         <button class="tab-btn active" id="tabExisting" onclick="switchAuthTab('existing')">Profil Terdaftar</button>
         <button class="tab-btn" id="tabNew" onclick="switchAuthTab('new')">Buat Profil Baru</button>
       </div>
-
       <div id="boxExisting">
         <p style="font-size:13px; color:var(--muted); margin-bottom:8px;">Pilih nama kamu lalu masukkan PIN 4 digit:</p>
         <div class="profile-list" id="existingProfilesList">
@@ -366,7 +182,6 @@
           <button class="btn-full accent" onclick="confirmLoginProfile()">Masuk ke Profil</button>
         </div>
       </div>
-
       <div id="boxNew" class="hidden">
         <div class="form-group">
           <label>Nama Lengkap Murid</label>
@@ -380,7 +195,6 @@
       </div>
     </section>
 
-    <!-- CLEAN SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -388,70 +202,50 @@
       </div>
       <div class="menu-stack">
         <button class="menu-card" onclick="selectSubject('bindo')">
-          <div class="menu-icon red">&#128213;</div>
-          <div class="menu-info">
-            <h2>BAHASA INDONESIA</h2>
-          </div>
+          <div class="menu-icon" style="background:var(--danger-soft); color:var(--danger);">&#128213;</div>
+          <div class="menu-info"><h2>BAHASA INDONESIA</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
-
         <button class="menu-card" onclick="selectSubject('bing')">
           <div class="menu-icon blue">&#128218;</div>
-          <div class="menu-info">
-            <h2>B INGGRIS TINGKAT LANJUT</h2>
-          </div>
+          <div class="menu-info"><h2>B INGGRIS TINGKAT LANJUT</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
-
         <button class="menu-card" onclick="selectSubject('ppkn')">
-          <div class="menu-icon green">&#128214;</div>
-          <div class="menu-info">
-            <h2>PENDIDIKAN PANCASILA</h2>
-          </div>
+          <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
+          <div class="menu-info"><h2>PENDIDIKAN PANCASILA</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
       </div>
     </section>
 
-    <!-- SUBJECT HUB (KISI-KISI & LATIHAN SOAL) -->
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
         <button class="btn-back" onclick="showView('viewSubjects')">&larr; Pilih Mapel</button>
       </div>
-      <div class="subject-hub">
-        <div class="hub-card" onclick="openDetailedKisiKisi()">
-          <div style="display:flex; align-items:center; gap:14px;">
-            <div class="menu-icon blue">&#128221;</div>
-            <div>
-              <h3 style="font-size:16px; font-weight:800;">1. KISI-KISI RESMI UJIAN</h3>
-            </div>
-          </div>
+      <div class="menu-stack">
+        <div class="menu-card" onclick="openDetailedKisiKisi()">
+          <div class="menu-icon blue">&#128221;</div>
+          <div class="menu-info"><h2>1. KISI-KISI RESMI UJIAN</h2></div>
           <span class="chevron">&rsaquo;</span>
         </div>
-
-        <div class="hub-card" onclick="openCurrentPackages()">
-          <div style="display:flex; align-items:center; gap:14px;">
-            <div class="menu-icon amber">&#128337;</div>
-            <div>
-              <h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT</h3>
-            </div>
-          </div>
+        <div class="menu-card" onclick="openCurrentPackages()">
+          <div class="menu-icon amber">&#128337;</div>
+          <div class="menu-info"><h2>2. LATIHAN SOAL TRYOUT</h2></div>
           <span class="chevron">&rsaquo;</span>
         </div>
       </div>
     </section>
 
-    <!-- DETAILED KISI-KISI VIEW -->
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
         <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
-      <div class="kisi-container" id="kisiContentList"></div>
+      <div id="kisiContentList" style="display:flex; flex-direction:column; gap:14px; max-height:70vh; overflow-y:auto;"></div>
     </section>
 
-    <!-- CLEAN PACKAGE SELECTION VIEW -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -459,21 +253,20 @@
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
+          <h3>Paket Evaluasi Dasar</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(40)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
+          <h3>Paket Evaluasi Menengah</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(50)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Simulasi Penuh</h3>
+          <h3>Paket Simulasi Penuh</h3>
           <div class="pkg-badge">50 SOAL</div>
         </div>
       </div>
     </section>
 
-    <!-- QUIZ RUNNER VIEW -->
     <section id="viewQuiz" class="hidden">
       <div class="quiz-meta">
         <span id="quizProgressLabel">Soal 1 / 30</span>
@@ -481,45 +274,37 @@
         <button class="btn-mini" style="background:var(--danger-soft); color:var(--danger);" onclick="confirmFinishQuiz()">Selesai</button>
       </div>
       <div class="progress-track"><div class="progress-fill" id="quizProgressFill"></div></div>
-
       <div class="panel">
-        <span class="topic-tag" id="qTopic">MATERI UJIAN</span>
+        <span class="topic-tag" id="qTopic">MATERI</span>
         <div class="passage-box hidden" id="qPassage"></div>
-        <div class="q-text" id="qPrompt">Pertanyaan akan muncul di sini...</div>
+        <div class="q-text" id="qPrompt">Pertanyaan...</div>
         <div class="options-list" id="qOptions"></div>
-
         <div class="quiz-nav">
           <button class="btn-nav" onclick="prevQuestion()">&larr; Sebelumnya</button>
           <button class="btn-nav flag" id="btnFlag" onclick="toggleFlag()">Ragu</button>
           <button class="btn-nav next" id="btnNext" onclick="nextQuestion()">Berikutnya &rarr;</button>
         </div>
-
         <div class="q-grid" id="qNavigator"></div>
       </div>
     </section>
 
-    <!-- RESULT & REVIEW VIEW -->
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
         <button class="btn-back" onclick="goHome()">Beranda</button>
       </div>
-
       <div style="text-align:center; padding:18px; background:#f8fafc; border-radius:16px; border:1px solid var(--border); margin-bottom:16px;">
         <div style="font-size:12px; font-weight:800; color:var(--muted); text-transform:uppercase;">Skor Akhir Kamu</div>
-        <div id="resScore" style="font-size:44px; font-weight:900; color:var(--primary); line-height:1.1; margin:6px 0;">0</div>
-        <div id="resSummary" style="font-size:13px; color:var(--muted);">Benar 0 dari 30 &bull; Waktu 00:00</div>
+        <div id="resScore" style="font-size:44px; font-weight:900; color:var(--primary); margin:6px 0;">0</div>
+        <div id="resSummary" style="font-size:13px; color:var(--muted);">Benar 0 dari 30</div>
       </div>
-
       <div class="tabs">
         <button class="tab-btn active" id="revAllBtn" onclick="renderReviewList('all')">Semua Soal</button>
         <button class="tab-btn" id="revWrongBtn" onclick="renderReviewList('wrong')">Hanya yang Salah</button>
       </div>
-
       <div id="reviewContainer"></div>
     </section>
 
-    <!-- HISTORY VIEW WITH DELETE PER-PROFILE FEATURE -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
@@ -531,19 +316,16 @@
       <div id="historyList"></div>
     </section>
 
-    <!-- RANKING VIEW -->
     <section id="viewRanking" class="panel hidden">
       <div class="panel-header">
-        <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
+        <h2 class="panel-title">Peringkat Siswa</h2>
         <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
-
       <div class="tabs">
-        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
-        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
-        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
+        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">30 Soal</button>
+        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">40 Soal</button>
+        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">50 Soal</button>
       </div>
-
       <div id="rankingList"></div>
     </section>
   </div>
@@ -552,7 +334,7 @@
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
     
-    // Import bank soal dari file terpisah (ES Modules)
+    // Import bank soal terpisah (ES Modules)
     import { FULL_BANK_BINDO } from "./data-bindo.js";
     import { FULL_BANK_BING } from "./data-bing.js";
     import { FULL_BANK_PPKN } from "./data-ppkn.js";
@@ -578,52 +360,13 @@
     const db = getDatabase(app);
 
     let currentSubject = "bindo";
-
-    window.openSubjectSelection = function() {
-      if (!activeUser) { openAuthModal("modeSelect"); return; }
-      showView("viewSubjects");
-    };
-
-    window.selectSubject = function(subjectKey) {
-      currentSubject = subjectKey;
-      const titleEl = document.getElementById("hubTitle");
-      if (titleEl) {
-        if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
-        else if (subjectKey === "ppkn") titleEl.textContent = "PENDIDIKAN PANCASILA";
-        else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
-      }
-      showView("viewSubjectHub");
-    };
-
-    window.openDetailedKisiKisi = function() {
-      renderKisiKisiContent();
-      showView("viewKisiKisi");
-    };
-
-    window.openCurrentPackages = function() {
-      const pkgTitle = document.getElementById("pkgSubjectTitle");
-      if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
-        else if (currentSubject === "ppkn") pkgTitle.textContent = "PAKET SOAL • PENDIDIKAN PANCASILA";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
-      }
-      showView("viewPackages");
-    };
-
-    const APP_VERSION = "1.9.1";
-    const LS_USER_KEY = "sas_v191_active_user";
-    const LS_SESSION_KEY = "sas_v191_autosave";
-    const LS_USERS_CACHE = "sas_v191_users_cache";
-    const LS_SCORES_CACHE = "sas_v191_scores_cache";
-
-    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
-    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
-    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
+    let activeUser = JSON.parse(localStorage.getItem("sas_v190_user") || "null");
+    let allUsers = JSON.parse(localStorage.getItem("sas_v190_users") || "{}");
+    let allScores = JSON.parse(localStorage.getItem("sas_v190_scores") || "{}");
     let pendingActionAfterAuth = "modeSelect";
     let selectedLoginUserId = null;
     let currentRankPackage = 30;
     let lastCompletedAttempt = null;
-
     let activeQuiz = null;
     let timerInterval = null;
 
@@ -648,236 +391,19 @@
     onValue(ref(db, "students"), (snapshot) => {
       if (snapshot.exists()) {
         allUsers = snapshot.val();
-        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        localStorage.setItem("sas_v190_users", JSON.stringify(allUsers));
         renderExistingProfiles();
       }
     });
 
     onValue(ref(db, "attempts"), (snapshot) => {
       allScores = snapshot.exists() ? snapshot.val() : {};
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.setItem("sas_v190_scores", JSON.stringify(allScores));
       if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
       if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
     });
 
-    const KISI_PPKN_DATA = [
-      {
-        title: "1. Pancasila sebagai Ideologi Terbuka & Nilai Dasar",
-        badge: "Pancasila",
-        overview: "Menganalisis kedudukan Pancasila sebagai ideologi terbuka yang dinamis, nilai dasar, instrumental, dan praksis dalam kehidupan bernegara.",
-        subpoints: [
-          "<strong>Dimensi Ideologi Terbuka:</strong> Dimensi idealisme, normatif, dan fleksibilitas dalam menghadapi perkembangan zaman.",
-          "<strong>Penerapan Nilai Pancasila:</strong> Membedakan perwujudan nilai dasar (sila 1 s.d. 5), nilai instrumental (peraturan perundang-undangan), dan nilai praksis (kehidupan sehari-hari)."
-        ]
-      },
-      {
-        title: "2. Hak dan Kewajiban Warga Negara (UUD 1945)",
-        badge: "Konstitusi",
-        overview: "Mengkaji jaminan konstitusional hak dan kewajiban asasi warga negara dalam UUD NRI Tahun 1945 serta solusi atas pelanggarannya.",
-        subpoints: [
-          "<strong>Pasal-Pasal Strategis:</strong> Analisis pasal hak (Pasal 27, 28, 29, 30, 31, 34) dan kewajiban bela negara serta perpajakan.",
-          "<strong>Kasus Pelanggaran & Pengingkaran:</strong> Mengidentifikasi akar masalah dan upaya preventif serta represif penegakan hak dan kewajiban."
-        ]
-      },
-      {
-        title: "3. Demokrasi Pancasila & Dinamika Pelaksanaannya",
-        badge: "Demokrasi",
-        overview: "Mengevaluasi praktik kehidupan berdemokrasi di Indonesia dari masa ke masa serta prinsip kedaulatan rakyat.",
-        subpoints: [
-          "<strong>Prinsip Demokrasi Pancasila:</strong> Pengambilan keputusan melalui musyawarah mufakat, kebebasan bertanggung jawab, dan pemilu yang Luber Jurdil.",
-          "<strong>Indikator Demokratis:</strong> Menilai pelaksanaan budaya demokrasi di lingkungan sekolah, masyarakat, dan pemerintahan."
-        ]
-      },
-      {
-        title: "4. Sistem Hukum dan Peradilan di Indonesia",
-        badge: "Hukum & Keadilan",
-        overview: "Memahami perlindungan dan penegakan hukum demi terciptanya kedamaian dan keadilan sosial di tengah masyarakat.",
-        subpoints: [
-          "<strong>Peran Lembaga Peradilan:</strong> Kewenangan Mahkamah Agung, Mahkamah Konstitusi, dan Komisi Yudisial.",
-          "<strong>Perilaku Taat Hukum:</strong> Sanksi pelanggaran hukum dan peran masyarakat dalam pengawasan penegakan hukum."
-        ]
-      },
-      {
-        title: "5. Peran Indonesia dalam Perdamaian Dunia",
-        badge: "Hubungan Internasional",
-        overview: "Menelaah politik luar negeri bebas aktif Indonesia serta kontribusi nyata dalam organisasi internasional.",
-        subpoints: [
-          "<strong>Politik Luar Negeri Bebas Aktif:</strong> Makna dasar tidak memihak blok kekuatan tertentu namun aktif meredakan ketegangan global.",
-          "<strong>Peran Diplomatik:</strong> Kontribusi melalui KAA, Gerakan Non-Blok, ASEAN, dan Misi Pasukan Perdamaian PBB (Garuda)."
-        ]
-      },
-      {
-        title: "6. Ancaman terhadap Integrasi Nasional (Ipoleksosbudhankam)",
-        badge: "Ketahanan Nasional",
-        overview: "Mengidentifikasi berbagai bentuk ancaman, tantangan, hambatan, dan gangguan (ATHG) di bidang ideologi, politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
-        subpoints: [
-          "<strong>Ancaman Militer & Nir-Militer:</strong> Membedakan invasi, sabotase, spionase dengan ancaman berdimensi ideologi radikal dan disinformasi digital.",
-          "<strong>Dampak Disintegrasi:</strong> Risiko perpecahan bangsa akibat lunturnya nilai-nilai nasionalisme."
-        ]
-      },
-      {
-        title: "7. Strategi Mengatasi Ancaman & Memperkokoh NKRI",
-        badge: "Bela Negara",
-        overview: "Merumuskan strategi pertahanan negara dan partisipasi warga negara dalam upaya bela negara untuk memperkokoh NKRI.",
-        subpoints: [
-          "<strong>Sishankamrata:</strong> Sistem Pertahanan dan Keamanan Rakyat Semesta yang melibatkan seluruh komponen bangsa.",
-          "<strong>Partisipasi Bela Negara:</strong> Wujud kesadaran bela negara melalui pendidikan kewarganegaraan, pengabdian profesi, dan penanggulangan bencana."
-        ]
-      },
-      {
-        title: "8. Persatuan dan Kesatuan Bangsa dalam NKRI",
-        badge: "Wawasan Nusantara",
-        overview: "Memahami dinamika historis persatuan dan kesatuan bangsa dari masa revolusi kemerdekaan hingga era reformasi.",
-        subpoints: [
-          "<strong>Faktor Pendorong & Penghambat:</strong> Peran Pancasila, Sumpah Pemuda, dan Bhinneka Tunggal Ika dalam merekatkan keberagaman.",
-          "<strong>Semangat Kebangsaan:</strong> Menangkal sikap etnosentrisme, chauvinisme, dan intoleransi di ruang publik."
-        ]
-      }
-    ];
-
-    const KISI_BINDO_GROUPED = [
-      {
-        title: "1. Teks Editorial (Isu Aktual & Sikap Redaksi)",
-        badge: "No. 1 – 10",
-        overview: "Fokus pada pemahaman isi tajuk rencana media massa, pemilahan fakta-opini, serta kaidah kebahasaan persuasif-argumentatif.",
-        subpoints: [
-          "<strong>Gagasan Utama & Struktur:</strong> Menentukan ide pokok paragraf serta bagian struktur teks editorial.",
-          "<strong>Fakta vs Opini:</strong> Membedakan pernyataan faktual dengan penilaian atau prediksi redaksi.",
-          "<strong>Kaidah Kebahasaan:</strong> Mengenali rujukan kata ganti, konjungsi kausalitas, dan verba mental."
-        ]
-      },
-      {
-        title: "2. Novel & Karya Sastra",
-        badge: "No. 11 – 20",
-        overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel, gaya bahasa puitis, serta relevansinya.",
-        subpoints: [
-          "<strong>Nilai Kehidupan & Amanat:</strong> Mengidentifikasi nilai moral, sosial, dan merumuskan pesan pengarang.",
-          "<strong>Penokohan & Latar:</strong> Menentukan watak tokoh, bukti latar, dan sudut pandang penceritaan."
-        ]
-      },
-      {
-        title: "3. Teks Cerita Sejarah & Novel Sejarah",
-        badge: "No. 21 – 25",
-        overview: "Memahami alur kronologis peristiwa sejarah serta perpaduan fakta dengan imajinasi.",
-        subpoints: [
-          "<strong>Struktur & Kebahasaan:</strong> Mengidentifikasi orientasi, konflik, konjungsi temporal, dan kalimat bermakna lampau."
-        ]
-      },
-      {
-        title: "4. Surat Lamaran Pekerjaan",
-        badge: "No. 26 – 30",
-        overview: "Menguasai sistematika surat resmi pelamar kerja serta ketepatan ejaan EYD V.",
-        subpoints: [
-          "<strong>Sistematika & Penulisan:</strong> Penulisan alamat surat, pemerian identitas, dan kalimat pembuka/penutup yang efektif."
-        ]
-      },
-      {
-        title: "5. Teks Artikel Opini & Informasi",
-        badge: "No. 31 – 35",
-        overview: "Menelaah gagasan kritis penulis dalam artikel populer dan interpretasi data tabel.",
-        subpoints: [
-          "<strong>Masalah, Solusi & Kalimat Efektif:</strong> Menyunting kalimat tidak efektif dan menyimpulkan isi artikel."
-        ]
-      },
-      {
-        title: "6. Kritik Sastra dan Esai",
-        badge: "No. 36 – 40",
-        overview: "Membedakan ulasan objektif karya sastra dengan tulisan reflektif-personal.",
-        subpoints: [
-          "<strong>Objek Kajian:</strong> Membedakan fokus kritik sastra dan esai budaya."
-        ]
-      },
-      {
-        title: "7. Menyunting Kebahasaan & Daftar Pustaka",
-        badge: "No. 41 – 50",
-        overview: "Penerapan kaidah EYD V, kata baku, dan tata tulis referensi ilmiah.",
-        subpoints: [
-          "<strong>Ejaan & Daftar Pustaka:</strong> Penggunaan huruf kapital, tanda baca, penulisan kata baku, dan format pustaka."
-        ]
-      }
-    ];
-
-    const KISI_BING_DATA = [
-      {
-        title: "1. Narrative Text & Figurative Language",
-        badge: "Reading & Analysis",
-        overview: "Analyzing folk stories and narratives, sensory details, figurative language, and moral values.",
-        subpoints: [
-          "<strong>Structure & Conflict:</strong> Identifying Orientation, Complication, and Resolution.",
-          "<strong>Sensory Detail & Literary Devices:</strong> Recognizing sensory descriptions and personification."
-        ]
-      },
-      {
-        title: "2. Grammar: Conditional Sentences & Reported Speech",
-        badge: "Language Focus",
-        overview: "Mastering hypothetical conditional structures and direct-to-indirect speech transformations.",
-        subpoints: [
-          "<strong>Conditional If Type 1 & Type 3:</strong> Real and past unreal condition patterns.",
-          "<strong>Reported Speech:</strong> Accurate tense backshift rules."
-        ]
-      },
-      {
-        title: "3. Exposition, Discussion & Review Text",
-        badge: "Argumentative Texts",
-        overview: "Differentiating persuasive texts (Analytical/Hortatory), two-sided discussions, and reviews.",
-        subpoints: [
-          "<strong>Analytical vs Hortatory:</strong> Reiteration versus recommendation endings.",
-          "<strong>Discussion & Review:</strong> Contrast conjunctions and evaluative vocabulary."
-        ]
-      },
-      {
-        title: "4. Functional Texts (Job Application, News, Caption & Offering)",
-        badge: "Transactional & Functional",
-        overview: "Comprehending workplace correspondence, news items, visual captions, and offering help expressions.",
-        subpoints: [
-          "<strong>Job Application & News Item:</strong> Letter structure, news leads, and captions."
-        ]
-      }
-    ];
-
-    function renderGroupedKisi(listEl, groups, isRedTag) {
-      listEl.innerHTML = groups.map((g) => `
-        <div class="kisi-group-card">
-          <div class="kisi-group-header">
-            <h4>${escapeHtml(g.title)}</h4>
-            <span class="kisi-tag ${isRedTag ? "red" : ""}">${escapeHtml(g.badge)}</span>
-          </div>
-          <p class="kisi-overview">${escapeHtml(g.overview)}</p>
-          <ul class="kisi-sublist">
-            ${g.subpoints.map(sp => `<li>${sp}</li>`).join("")}
-          </ul>
-        </div>
-      `).join("");
-    }
-
-    window.renderKisiKisiContent = function() {
-      const titleEl = document.getElementById("kisiHeaderTitle");
-      const listEl = document.getElementById("kisiContentList");
-      if (!titleEl || !listEl) return;
-
-      if (currentSubject === "bindo") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
-        renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
-      } else if (currentSubject === "ppkn") {
-        titleEl.textContent = "KISI-KISI ASAS PENDIDIKAN PANCASILA KELAS XII";
-        renderGroupedKisi(listEl, KISI_PPKN_DATA, false);
-      } else {
-        titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
-        renderGroupedKisi(listEl, KISI_BING_DATA, false);
-      }
-    };
-
-    window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
-        .forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.classList.add("hidden");
-        });
-      const target = document.getElementById(viewId);
-      if (target) target.classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
-
+    // Eksposur global untuk event handler HTML (onclick)
     window.goHome = function() {
       stopTimer();
       updateHeaderUI();
@@ -885,22 +411,42 @@
       showView("viewHome");
     };
 
-    function updateHeaderUI() {
-      const nameEl = document.getElementById("topUserName");
-      if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
-    }
+    window.openSubjectSelection = function() {
+      if (!activeUser) { openAuthModal("modeSelect"); return; }
+      showView("viewSubjects");
+    };
 
-    window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + " Clean).");
+    window.selectSubject = function(subj) {
+      currentSubject = subj;
+      const title = document.getElementById("hubTitle");
+      if (title) {
+        if (subj === "bindo") title.textContent = "BAHASA INDONESIA";
+        else if (subj === "ppkn") title.textContent = "PENDIDIKAN PANCASILA";
+        else title.textContent = "B INGGRIS TINGKAT LANJUT";
+      }
+      showView("viewSubjectHub");
+    };
+
+    window.openDetailedKisiKisi = function() {
+      renderKisiKisiContent();
+      showView("viewKisiKisi");
+    };
+
+    window.openCurrentPackages = function() {
+      const title = document.getElementById("pkgSubjectTitle");
+      if (title) {
+        if (currentSubject === "bindo") title.textContent = "PAKET • BAHASA INDONESIA";
+        else if (currentSubject === "ppkn") title.textContent = "PAKET • PENDIDIKAN PANCASILA";
+        else title.textContent = "PAKET • B INGGRIS TINGKAT LANJUT";
+      }
+      showView("viewPackages");
     };
 
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
-      const pinBox = document.getElementById("pinVerifyBox");
-      if (pinBox) pinBox.classList.add("hidden");
-      const pinInput = document.getElementById("loginPinInput");
-      if (pinInput) pinInput.value = "";
+      document.getElementById("pinVerifyBox").classList.add("hidden");
+      document.getElementById("loginPinInput").value = "";
       renderExistingProfiles();
       showView("viewAuth");
     };
@@ -913,47 +459,40 @@
     };
 
     function renderExistingProfiles() {
-      const listEl = document.getElementById("existingProfilesList");
-      if (!listEl) return;
+      const list = document.getElementById("existingProfilesList");
+      if (!list) return;
       const entries = Object.entries(allUsers || {});
       if (entries.length === 0) {
-        listEl.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid terdaftar. Silakan buat profil baru.</div>';
+        list.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid. Buat baru di tab sebelah.</div>';
         return;
       }
-      listEl.innerHTML = entries.map(([uid, u]) => `
+      list.innerHTML = entries.map(([uid, u]) => `
         <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
           <div style="display:flex; align-items:center; gap:10px;">
             <div class="avatar-circle">${(u.name || "M").charAt(0).toUpperCase()}</div>
-            <div>
-              <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
-              <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
-            </div>
+            <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
           </div>
-          <span style="font-weight:800; color:var(--accent);">&rsaquo;</span>
+          <span style="color:var(--accent); font-weight:850;">&rsaquo;</span>
         </div>
       `).join("");
     }
 
     window.selectProfileForLogin = function(uid) {
       selectedLoginUserId = uid;
-      const user = allUsers[uid];
-      document.getElementById("pinPromptLabel").textContent = "Masukkan PIN 4 Digit untuk " + user.name;
+      document.getElementById("pinPromptLabel").textContent = "Masukkan PIN 4 Digit untuk " + allUsers[uid].name;
       document.getElementById("pinVerifyBox").classList.remove("hidden");
-      const pinInput = document.getElementById("loginPinInput");
-      pinInput.value = "";
-      pinInput.focus();
+      document.getElementById("loginPinInput").value = "";
+      document.getElementById("loginPinInput").focus();
     };
 
     window.confirmLoginProfile = function() {
       if (!selectedLoginUserId || !allUsers[selectedLoginUserId]) return;
-      const enteredPin = document.getElementById("loginPinInput").value.trim();
-      const targetUser = allUsers[selectedLoginUserId];
-      if (enteredPin !== String(targetUser.pin)) {
-        alert("PIN salah! Masukkan 4 digit PIN yang benar.");
-        return;
+      const pin = document.getElementById("loginPinInput").value.trim();
+      if (pin !== String(allUsers[selectedLoginUserId].pin)) {
+        alert("PIN Salah!"); return;
       }
-      activeUser = { id: selectedLoginUserId, name: targetUser.name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      activeUser = { id: selectedLoginUserId, name: allUsers[selectedLoginUserId].name };
+      localStorage.setItem("sas_v190_user", JSON.stringify(activeUser));
       updateHeaderUI();
       proceedAfterAuth();
     };
@@ -961,19 +500,16 @@
     window.registerNewProfile = async function() {
       const name = document.getElementById("newNameInput").value.trim();
       const pin = document.getElementById("newPinInput").value.trim();
-      if (name.length < 2) { alert("Masukkan nama lengkap minimal 2 huruf."); return; }
+      if (name.length < 2) { alert("Nama minimal 2 huruf."); return; }
       if (!/^\d{4}$/.test(pin)) { alert("PIN harus tepat 4 angka."); return; }
-      const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const userPayload = { name, pin, createdAt: Date.now() };
-      allUsers[uid] = userPayload;
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      const uid = "stu_" + Date.now();
+      const payload = { name, pin, createdAt: Date.now() };
+      allUsers[uid] = payload;
+      localStorage.setItem("sas_v190_users", JSON.stringify(allUsers));
       activeUser = { id: uid, name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem("sas_v190_user", JSON.stringify(activeUser));
       updateHeaderUI();
-
-      try { await set(ref(db, "students/" + uid), userPayload); } catch (e) { console.warn("Sync pending:", e); }
-      document.getElementById("newNameInput").value = "";
-      document.getElementById("newPinInput").value = "";
+      try { await set(ref(db, "students/" + uid), payload); } catch (e) {}
       proceedAfterAuth();
     };
 
@@ -985,62 +521,39 @@
 
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
-
-      const activeSourceBank = questionBanks[currentSubject] || FULL_BANK_BING;
-
-      const seenIds = new Set();
-      Object.values(allScores || {}).forEach(att => {
-        if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => seenIds.add(qid));
+      const bank = questionBanks[currentSubject] || FULL_BANK_BINDO;
+      const seen = new Set();
+      Object.values(allScores || {}).forEach(a => {
+        if (a.userId === activeUser.id && (a.subject || "bindo") === currentSubject && Array.isArray(a.questionIds)) {
+          a.questionIds.forEach(id => seen.add(id));
         }
       });
-
-      const unseenGlobal = activeSourceBank.filter(q => !seenIds.has(q.id));
-      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
-
-      const topics = [...new Set(activeSourceBank.map(q => q.topic))];
+      const unseen = bank.filter(q => !seen.has(q.id));
+      const effectiveSeen = unseen.length < count ? new Set() : seen;
+      const topics = [...new Set(bank.map(q => q.topic))];
       const perTopic = Math.max(1, Math.floor(count / topics.length));
       let selected = [];
-      const usedIds = new Set();
-
+      const used = new Set();
       topics.forEach(t => {
-        const pool = activeSourceBank.filter(q => q.topic === t);
-        const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.id)));
-        const seen = shuffle(pool.filter(q => effectiveSeen.has(q.id)));
-        const picked = [...unseen, ...seen].slice(0, perTopic);
-        picked.forEach(item => {
-          if (selected.length < count && !usedIds.has(item.id)) {
-            selected.push(item);
-            usedIds.add(item.id);
+        const pool = bank.filter(q => q.topic === t);
+        const uPool = shuffle(pool.filter(q => !effectiveSeen.has(q.id)));
+        const sPool = shuffle(pool.filter(q => effectiveSeen.has(q.id)));
+         [...uPool, ...sPool].slice(0, perTopic).forEach(item => {
+          if (selected.length < count && !used.has(item.id)) {
+            selected.push(item); used.add(item.id);
           }
         });
       });
-
       if (selected.length < count) {
-        const remainingUnseen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && !effectiveSeen.has(q.id)));
-        const remainingSeen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && effectiveSeen.has(q.id)));
-        const fillers = [...remainingUnseen, ...remainingSeen];
-        for (let i = 0; i < fillers.length && selected.length < count; i++) {
-          selected.push(fillers[i]);
-          usedIds.add(fillers[i].id);
-        }
+        shuffle(bank.filter(q => !used.has(q.id))).forEach(item => {
+          if (selected.length < count) { selected.push(item); used.add(item.id); }
+        });
       }
-
-      selected = shuffle(selected);
-
       activeQuiz = {
-        userId: activeUser.id,
-        userName: activeUser.name,
-        subject: currentSubject,
-        packageSize: count,
-        questions: selected,
-        answers: {},
-        flags: {},
-        currentIndex: 0,
-        elapsedSeconds: 0,
-        startedAt: Date.now()
+        userId: activeUser.id, userName: activeUser.name, subject: currentSubject,
+        packageSize: count, questions: shuffle(selected), answers: {}, flags: {},
+        currentIndex: 0, elapsedSeconds: 0, startedAt: Date.now()
       };
-
       saveAutosave();
       startTimer();
       renderQuizQuestion();
@@ -1048,30 +561,27 @@
     };
 
     function saveAutosave() {
-      if (activeQuiz) localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
+      if (activeQuiz) localStorage.setItem("sas_v190_save", JSON.stringify(activeQuiz));
     }
 
     function checkAutosaveBanner() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
+      const raw = localStorage.getItem("sas_v190_save");
       const banner = document.getElementById("resumeBanner");
       if (!banner) return;
-      if (!savedRaw) { banner.classList.add("hidden"); return; }
+      if (!raw) { banner.classList.add("hidden"); return; }
       try {
-        const parsed = JSON.parse(savedRaw);
-        const answeredCount = Object.keys(parsed.answers || {}).length;
-        const subjLabel = getSubjectBadgeName(parsed.subject);
-        document.getElementById("resumeInfo").textContent = `${parsed.userName} • [${subjLabel}] Paket ${parsed.packageSize} Soal (Terjawab ${answeredCount}/${parsed.packageSize})`;
+        const p = JSON.parse(raw);
+        document.getElementById("resumeInfo").textContent = `${p.userName} • Paket ${p.packageSize} Soal (${Object.keys(p.answers || {}).length}/${p.packageSize})`;
         banner.classList.remove("hidden");
       } catch (e) { banner.classList.add("hidden"); }
     }
 
     window.resumeSession = function() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
-      if (!savedRaw) return;
-      activeQuiz = JSON.parse(savedRaw);
+      const raw = localStorage.getItem("sas_v190_save");
+      if (!raw) return;
+      activeQuiz = JSON.parse(raw);
       currentSubject = activeQuiz.subject || "bindo";
       activeUser = { id: activeQuiz.userId, name: activeQuiz.userName };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       startTimer();
       renderQuizQuestion();
@@ -1079,13 +589,12 @@
     };
 
     function startTimer() {
-      stopTimer();
-      updateTimerDisplay();
+      if (timerInterval) clearInterval(timerInterval);
       timerInterval = setInterval(() => {
         if (!activeQuiz) return;
         activeQuiz.elapsedSeconds++;
-        updateTimerDisplay();
-        if (activeQuiz.elapsedSeconds % 5 === 0) saveAutosave();
+        const tm = document.getElementById("quizTimer");
+        if (tm) tm.textContent = formatDuration(activeQuiz.elapsedSeconds);
       }, 1000);
     }
 
@@ -1093,46 +602,30 @@
       if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
     }
 
-    function updateTimerDisplay() {
-      const tm = document.getElementById("quizTimer");
-      if (tm && activeQuiz) tm.textContent = formatDuration(activeQuiz.elapsedSeconds);
-    }
-
     function renderQuizQuestion() {
       if (!activeQuiz) return;
       const idx = activeQuiz.currentIndex;
       const total = activeQuiz.questions.length;
-      const qObj = activeQuiz.questions[idx];
-
+      const q = activeQuiz.questions[idx];
       document.getElementById("quizProgressLabel").textContent = `Soal ${idx + 1} / ${total}`;
-      const answeredCount = Object.keys(activeQuiz.answers).length;
-      document.getElementById("quizProgressFill").style.width = `${(answeredCount / total) * 100}%`;
-
-      document.getElementById("qTopic").textContent = qObj.topic;
-      const passageEl = document.getElementById("qPassage");
-      if (qObj.passage && qObj.passage.trim() !== "") {
-        passageEl.textContent = qObj.passage;
-        passageEl.classList.remove("hidden");
-      } else {
-        passageEl.classList.add("hidden");
-      }
-
-      document.getElementById("qPrompt").textContent = `${idx + 1}. ${qObj.q}`;
-
+      document.getElementById("quizProgressFill").style.width = `${(Object.keys(activeQuiz.answers).length / total) * 100}%`;
+      document.getElementById("qTopic").textContent = q.topic;
+      const pBox = document.getElementById("qPassage");
+      if (q.passage && q.passage.trim() !== "") { pBox.textContent = q.passage; pBox.classList.remove("hidden"); }
+      else pBox.classList.add("hidden");
+      document.getElementById("qPrompt").textContent = `${idx + 1}. ${q.q}`;
       const letters = ["A", "B", "C", "D"];
       const userAns = activeQuiz.answers[idx];
-      document.getElementById("qOptions").innerHTML = qObj.opts.map((optText, optIdx) => `
-        <button class="opt-btn ${userAns === optIdx ? "selected" : ""}" onclick="selectOption(${optIdx})">
-          <span class="opt-letter">${letters[optIdx]}</span>
-          <span>${escapeHtml(optText)}</span>
+      document.getElementById("qOptions").innerHTML = q.opts.map((opt, i) => `
+        <button class="opt-btn ${userAns === i ? "selected" : ""}" onclick="selectOption(${i})">
+          <span class="opt-letter">${letters[i]}</span>
+          <span>${escapeHtml(opt)}</span>
         </button>
       `).join("");
-
       document.getElementById("btnFlag").classList.toggle("active", !!activeQuiz.flags[idx]);
-      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai & Nilai ✓" : "Berikutnya →";
-
+      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai ✓" : "Berikutnya →";
       document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
-        const cls = ["q-dot"];
+        let cls = ["q-dot"];
         if (activeQuiz.answers[i] !== undefined) cls.push("answered");
         if (activeQuiz.flags[i]) cls.push("flagged");
         if (i === idx) cls.push("current");
@@ -1140,9 +633,9 @@
       }).join("");
     }
 
-    window.selectOption = function(optIdx) {
+    window.selectOption = function(i) {
       if (!activeQuiz) return;
-      activeQuiz.answers[activeQuiz.currentIndex] = optIdx;
+      activeQuiz.answers[activeQuiz.currentIndex] = i;
       saveAutosave();
       renderQuizQuestion();
     };
@@ -1157,7 +650,6 @@
     window.prevQuestion = function() {
       if (!activeQuiz || activeQuiz.currentIndex === 0) return;
       activeQuiz.currentIndex--;
-      saveAutosave();
       renderQuizQuestion();
     };
 
@@ -1165,114 +657,78 @@
       if (!activeQuiz) return;
       if (activeQuiz.currentIndex < activeQuiz.questions.length - 1) {
         activeQuiz.currentIndex++;
-        saveAutosave();
         renderQuizQuestion();
       } else {
         confirmFinishQuiz();
       }
     };
 
-    window.jumpQuestion = function(idx) {
+    window.jumpQuestion = function(i) {
       if (!activeQuiz) return;
-      activeQuiz.currentIndex = idx;
-      saveAutosave();
+      activeQuiz.currentIndex = i;
       renderQuizQuestion();
     };
 
     window.confirmFinishQuiz = function() {
       if (!activeQuiz) return;
-      const total = activeQuiz.questions.length;
-      const answered = Object.keys(activeQuiz.answers).length;
-      const msg = answered < total ? `Baru dijawab ${answered} dari ${total} soal. Yakin ingin mengakhiri sekarang?` : "Semua soal sudah terjawab. Kumpulkan jawaban sekarang?";
-      if (!confirm(msg)) return;
-      finalizeQuiz();
+      if (confirm("Kumpulkan jawaban sekarang?")) finalizeQuiz();
     };
 
     async function finalizeQuiz() {
       stopTimer();
       const total = activeQuiz.questions.length;
-      let correctCount = 0;
-
-      const itemsReview = activeQuiz.questions.map((qObj, idx) => {
+      let correct = 0;
+      const items = activeQuiz.questions.map((q, idx) => {
         const userAns = activeQuiz.answers[idx] !== undefined ? activeQuiz.answers[idx] : null;
-        const isCorrect = userAns === qObj.ans;
-        if (isCorrect) correctCount++;
-        return {
-          id: qObj.id, topic: qObj.topic, passage: qObj.passage, q: qObj.q,
-          opts: qObj.opts, ans: qObj.ans, userAns, isCorrect,
-          whyRight: qObj.whyRight, wrongDiag: qObj.wrongDiag
-        };
+        const isCorrect = userAns === q.ans;
+        if (isCorrect) correct++;
+        return { ...q, userAns, isCorrect };
       });
-
-      const score = Math.round((correctCount / total) * 100);
-      const attemptId = "att_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const attemptRecord = {
-        id: attemptId, userId: activeQuiz.userId, userName: activeQuiz.userName,
-        subject: activeQuiz.subject || "bing",
-        packageSize: total, score, correctCount, totalQuestions: total,
-        durationSeconds: activeQuiz.elapsedSeconds, finishedAt: Date.now(),
-        questionIds: activeQuiz.questions.map(q => q.id), items: itemsReview
+      const score = Math.round((correct / total) * 100);
+      const attId = "att_" + Date.now();
+      const record = {
+        id: attId, userId: activeQuiz.userId, userName: activeQuiz.userName,
+        subject: activeQuiz.subject, packageSize: total, score, correctCount: correct,
+        totalQuestions: total, durationSeconds: activeQuiz.elapsedSeconds, finishedAt: Date.now(),
+        questionIds: activeQuiz.questions.map(q => q.id), items
       };
-
-      allScores[attemptId] = attemptRecord;
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      localStorage.removeItem(LS_SESSION_KEY);
-      lastCompletedAttempt = attemptRecord;
+      allScores[attId] = record;
+      localStorage.setItem("sas_v190_scores", JSON.stringify(allScores));
+      localStorage.removeItem("sas_v190_save");
+      lastCompletedAttempt = record;
       activeQuiz = null;
-
-      try { await set(ref(db, "attempts/" + attemptId), attemptRecord); } catch (e) { console.warn("Offline cached:", e); }
-      displayResultScreen(attemptRecord);
+      try { await set(ref(db, "attempts/" + attId), record); } catch (e) {}
+      displayResult(record);
     }
 
-    function displayResultScreen(record) {
+    function displayResult(record) {
       lastCompletedAttempt = record;
       document.getElementById("resScore").textContent = record.score;
-      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} • Waktu ${formatDuration(record.durationSeconds)}`;
+      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} • ${formatDuration(record.durationSeconds)}`;
       renderReviewList("all");
       showView("viewResult");
     }
 
-    window.renderReviewList = function(filterMode) {
-      document.getElementById("revAllBtn").classList.toggle("active", filterMode === "all");
-      document.getElementById("revWrongBtn").classList.toggle("active", filterMode === "wrong");
-
+    window.renderReviewList = function(mode) {
+      document.getElementById("revAllBtn").classList.toggle("active", mode === "all");
+      document.getElementById("revWrongBtn").classList.toggle("active", mode === "wrong");
       if (!lastCompletedAttempt) return;
       const letters = ["A", "B", "C", "D"];
-      const filtered = lastCompletedAttempt.items.filter(it => filterMode === "all" ? true : !it.isCorrect);
+      const items = lastCompletedAttempt.items.filter(it => mode === "all" ? true : !it.isCorrect);
       const container = document.getElementById("reviewContainer");
-
-      if (filtered.length === 0) {
-        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--success); font-weight:700;">Luar biasa! Tidak ada jawaban yang salah.</div>';
+      if (items.length === 0) {
+        container.innerHTML = '<div style="padding:20px; text-align:center; color:var(--success); font-weight:700;">Tidak ada jawaban yang salah!</div>';
         return;
       }
-
-      container.innerHTML = filtered.map((it, idx) => {
-        const userChoiceText = it.userAns !== null ? `${letters[it.userAns]}. ${escapeHtml(it.opts[it.userAns])}` : "Tidak dijawab";
-        const rightChoiceText = `${letters[it.ans]}. ${escapeHtml(it.opts[it.ans])}`;
-        const wrongSpecific = (it.userAns !== null && !it.isCorrect && it.wrongDiag && it.wrongDiag[it.userAns])
-          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}):</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>` : "";
-
-        return `
-          <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
-            <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
-              <span class="topic-tag" style="margin:0;">${it.topic}</span>
-              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "✓ BENAR" : "✗ SALAH"}</span>
-            </div>
-            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
-            <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
-            <div style="font-size:13px; color:var(--success);"><strong>Kunci Jawaban:</strong> ${rightChoiceText}</div>
-            ${wrongSpecific}
-            <div class="diag-box right"><strong>Pembahasan Konsep:</strong> ${escapeHtml(it.whyRight)}</div>
-          </div>
-        `;
-      }).join("");
+      container.innerHTML = items.map((it, idx) => `
+        <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
+          <div style="font-weight:700; margin-bottom:6px;">${idx + 1}. ${escapeHtml(it.q)}</div>
+          <div style="font-size:13px;">Jawaban Kamu: ${it.userAns !== null ? letters[it.userAns] : "Kosong"}</div>
+          <div style="font-size:13px; color:var(--success);">Kunci: ${letters[it.ans]}</div>
+          <div class="diag-box right">Pembahasan: ${escapeHtml(it.whyRight)}</div>
+        </div>
+      `).join("");
     };
-
-    function getSubjectBadgeName(subj) {
-      if (subj === "bindo") return "B. Indonesia";
-      if (subj === "ppkn") return "Pendidikan Pancasila";
-      return "B. Inggris Lanjut";
-    }
 
     window.openHistoryView = function() {
       if (!activeUser) { openAuthModal("history"); return; }
@@ -1283,151 +739,100 @@
     function renderHistory() {
       if (!activeUser) return;
       document.getElementById("historyOwnerTitle").textContent = "History: " + activeUser.name;
-      const myAttempts = Object.values(allScores || {})
-        .filter(a => a.userId === activeUser.id)
-        .sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
-
-      const clearAllBtn = document.getElementById("btnClearAllHistory");
-      if (clearAllBtn) clearAllBtn.classList.toggle("hidden", myAttempts.length === 0);
-
+      const list = Object.values(allScores || {}).filter(a => a.userId === activeUser.id).sort((a,b) => b.finishedAt - a.finishedAt);
       const container = document.getElementById("historyList");
-      if (myAttempts.length === 0) {
-        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada riwayat pengerjaan untuk profil ini.</div>';
+      if (list.length === 0) {
+        container.innerHTML = '<div style="padding:20px; text-align:center; color:var(--muted);">Belum ada riwayat.</div>';
         return;
       }
-
-      container.innerHTML = myAttempts.map(att => {
-        const subjBadge = getSubjectBadgeName(att.subject);
-        const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
-        return `
-          <div class="rank-row">
-            <div style="flex:1; cursor:pointer;" onclick="openPastAttempt('${att.id}')">
-              <div style="font-weight:800; font-size:14.5px;">[${subjBadge}] Paket ${att.packageSize} Soal &bull; Skor ${att.score}</div>
-              <div style="font-size:12px; color:var(--muted);">${dateStr} &bull; Waktu ${formatDuration(att.durationSeconds)}</div>
-            </div>
-            <div style="display:flex; align-items:center; gap:8px;">
-              <button class="btn-mini" style="background:var(--accent-soft); color:var(--accent); padding:6px 10px;" onclick="openPastAttempt('${att.id}')">Review</button>
-              <button class="btn-del-item" title="Hapus riwayat ini" onclick="deleteHistoryItem('${att.id}')">Hapus</button>
-            </div>
+      container.innerHTML = list.map(a => `
+        <div class="rank-row">
+          <div>
+            <div style="font-weight:800;">Paket ${a.packageSize} Soal • Skor ${a.score}</div>
+            <div style="font-size:12px; color:var(--muted);">${new Date(a.finishedAt).toLocaleDateString()}</div>
           </div>
-        `;
-      }).join("");
+          <button class="btn-del-item" onclick="deleteHistoryItem('${a.id}')">Hapus</button>
+        </div>
+      `).join("");
     }
 
-    window.deleteHistoryItem = async function(attemptId) {
-      if (!activeUser) return;
-      const target = allScores[attemptId];
-      if (!target || target.userId !== activeUser.id) return;
-      if (!confirm("Hapus riwayat pengerjaan ini dari profil " + activeUser.name + "?")) return;
-
-      delete allScores[attemptId];
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+    window.deleteHistoryItem = async function(id) {
+      delete allScores[id];
+      localStorage.setItem("sas_v190_scores", JSON.stringify(allScores));
       renderHistory();
-
-      try {
-        await remove(ref(db, "attempts/" + attemptId));
-      } catch (e) {
-        console.warn("Firebase delete pending:", e);
-      }
-    };
-
-    window.clearAllMyHistory = async function() {
-      if (!activeUser) return;
-      const myIds = Object.values(allScores || {})
-        .filter(a => a.userId === activeUser.id)
-        .map(a => a.id);
-
-      if (myIds.length === 0) return;
-      if (!confirm(`Hapus semua (${myIds.length}) riwayat pengerjaan milik ${activeUser.name}? Tindakan ini tidak dapat dibatalkan.`)) return;
-
-      myIds.forEach(id => { delete allScores[id]; });
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      renderHistory();
-
-      for (const id of myIds) {
-        try {
-          await remove(ref(db, "attempts/" + id));
-        } catch (e) {
-          console.warn("Firebase bulk delete pending:", e);
-        }
-      }
-    };
-
-    window.openPastAttempt = function(attemptId) {
-      const record = allScores[attemptId];
-      if (record && activeUser && record.userId === activeUser.id) displayResultScreen(record);
+      try { await remove(ref(db, "attempts/" + id)); } catch(e){}
     };
 
     window.openRankingView = function() {
-      switchRankTab(currentRankPackage);
+      switchRankTab(30);
       showView("viewRanking");
     };
 
-    window.switchRankTab = function(pkgSize) {
-      currentRankPackage = pkgSize;
-      [30, 40, 50].forEach(sz => document.getElementById("rk" + sz).classList.toggle("active", sz === pkgSize));
-      renderRanking(pkgSize);
+    window.switchRankTab = function(size) {
+      currentRankPackage = size;
+      [30,40,50].forEach(s => document.getElementById("rk"+s).classList.toggle("active", s === size));
+      renderRanking(size);
     };
 
-    function renderRanking(pkgSize) {
-      const attempts = Object.values(allScores || {}).filter(a => Number(a.packageSize) === pkgSize);
-      const bestByStudent = {};
-      attempts.forEach(att => {
-        const existing = bestByStudent[att.userId];
-        if (!existing || att.score > existing.score || (att.score === existing.score && att.durationSeconds < existing.durationSeconds)) {
-          bestByStudent[att.userId] = att;
-        }
+    function renderRanking(size) {
+      const best = {};
+      Object.values(allScores || {}).filter(a => Number(a.packageSize) === size).forEach(a => {
+        if (!best[a.userId] || a.score > best[a.userId].score) best[a.userId] = a;
       });
-      const ranked = Object.values(bestByStudent).sort((a, b) => b.score !== a.score ? b.score - a.score : a.durationSeconds - b.durationSeconds);
-      const listEl = document.getElementById("rankingList");
-
+      const ranked = Object.values(best).sort((a,b) => b.score - a.score);
+      const container = document.getElementById("rankingList");
       if (ranked.length === 0) {
-        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada data nilai untuk kategori <b>${pkgSize} Soal</b>.</div>`;
+        container.innerHTML = `<div style="padding:20px; text-align:center; color:var(--muted);">Belum ada peringkat untuk ${size} soal.</div>`;
         return;
       }
-
-      listEl.innerHTML = ranked.map((r, idx) => {
-        const subjBadge = getSubjectBadgeName(r.subject);
-        return `
-          <div class="rank-row">
-            <div style="display:flex; align-items:center; gap:11px;">
-              <div class="rank-num">${idx + 1}</div>
-              <div>
-                <div style="font-weight:800; font-size:14.5px;">${escapeHtml(r.userName)} <span style="font-size:11px; color:var(--accent);">(${subjBadge})</span></div>
-                <div style="font-size:12px; color:var(--muted);">Waktu: ${formatDuration(r.durationSeconds)}</div>
-              </div>
-            </div>
-            <div style="text-align:right;">
-              <div style="font-size:18px; font-weight:900; color:var(--primary);">${r.score}</div>
-              <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
-            </div>
+      container.innerHTML = ranked.map((r, i) => `
+        <div class="rank-row">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="rank-num">${i+1}</div>
+            <div style="font-weight:800;">${escapeHtml(r.userName)}</div>
           </div>
-        `;
-      }).join("");
+          <div style="font-weight:900; font-size:16px;">${r.score}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderKisiKisiContent() {
+      const title = document.getElementById("kisiHeaderTitle");
+      const list = document.getElementById("kisiContentList");
+      if (currentSubject === "bindo") {
+        title.textContent = "KISI-KISI BAHASA INDONESIA";
+        list.innerHTML = `<div style="padding:16px; background:#f8fafc; border-radius:12px; border:1px solid var(--border);"><strong>Materi Utama:</strong> Teks Editorial, Novel, Cerita Sejarah, Surat Lamaran Kerja, dan Artikel Opini.</div>`;
+      } else if (currentSubject === "ppkn") {
+        title.textContent = "KISI-KISI PENDIDIKAN PANCASILA";
+        list.innerHTML = `<div style="padding:16px; background:#f8fafc; border-radius:12px; border:1px solid var(--border);"><strong>Materi Utama:</strong> Ideologi Terbuka, Hak &amp; Kewajiban Warga Negara, Demokrasi, dan Hukum.</div>`;
+      } else {
+        title.textContent = "KISI-KISI B. INGGRIS TINGKAT LANJUT";
+        list.innerHTML = `<div style="padding:16px; background:#f8fafc; border-radius:12px; border:1px solid var(--border);"><strong>Main Topics:</strong> Narrative Text, Conditional Sentences, Exposition, and Functional Texts.</div>`;
+      }
+    }
+
+    window.showView = function(viewId) {
+      ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+        .forEach(id => document.getElementById(id).classList.add("hidden"));
+      document.getElementById(viewId).classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    function updateHeaderUI() {
+      document.getElementById("topUserName").textContent = activeUser ? activeUser.name : "Belum Masuk";
     }
 
     function shuffle(arr) {
-      const copy = [...arr];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      return copy;
+      return [...arr].sort(() => Math.random() - 0.5);
     }
 
     function formatDuration(sec) {
-      const m = Math.floor((sec || 0) / 60);
-      const s = (sec || 0) % 60;
-      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      return `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`;
     }
 
     function escapeHtml(str) {
-      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     }
-
-    window.addEventListener("beforeunload", (e) => {
-      if (activeQuiz) { saveAutosave(); e.preventDefault(); e.returnValue = ""; }
-    });
 
     updateHeaderUI();
     checkAutosaveBanner();
