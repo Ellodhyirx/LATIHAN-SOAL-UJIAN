@@ -204,7 +204,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #11)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -224,7 +224,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #12)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -244,7 +244,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #13)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -264,7 +264,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #14)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -284,7 +284,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #15)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -304,7 +304,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #16)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -324,7 +324,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #17)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -344,7 +344,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #18)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -364,7 +364,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #19)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -384,7 +384,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #20)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -404,7 +404,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #21)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -424,7 +424,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #22)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -444,7 +444,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #23)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -464,7 +464,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #24)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -484,7 +484,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #25)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -504,7 +504,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #26)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -524,7 +524,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #27)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -544,7 +544,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #28)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -564,7 +564,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #29)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -584,7 +584,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #30)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -604,7 +604,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #31)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -624,7 +624,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #32)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -644,7 +644,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #33)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -664,7 +664,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #34)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -684,7 +684,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #35)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -704,7 +704,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #36)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -724,7 +724,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #37)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -744,7 +744,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #38)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -764,7 +764,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #39)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -784,7 +784,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #40)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -804,7 +804,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #41)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -824,7 +824,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #42)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -844,7 +844,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #43)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -864,7 +864,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #44)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -884,7 +884,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #45)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -904,7 +904,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #46)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -924,7 +924,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #47)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -944,7 +944,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #48)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -964,7 +964,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #49)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -984,7 +984,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #50)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -1004,7 +1004,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #51)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -1024,7 +1024,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #52)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -1044,7 +1044,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #53)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -1064,7 +1064,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #54)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -1084,7 +1084,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #55)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -1104,7 +1104,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #56)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -1124,7 +1124,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #57)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -1144,7 +1144,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #58)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -1164,7 +1164,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #59)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -1184,7 +1184,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #60)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -1204,7 +1204,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Variasi Konsep #61)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Senantiasa mengingat Allah dalam setiap keadaan",
       "Hanya beribadah ketika malam hari di masjid",
@@ -1224,7 +1224,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Variasi Konsep #62)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi orang-orang yang berakal sehat",
       "Bagi orang-orang yang kaya raya",
@@ -1244,7 +1244,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Variasi Konsep #63)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Idgam Syamsiyah",
       "Izhar Qamariyah",
@@ -1264,7 +1264,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Variasi Konsep #64)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Al-Maidah ayat 3",
@@ -1284,7 +1284,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Variasi Konsep #65)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -1304,7 +1304,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Variasi Konsep #66)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -1324,7 +1324,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Variasi Konsep #67)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -1344,7 +1344,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Variasi Konsep #68)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Faraidh",
       "Kalam",
@@ -1364,7 +1364,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Variasi Konsep #69)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Zawil Furud",
       "Ashabah",
@@ -1384,7 +1384,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Variasi Konsep #70)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Pernikahan (Nikah)",
       "Muamalah",
@@ -1564,7 +1564,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #79)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1584,7 +1584,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #80)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -1604,7 +1604,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #81)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -1624,7 +1624,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #82)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -1644,7 +1644,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #83)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -1664,7 +1664,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #84)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -1684,7 +1684,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #85)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -1704,7 +1704,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #86)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -1724,7 +1724,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #87)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1744,7 +1744,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #88)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -1764,7 +1764,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #89)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -1784,7 +1784,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #90)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -1804,7 +1804,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #91)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -1824,7 +1824,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #92)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -1844,7 +1844,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #93)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -1864,7 +1864,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #94)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -1884,7 +1884,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #95)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1904,7 +1904,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #96)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -1924,7 +1924,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #97)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -1944,7 +1944,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #98)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -1964,7 +1964,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #99)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -1984,7 +1984,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #100)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2004,7 +2004,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #101)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -2024,7 +2024,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #102)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -2044,7 +2044,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #103)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2064,7 +2064,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #104)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -2084,7 +2084,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #105)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -2104,7 +2104,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #106)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -2124,7 +2124,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #107)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -2144,7 +2144,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #108)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2164,7 +2164,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #109)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -2184,7 +2184,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #110)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -2204,7 +2204,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #111)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2224,7 +2224,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #112)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -2244,7 +2244,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #113)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -2264,7 +2264,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #114)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -2284,7 +2284,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #115)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -2304,7 +2304,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #116)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2324,7 +2324,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #117)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -2344,7 +2344,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #118)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -2364,7 +2364,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #119)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2384,7 +2384,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #120)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -2404,7 +2404,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #121)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -2424,7 +2424,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #122)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -2444,7 +2444,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #123)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -2464,7 +2464,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #124)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2484,7 +2484,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #125)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -2504,7 +2504,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #126)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -2524,7 +2524,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #127)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2544,7 +2544,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #128)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -2564,7 +2564,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #129)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -2584,7 +2584,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #130)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -2604,7 +2604,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #131)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -2624,7 +2624,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #132)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2644,7 +2644,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH ISLAM NUSANTARA",
     "difficulty": "Sedang",
     "passage": "Salah satu faktor utama yang menyebabkan agama Islam cepat diterima oleh masyarakat Nusantara adalah...",
-    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah... (Analisis Kasus #133)",
+    "q": "Faktor pendorong utama penerimaan Islam secara damai tersebut adalah...",
     "opts": [
       "Syarat masuk Islam sangat mudah dan tidak mengenal sistem kasta",
       "Adanya paksaan militer dari pedagang asing",
@@ -2664,7 +2664,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "ETIKA KERJA ISLAMI",
     "difficulty": "Sedang",
     "passage": "Seorang karyawan selalu datang tepat waktu, menyelesaikan laporan dengan akurat, dan tidak menggunakan fasilitas kantor untuk kepentingan pribadi.",
-    "q": "Perilaku ini menunjukkan pengamalan nilai... (Analisis Kasus #134)",
+    "q": "Perilaku ini menunjukkan pengamalan nilai...",
     "opts": [
       "Amanah dan integritas kerja",
       "Qanaah dan zuhud",
@@ -2684,7 +2684,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kasus #135)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Mengembangkan ilmu pengetahuan dan teknologi berdasarkan observasi alam",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2704,7 +2704,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kasus #136)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Bertawakal kepada Allah SWT",
       "Meminta pendapat ulang kepada pihak oposisi",
@@ -2724,7 +2724,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kasus #137)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/4 bagian (Rp30.000.000)",
@@ -2744,7 +2744,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kasus #138)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Tidak sah menurut syariat Islam",
       "Sah tetapi makruh",
@@ -2764,7 +2764,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kasus #139)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mu'allaq yang dapat diikhtiarkan",
       "Mubram yang tidak dapat diubah",
@@ -2784,7 +2784,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "IMAN KEPADA HARI AKHIR",
     "difficulty": "Sedang",
     "passage": "Setelah manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), seluruh umat manusia akan dikumpulkan di suatu tempat yang sangat luas untuk menunggu hisab.",
-    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah... (Analisis Kasus #140)",
+    "q": "Nama tempat berkumpulnya seluruh manusia tersebut adalah...",
     "opts": [
       "Padang Mahsyar",
       "Jembatan Shirat",
@@ -2924,7 +2924,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #147)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -2944,7 +2944,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #148)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -2964,7 +2964,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #149)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -2984,7 +2984,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #150)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3004,7 +3004,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #151)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3024,7 +3024,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #152)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3044,7 +3044,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #153)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3064,7 +3064,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #154)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3084,7 +3084,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #155)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3104,7 +3104,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #156)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3124,7 +3124,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #157)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3144,7 +3144,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #158)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3164,7 +3164,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #159)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3184,7 +3184,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #160)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3204,7 +3204,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #161)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3224,7 +3224,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #162)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3244,7 +3244,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #163)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3264,7 +3264,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #164)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3284,7 +3284,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #165)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3304,7 +3304,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #166)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3324,7 +3324,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #167)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3344,7 +3344,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #168)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3364,7 +3364,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #169)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3384,7 +3384,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #170)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3404,7 +3404,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #171)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3424,7 +3424,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #172)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3444,7 +3444,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #173)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3464,7 +3464,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #174)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3484,7 +3484,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #175)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3504,7 +3504,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #176)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3524,7 +3524,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #177)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3544,7 +3544,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #178)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3564,7 +3564,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #179)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3584,7 +3584,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #180)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3604,7 +3604,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #181)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3624,7 +3624,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #182)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3644,7 +3644,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #183)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3664,7 +3664,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #184)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3684,7 +3684,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #185)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3704,7 +3704,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #186)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3724,7 +3724,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #187)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3744,7 +3744,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #188)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3764,7 +3764,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #189)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3784,7 +3784,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #190)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3804,7 +3804,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #191)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3824,7 +3824,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #192)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3844,7 +3844,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #193)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3864,7 +3864,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #194)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
@@ -3884,7 +3884,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kritis HOTS #195)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/6 dan Anak Perempuan 1/2 (dengan sisa melalui radd)",
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
@@ -3904,7 +3904,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kritis HOTS #196)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Kesadaran akan kebesaran ciptaan Allah melahirkan rasa takut dan tanggung jawab moral atas perbuatan di hadapan-Nya",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3924,7 +3924,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kritis HOTS #197)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
       "Pemusnahan seluruh tradisi lokal tanpa dialog kultural",
@@ -3944,7 +3944,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MAWARIS KOMPLEKS",
     "difficulty": "Sulit",
     "passage": "Pewaris wafat meninggalkan harta Rp240.000.000. Ahli warisnya adalah: Istri, Ibu, Bapak, 1 Anak Laki-laki, dan 2 Anak Perempuan.",
-    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut? (Studi Kritis HOTS #198)",
+    "q": "Manakah pernyataan perhitungan waris yang paling tepat untuk kasus tersebut?",
     "opts": [
       "Istri mendapat 1/8 (Rp30 jt), Ibu 1/6 (Rp40 jt), Bapak 1/6 (Rp40 jt), dan sisanya (Rp130 jt) dibagi ashabah antara anak laki-laki dan perempuan dengan rasio 2:1",
       "Istri mendapat 1/4, Ibu 1/3, dan seluruh anak berbagi rata 1:1",
@@ -3964,7 +3964,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "FIKIH: MUNAKAHAT PROBLEMATIKA",
     "difficulty": "Sulit",
     "passage": "Dalam Kompilasi Hukum Islam (KHI) dan fikih munakahat, pernikahan yang dilakukan dengan tujuan semata-mata untuk menghalalkan mantan istri yang ditalak tiga agar dapat dinikahi kembali oleh suami pertama disebut...",
-    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah... (Studi Kritis HOTS #199)",
+    "q": "Hukum dan istilah bagi praktik pernikahan tersebut adalah...",
     "opts": [
       "Nikah Muhallil dan hukumnya haram serta tidak sah",
       "Nikah Mut'ah dan hukumnya mubah",
@@ -3984,7 +3984,7 @@ export const FULL_BANK_PAIBP = [
     "topic": "PEMIKIRAN ISLAM MODERN",
     "difficulty": "Sulit",
     "passage": "Gerakan pembaruan Islam di Indonesia pada awal abad ke-20 (seperti Muhammadiyah dan Nahdlatul Ulama) merespons kondisi umat yang terbelakang akibat kolonialisme dan kejumudan berpikir.",
-    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah... (Studi Kritis HOTS #200)",
+    "q": "Titik temu kontribusi kedua organisasi besar tersebut dalam membangun peradaban Islam Indonesia adalah...",
     "opts": [
       "Penguatan pendidikan, pemberdayaan sosial-ekonomi umat, serta peneguhan nasionalisme yang selaras dengan nilai Islam",
       "Penolakan total terhadap segala bentuk lembaga pendidikan modern",
