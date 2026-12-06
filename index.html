@@ -129,6 +129,7 @@
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
 
+    /* Subject Hub */
     .subject-hub { display: flex; flex-direction: column; gap: 12px; }
     .hub-card {
       background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px;
@@ -137,6 +138,7 @@
     }
     .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
 
+    /* Grouped & Sub-point Kisi-Kisi Styles */
     .kisi-container { display: flex; flex-direction: column; gap: 14px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
     .kisi-group-card {
       background: #f8fafc; border: 1px solid var(--border); border-radius: 15px; padding: 16px;
@@ -161,6 +163,7 @@
     }
     .kisi-sublist li strong { color: var(--text); }
 
+    /* Forms & Inputs */
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
     .input {
@@ -174,6 +177,7 @@
     }
     .btn-full.accent { background: var(--accent); }
 
+    /* Profile List */
     .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
     .profile-item {
       display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
@@ -185,6 +189,7 @@
       display: grid; place-items: center; font-weight: 800; font-size: 14px;
     }
 
+    /* Package Grid */
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
     .pkg-card {
       border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff;
@@ -194,6 +199,7 @@
     .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
 
+    /* Quiz UI */
     .quiz-meta {
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
       background: var(--surface); padding: 12px 14px; border-radius: 14px;
@@ -240,6 +246,7 @@
     .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
     .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
 
+    /* Tabs & Ranking */
     .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
     .tab-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent; font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer; }
     .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
@@ -259,6 +266,7 @@
     }
     .btn-del-item:hover { background: var(--danger); color: #fff; }
 
+    /* Review & Diagnosis */
     .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
     .review-card.correct { border-left: 5px solid var(--success); }
     .review-card.wrong { border-left: 5px solid var(--danger); }
@@ -272,6 +280,7 @@
 </head>
 <body>
   <div class="app-shell">
+    <!-- Top Bar -->
     <header class="topbar">
       <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
@@ -284,6 +293,7 @@
       </div>
     </header>
 
+    <!-- HOME VIEW -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
@@ -296,7 +306,7 @@
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan bank soal lengkap 250 butir per mapel.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -312,7 +322,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi resmi &amp; latihan soal tryout</p>
+            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -339,6 +349,7 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
+    <!-- PROFILE AUTH VIEW -->
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
@@ -377,6 +388,7 @@
       </div>
     </section>
 
+    <!-- SUBJECT SELECTION VIEW (4 MAPEL LENGKAP) -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -417,6 +429,7 @@
       </div>
     </section>
 
+    <!-- SUBJECT HUB -->
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
@@ -445,6 +458,7 @@
       </div>
     </section>
 
+    <!-- DETAILED KISI-KISI VIEW -->
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
@@ -453,6 +467,7 @@
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
 
+    <!-- PACKAGE SELECTION VIEW -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -474,6 +489,7 @@
       </div>
     </section>
 
+    <!-- QUIZ RUNNER VIEW -->
     <section id="viewQuiz" class="hidden">
       <div class="quiz-meta">
         <span id="quizProgressLabel">Soal 1 / 30</span>
@@ -498,6 +514,7 @@
       </div>
     </section>
 
+    <!-- RESULT & REVIEW VIEW -->
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
@@ -518,6 +535,7 @@
       <div id="reviewContainer"></div>
     </section>
 
+    <!-- HISTORY VIEW -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
@@ -529,6 +547,7 @@
       <div id="historyList"></div>
     </section>
 
+    <!-- RANKING VIEW -->
     <section id="viewRanking" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
@@ -580,11 +599,6 @@
         else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
       }
       showView("viewSubjectHub");
-    };
-
-    window.openDetailedKisiKisi = function() {
-      renderKisiKisiContent();
-      showView("viewKisiKisi");
     };
 
     window.openCurrentPackages = function() {
@@ -646,40 +660,237 @@
       if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
     });
 
-    // KISI-KISI DATA
+    // =========================================================================
+    // KISI-KISI TERSTRUKTUR (4 MATA PELAJARAN LENGKAP)
+    // =========================================================================
     const KISI_BINDO_GROUPED = [
-      { title: "1. Teks Editorial (Isu Aktual & Sikap Redaksi)", badge: "No. 1 – 10", overview: "Fokus pada pemahaman isi tajuk rencana media massa, pemilahan fakta-opini, serta kaidah kebahasaan persuasif-argumentatif.", subpoints: ["<strong>Gagasan Utama & Struktur:</strong> Menentukan ide pokok paragraf.", "<strong>Fakta vs Opini:</strong> Membedakan pernyataan faktual.", "<strong>Kaidah Kebahasaan:</strong> Mengenali rujukan dan konjungsi."] },
-      { title: "2. Novel & Karya Sastra", badge: "No. 11 – 20", overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel serta gaya bahasa.", subpoints: ["<strong>Nilai Kehidupan:</strong> Mengidentifikasi nilai moral dan sosial.", "<strong>Penokohan:</strong> Menentukan watak tokoh dan latar."] },
-      { title: "3. Teks Cerita Sejarah & Novel Sejarah", badge: "No. 21 – 25", overview: "Memahami alur kronologis peristiwa sejarah.", subpoints: ["<strong>Struktur & Kebahasaan:</strong> Konjungsi temporal dan kalimat masa lampau."] },
-      { title: "4. Surat Lamaran Pekerjaan", badge: "No. 26 – 30", overview: "Sistematika surat resmi pelamar kerja serta ejaan.", subpoints: ["<strong>Sistematika:</strong> Penulisan alamat dan kalimat pembuka."] },
-      { title: "5. Teks Artikel Opini & Informasi", badge: "No. 31 – 35", overview: "Menelaah gagasan kritis penulis.", subpoints: ["<strong>Masalah & Solusi:</strong> Menyunting kalimat tidak efektif."] },
-      { title: "6. Kritik Sastra dan Esai", badge: "No. 36 – 40", overview: "Membedakan ulasan objektif karya.", subpoints: ["<strong>Objek Kajian:</strong> Fokus kritik sastra dan esai budaya."] },
-      { title: "7. Menyunting Kebahasaan & Daftar Pustaka", badge: "No. 41 – 50", overview: "Penerapan kaidah EYD V dan referensi ilmiah.", subpoints: ["<strong>Ejaan:</strong> Huruf kapital dan kata baku."] }
+      {
+        title: "1. Teks Editorial (Isu Aktual & Sikap Redaksi)",
+        badge: "No. 1 – 10",
+        overview: "Fokus pada pemahaman isi tajuk rencana media massa, pemilahan fakta-opini, serta kaidah kebahasaan persuasif-argumentatif.",
+        subpoints: [
+          "<strong>Gagasan Utama & Struktur (No. 1, 5):</strong> Menentukan ide pokok paragraf serta bagian struktur teks (pengenalan isu, penyampaian argumen, dan penegasan ulang).",
+          "<strong>Fakta vs Opini (No. 2):</strong> Membedakan pernyataan faktual berbasis data/peristiwa nyata dengan penilaian, saran, atau prediksi redaksi.",
+          "<strong>Sasaran & Keberpihakan Penulis (No. 3, 4):</strong> Mengidentifikasi pihak yang dituju kritik redaksi serta menyimpulkan posisi keberpihakan penulis.",
+          "<strong>Kaidah Kebahasaan (No. 6 – 10):</strong> Mengenali kosakata populer yang komunikatif, rujukan kata ganti penunjuk, konjungsi kausalitas, verba mental/relasional/material, serta kalimat retoris."
+        ]
+      },
+      {
+        title: "2. Novel & Karya Sastra",
+        badge: "No. 11 – 20",
+        overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel, gaya bahasa puitis, serta relevansinya dengan kehidupan pembaca.",
+        subpoints: [
+          "<strong>Nilai Kehidupan & Amanat (No. 11, 12, 17):</strong> Mengidentifikasi nilai moral, sosial, budaya, maupun religius, merumuskan pesan moral, serta mengaitkan peristiwa cerita dengan fenomena masa kini.",
+          "<strong>Penokohan, Latar & Sudut Pandang (No. 13 – 15):</strong> Menentukan watak tokoh beserta teknik penggambarannya (analitik/dramatik), bukti latar, dan sudut pandang penceritaan.",
+          "<strong>Majas & Ungkapan Idiomatik (No. 16, 18):</strong> Menentukan jenis majas (personifikasi, metafora, hiperbola, litotes, ironi) dan memaknai ungkapan sastra.",
+          "<strong>Konflik & Pandangan Pengarang (No. 19, 20):</strong> Menemukan inti konflik batin/fisik beserta penyebabnya dan menafsirkan sikap pengarang."
+        ]
+      },
+      {
+        title: "3. Teks Cerita Sejarah & Novel Sejarah",
+        badge: "No. 21 – 25",
+        overview: "Memahami alur kronologis peristiwa sejarah, perpaduan fakta dengan imajinasi pengarang, serta penanda waktu lampau.",
+        subpoints: [
+          "<strong>Struktur Cerita Sejarah (No. 21):</strong> Mengidentifikasi tahapan orientasi, pengungkapan peristiwa, menuju konflik, puncak konflik (klimaks), resolusi, dan koda.",
+          "<strong>Fakta Sejarah vs Fiksi (No. 22):</strong> Memilah peristiwa/tokoh historis yang nyata dengan unsur rekaan atau dialog imajinatif pengarang.",
+          "<strong>Kebahasaan Lampau & Konjungsi Temporal (No. 23, 24):</strong> Mengenali keterangan waktu lampau serta konjungsi kronologis (<em>setelah, kemudian, sejak, tatkala</em>).",
+          "<strong>Peribahasa & Simbol Budaya (No. 25):</strong> Menafsirkan makna peribahasa atau ungkapan tradisional dalam latar sejarah."
+        ]
+      },
+      {
+        title: "4. Surat Lamaran Pekerjaan",
+        badge: "No. 26 – 30",
+        overview: "Menguasai sistematika surat resmi pelamar kerja serta ketepatan ejaan (EYD V) dan keefektifan kalimat formal.",
+        subpoints: [
+          "<strong>Sistematika & Unsur Surat (No. 26):</strong> Mengurutkan bagian surat dari tempat/tanggal, lampiran-hal, alamat surat, salam pembuka, isi, hingga penutup.",
+          "<strong>Penulisan Tanggal, Alamat & Identitas (No. 27, 29):</strong> Memperbaiki penulisan alamat tanpa <em>Kepada</em> jika sudah memakai <em>Yth.</em>, tanpa titik setelah <em>PT</em>, serta pemerian identitas berhuruf awal kecil.",
+          "<strong>Kalimat Pembuka & Penutup Efektif (No. 28, 30):</strong> Menyusun pembuka sesuai sumber lowongan dan penutup santun tanpa pleonasme."
+        ]
+      },
+      {
+        title: "5. Teks Artikel Opini & Informasi",
+        badge: "No. 31 – 35, 48",
+        overview: "Menelaah gagasan kritis penulis dalam artikel populer, kehematan kalimat, istilah bidang ilmu, serta pembacaan data.",
+        subpoints: [
+          "<strong>Karakteristik & Masalah-Solusi (No. 31, 32):</strong> Membedakan artikel opini dengan editorial serta merumuskan pokok masalah dan solusi.",
+          "<strong>Kalimat Efektif & Istilah Teknis (No. 33, 34):</strong> Menyunting kalimat boros/tidak efektif dan memaknai istilah teknis keilmuan.",
+          "<strong>Simpulan & Interpretasi Data (No. 35, 48):</strong> Merangkum isi paragraf serta menarik simpulan akurat dari data persentase."
+        ]
+      },
+      {
+        title: "6. Kritik Sastra dan Esai",
+        badge: "No. 36 – 40",
+        overview: "Membedakan ulasan objektif terhadap karya sastra (kritik) dengan tulisan reflektif-personal mengenai fenomena umum (esai).",
+        subpoints: [
+          "<strong>Perbedaan Fokus & Ciri Esai (No. 36, 38, 40):</strong> Membedakan objek kajian kritik (karya sastra) dengan esai (fenomena sosial/budaya) dan mengidentifikasi kalimat tesis.",
+          "<strong>Penilaian Karya & Kritik Santun (No. 37, 39):</strong> Menentukan keunggulan/kelemahan karya sastra dalam kutipan kritik dan menyusun kritik konstruktif."
+        ]
+      },
+      {
+        title: "7. Menyunting Kebahasaan, Paragraf & Daftar Pustaka",
+        badge: "No. 41 – 47, 49 – 50",
+        overview: "Penerapan kaidah EYD Edisi V, KBBI, morfologi imbuhan, kepaduan paragraf, serta tata tulis referensi ilmiah.",
+        subpoints: [
+          "<strong>Ejaan EYD V & Tanda Baca (No. 41, 42, 50):</strong> Penggunaan huruf kapital (nama geografi, jabatan diikuti nama/wilayah, judul karangan), huruf miring, dan tanda baca.",
+          "<strong>Kata Baku, Imbuhan & Kalimat Rancu (No. 43 – 45):</strong> Mengubah kata tidak baku ke baku KBBI, peluluhan fonem <em>k, t, s, p</em> pada imbuhan <em>meN-</em>, dan meluruskan kalimat kontaminasi.",
+          "<strong>Kepaduan Paragraf & Daftar Pustaka (No. 46, 47, 49):</strong> Menemukan kalimat sumbang serta menyusun daftar pustaka baku tanpa gelar akademik."
+        ]
+      }
     ];
 
     const KISI_BING_DATA = [
-      { title: "1. Narrative Text & Figurative Language", badge: "Reading & Analysis", overview: "Analyzing narrative structure, sensory details, and figurative language.", subpoints: ["<strong>Structure:</strong> Orientation, Complication, Resolution.", "<strong>Figurative Language:</strong> Personification and metaphors."] },
-      { title: "2. Grammar: Conditional Sentences & Reported Speech", badge: "Language Focus", overview: "Mastering conditional sentences and backshift rules.", subpoints: ["<strong>Conditionals:</strong> Type 1, 2, and 3.", "<strong>Reported Speech:</strong> Tense changes."] },
-      { title: "3. Exposition, Discussion & Review Text", badge: "Argumentative Texts", overview: "Distinguishing analytical/hortatory exposition, discussion, and review.", subpoints: ["<strong>Analytical vs Hortatory:</strong> Reiteration and recommendation."] },
-      { title: "4. Functional Texts (Job Application, News, Caption)", badge: "Functional", overview: "Understanding job applications, news items, and captions.", subpoints: ["<strong>Application Letters:</strong> Professional context."] }
+      {
+        title: "1. Narrative Text & Figurative Language",
+        badge: "Reading & Analysis",
+        overview: "Analyzing story structure, sensory details, figurative language, tone/mood, and moral values in narratives.",
+        subpoints: [
+          "<strong>Structure & Conflict:</strong> Identifying <em>Orientation, Complication</em> (climax), and <em>Resolution</em>.",
+          "<strong>Sensory Detail & Literary Devices:</strong> Recognizing vivid sensory imagery as well as personification, metaphor, and hyperbole.",
+          "<strong>Tone, Mood & Moral Value:</strong> Evaluating emotional atmosphere and implicit moral lessons."
+        ]
+      },
+      {
+        title: "2. Grammar: Conditional Sentences & Reported Speech",
+        badge: "Language Focus",
+        overview: "Mastering hypothetical conditional structures and transforming direct statements into indirect reported speech.",
+        subpoints: [
+          "<strong>Conditional If Type 1, 2 & 3:</strong> Type 1 (<em>If + Simple Present, will + V1</em>), Type 2 (<em>If + Simple Past, would + V1</em>), and Type 3 (<em>If + Past Perfect, would have + V3</em>).",
+          "<strong>Reported Speech:</strong> Applying tense backshift rules accurately when the reporting verb is in the past tense."
+        ]
+      },
+      {
+        title: "3. Exposition, Discussion & Review Text",
+        badge: "Argumentative Texts",
+        overview: "Distinguishing persuasive texts (Analytical & Hortatory), two-sided discussions, and critical reviews.",
+        subpoints: [
+          "<strong>Analytical vs Hortatory Exposition:</strong> Analytical ends with <em>Reiteration</em>; Hortatory ends with <em>Recommendation</em> (<em>should/must</em>).",
+          "<strong>Discussion Text & Contrast Conjunctions:</strong> Shifting from supporting arguments (pros) to opposing viewpoints (cons) using <em>however, nevertheless, although</em>.",
+          "<strong>Review Text & Contextual Vocabulary:</strong> Identifying evaluative functions and determining synonyms/antonyms in context."
+        ]
+      },
+      {
+        title: "4. Functional Texts (Job Application, News Item, Caption & Offering)",
+        badge: "Transactional & Functional",
+        overview: "Comprehending workplace correspondence, journalistic leads, visual captions, and polite offers of assistance.",
+        subpoints: [
+          "<strong>Job Application Letter:</strong> Structure of formal application letters, opening statements of position/source, and professional closings.",
+          "<strong>News Item, Caption & Offering Help:</strong> Identifying newsworthy events, caption messages, and appropriate responses to offers."
+        ]
+      }
     ];
 
     const KISI_PAIBP_DATA = [
-      { title: "1. Berpikir Kritis & Demokratis", badge: "Al-Qur'an", overview: "Memahami karakter Ulul Albab dan musyawarah.", subpoints: ["<strong>Q.S. Ali-Imran: 190–191:</strong> Zikir dan tafakur.", "<strong>Q.S. Ali-Imran: 159:</strong> Musyawarah dan lemah lembut."] },
-      { title: "2. Tingkatan Nafsu & Hari Akhir", badge: "Akidah", overview: "Pengendalian diri dan muhasabah.", subpoints: ["<strong>Nafsu:</strong> Ammarah, Lawwamah, Mutmainnah."] },
-      { title: "3. Fikih Muamalah: Mawaris & Munakahat", badge: "Fikih", overview: "Faraid dan pernikahan.", subpoints: ["<strong>Mawaris:</strong> Dzawil furudh."] },
-      { title: "4. Etika Kerja & Sejarah Islam", badge: "Akhlak", overview: "Integritas dan dakwah Wali Songo.", subpoints: ["<strong>Anti-Gratifikasi:</strong> Prinsip itqan."] }
+      {
+        title: "1. Berpikir Kritis & Demokratis (Q.S. Ali-Imran: 190–191 & 159)",
+        badge: "Al-Qur'an & Hadis",
+        overview: "Memahami karakter Ulul Albab serta prinsip musyawarah yang lemah lembut dalam Islam.",
+        subpoints: [
+          "<strong>Q.S. Ali-Imran: 190–191:</strong> Memadukan zikir dan tafakur kritis atas penciptaan langit dan bumi.",
+          "<strong>Q.S. Ali-Imran: 159:</strong> Sikap lemah lembut, pemaaf, istighfar, musyawarah mufakat, dan tawakal."
+        ]
+      },
+      {
+        title: "2. Tingkatan Nafsu, Hari Akhir & Muhasabah",
+        badge: "Akidah & Akhlak",
+        overview: "Pengendalian diri melalui pengenalan tingkatan nafsu dan kesadaran pertanggungjawaban akhirat.",
+        subpoints: [
+          "<strong>Nafsu Manusia:</strong> Perbedaan <em>Ammarah</em> (dorongan buruk), <em>Lawwamah</em> (menyesali dosa), dan <em>Mutmainnah</em> (jiwa tenang).",
+          "<strong>Tahapan Hari Akhir:</strong> Alam barzakh, yaumul ba'ats, hisab, mizan, hingga balasan amal."
+        ]
+      },
+      {
+        title: "3. Fikih Muamalah: Mawaris & Munakahat",
+        badge: "Fikih Islam",
+        overview: "Ketentuan pembagian harta waris (faraid) dan hukum pernikahan dalam Islam.",
+        subpoints: [
+          "<strong>Ilmu Faraid:</strong> Bagian ahli waris <em>dzawil furudh</em> (seperti istri 1/8 jika ada anak, 1/4 jika tanpa anak) dan <em>asabah</em>.",
+          "<strong>Munakahat:</strong> Tujuan keluarga <em>sakinah, mawaddah, wa rahmah</em> serta 5 rukun nikah."
+        ]
+      },
+      {
+        title: "4. Etika Kerja Islami & Sejarah Islam Nusantara",
+        badge: "Akhlak & Tarikh",
+        overview: "Integritas profesional anti-gratifikasi dan strategi dakwah kultural Wali Songo.",
+        subpoints: [
+          "<strong>Integritas & Anti-Gratifikasi:</strong> Prinsip <em>itqan</em> (profesional) dan larangan menerima hadiah terkait jabatan (<em>risywah</em>).",
+          "<strong>Dakwah Wali Songo:</strong> Pendekatan damai melalui akulturasi seni budaya dan kearifan lokal Nusantara."
+        ]
+      }
     ];
 
     const KISI_PPKN_DATA = [
-      { title: "1. Pancasila sebagai Ideologi Terbuka", badge: "Pancasila", overview: "Nilai dasar, instrumental, dan praksis.", subpoints: ["<strong>Dimensi:</strong> Idealism, normatif, fleksibilitas."] },
-      { title: "2. Hak dan Kewajiban Warga Negara", badge: "Konstitusi", overview: "Pasal UUD 1945.", subpoints: ["<strong>Bela Negara:</strong> Pasal 27 ayat 3."] },
-      { title: "3. Demokrasi Pancasila", badge: "Demokrasi", overview: "Musyawarah mufakat.", subpoints: ["<strong>Praktik:</strong> Pemilu Luber Jurdil."] },
-      { title: "4. Sistem Hukum & Peradilan", badge: "Hukum", overview: "MA, MK, KY.", subpoints: ["<strong>Peradilan:</strong> Penegakan keadilan."] },
-      { title: "5. Peran dalam Perdamaian Dunia", badge: "Hub. Internasional", overview: "Politik luar negeri bebas aktif.", subpoints: ["<strong>Garuda:</strong> PBB."] },
-      { title: "6. Ancaman Integrasi Nasional", badge: "Ketahanan", overview: "ATHG Ipoleksosbudhankam.", subpoints: ["<strong>Nir-Militer:</strong> Radikalisme."] },
-      { title: "7. Strategi Mengatasi Ancaman", badge: "Bela Negara", overview: "Sishankamrata.", subpoints: ["<strong>Komponen:</strong> Rakyat semesta."] },
-      { title: "8. Persatuan & Kesatuan NKRI", badge: "Wasantara", overview: "Bhinneka Tunggal Ika.", subpoints: ["<strong>Etnosentrisme:</strong> Menangkal perpecahan."] }
+      {
+        title: "1. Pancasila sebagai Ideologi Terbuka & Nilai Dasar",
+        badge: "Pancasila",
+        overview: "Menganalisis kedudukan Pancasila sebagai ideologi terbuka yang dinamis, nilai dasar, instrumental, dan praksis.",
+        subpoints: [
+          "<strong>Dimensi Ideologi Terbuka:</strong> Dimensi idealisme, normatif, dan fleksibilitas dalam menghadapi perkembangan zaman.",
+          "<strong>Penerapan Nilai Pancasila:</strong> Perwujudan nilai dasar (sila 1–5), nilai instrumental (regulasi), dan nilai praksis (perilaku nyata)."
+        ]
+      },
+      {
+        title: "2. Hak dan Kewajiban Warga Negara (UUD 1945)",
+        badge: "Konstitusi",
+        overview: "Mengkaji jaminan konstitusional hak dan kewajiban warga negara dalam UUD NRI Tahun 1945 serta penegakannya.",
+        subpoints: [
+          "<strong>Pasal-Pasal Strategis:</strong> Analisis Pasal 27, 28A–28J, 29, 30, 31, dan 34 UUD NRI Tahun 1945.",
+          "<strong>Penanganan Pelanggaran:</strong> Upaya preventif dan represif mengatasi pelanggaran hak serta pengingkaran kewajiban warga negara."
+        ]
+      },
+      {
+        title: "3. Demokrasi Pancasila & Dinamika Pelaksanaannya",
+        badge: "Demokrasi",
+        overview: "Mengevaluasi praktik kehidupan berdemokrasi di Indonesia serta prinsip kedaulatan rakyat.",
+        subpoints: [
+          "<strong>Prinsip Demokrasi Pancasila:</strong> Musyawarah mufakat, kebebasan bertanggung jawab, dan pemilu Luber Jurdil.",
+          "<strong>Budaya Demokrasi:</strong> Penerapan nilai demokratis di lingkungan sekolah, masyarakat, dan pemerintahan."
+        ]
+      },
+      {
+        title: "4. Sistem Hukum dan Peradilan di Indonesia",
+        badge: "Hukum & Keadilan",
+        overview: "Memahami perlindungan dan penegakan hukum demi terciptanya kedamaian dan keadilan sosial.",
+        subpoints: [
+          "<strong>Lembaga Peradilan:</strong> Kewenangan Mahkamah Agung (MA), Mahkamah Konstitusi (MK), dan Komisi Yudisial (KY).",
+          "<strong>Kesadaran Hukum:</strong> Sanksi pelanggaran hukum dan partisipasi masyarakat dalam pengawasan hukum."
+        ]
+      },
+      {
+        title: "5. Peran Indonesia dalam Perdamaian Dunia",
+        badge: "Hubungan Internasional",
+        overview: "Menelaah politik luar negeri bebas aktif Indonesia serta kontribusi nyata dalam organisasi internasional.",
+        subpoints: [
+          "<strong>Politik Luar Negeri Bebas Aktif:</strong> Tidak memihak blok kekuatan tertentu namun aktif meredakan konflik global.",
+          "<strong>Peran Diplomatik:</strong> Kontribusi melalui KAA, Gerakan Non-Blok, ASEAN, dan Misi Pasukan Perdamaian PBB (Garuda)."
+        ]
+      },
+      {
+        title: "6. Ancaman terhadap Integrasi Nasional (Ipoleksosbudhankam)",
+        badge: "Ketahanan Nasional",
+        overview: "Mengidentifikasi berbagai bentuk ancaman, tantangan, hambatan, dan gangguan (ATHG) di berbagai bidang kehidupan.",
+        subpoints: [
+          "<strong>Ancaman Militer & Nir-Militer:</strong> Membedakan agresi/spionase dengan ancaman radikalisme ideologi dan disinformasi digital.",
+          "<strong>Dampak Disintegrasi:</strong> Risiko perpecahan bangsa akibat lunturnya kesadaran nasional."
+        ]
+      },
+      {
+        title: "7. Strategi Mengatasi Ancaman & Bela Negara",
+        badge: "Bela Negara",
+        overview: "Merumuskan strategi pertahanan negara dan partisipasi warga negara untuk memperkokoh NKRI.",
+        subpoints: [
+          "<strong>Sishankamrata:</strong> Sistem Pertahanan dan Keamanan Rakyat Semesta yang memadukan komponen utama, cadangan, dan pendukung.",
+          "<strong>Wujud Bela Negara:</strong> Pengabdian sesuai profesi, pendidikan kewarganegaraan, dan kesiapsiagaan bencana."
+        ]
+      },
+      {
+        title: "8. Persatuan dan Kesatuan Bangsa dalam NKRI",
+        badge: "Wawasan Nusantara",
+        overview: "Memahami dinamika persatuan bangsa dari masa revolusi kemerdekaan hingga era reformasi.",
+        subpoints: [
+          "<strong>Faktor Pemersatu:</strong> Peran Pancasila, Sumpah Pemuda, dan Bhinneka Tunggal Ika.",
+          "<strong>Semangat Kebangsaan:</strong> Menangkal sikap etnosentrisme, chauvinisme, dan separatisme."
+        ]
+      }
     ];
 
     function renderGroupedKisi(listEl, groups, isRedTag) {
@@ -718,117 +929,1455 @@
       showView("viewKisiKisi");
     };
 
-    window.openCurrentPackages = function() {
-      const pkgTitle = document.getElementById("pkgSubjectTitle");
-      if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
-        else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
-        else if (currentSubject === "ppkn") pkgTitle.textContent = "PAKET SOAL • PENDIDIKAN PANCASILA";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
-      }
-      showView("viewPackages");
-    };
-
-    // GENERATOR BANK 250 SOAL PER MAPEL
-    function generateMassiveBank(prefix, subjectName, topics, templates) {
+    // =========================================================================
+    // BANK SOAL GENERATOR (25 CORE ITEMS x 10 DISTINCT VARIANTS = 250 SOAL / MAPEL)
+    // =========================================================================
+    function build250Bank(coreItems, prefix, variantFrames) {
       const bank = [];
-      let counter = 1;
-      while (bank.length < 250) {
-        const tIndex = (counter - 1) % topics.length;
-        const topic = topics[tIndex];
-        const tmpl = templates[tIndex % templates.length];
-        
-        let qText = tmpl.q(counter);
-        let passage = tmpl.passage ? tmpl.passage(counter) : "";
-        let opts = [...tmpl.opts];
-        let ans = tmpl.ans;
-        let whyRight = tmpl.whyRight;
-        let wrongDiag = { ...tmpl.wrongDiag };
+      let seq = 1;
+      variantFrames.forEach((frame, vIdx) => {
+        coreItems.forEach((item, cIdx) => {
+          const shift = (vIdx * 3 + cIdx) % 4;
+          const rotatedOpts = [];
+          const rotatedWrongDiag = {};
+          for (let i = 0; i < 4; i++) {
+            const origIdx = (i + shift) % 4;
+            rotatedOpts.push(item.opts[origIdx]);
+            if (origIdx !== item.ans) {
+              rotatedWrongDiag[i] = item.wrongDiag[origIdx];
+            }
+          }
+          const newAns = (item.ans - shift + 4) % 4;
+          const finalQuestion = frame.stemFormat(item.q, cIdx);
 
-        // Ensure uniqueness and variety across 250 items
-        if (prefix === "QBING") {
-          qText = `[Question Item #${counter}] ` + qText;
-        } else {
-          qText = `[Butir Soal #${counter}] ` + qText;
-        }
-
-        bank.push({
-          id: prefix + "_" + counter,
-          topic: topic,
-          passage: passage,
-          q: qText,
-          opts: opts,
-          ans: ans,
-          whyRight: whyRight,
-          wrongDiag: wrongDiag
+          bank.push({
+            id: `${prefix}_${seq++}`,
+            coreGroup: `${prefix}_GRP_${cIdx + 1}`,
+            topic: item.topic,
+            passage: item.passage || "",
+            q: finalQuestion,
+            opts: rotatedOpts,
+            ans: newAns,
+            whyRight: item.whyRight,
+            wrongDiag: rotatedWrongDiag
+          });
         });
-        counter++;
-      }
+      });
       return bank;
     }
 
-    // B INDONESIA TEMPLATES & TOPICS
-    const bindoTopics = ["Teks Editorial", "Novel & Sastra", "Teks Sejarah", "Surat Lamaran Kerja", "Artikel Opini", "Kritik Sastra", "Ejaan & Kebahasaan"];
-    const bindoTemplates = [
+    const ID_FRAMES = [
+      { stemFormat: (q) => q },
+      { stemFormat: (q) => "Cermati kutipan serta permasalahan berikut dengan saksama. " + q },
+      { stemFormat: (q) => "Berdasarkan telaah struktur dan kaidah yang berlaku, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Perhatikan ilustrasi kasus tersebut secara kritis. " + q },
+      { stemFormat: (q) => "Dalam konteks evaluasi pemahaman materi di atas, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Analisislah informasi yang tersaji pada kutipan tersebut. " + q },
+      { stemFormat: (q) => "Setelah mencermati hubungan antarunsur dalam paparan di atas, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Tinjau kembali pokok persoalan yang dibahas pada teks. " + q },
+      { stemFormat: (q) => "Merujuk pada ketentuan dan prinsip materi terkait, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Simpulkan secara tepat berdasarkan bukti pada paparan berikut. " + q }
+    ];
+
+    const EN_FRAMES = [
+      { stemFormat: (q) => q },
+      { stemFormat: (q) => "Read the given excerpt carefully. " + q },
+      { stemFormat: (q) => "Based on a close analysis of the context above, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Examine the grammatical and textual details presented. " + q },
+      { stemFormat: (q) => "In light of the passage and linguistic rules, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Evaluate the situation described in the prompt. " + q },
+      { stemFormat: (q) => "Considering the author's purpose and structure, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Review the textual evidence provided above. " + q },
+      { stemFormat: (q) => "According to standard English usage and context, " + q.charAt(0).toLowerCase() + q.slice(1) },
+      { stemFormat: (q) => "Draw the most accurate conclusion from the statement. " + q }
+    ];
+
+    // -------------------------------------------------------------------------
+    // 1. CORE 25 ITEMS: BAHASA INDONESIA (x10 = 250 SOAL)
+    // -------------------------------------------------------------------------
+    const CORE_BINDO_25 = [
       {
-        q: (n) => `Mengenai tajuk rencana isu ekonomi dan pendidikan nomor ${n}, manakah kalimat yang paling tepat mencerminkan opini redaksi?`,
-        passage: "Pertumbuhan ekonomi digital menuntut kesiapan mental dan literasi finansial generasi muda agar tidak terjebak dalam konsumerisme instan.",
-        opts: ["Pemerintah dan institusi pendidikan wajib memperkuat kurikulum literasi digital.", "BPS mencatat pertumbuhan ekonomi mencapai 5,1% tahun lalu.", "Data menunjukkan kenaikan jumlah pengguna dompet digital.", "Transaksi e-commerce meningkat dua kali lipat."],
-        ans: 0, whyRight: "Kalimat tersebut memuat saran/anjuran redaksi (opini).", wrongDiag: { 1: "Data BPS adalah fakta.", 2: "Data statistik adalah fakta.", 3: "Angka transaksi adalah fakta." }
+        topic: "TEKS EDITORIAL",
+        passage: "Transformasi digital di sektor pendidikan nasional menuntut kesiapan infrastruktur yang merata hingga ke wilayah tertinggal. Tanpa pemerataan jaringan internet dan pelatihan guru yang berkelanjutan, kesenjangan mutu pembelajaran antarwilayah justru berpotensi semakin melebar.",
+        q: "Gagasan utama paragraf teks editorial tersebut adalah...",
+        opts: [
+          "Transformasi digital pendidikan memerlukan pemerataan infrastruktur agar tidak memperlebar kesenjangan mutu.",
+          "Pelatihan guru di kota besar sudah jauh melampaui standar kurikulum nasional.",
+          "Kesenjangan mutu pendidikan hanya disebabkan oleh kurangnya perangkat gawai siswa.",
+          "Wilayah tertinggal tidak memerlukan teknologi digital dalam kegiatan belajar mengajar."
+        ],
+        ans: 0,
+        whyRight: "Kalimat pertama menjadi kalimat utama yang menegaskan syarat pemerataan infrastruktur dalam transformasi digital pendidikan.",
+        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru, bukan sekadar gawai siswa.", 3: "Bertentangan dengan isi teks yang mendorong pemerataan hingga wilayah tertinggal." }
       },
       {
-        q: (n) => `Dalam penggalan novel ${n} di atas, watak tokoh utama digambarkan melalui...`,
-        passage: "Meskipun hujan badai menerjang perkebunan, Pak Hasan tetap gigih merawat bibit kopi hingga pagi menjelang.",
-        opts: ["Deskripsi tindakan dan kegigihan tokoh menghadapi situasi sulit", "Dialog langsung antar-tokoh di tengah malam", "Komentar langsung pengarang mengenai sifat tokoh", "Reaksi tokoh lain terhadap kegagalan panen"],
-        ans: 0, whyRight: "Watak gigih terlihat jelas dari tindakan nyata tokoh.", wrongDiag: { 1: "Tidak ada dialog.", 2: "Pengarang menggambarkan lewat aksi.", 3: "Tidak melibatkan tokoh lain." }
-      }
-    ];
-
-    // B INGGRIS TEMPLATES (100% ENGLISH)
-    const bingTopics = ["Narrative Text", "Conditional Sentences", "Reported Speech", "Analytical Exposition", "Job Application"];
-    const bingTemplates = [
-      {
-        q: (n) => `Based on the narrative excerpt version ${n}, what is the primary lesson portrayed by the character's flaw?`,
-        passage: "Greed often blinds individuals to the beauty of genuine companionship, leaving them isolated in their vast wealth.",
-        opts: ["Material obsession destroys interpersonal harmony.", "Wealth guarantees everlasting happiness.", "Isolation is necessary for success.", "Companionship hinders personal achievement."],
-        ans: 0, whyRight: "The text emphasizes how greed and material obsession ruin relationships.", wrongDiag: { 1: "Contradicts the moral.", 2: "Not supported by text.", 3: "Incorrect assertion." }
+        topic: "TEKS EDITORIAL",
+        passage: "(1) Badan Pusat Statistik mencatat tingkat pengangguran terbuka lulusan perguruan tinggi mencapai 5,2 persen pada tahun lalu. (2) Kondisi ini seharusnya menjadi alarm keras bagi penyelenggara pendidikan tinggi. (3) Kurikulum kampus perlu segera diselaraskan dengan kebutuhan industri modern. (4) Tanpa pembaruan metode praktik, lulusan sarjana akan kesulitan bersaing di pasar kerja.",
+        q: "Kalimat yang berupa fakta dalam kutipan teks editorial di atas ditandai oleh nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)"],
+        ans: 0,
+        whyRight: "Kalimat (1) memuat data objektif dari Badan Pusat Statistik (5,2 persen) yang dapat dibuktikan kebenarannya.",
+        wrongDiag: { 1: "Menggunakan kata 'seharusnya' yang merupakan opini redaksi.", 2: "Berisi saran/rekomendasi subjektif.", 3: "Berupa prediksi atau pandangan penulis." }
       },
       {
-        q: (n) => `Complete the conditional sentence #${n}: If the laboratory team _____ the protocol strictly, the experiment would have succeeded.`,
-        passage: "",
-        opts: ["had followed", "followed", "would follow", "has followed"],
-        ans: 0, whyRight: "Conditional Type 3 uses 'had + V3' in the if-clause and 'would have + V3' in the main clause.", wrongDiag: { 1: "Used in Type 2.", 2: "Incorrect modal structure.", 3: "Present perfect is invalid here." }
-      }
-    ];
-
-    // PAIBP TEMPLATES
-    const paibpTopics = ["Berpikir Kritis (Ali-Imran 190-191)", "Demokratis (Ali-Imran 159)", "Tingkatan Nafsu", "Fikih Mawaris", "Etika Kerja Islami"];
-    const paibpTemplates = [
+        topic: "TEKS EDITORIAL",
+        passage: "Kenaikan harga bahan pangan pokok menjelang hari besar keagamaan selalu berulang setiap tahun. Pemerintah daerah beserta tim pengendali inflasi semestinya tidak hanya bertindak sebagai pemadam kebakaran saat harga sudah melonjak, melainkan menjaga rantai pasok sejak masa tanam.",
+        q: "Pihak yang dituju oleh kritik redaksi dalam kutipan teks editorial tersebut adalah...",
+        opts: [
+          "Pemerintah daerah dan tim pengendali inflasi",
+          "Para petani dan distributor pupuk subsidi",
+          "Pedagang pasar tradisional dan konsumen rumah tangga",
+          "Pelaku impor bahan pangan antarnegara"
+        ],
+        ans: 0,
+        whyRight: "Teks secara eksplisit menyebut 'Pemerintah daerah beserta tim pengendali inflasi' sebagai pihak yang diharapkan menjaga rantai pasok.",
+        wrongDiag: { 1: "Petani bukan subjek yang dikritik.", 2: "Pedagang dan konsumen tidak disasar sebagai pengambil kebijakan.", 3: "Importir tidak dibahas dalam teks." }
+      },
       {
-        q: (n) => `Dalam konteks pengkajian Q.S. Ali-Imran ayat 190-191 soal ke-${n}, penggabungan antara zikir dan tafakur melahirkan sikap...`,
-        passage: "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-        opts: ["Kesadaran ilmiah yang mendekatkan diri kepada kekuasaan Allah SWT", "Kebebasan mutlak tanpa batas aturan agama", "Pengabaian terhadap kemajuan ilmu pengetahuan modern", "Sikap materialis murni dalam memandang alam semesta"],
-        ans: 0, whyRight: "Zikir dan tafakur melahirkan ulul albab yang ilmiah dan religius.", wrongDiag: { 1: "Islam menjunjung etika.", 2: "Justru mendorong sains.", 3: "Bukan materialisme." }
-      }
-    ];
-
-    // PPKN TEMPLATES
-    const ppknTopics = ["Ideologi Terbuka", "Hak & Kewajiban UUD 1945", "Demokrasi Pancasila", "Sistem Peradilan", "Bela Negara"];
-    const ppknTemplates = [
+        topic: "TEKS EDITORIAL",
+        passage: "Dengan demikian, sinergi antara pemerintah, pelaku usaha, dan masyarakat menjadi kunci utama pengelolaan sampah perkotaan. Pengurangan sampah dari sumbernya harus dimulai hari ini agar bencana lingkungan tidak diwariskan kepada generasi mendatang.",
+        q: "Berdasarkan struktur teks editorial, paragraf tersebut termasuk bagian...",
+        opts: [
+          "Penegasan ulang (reiteration)",
+          "Pengenalan isu (tesis)",
+          "Penyampaian argumen pendukung",
+          "Orientasi latar belakang peristiwa"
+        ],
+        ans: 0,
+        whyRight: "Konjungsi penyimpul 'Dengan demikian' serta ajakan akhir menegaskan kembali simpulan dan rekomendasi redaksi.",
+        wrongDiag: { 1: "Pengenalan isu berada di awal teks.", 2: "Argumen berisi paparan data/analisis sebelum simpulan.", 3: "Orientasi adalah struktur teks narasi/cerita sejarah, bukan editorial." }
+      },
       {
-        q: (n) => `Analisis kasus nomor ${n}: Kedudukan Pancasila sebagai ideologi terbuka menuntut bangsa Indonesia untuk...`,
-        passage: "Dinamika globalisasi menuntut adaptasi nilai tanpa kehilangan jati diri bangsa.",
-        opts: ["Menyaring budaya asing sesuai nilai dasar Pancasila", "Menerima seluruh ideologi luar secara bebas", "Menutup total perbatasan informasi internasional", "Mengubah rumusan sila demi kepentingan praktis"],
-        ans: 0, whyRight: "Ideologi terbuka menyaring budaya luar berdasarkan nilai Pancasila.", wrongDiag: { 1: "Tidak semua ideologi luar sesuai.", 2: "Mustahil menutup total.", 3: "Sila tidak boleh diubah." }
+        topic: "TEKS EDITORIAL",
+        passage: "Banyak pelaku usaha mikro belum memanfaatkan pencatatan keuangan digital _____ kurangnya pendampingan literasi teknologi di tingkat kelurahan.",
+        q: "Konjungsi kausalitas yang paling tepat untuk melengkapi kalimat teks editorial di atas adalah...",
+        opts: ["akibat", "sehingga", "meskipun", "melainkan"],
+        ans: 0,
+        whyRight: "Klausa kedua menyatakan penyebab ('kurangnya pendampingan'), sehingga konjungsi kausalitas sebab yang tepat adalah 'akibat'.",
+        wrongDiag: { 1: "'Sehingga' digunakan untuk menyatakan akibat, bukan sebab.", 2: "'Meskipun' adalah konjungsi konsesif/pertentangan.", 3: "'Melainkan' adalah konjungsi korelatif pertentangan." }
+      },
+      {
+        topic: "TEKS EDITORIAL",
+        passage: "Masyarakat sangat menyayangkan lambannya perbaikan tanggul sungai yang jebol sejak bulan lalu sehingga permukiman warga kembali terendam saat hujan deras.",
+        q: "Kata 'menyayangkan' dalam kalimat di atas termasuk jenis...",
+        opts: [
+          "Verba mental (kata kerja yang menyatakan persepsi/afeksi)",
+          "Verba material (kata kerja tindakan fisik)",
+          "Verba relasional (kata kerja penghubung)",
+          "Adverbia frekuentatif"
+        ],
+        ans: 0,
+        whyRight: "'Menyayangkan' menggambarkan respons batin/perasaan subjek sehingga dikategorikan sebagai verba mental.",
+        wrongDiag: { 1: "Verba material berupa tindakan fisik yang tampak, seperti 'memperbaiki'.", 2: "Verba relasional seperti 'adalah', 'merupakan', 'memiliki'.", 3: "Bukan kata keterangan frekuensi." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
+        q: "Nilai kehidupan yang paling menonjol dalam kutipan novel tersebut adalah...",
+        opts: [
+          "Nilai sosial (kepedulian dan kedermawanan terhadap sesama)",
+          "Nilai budaya (pelestarian adat panen raya)",
+          "Nilai estetika (keindahan alam pedesaan)",
+          "Nilai politik (kepemimpinan kepala kampung)"
+        ],
+        ans: 0,
+        whyRight: "Tindakan Pak Harun berbagi hasil panen kepada warga kurang mampu mencerminkan kepedulian sosial.",
+        wrongDiag: { 1: "Bukan ritual adat tertentu.", 2: "Tidak menonjolkan deskripsi keindahan alam.", 3: "Tidak berkaitan dengan kekuasaan politik." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Raka menatap piala perak di atas mejanya dengan perasaan hampa. Kemenangan yang diraihnya lewat jalan pintas menyontek justru merampas ketenangan tidurnya setiap malam.",
+        q: "Amanat yang dapat dipetik dari kutipan novel tersebut adalah...",
+        opts: [
+          "Kejujuran jauh lebih berharga daripada kemenangan yang diperoleh dengan kecurangan.",
+          "Piala kejuaraan merupakan satu-satunya tolok ukur keberhasilan siswa.",
+          "Setiap kompetisi menuntut peserta melakukan segala cara demi juara.",
+          "Rasa bersalah akan hilang seiring bertambahnya koleksi penghargaan."
+        ],
+        ans: 0,
+        whyRight: "Kutipan menunjukkan bahwa keberhasilan tanpa kejujuran tidak mendatangkan kebahagiaan maupun ketenangan batin.",
+        wrongDiag: { 1: "Bertentangan dengan isi cerita.", 2: "Justru dikritik dalam kutipan.", 3: "Dalam teks rasa bersalah justru terus menghantui tokoh." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Setiap kali rapat warga berlangsung, suara Bang Joni selalu menggelegar memotong pembicaraan orang lain. Tangannya tak segan menggebrak meja apabila usulnya tidak langsung disetujui.",
+        q: "Watak tokoh Bang Joni beserta teknik penggambarannya dalam kutipan tersebut adalah...",
+        opts: [
+          "Emosional dan otoriter — digambarkan secara dramatik melalui perilaku tokoh",
+          "Penyabar dan bijaksana — digambarkan secara analitik langsung oleh pengarang",
+          "Pemalu dan ragu-ragu — digambarkan melalui dialog antartokoh",
+          "Rendah hati dan pemaaf — digambarkan melalui lingkungan tempat tinggal"
+        ],
+        ans: 0,
+        whyRight: "Tindakan memotong pembicaraan dan menggebrak meja menunjukkan sifat emosional/otoriter melalui teknik dramatik.",
+        wrongDiag: { 1: "Bertentangan dengan tindakan menggebrak meja.", 2: "Bukan sifat pemalu.", 3: "Tidak menggambarkan kerendahan hati." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Aku melangkah pelan menyusuri lorong sekolah yang sepi, menggenggam amplop pengumuman beasiswa dengan jantung berdebar kencang. Aku tak tahu bahwa di balik pintu ruang guru, Pak Darma telah tersenyum bangga menanti kedatanganku.",
+        q: "Sudut pandang yang digunakan pengarang dalam kutipan novel tersebut adalah...",
+        opts: [
+          "Orang pertama pelaku utama",
+          "Orang ketiga serba tahu",
+          "Orang ketiga pengamat terbatas",
+          "Orang kedua campuran"
+        ],
+        ans: 0,
+        whyRight: "Penggunaan kata ganti 'Aku' sebagai pusat cerita yang mengalami peristiwa secara langsung menandakan sudut pandang orang pertama pelaku utama.",
+        wrongDiag: { 1: "Orang ketiga menggunakan nama tokoh atau 'ia/dia'.", 2: "Tidak menggunakan kata ganti orang ketiga.", 3: "Bukan sudut pandang orang kedua." }
+      },
+      {
+        topic: "NOVEL & SASTRA",
+        passage: "Angin malam berbisik lirih di sela-sela daun bambu, seolah ikut menghibur hati Laras yang sedang dirundung duka mendalam.",
+        q: "Majas yang dominan digunakan dalam kutipan novel di atas adalah...",
+        opts: ["Personifikasi", "Hiperbola", "Litotes", "Ironi"],
+        ans: 0,
+        whyRight: "Majas personifikasi melekatkan sifat atau tindakan manusia ('berbisik lirih', 'menghibur') pada benda mati ('angin malam').",
+        wrongDiag: { 1: "Hiperbola melebih-lebihkan kenyataan.", 2: "Litotes merendahkan diri.", 3: "Ironi berupa sindiran halus berkebalikan." }
+      },
+      {
+        topic: "TEKS CERITA SEJARAH",
+        passage: "Kala itu, tahun 1945, berita kekalahan Jepang atas Sekutu mulai tersebar secara sembunyi-sembunyi di kalangan pemuda Menteng 31. Ketegangan menyelimuti ruang diskusi ketika golongan muda mendesak agar proklamasi kemerdekaan segera dikumandangkan.",
+        q: "Berdasarkan struktur teks cerita sejarah, kutipan tersebut merupakan bagian...",
+        opts: [
+          "Pengungkapan peristiwa (sequence of events)",
+          "Resolusi penyelesaian konflik",
+          "Koda penutup amanat sejarah",
+          "Abstraksi ringkasan akhir"
+        ],
+        ans: 0,
+        whyRight: "Paragraf memaparkan peristiwa awal yang memicu rangkaian ketegangan menjelang peristiwa Rengasdengklok dan Proklamasi.",
+        wrongDiag: { 1: "Konflik baru dimulai, belum selesai.", 2: "Koda berada di akhir cerita.", 3: "Abstraksi bukan struktur utama teks cerita sejarah." }
+      },
+      {
+        topic: "TEKS CERITA SEJARAH",
+        passage: "_____ pasukan Diponegoro berhasil memukul mundur barisan lawan di Selarong, strategi perang gerilya pun segera disusun untuk memperluas wilayah pertahanan.",
+        q: "Konjungsi temporal yang paling tepat untuk melengkapi bagian rumpang teks cerita sejarah di atas adalah...",
+        opts: ["Setelah", "Sebab", "Padahal", "Kecuali"],
+        ans: 0,
+        whyRight: "Konjungsi temporal 'Setelah' menunjukkan urutan waktu antara keberhasilan di Selarong dan penyusunan strategi berikutnya.",
+        wrongDiag: { 1: "Konjungsi kausalitas.", 2: "Konjungsi pertentangan.", 3: "Konjungsi pengecualian." }
+      },
+      {
+        topic: "TEKS CERITA SEJARAH",
+        passage: "Pada masa silam, pelabuhan Sunda Kelapa telah ramai disinggahi kapal-kapal dagang dari Gujarat dan Tiongkok yang membawa rempah-rempah serta porselen.",
+        q: "Frasa yang menunjukkan ciri kebahasaan makna lampau dalam kutipan tersebut adalah...",
+        opts: [
+          "Pada masa silam ... telah",
+          "kapal-kapal dagang",
+          "dari Gujarat dan Tiongkok",
+          "rempah-rempah serta porselen"
+        ],
+        ans: 0,
+        whyRight: "Keterangan waktu 'Pada masa silam' dan kata 'telah' secara jelas menandai peristiwa yang terjadi di masa lampau.",
+        wrongDiag: { 1: "Frasa nomina biasa.", 2: "Keterangan asal tempat.", 3: "Objek komoditas perdagangan." }
+      },
+      {
+        topic: "SURAT LAMARAN KERJA",
+        passage: "Cermati penulisan alamat surat berikut:\nKepada Yth. Bapak Kepala Bagian Personalia\nPT. Nusantara Jaya Abadi\nJl. Diponegoro No. 45\nYogyakarta.",
+        q: "Perbaikan penulisan alamat surat lamaran pekerjaan tersebut agar sesuai kaidah bahasa Indonesia baku adalah...",
+        opts: [
+          "Yth. Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJalan Diponegoro 45\nYogyakarta",
+          "Kepada Yth. Kepala Bagian Personalia\nPT. Nusantara Jaya Abadi\nJln. Diponegoro No. 45\nYogyakarta.",
+          "Yth. Bapak Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJl. Diponegoro No. 45\nYogyakarta.",
+          "Kepada Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJalan Diponegoro 45\nYogyakarta"
+        ],
+        ans: 0,
+        whyRight: "Kata 'Kepada' dihilangkan jika sudah memakai 'Yth.', sapaan 'Bapak' tidak diikuti jabatan, 'PT' tanpa tanda titik, 'Jalan' tidak disingkat, dan tidak diakhiri tanda titik.",
+        wrongDiag: { 1: "Masih memakai 'Kepada' bersama 'Yth.', 'PT.' bertitik, dan 'Jln.' disingkat.", 2: "Sapaan 'Bapak' sebelum jabatan tidak baku dan 'Jl.' disingkat.", 3: "Penulisan 'No.' dalam alamat surat sebaiknya dihilangkan." }
+      },
+      {
+        topic: "SURAT LAMARAN KERJA",
+        passage: "Berdasarkan iklan lowongan pekerjaan yang dimuat di harian Kompas pada 10 November 2026, PT Cakrawala Media membutuhkan tenaga analis data lulusan S-1 Statistika.",
+        q: "Kalimat pembuka surat lamaran pekerjaan yang paling tepat berdasarkan ilustrasi tersebut adalah...",
+        opts: [
+          "Sehubungan dengan iklan lowongan pekerjaan yang dimuat di harian Kompas, 10 November 2026, saya mengajukan lamaran pekerjaan sebagai analis data di perusahaan yang Bapak/Ibu pimpin.",
+          "Dengan ini saya melamar kerja di perusahaan Bapak karena saya melihat iklan di koran Kompas kemarin.",
+          "Melalui surat ini saya bermaksud ingin melamar pekerjaan sebagai analis data sesuai iklan Kompas.",
+          "Berdasarkan iklan Kompas, maka dengan ini perkenankanlah saya untuk mengajukan lamaran kerja."
+        ],
+        ans: 0,
+        whyRight: "Kalimat mencantumkan sumber informasi secara spesifik (harian Kompas, tanggal), posisi yang dilamar, serta menggunakan diksi baku dan santun.",
+        wrongDiag: { 1: "Kurang formal dan tidak menyebut tanggal iklan secara jelas.", 2: "Terdapat pleonasme 'bermaksud ingin'.", 3: "Penggunaan kata 'maka' setelah 'berdasarkan' membuat kalimat tidak baku." }
+      },
+      {
+        topic: "SURAT LAMARAN KERJA",
+        passage: "Cermati penulisan pemerian identitas pelamar berikut:\nAdapun identitas diri saya adalah sebagai berikut:\nNama : Dimas Pratama\nTempat, tanggal lahir : Sleman, 14 Agustus 2004\nPendidikan terakhir : S-1 Teknik Informatika",
+        q: "Perbaikan penulisan pemerian identitas diri di atas sesuai EYD V adalah...",
+        opts: [
+          "Mengubah huruf awal 'Nama, Tempat, Pendidikan' menjadi huruf kecil semua (nama, tempat, pendidikan).",
+          "Mengganti tanda koma setelah kata 'Sleman' menjadi tanda garis miring (/).",
+          "Menulis kata 'S-1 Teknik Informatika' seluruhnya dengan huruf kapital.",
+          "Menambahkan tanda titik di setiap akhir baris pemerian."
+        ],
+        ans: 0,
+        whyRight: "Karena pemerian merupakan kelanjutan kalimat sebelumnya yang diakhiri tanda titik dua (:), awal tiap rincian ditulis dengan huruf kecil.",
+        wrongDiag: { 1: "Pemisah tempat dan tanggal lahir yang baku adalah tanda koma (,).", 2: "Nama program studi ditulis kapital di awal kata saja.", 3: "Pemerian rincian sebelum baris terakhir tidak diakhiri titik." }
+      },
+      {
+        topic: "SURAT LAMARAN KERJA",
+        passage: "Cermati kalimat penutup surat lamaran berikut:\n'Atas perhatiannya, saya ucapkan banyak-banyak terima kasih.'",
+        q: "Perbaikan kalimat penutup surat lamaran pekerjaan tersebut agar baku dan efektif adalah...",
+        opts: [
+          "Atas perhatian Bapak/Ibu, saya mengucapkan terima kasih.",
+          "Atas perhatiannya, saya haturkan beribu-ribu terima kasih.",
+          "Atas perhatian daripada Bapak/Ibu, saya ucapkan terima kasih.",
+          "Atas perhatian Bapak/Ibu sekalian, kami ucapkan terima kasih banyak."
+        ],
+        ans: 0,
+        whyRight: "Kata ganti '-nya' diganti sapaan hormat 'Bapak/Ibu', bentuk pasif 'saya ucapkan' diperbaiki menjadi aktif 'saya mengucapkan', dan menghilangkan bentuk berlebihan 'banyak-banyak'.",
+        wrongDiag: { 1: "Masih memakai '-nya' dan hiperbola 'beribu-ribu'.", 2: "Kata 'daripada' tidak tepat untuk menyatakan tujuan.", 3: "Pelamar individu memakai kata ganti 'saya', bukan 'kami'." }
+      },
+      {
+        topic: "ARTIKEL OPINI & INFORMASI",
+        passage: "Kemandirian pangan nasional tidak akan terwujud apabila alih fungsi lahan pertanian produktif menjadi kawasan permukiman terus dibiarkan tanpa pengendalian tata ruang yang ketat.",
+        q: "Solusi utama yang tersirat dari kutipan artikel opini tersebut adalah...",
+        opts: [
+          "Pengetatan kebijakan pengendalian tata ruang untuk mencegah alih fungsi lahan pertanian.",
+          "Peningkatan impor beras setiap awal musim kemarau.",
+          "Penghentian pembangunan perumahan di seluruh wilayah perkotaan.",
+          "Pengalihan profesi petani menjadi pekerja sektor properti."
+        ],
+        ans: 0,
+        whyRight: "Teks menyoroti perlunya pengendalian tata ruang yang ketat agar lahan pertanian produktif tidak terus beralih fungsi.",
+        wrongDiag: { 1: "Bertentangan dengan tujuan kemandirian pangan.", 2: "Teks menyoroti pengendalian lahan pertanian produktif, bukan menghentikan seluruh perumahan.", 3: "Tidak sejalan dengan gagasan penulis." }
+      },
+      {
+        topic: "ARTIKEL OPINI & INFORMASI",
+        passage: "Data Kementerian Lingkungan Hidup menunjukkan bahwa 62 persen sampah yang masuk ke tempat pembuangan akhir masih didominasi oleh sisa organik rumah tangga yang sebenarnya dapat diolah menjadi kompos.",
+        q: "Simpulan yang paling akurat berdasarkan data dalam teks informasi tersebut adalah...",
+        opts: [
+          "Pengolahan sampah organik di tingkat rumah tangga berpotensi mengurangi lebih dari separuh beban tempat pembuangan akhir.",
+          "Seluruh sampah di tempat pembuangan akhir berasal dari limbah industri kimia.",
+          "Sampah anorganik memiliki persentase lebih besar dibandingkan sampah organik.",
+          "Pembuatan kompos hanya dapat dilakukan oleh petugas kebersihan kota."
+        ],
+        ans: 0,
+        whyRight: "Persentase 62 persen berarti lebih dari separuh sampah TPA adalah sisa organik rumah tangga yang dapat dikurangi lewat pengomposan.",
+        wrongDiag: { 1: "Bertentangan dengan data teks.", 2: "62% adalah sampah organik, sehingga anorganik lebih kecil.", 3: "Teks menyebut sisa organik rumah tangga." }
+      },
+      {
+        topic: "KRITIK & ESAI",
+        passage: "Teks 1: Novel 'Laskar Pelangi' karya Andrea Hirata berhasil memadukan kekayaan lokalitas Belitung dengan narasi perjuangan pendidikan yang menyentuh. Namun, pada beberapa bagian pertengahan, alur terasa melambat.\nTeks 2: Pendidikan sejatinya bukan sekadar perlombaan menghafal rumus di ruang kelas, melainkan ruang menumbuhkan empati dan nalar kritis.",
+        q: "Perbedaan mendasar antara Teks 1 dan Teks 2 adalah...",
+        opts: [
+          "Teks 1 merupakan kritik sastra karena menilai keunggulan dan kelemahan karya sastra, sedangkan Teks 2 merupakan esai karena membahas fenomena umum secara reflektif.",
+          "Teks 1 adalah esai ilmiah, sedangkan Teks 2 adalah resensi buku pelajaran.",
+          "Teks 1 bersifat subjektif tanpa objek kajian, sedangkan Teks 2 mengulas struktur novel.",
+          "Teks 1 dan Teks 2 sama-sama merupakan teks berita faktual."
+        ],
+        ans: 0,
+        whyRight: "Kritik sastra berfokus pada penilaian karya sastra tertentu beserta kelebihan/kekurangannya, sementara esai mengulas persoalan umum secara reflektif.",
+        wrongDiag: { 1: "Terbalik antara kritik sastra dan esai.", 2: "Justru Teks 1 memiliki objek karya sastra spesifik.", 3: "Keduanya bukan teks berita." }
+      },
+      {
+        topic: "KRITIK & ESAI",
+        passage: "Dalam kumpulan puisi tersebut, penyair menunjukkan kepekaan tinggi menangkap kegelisahan masyarakat urban. Pilihan diksinya terasa segar, meskipun beberapa bait penutup terkesan terburu-buru mengakhiri ketegangan imaji.",
+        q: "Pernyataan yang tepat mengenai kutipan kritik sastra di atas adalah...",
+        opts: [
+          "Kritikus memberikan penilaian berimbang berupa apresiasi diksi sekaligus catatan perbaikan pada bagian penutup puisi.",
+          "Kritikus menolak seluruh isi kumpulan puisi karena dianggap tidak bermutu.",
+          "Penulis hanya meringkas biografi penyair tanpa menilai isi karya.",
+          "Kutipan tersebut berisi promosi penjualan buku di toko daring."
+        ],
+        ans: 0,
+        whyRight: "Kutipan memuat apresiasi ('kepekaan tinggi', 'diksi segar') sekaligus kritik konstruktif ('bait penutup terkesan terburu-buru').",
+        wrongDiag: { 1: "Tidak menolak seluruh isi karya.", 2: "Tidak membahas biografi penyair.", 3: "Bukan iklan promosi." }
+      },
+      {
+        topic: "MENYUNTING KEBAHASAAN",
+        passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
+        q: "Penulisan huruf kapital dan gabungan kata yang tepat sesuai EYD Edisi V untuk kalimat tersebut adalah...",
+        opts: [
+          "Pada bulan November lalu, Gubernur Jawa Tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai Serayu.",
+          "Pada bulan November lalu, gubernur Jawa Tengah meresmikan jembatan penghubung antar-kabupaten yang melintasi sungai Serayu.",
+          "Pada Bulan November lalu, Gubernur Jawa Tengah meresmikan Jembatan penghubung antar kabupaten yang melintasi Sungai Serayu.",
+          "Pada bulan november lalu, Gubernur Jawa tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai serayu."
+        ],
+        ans: 0,
+        whyRight: "Nama bulan (November), jabatan diikuti nama wilayah (Gubernur Jawa Tengah), dan nama geografi (Sungai Serayu) diawali huruf kapital; bentuk terikat 'antar-' ditulis serangkai.",
+        wrongDiag: { 1: "'Gubernur' dan 'Sungai' harus kapital karena diikuti nama diri.", 2: "Kata 'bulan' dan 'jembatan' tidak diikuti nama diri sehingga ditulis huruf kecil.", 3: "'November', 'Tengah', dan 'Serayu' wajib diawali huruf kapital." }
+      },
+      {
+        topic: "MENYUNTING KEBAHASAAN",
+        passage: "Cermati kalimat berikut:\n'Meskipun sudah dilakukan sosialisasi secara intensif, namun masih banyak warga yang belum memahami sistem pemilahan sampah.'",
+        q: "Perbaikan kalimat di atas agar menjadi kalimat efektif adalah...",
+        opts: [
+          "Menghilangkan kata 'namun' karena sudah menggunakan konjungsi intrakalimat 'Meskipun'.",
+          "Mengganti kata 'intensif' menjadi 'insentif'.",
+          "Menambahkan kata 'tetapi' setelah tanda koma.",
+          "Mengubah kata 'memahami' menjadi 'memahamkan'."
+        ],
+        ans: 0,
+        whyRight: "Penggunaan dua konjungsi pertentangan ('Meskipun' dan 'namun') dalam satu kalimat majemuk bertingkat menyebabkan kerancuan struktur.",
+        wrongDiag: { 1: "'Intensif' (sungguh-sungguh) sudah tepat.", 2: "Menambah 'tetapi' tetap membuat kalimat tidak efektif.", 3: "'Memahami' sudah tepat." }
+      },
+      {
+        topic: "MENYUNTING KEBAHASAAN",
+        passage: "Data buku:\nJudul buku: Pengantar Ilmu Sastra Modern\nPengarang: Prof. Dr. Hendra Wijaya\nTahun terbit: 2024\nKota terbit: Bandung\nPenerbit: Pustaka Cendekia",
+        q: "Penulisan daftar pustaka yang paling tepat berdasarkan data buku tersebut adalah...",
+        opts: [
+          "Wijaya, Hendra. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia.",
+          "Hendra Wijaya. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia.",
+          "Wijaya, Hendra. (2024). Pengantar Ilmu Sastra Modern. Pustaka Cendekia: Bandung.",
+          "Prof. Dr. Wijaya, Hendra. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia."
+        ],
+        ans: 0,
+        whyRight: "Nama pengarang dibalik tanpa gelar akademik, diikuti tahun terbit, judul buku, kota terbit, tanda titik dua, dan nama penerbit.",
+        wrongDiag: { 1: "Nama pengarang belum dibalik.", 2: "Urutan penerbit dan kota terbit terbalik.", 3: "Gelar akademik tidak dicantumkan dalam daftar pustaka." }
       }
     ];
 
-    // BUILD MASSIVE 250 BANKS
-    const FULL_BANK_BINDO = generateMassiveBank("QBIND", "Bahasa Indonesia", bindoTopics, bindoTemplates);
-    const FULL_BANK_BING = generateMassiveBank("QBING", "B. Inggris", bingTopics, bingTemplates);
-    const FULL_BANK_PAIBP = generateMassiveBank("QPAI", "PAIBP", paibpTopics, paibpTemplates);
-    const FULL_BANK_PPKN = generateMassiveBank("QPPKN", "Pendidikan Pancasila", ppknTopics, ppknTemplates);
+    // -------------------------------------------------------------------------
+    // 2. CORE 25 ITEMS: B. INGGRIS TINGKAT LANJUT (100% ENGLISH, x10 = 250 SOAL)
+    // -------------------------------------------------------------------------
+    const CORE_BING_25 = [
+      {
+        topic: "NARRATIVE TEXT",
+        passage: "Long ago in West Kalimantan, Tumenggung Marubai and Bujang Beji fished along the Simpang River. While Marubai released small fish to preserve nature, Bujang Beji used poisonous tuba roots to catch every single fish out of envy.",
+        q: "What is the main conflict introduced in the passage above?",
+        opts: [
+          "Bujang Beji's greed and envy led him to poison the river ecosystem.",
+          "Tumenggung Marubai refused to share his fishing territory.",
+          "The villagers banned both men from fishing in the river.",
+          "A severe drought dried up the Simpang River completely."
+        ],
+        ans: 0,
+        whyRight: "The central conflict stems from Bujang Beji's envy and greed when he poisoned the river using tuba roots.",
+        wrongDiag: { 1: "Marubai never prohibited his friend from fishing.", 2: "There is no mention of a village ban in the excerpt.", 3: "The crisis was human-induced, not caused by drought." }
+      },
+      {
+        topic: "NARRATIVE TEXT",
+        passage: "After losing everything in the storm, Clara stared at the broken wooden pier. For the first time in years, she realized that hoarding wealth had cost her the trust of every neighbor in the valley.",
+        q: "Which structural element of a narrative text is best represented by this excerpt?",
+        opts: [
+          "Resolution, where the protagonist gains moral insight after the climax.",
+          "Orientation, where the characters and peaceful setting are first introduced.",
+          "Complication, where a sudden external villain attacks the village.",
+          "Abstract, summarizing the historical background of the valley."
+        ],
+        ans: 0,
+        whyRight: "The character reflects on the consequences of her past actions after the crisis, signaling the resolution and moral realization.",
+        wrongDiag: { 1: "Orientation occurs at the beginning before conflict arises.", 2: "The storm has already passed; this is post-climax reflection.", 3: "Abstract is not a standard structural stage of narrative texts." }
+      },
+      {
+        topic: "FIGURATIVE LANGUAGE",
+        passage: "The ancient banyan tree groaned beneath the howling midnight gale, its gnarled branches clawing desperately at the silver-streaked clouds.",
+        q: "Which literary device is predominantly used in the sentence above?",
+        opts: [
+          "Personification, by attributing human actions ('groaned', 'clawing') to a tree.",
+          "Hyperbole, by exaggerating the physical height of the clouds.",
+          "Simile, by comparing the wind to a wild animal using 'like'.",
+          "Irony, by describing a peaceful summer morning."
+        ],
+        ans: 0,
+        whyRight: "Personification gives human-like expressions and deliberate physical struggle ('groaned', 'clawing desperately') to an inanimate tree.",
+        wrongDiag: { 1: "The sentence does not exaggerate cloud height.", 2: "There is no comparison using 'like' or 'as'.", 3: "The tone matches a fierce midnight storm rather than irony." }
+      },
+      {
+        topic: "FIGURATIVE LANGUAGE",
+        passage: "The marathon runner's legs turned to lead during the final kilometer, yet her spirit burned like an unquenchable beacon.",
+        q: "What two figurative devices appear consecutively in this sentence?",
+        opts: [
+          "Metaphor ('legs turned to lead') followed by simile ('burned like an unquenchable beacon').",
+          "Personification followed by onomatopoeia.",
+          "Alliteration followed by verbal irony.",
+          "Litotes followed by oxymoron."
+        ],
+        ans: 0,
+        whyRight: "Saying legs 'turned to lead' directly equates heaviness without 'like/as' (metaphor), while 'like an unquenchable beacon' uses 'like' (simile).",
+        wrongDiag: { 1: "Neither phrase imitates sound (onomatopoeia).", 2: "No sarcastic reversal of meaning occurs.", 3: "No deliberate understatement (litotes) is present." }
+      },
+      {
+        topic: "CONDITIONAL SENTENCES",
+        passage: "Bujang Beji forgot to offer respect to the forest guardians before felling the giant Kumpang tree.",
+        q: "If Bujang Beji _____ offerings to the forest creatures earlier, they would not have gnawed down his giant Kumpang tree.",
+        opts: ["had given", "gives", "gave", "would give"],
+        ans: 0,
+        whyRight: "Third Conditional (past unreal condition) follows the structure 'If + Past Perfect (had + V3), would have + V3'.",
+        wrongDiag: { 1: "Simple present is used for First Conditional.", 2: "Simple past is used for Second Conditional.", 3: "'Would' is not placed inside the 'if' clause." }
+      },
+      {
+        topic: "CONDITIONAL SENTENCES",
+        passage: "Our coastal town currently lacks an early tsunami warning siren along the southern harbor.",
+        q: "If the municipality _____ modern acoustic sensors along the harbor now, residents would feel much safer.",
+        opts: ["installed", "had installed", "installs", "will install"],
+        ans: 0,
+        whyRight: "Second Conditional expresses an unreal present situation using 'If + Simple Past (installed), would + base verb'.",
+        wrongDiag: { 1: "Past perfect is for past regrets (Type 3).", 2: "Simple present pairs with 'will', not 'would'.", 3: "Future tense cannot follow 'if' in standard conditional clauses." }
+      },
+      {
+        topic: "CONDITIONAL SENTENCES",
+        passage: "The renewable energy grant requires submitting the environmental impact report before Friday.",
+        q: "If the engineering team _____ the report on time, the ministry will approve the solar microgrid funding.",
+        opts: ["submits", "submitted", "had submitted", "would submit"],
+        ans: 0,
+        whyRight: "First Conditional expresses a real future possibility using 'If + Simple Present (submits), will + base verb'.",
+        wrongDiag: { 1: "Simple past pairs with 'would', not 'will'.", 2: "Past perfect requires 'would have' in the main clause.", 3: "Modal 'would' does not belong in the condition clause." }
+      },
+      {
+        topic: "REPORTED SPEECH",
+        passage: "Direct speech: The marine biologist warned, 'Coral bleaching will accelerate if ocean temperatures keep rising.'",
+        q: "Which sentence correctly transforms the statement into Reported Speech?",
+        opts: [
+          "The marine biologist warned that coral bleaching would accelerate if ocean temperatures kept rising.",
+          "The marine biologist warned that coral bleaching will accelerate if ocean temperatures keep rising.",
+          "The marine biologist warned that coral bleaching would accelerated if ocean temperatures kept rising.",
+          "The marine biologist warned that coral bleaching accelerates if ocean temperatures had kept rising."
+        ],
+        ans: 0,
+        whyRight: "With a past reporting verb ('warned'), 'will' shifts back to 'would' and 'keep' shifts back to 'kept'.",
+        wrongDiag: { 1: "The verbs failed to undergo tense backshift.", 2: "Modal 'would' must be followed by the bare infinitive 'accelerate'.", 3: "Tense backshifting is inconsistent across clauses." }
+      },
+      {
+        topic: "REPORTED SPEECH",
+        passage: "Direct speech: 'Have you finalized the quarterly audit?' the director asked the chief accountant.",
+        q: "How should this direct yes/no question be written in Reported Speech?",
+        opts: [
+          "The director asked the chief accountant whether she had finalized the quarterly audit.",
+          "The director asked the chief accountant did she finalize the quarterly audit.",
+          "The director asked the chief accountant whether had she finalized the quarterly audit.",
+          "The director asked the chief accountant if she has finalized the quarterly audit."
+        ],
+        ans: 0,
+        whyRight: "Reported yes/no questions use 'if/whether' followed by declarative subject-verb order and past perfect backshift ('had finalized').",
+        wrongDiag: { 1: "Auxiliary 'did' should not be retained in indirect questions.", 2: "Subject must precede the auxiliary verb in reported questions.", 3: "Present perfect 'has finalized' must shift back to past perfect." }
+      },
+      {
+        topic: "ANALYTICAL EXPOSITION",
+        passage: "Social media platforms allow instant global connection. Moreover, small local businesses rely heavily on digital algorithms to reach international customers.",
+        q: "What is the grammatical function of 'Moreover' in the passage?",
+        opts: [
+          "An additive connective used to introduce a reinforcing argument.",
+          "A contrastive connective showing an opposite viewpoint.",
+          "A temporal connective indicating chronological order.",
+          "A conditional conjunction expressing requirement."
+        ],
+        ans: 0,
+        whyRight: "'Moreover' functions as an additive transition word that adds supporting evidence to the preceding claim.",
+        wrongDiag: { 1: "Contrastive connectives include 'however' or 'nevertheless'.", 2: "Temporal connectives indicate time sequence.", 3: "Conditional conjunctions include 'unless' or 'provided that'." }
+      },
+      {
+        topic: "ANALYTICAL EXPOSITION",
+        passage: "In conclusion, integrating critical media literacy into secondary school curricula equips students to verify digital sources independently. Therefore, media literacy remains an essential academic pillar in the information age.",
+        q: "Which generic structure of an Analytical Exposition text is illustrated above?",
+        opts: [
+          "Reiteration, which restates the writer's main thesis at the end of the text.",
+          "Orientation, introducing the setting and characters of a story.",
+          "Recommendation, urging authorities to impose strict legal penalties.",
+          "Complication, describing an unexpected crisis."
+        ],
+        ans: 0,
+        whyRight: "Analytical Exposition concludes with Reiteration, summarizing and reaffirming the thesis statement without issuing a direct command.",
+        wrongDiag: { 1: "Orientation belongs to narrative or recount texts.", 2: "Recommendation is the closing stage of Hortatory Exposition.", 3: "Complication is part of narrative structure." }
+      },
+      {
+        topic: "HORTATORY EXPOSITION",
+        passage: "Single-use plastic waste continues to choke marine ecosystems worldwide. Therefore, municipal governments must enforce strict bans on disposable plastic bags and incentivize reusable alternatives.",
+        q: "What distinguishes this excerpt as a Hortatory Exposition rather than an Analytical Exposition?",
+        opts: [
+          "It concludes with a strong recommendation ('must enforce') urging concrete action.",
+          "It narrates a chronological legend about ocean creatures.",
+          "It presents balanced pros and cons without taking any stance.",
+          "It describes the physical appearance of a specific beach resort."
+        ],
+        ans: 0,
+        whyRight: "Hortatory Exposition ends with a Recommendation using modal verbs of obligation ('must', 'should') to persuade readers or authorities to act.",
+        wrongDiag: { 1: "It is an argumentative text, not a legend.", 2: "Presenting balanced pros and cons characterizes a Discussion text.", 3: "It is not a descriptive text." }
+      },
+      {
+        topic: "HORTATORY EXPOSITION",
+        passage: "Urban air pollution has exceeded safe respiratory thresholds for three consecutive months. Citizens should prioritize public transit and carpooling to curb daily carbon emissions.",
+        q: "Who is the primary target audience addressed by the writer's recommendation?",
+        opts: [
+          "Urban residents and daily commuters",
+          "International aviation manufacturers",
+          "Rural agricultural cooperatives",
+          "Deep-sea marine researchers"
+        ],
+        ans: 0,
+        whyRight: "The recommendation explicitly addresses 'Citizens' regarding 'public transit and carpooling' in urban areas.",
+        wrongDiag: { 1: "Aviation is not mentioned.", 2: "Rural farmers are not the target of urban transit advice.", 3: "Marine researchers are unrelated to the prompt." }
+      },
+      {
+        topic: "DISCUSSION TEXT",
+        passage: "Nihiwatu Resort offers pristine beaches and vital tourism revenue for local communities. Nevertheless, exorbitant room rates make it inaccessible for ordinary domestic travelers.",
+        q: "Why does the author use the transition word 'Nevertheless'?",
+        opts: [
+          "To shift smoothly from supporting arguments (pros) to opposing points (cons).",
+          "To prove that high room prices cause pristine beaches.",
+          "To add another economic benefit of luxury resorts.",
+          "To conclude the essay with a final neutral summary."
+        ],
+        ans: 0,
+        whyRight: "'Nevertheless' is a contrast conjunction signaling the transition from positive arguments to counterarguments in a Discussion text.",
+        wrongDiag: { 1: "It expresses contrast, not cause and effect.", 2: "The second sentence introduces a drawback rather than an additional benefit.", 3: "It introduces an opposing viewpoint, not a final conclusion." }
+      },
+      {
+        topic: "DISCUSSION TEXT",
+        passage: "Proponents of remote work argue that eliminating daily commutes boosts employee productivity and reduces corporate overhead. On the other hand, critics contend that prolonged physical isolation weakens team cohesion.",
+        q: "What is the main communicative purpose of a Discussion text like the excerpt above?",
+        opts: [
+          "To present two contrasting viewpoints on a controversial issue before reaching a balanced conclusion.",
+          "To entertain readers with a fictional workplace comedy.",
+          "To instruct employees step-by-step on how to install video conferencing software.",
+          "To advertise co-working office spaces in metropolitan areas."
+        ],
+        ans: 0,
+        whyRight: "A Discussion text objectively examines both supporting (pro) and opposing (con) perspectives on an issue.",
+        wrongDiag: { 1: "It is an expository discussion, not fiction.", 2: "Step-by-step instructions belong to Procedure texts.", 3: "It is not a commercial advertisement." }
+      },
+      {
+        topic: "REVIEW TEXT",
+        passage: "While the cinematography of the historical drama is breathtaking, the storyline feels overly convoluted during the second act, leaving viewers confused about the protagonist's true motives.",
+        q: "Which word is the closest antonym to 'convoluted' (extremely complex and confusing) in this context?",
+        opts: ["Straightforward", "Intricate", "Ambiguous", "Elaborate"],
+        ans: 0,
+        whyRight: "'Convoluted' means overly intricate and hard to follow, so its direct antonym is 'straightforward' (clear and easy to understand).",
+        wrongDiag: { 1: "'Intricate' is a synonym meaning complicated.", 2: "'Ambiguous' means unclear or open to multiple interpretations.", 3: "'Elaborate' means detailed and complex." }
+      },
+      {
+        topic: "REVIEW TEXT",
+        passage: "Overall, 'The Silent Archipelago' is a compelling documentary that blends archival footage with poignant interviews. It is highly recommended for anyone interested in maritime conservation.",
+        q: "Which structural stage of a Review text does this paragraph fulfill?",
+        opts: [
+          "Evaluative Summation, offering a final judgment and recommendation of the work.",
+          "Orientation, introducing the director's childhood biography.",
+          "Interpretative Recount, retelling every scene chronologically.",
+          "Complication, detailing technical camera failures."
+        ],
+        ans: 0,
+        whyRight: "The final paragraph provides an overall assessment ('compelling documentary') and recommends the film to target audiences.",
+        wrongDiag: { 1: "It does not discuss the director's biography.", 2: "It summarizes value rather than retelling scenes chronologically.", 3: "No technical failures are mentioned." }
+      },
+      {
+        topic: "JOB APPLICATION LETTER",
+        passage: "I am writing to express my keen interest in the Junior Software Engineer position advertised on your official career portal. Enclosed is my curriculum vitae detailing my experience in full-stack web development.",
+        q: "Which part of a Job Application Letter does this excerpt represent?",
+        opts: [
+          "Opening paragraph stating the position applied for and source of information.",
+          "Closing paragraph requesting an interview schedule.",
+          "Salutation and recipient's company address.",
+          "List of professional academic references."
+        ],
+        ans: 0,
+        whyRight: "The opening paragraph identifies the specific job title sought, where the vacancy was found, and mentions the enclosed resume.",
+        wrongDiag: { 1: "Interview requests belong in the closing paragraph.", 2: "Salutation precedes the opening paragraph.", 3: "No referees are listed here." }
+      },
+      {
+        topic: "JOB APPLICATION LETTER",
+        passage: "I would welcome the opportunity to discuss how my background in supply chain analytics can contribute to your logistics division. Thank you for your time and consideration.",
+        q: "What is the primary function of this closing paragraph in a formal application letter?",
+        opts: [
+          "To express readiness for an interview and thank the employer politely.",
+          "To list all university courses taken during undergraduate study.",
+          "To negotiate starting salary and annual vacation days.",
+          "To explain why the applicant left previous jobs."
+        ],
+        ans: 0,
+        whyRight: "A strong closing paragraph expresses enthusiasm for an interview opportunity and conveys professional gratitude.",
+        wrongDiag: { 1: "Coursework belongs in the CV or body paragraph.", 2: "Salary negotiation is inappropriate in an initial application closing.", 3: "No mention of past employment termination appears." }
+      },
+      {
+        topic: "NEWS ITEM TEXT",
+        passage: "JAKARTA — Researchers at the National Oceanographic Institute announced on Tuesday the discovery of a resilient coral species thriving in unusually warm waters off eastern Indonesia.",
+        q: "What is the communicative function of this opening sentence in a News Item text?",
+        opts: [
+          "Newsworthy Event, summarizing the core fact of the news report.",
+          "Background Event, elaborating on the history of marine biology.",
+          "Sources, quoting interviews from local fishermen.",
+          "Reiteration, persuading tourists to visit eastern Indonesia."
+        ],
+        ans: 0,
+        whyRight: "In News Item structure, the lead paragraph presents the primary Newsworthy Event (who, what, when, where).",
+        wrongDiag: { 1: "Background events follow the main lead.", 2: "No direct quotes from fishermen are included.", 3: "News items inform rather than persuade." }
+      },
+      {
+        topic: "CAPTION & VISUAL TEXT",
+        passage: "Caption: 'Beneath the canopy of Borneo's ancient rainforest, conservationists tag an endangered orangutan before releasing it back into the protected corridor.'",
+        q: "What is the primary purpose of this photo caption?",
+        opts: [
+          "To provide essential context explaining who is in the photograph and what action is taking place.",
+          "To criticize government forestry regulations.",
+          "To advertise eco-tourism packages in Borneo.",
+          "To list the scientific taxonomy of all primate species."
+        ],
+        ans: 0,
+        whyRight: "An effective caption identifies the subjects, location, and specific action depicted in the image.",
+        wrongDiag: { 1: "The tone is informative, not critical.", 2: "It is not a commercial travel advertisement.", 3: "It focuses on a specific conservation action, not a full taxonomy." }
+      },
+      {
+        topic: "OFFERING HELP & SERVICES",
+        passage: "Librarian: 'You seem to be carrying quite a heavy stack of reference volumes. Would you like me to reserve a study carrel and bring a book cart for you?'\nStudent: '_____'",
+        q: "Which response is the most polite and natural acceptance of the librarian's offer?",
+        opts: [
+          "That would be wonderful, thank you so much for your help.",
+          "You must carry all of them immediately because that is your job.",
+          "I never asked you to look at my books.",
+          "Leave the cart outside; I don't care."
+        ],
+        ans: 0,
+        whyRight: "'That would be wonderful, thank you so much for your help' is courteous, appreciative, and contextually appropriate.",
+        wrongDiag: { 1: "Demanding and impolite.", 2: "Hostile response.", 3: "Dismissive and rude." }
+      },
+      {
+        topic: "OFFERING HELP & SERVICES",
+        passage: "Colleague: 'Shall I proofread the executive summary before you submit it to the board this afternoon?'\nMaya: '_____'",
+        q: "Which response politely declines the offer while expressing gratitude?",
+        opts: [
+          "Thank you for offering, but I have already had the editorial team review it.",
+          "No, your proofreading skills are usually inaccurate.",
+          "Why would you even ask me that question?",
+          "Yes, do it right now before I change my mind."
+        ],
+        ans: 0,
+        whyRight: "A polite refusal thanks the speaker first ('Thank you for offering') and gives a brief, courteous reason.",
+        wrongDiag: { 1: "Insulting to a colleague.", 2: "Defensive and rude.", 3: "This accepts rather than declines, and sounds bossy." }
+      },
+      {
+        topic: "VOCABULARY IN CONTEXT",
+        passage: "Because the mountain pass was rendered impassable by sudden landslides, relief convoys had to take an arduous detour through the northern valley.",
+        q: "In the context of the sentence, what does the word 'arduous' most closely mean?",
+        opts: [
+          "Extremely difficult and requiring strenuous effort",
+          "Rapid and effortless",
+          "Temporary and celebratory",
+          "Unnecessary and luxurious"
+        ],
+        ans: 0,
+        whyRight: "'Arduous' describes a journey or task that is physically demanding, tiring, and difficult.",
+        wrongDiag: { 1: "Opposite of arduous.", 2: "Unrelated to celebration.", 3: "Opposite of emergency relief conditions." }
+      },
+      {
+        topic: "VOCABULARY IN CONTEXT",
+        passage: "The committee praised the young architect's pragmatic design, noting that it minimized construction costs while maximizing natural ventilation.",
+        q: "Which synonym best replaces 'pragmatic' without changing the meaning of the sentence?",
+        opts: ["Practical", "Impractical", "Extravagant", "Theoretical"],
+        ans: 0,
+        whyRight: "'Pragmatic' means dealing with things sensibly and realistically in a practical way.",
+        wrongDiag: { 1: "Antonym of pragmatic.", 2: "Means wasteful or overly costly, contradicting 'minimized costs'.", 3: "Means abstract rather than applied." }
+      }
+    ];
 
+    // -------------------------------------------------------------------------
+    // 3. CORE 25 ITEMS: PAIBP (x10 = 250 SOAL)
+    // -------------------------------------------------------------------------
+    const CORE_PAIBP_25 = [
+      {
+        topic: "Q.S. ALI-IMRAN 190-191",
+        passage: "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ",
+        q: "Berdasarkan Q.S. Ali-Imran ayat 190–191, ciri utama golongan 'Ulul Albab' adalah...",
+        opts: [
+          "Memadukan zikir mengingat Allah dalam setiap keadaan dengan tafakur kritis atas ciptaan-Nya.",
+          "Menekuni ibadah ritual semata tanpa memedulikan fenomena alam dan ilmu pengetahuan.",
+          "Menggunakan akal pikiran secara bebas tanpa terikat nilai-nilai keimanan.",
+          "Mengasingkan diri dari masyarakat demi mengejar ketenangan pribadi."
+        ],
+        ans: 0,
+        whyRight: "Ulul Albab adalah orang berakal sehat yang menyeimbangkan zikir (spiritual) dan pikir/tafakur (intelektual).",
+        wrongDiag: { 1: "Islam mendorong pengkajian tanda-tanda kebesaran Allah di alam.", 2: "Akal tetap dibimbing oleh iman dan zikir.", 3: "Tidak mengajarkan pengasingan diri." }
+      },
+      {
+        topic: "Q.S. ALI-IMRAN 190-191",
+        passage: "رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+        q: "Kesimpulan akhir yang diucapkan oleh Ulul Albab setelah merenungi penciptaan langit dan bumi adalah...",
+        opts: [
+          "Meyakini tidak ada ciptaan Allah yang sia-sia lalu memohon perlindungan dari siksa neraka.",
+          "Menganggap alam semesta terjadi secara kebetulan tanpa tujuan penciptaan.",
+          "Merasa bangga atas kemampuan akal manusia menaklukkan alam.",
+          "Menunda amal saleh hingga masa tua tiba."
+        ],
+        ans: 0,
+        whyRight: "Ayat 191 menegaskan bahwa seluruh ciptaan Allah memiliki hikmah dan tujuan, mendorong hamba bertasbih dan berlindung dari neraka.",
+        wrongDiag: { 1: "Bertentangan dengan makna 'maa khalaqta haadza baathila'.", 2: "Justru melahirkan kerendahan hati dan tasbih.", 3: "Mendorong segera beramal saleh." }
+      },
+      {
+        topic: "MUSYAWARAH (ALI-IMRAN 159)",
+        passage: "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ الْقَلْبِ لَانفَضُّوا مِنْ حَوْلِكَ",
+        q: "Pelajaran utama dalam kepemimpinan dan musyawarah berdasarkan Q.S. Ali-Imran ayat 159 adalah...",
+        opts: [
+          "Bersikap lemah lembut, pemaaf, memohonkan ampun, bermusyawarah, serta bertawakal kepada Allah.",
+          "Memaksakan pendapat pemimpin agar keputusan cepat disahkan tanpa debat.",
+          "Menjauhi orang-orang yang pernah melakukan kesalahan dalam forum.",
+          "Mengandalkan kekuatan logika semata tanpa bertawakal."
+        ],
+        ans: 0,
+        whyRight: "Ayat ini mengajarkan kelembutan hati, saling memaafkan, istighfar, musyawarah mufakat, dan tawakal setelah berazam.",
+        wrongDiag: { 1: "Nabi justru dilarang bersikap keras hati.", 2: "Ayat memerintahkan memberi maaf (fa'fu 'anhum).", 3: "Keputusan musyawarah diiringi tawakal kepada Allah." }
+      },
+      {
+        topic: "MUSYAWARAH (ALI-IMRAN 159)",
+        passage: "فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ إِنَّ اللَّهَ يُحِبُّ الْمُتَوَكِّلِينَ",
+        q: "Sikap yang harus dilakukan seorang muslim apabila hasil musyawarah mufakat telah ditetapkan adalah...",
+        opts: [
+          "Melaksanakan keputusan tersebut dengan tekad bulat (azam) disertai tawakal kepada Allah.",
+          "Menolak melaksanakan hasil keputusan apabila usul pribadinya tidak terpilih.",
+          "Membentuk kelompok tandingan untuk menggagalkan kesepakatan bersama.",
+          "Bersikap pasif tanpa usaha nyata setelah rapat selesai."
+        ],
+        ans: 0,
+        whyRight: "Setelah musyawarah menghasilkan kebulatan tekad (azam), setiap peserta wajib melaksanakan dengan penuh tawakal.",
+        wrongDiag: { 1: "Bertentangan dengan etika demokrasi dan musyawarah Islam.", 2: "Merusak ukhuwah dan mufakat.", 3: "Tawakal harus didahului ikhtiar dan tekad." }
+      },
+      {
+        topic: "TINGKATAN NAFSU",
+        passage: "Dalam kajian akhlak Islam, jiwa manusia memiliki tiga tingkatan utama yang menentukan kualitas pengendalian dirinya.",
+        q: "Tingkatan jiwa yang telah mencapai ketenangan sejati karena tunduk kepada perintah Allah dan ridha atas ketetapan-Nya disebut...",
+        opts: [
+          "Nafsu Mutmainnah",
+          "Nafsu Ammarah",
+          "Nafsu Lawwamah",
+          "Nafsu Bahimiyah"
+        ],
+        ans: 0,
+        whyRight: "Nafsu Mutmainnah (Q.S. Al-Fajr: 27) adalah jiwa yang tenang, tenteram dalam keimanan dan ketaatan.",
+        wrongDiag: { 1: "Nafsu Ammarah senantiasa mendorong pada keburukan.", 2: "Nafsu Lawwamah adalah jiwa yang menyesali dosa tetapi masih goyah.", 3: "Nafsu hewani yang hanya mengejar syahwat." }
+      },
+      {
+        topic: "TINGKATAN NAFSU",
+        passage: "Seseorang yang terlanjur melakukan kesalahan kemudian hatinya merasa gelisah, menyesal, dan mencela dirinya sendiri atas kelalaian tersebut sedang berada pada fase...",
+        opts: [
+          "Nafsu Lawwamah",
+          "Nafsu Mutmainnah",
+          "Nafsu Ammarah bissu'",
+          "Nafsu Radhiyah"
+        ],
+        ans: 0,
+        whyRight: "Nafsu Lawwamah adalah jiwa yang memiliki kesadaran moral untuk menyesali perbuatan buruk yang telah dilakukan.",
+        wrongDiag: { 1: "Mutmainnah sudah stabil dalam ketenangan iman.", 2: "Ammarah justru menikmati keburukan tanpa penyesalan.", 3: "Radhiyah adalah tingkatan tinggi yang ridha sepenuhnya." }
+      },
+      {
+        topic: "IMAN KEPADA HARI AKHIR",
+        passage: "Setelah seluruh manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), mereka dikumpulkan di suatu tempat yang sangat luas untuk menunggu perhitungan amal.",
+        q: "Tahapan peristiwa hari akhir ketika seluruh umat manusia dikumpulkan tersebut dinamakan...",
+        opts: [
+          "Yaumul Mahsyar",
+          "Yaumul Barzakh",
+          "Yaumul Mizan",
+          "Yaumul Jaza'"
+        ],
+        ans: 0,
+        whyRight: "Yaumul Mahsyar adalah hari dikumpulkannya seluruh manusia di Padang Mahsyar setelah kebangkitan.",
+        wrongDiag: { 1: "Barzakh adalah alam penantian sebelum kiamat.", 2: "Mizan adalah hari penimbangan amal.", 3: "Jaza' adalah hari pembalasan amal." }
+      },
+      {
+        topic: "IMAN KEPADA HARI AKHIR",
+        passage: "Kesadaran bahwa setiap ucapan dan perbuatan sekecil apa pun akan ditimbang secara adil pada Yaumul Mizan mendorong seorang pelajar untuk...",
+        opts: [
+          "Menjaga kejujuran dan integritas meskipun tidak ada pengawas yang melihat.",
+          "Hanya berbuat baik apabila sedang dinilai oleh guru.",
+          "Mengabaikan tanggung jawab sosial karena fokus pada urusan duniawi.",
+          "Merasa pesimis terhadap masa depan kehidupan."
+        ],
+        ans: 0,
+        whyRight: "Iman kepada hari akhir menumbuhkan muraqabah (merasa diawasi Allah) sehingga menjaga kejujuran kapan pun.",
+        wrongDiag: { 1: "Itu termasuk riya, bukan buah iman kepada hari akhir.", 2: "Iman hari akhir justru memperkuat kepedulian sosial.", 3: "Melahirkan optimisme beramal saleh, bukan pesimisme." }
+      },
+      {
+        topic: "ILMU MAWARIS (FARAID)",
+        passage: "Seorang suami wafat meninggalkan harta warisan bersih sebesar Rp 48.000.000. Ahli waris yang ditinggalkan terdiri atas seorang Istri dan seorang Anak Laki-laki.",
+        q: "Berapa bagian harta warisan yang diterima oleh sang Istri menurut ketentuan ilmu faraid?",
+        opts: [
+          "Rp 6.000.000 (1/8 bagian karena pewaris memiliki anak)",
+          "Rp 12.000.000 (1/4 bagian)",
+          "Rp 24.000.000 (1/2 bagian)",
+          "Rp 8.000.000 (1/6 bagian)"
+        ],
+        ans: 0,
+        whyRight: "Karena pewaris meninggalkan anak, bagian istri adalah 1/8 × Rp 48.000.000 = Rp 6.000.000; sisanya Rp 42.000.000 menjadi hak anak laki-laki sebagai asabah.",
+        wrongDiag: { 1: "1/4 berlaku jika pewaris tidak meninggalkan anak/cucu.", 2: "1/2 bukan ketentuan bagian istri.", 3: "1/6 adalah bagian ibu atau ayah." }
+      },
+      {
+        topic: "ILMU MAWARIS (FARAID)",
+        passage: "Seorang istri wafat meninggalkan harta warisan bersih sebesar Rp 60.000.000 dan tidak memiliki keturunan (anak maupun cucu). Ahli waris yang ada adalah seorang Suami.",
+        q: "Bagian harta warisan yang menjadi hak Suami berdasarkan ketentuan Q.S. An-Nisa ayat 12 adalah...",
+        opts: [
+          "Rp 30.000.000 (1/2 bagian karena pewaris tidak memiliki anak)",
+          "Rp 15.000.000 (1/4 bagian)",
+          "Rp 10.000.000 (1/6 bagian)",
+          "Rp 7.500.000 (1/8 bagian)"
+        ],
+        ans: 0,
+        whyRight: "Suami mendapat 1/2 bagian jika istri yang wafat tidak meninggalkan anak/cucu (1/2 × Rp 60.000.000 = Rp 30.000.000).",
+        wrongDiag: { 1: "1/4 bagian berlaku jika istri meninggalkan keturunan.", 2: "1/6 adalah bagian orang tua.", 3: "1/8 adalah bagian istri jika suami meninggalkan anak." }
+      },
+      {
+        topic: "ILMU MAWARIS (FARAID)",
+        passage: "Sebelum harta peninggalan almarhum dibagikan kepada para ahli waris, terdapat beberapa kewajiban syariat yang harus ditunaikan terlebih dahulu.",
+        q: "Urutan hak yang wajib dipenuhi sebelum pembagian harta waris adalah...",
+        opts: [
+          "Biaya pengurusan jenazah, pelunasan utang pewaris, dan pelaksanaan wasiat (maksimal 1/3 harta).",
+          "Pembagian waris langsung, lalu pembayaran utang jika masih ada sisa.",
+          "Pelaksanaan wasiat seluruh harta, kemudian biaya pemakaman.",
+          "Sedekah sukarela seluruh harta sebelum ahli waris mengetahui."
+        ],
+        ans: 0,
+        whyRight: "Harta waris adalah harta bersih setelah dikurangi tajhiz (pengurusan jenazah), pelunasan utang, dan wasiat maksimal sepertiga.",
+        wrongDiag: { 1: "Utang wajib dilunasi sebelum harta dibagi.", 2: "Wasiat tidak boleh melebihi 1/3 harta kecuali disetujui semua ahli waris.", 3: "Tidak dibenarkan menyedekahkan seluruh harta peninggalan." }
+      },
+      {
+        topic: "MUNAKAHAT (PERNIKAHAN)",
+        passage: "Dalam akad pernikahan Islam, keberadaan calon suami, calon istri, wali nikah, dua orang saksi yang adil, serta ijab dan kabul harus terpenuhi.",
+        q: "Kelima unsur pokok tersebut dalam hukum fikih munakahat disebut...",
+        opts: [
+          "Rukun nikah",
+          "Sunah walimah",
+          "Syarat mahar",
+          "Khutbah nikah"
+        ],
+        ans: 0,
+        whyRight: "Rukun nikah terdiri atas lima unsur utama yang menentukan sah tidaknya akad pernikahan.",
+        wrongDiag: { 1: "Walimah adalah resepsi setelah akad sah.", 2: "Mahar adalah pemberian wajib suami kepada istri.", 3: "Khutbah nikah hukumnya sunah." }
+      },
+      {
+        topic: "MUNAKAHAT (PERNIKAHAN)",
+        passage: "Berdasarkan Undang-Undang Perkawinan di Indonesia serta prinsip kemaslahatan dalam fikih, pencatatan pernikahan di Kantor Urusan Agama (KUA) memiliki fungsi penting yaitu...",
+        q: "Manfaat utama pencatatan pernikahan secara resmi oleh negara adalah...",
+        opts: [
+          "Memberikan kepastian dan perlindungan hukum bagi hak suami, istri, serta status nasab anak.",
+          "Menggantikan kedudukan wali nikah dan dua orang saksi.",
+          "Menghapus kewajiban pemberian mahar dalam akad.",
+          "Membatasi hak waris anak dari pernikahan sah."
+        ],
+        ans: 0,
+        whyRight: "Pencatatan resmi menjamin perlindungan hukum administratif dan perdata bagi seluruh anggota keluarga.",
+        wrongDiag: { 1: "Rukun nikah tetap wajib dipenuhi.", 2: "Mahar tetap wajib diberikan.", 3: "Justru melindungi hak waris anak." }
+      },
+      {
+        topic: "ETIKA KERJA & INTEGRITAS",
+        passage: "Sebagai pejabat pengadaan barang, Pak Rendra menolak pemberian parsel mewah dan sejumlah uang dari salah satu peserta tender agar keputusan pemenang tetap objektif.",
+        q: "Sikap Pak Rendra dalam perspektif etika kerja Islam mencerminkan...",
+        opts: [
+          "Menolak gratifikasi/risywah serta menjunjung tinggi amanah dan keadilan.",
+          "Sikap kaku yang merusak hubungan silaturahmi mitra usaha.",
+          "Penyalahgunaan wewenang dalam jabatan publik.",
+          "Ketidakpedulian terhadap budaya saling memberi hadiah."
+        ],
+        ans: 0,
+        whyRight: "Hadiah yang diberikan kepada pejabat terkait wewenang jabatannya termasuk risywah/gratifikasi yang dilarang keras dalam Islam.",
+        wrongDiag: { 1: "Justru menjaga objektivitas dan keadilan.", 2: "Bukan penyalahgunaan wewenang.", 3: "Hadiah yang memengaruhi keputusan jabatan termasuk suap." }
+      },
+      {
+        topic: "ETIKA KERJA & INTEGRITAS",
+        passage: "Rasulullah SAW bersabda bahwa Allah mencintai seorang hamba yang apabila melakukan suatu pekerjaan, ia menyelesaikannya dengan 'itqan'.",
+        q: "Makna konsep 'itqan' dalam etos kerja seorang muslim adalah...",
+        opts: [
+          "Bekerja secara profesional, tekun, teliti, dan tuntas dengan mutu terbaik.",
+          "Menyelesaikan pekerjaan secara tergesa-gesa tanpa memperhatikan kualitas.",
+          "Menyerahkan tanggung jawab tugas sendiri kepada rekan kerja.",
+          "Bekerja keras hanya ketika diawasi oleh pimpinan."
+        ],
+        ans: 0,
+        whyRight: "'Itqan' bermakna kesungguhan, ketelitian, dan profesionalisme tinggi dalam menuntaskan amanah.",
+        wrongDiag: { 1: "Bertentangan dengan makna itqan.", 2: "Menghindari tanggung jawab bukan sifat amanah.", 3: "Etos kerja Islami dilandasi keikhlasan, bukan sekadar diawasi." }
+      },
+      {
+        topic: "SEJARAH ISLAM NUSANTARA",
+        passage: "Wali Songo menggunakan pendekatan seni budaya seperti wayang kulit, tembang macapat, serta akulturasi arsitektur masjid dalam menyebarkan ajaran tauhid di Pulau Jawa.",
+        q: "Faktor utama yang menyebabkan strategi dakwah Wali Songo mudah diterima masyarakat Nusantara adalah...",
+        opts: [
+          "Pendekatan dakwah damai, persuasif, dan menghargai kearifan lokal tanpa kekerasan.",
+          "Penerapan kewajiban pajak tinggi bagi penduduk non-muslim.",
+          "Penghapusan seluruh tradisi lokal secara paksa dalam waktu singkat.",
+          "Monopoli jalur perdagangan rempah-rempah oleh para ulama."
+        ],
+        ans: 0,
+        whyRight: "Strategi kultural yang santun dan adaptif membuat ajaran Islam membumi secara damai di Nusantara.",
+        wrongDiag: { 1: "Tidak ada pemaksaan pajak.", 2: "Tradisi lokal diselaraskan dengan nilai tauhid, bukan dihapus paksa.", 3: "Bukan monopoli perdagangan." }
+      },
+      {
+        topic: "SEJARAH ISLAM NUSANTARA",
+        passage: "Salah satu anggota Wali Songo yang dikenal luas memanfaatkan media seni pertunjukan wayang kulit dan tembang 'Ilir-Ilir' sebagai sarana edukasi akhlak dan tauhid adalah...",
+        q: "Tokoh Wali Songo yang dimaksud dalam deskripsi sejarah tersebut adalah...",
+        opts: [
+          "Sunan Kalijaga",
+          "Sunan Gresik (Maulana Malik Ibrahim)",
+          "Sunan Ampel",
+          "Sunan Kudus"
+        ],
+        ans: 0,
+        whyRight: "Sunan Kalijaga (Raden Mas Said) masyhur dengan metode dakwah kultural melalui wayang, gamelan, dan tembang Jawa.",
+        wrongDiag: { 1: "Sunan Gresik fokus pada pertanian, pengobatan, dan perdagangan.", 2: "Sunan Ampel dikenal dengan ajaran Moh Limo dan pesantren Ampeldenta.", 3: "Sunan Kudus dikenal dengan akulturasi arsitektur Menara Kudus dan toleransi." }
+      },
+      {
+        topic: "Q.S. ALI-IMRAN 190-191",
+        passage: "Pengembangan teknologi ramah lingkungan dan riset energi terbarukan oleh ilmuwan muslim merupakan wujud nyata pengamalan pesan Q.S. Ali-Imran ayat 190.",
+        q: "Prinsip hubungan antara wahyu (Al-Qur'an) dan ilmu pengetahuan dalam Islam adalah...",
+        opts: [
+          "Saling menguatkan karena ayat kauniyah (alam) dan ayat qauliyah (Al-Qur'an) bersumber dari Allah.",
+          "Saling bertentangan sehingga umat Islam harus menjauhi sains modern.",
+          "Ilmu pengetahuan lebih tinggi kedudukannya daripada wahyu Ilahi.",
+          "Al-Qur'an melarang manusia melakukan eksperimen ilmiah."
+        ],
+        ans: 0,
+        whyRight: "Ayat qauliyah dan ayat kauniyah berjalan selaras untuk menuntun manusia mengelola bumi sebagai khalifah.",
+        wrongDiag: { 1: "Islam tidak mempertentangkan agama dan sains.", 2: "Wahyu menjadi pedoman nilai bagi ilmu pengetahuan.", 3: "Al-Qur'an justru memerintahkan manusia meneliti alam." }
+      },
+      {
+        topic: "MUSYAWARAH (ALI-IMRAN 159)",
+        passage: "Dalam rapat OSIS terjadi perbedaan pendapat tajam mengenai konsep kegiatan bakti sosial. Ketua OSIS mendengarkan setiap masukan dengan sabar sebelum merumuskan titik temu.",
+        q: "Sikap ketua OSIS tersebut mencerminkan keteladanan sifat Rasulullah SAW berupa...",
+        opts: [
+          "Laayyin (kelembutan sikap dan kelapangan dada dalam menerima perbedaan)",
+          "Fadzdzan (sikap keras dan kaku dalam berbicara)",
+          "Ghalidzal Qalbi (hati yang keras dan tidak mau memaafkan)",
+          "Takabur (merasa pendapat sendiri paling benar)"
+        ],
+        ans: 0,
+        whyRight: "Kelembutan hati (linta lahum) menjadi kunci pemersatu dalam menghadapi perbedaan pandangan.",
+        wrongDiag: { 1: "Fadzdzan adalah sifat kasar yang dijauhi Rasulullah.", 2: "Ghalidzal qalbi berarti berhati keras.", 3: "Takabur adalah kesombongan." }
+      },
+      {
+        topic: "IMAN KEPADA HARI AKHIR",
+        passage: "Peristiwa hancurnya seluruh alam semesta beserta isinya secara serentak yang menandai berakhirnya kehidupan dunia disebut...",
+        q: "Istilah akidah yang tepat untuk peristiwa kehancuran total alam semesta tersebut adalah...",
+        opts: [
+          "Kiamat Kubra",
+          "Kiamat Sugra",
+          "Alam Barzakh",
+          "Yaumul Ba'ats"
+        ],
+        ans: 0,
+        whyRight: "Kiamat Kubra adalah kiamat besar berupa kehancuran seluruh alam semesta.",
+        wrongDiag: { 1: "Kiamat Sugra adalah kiamat kecil seperti kematian individu atau bencana lokal.", 2: "Barzakh adalah alam kubur.", 3: "Yaumul Ba'ats adalah hari kebangkitan." }
+      },
+      {
+        topic: "ILMU MAWARIS (FARAID)",
+        passage: "Dalam pembagian waris Islam, terdapat kelompok ahli waris yang bagiannya tidak ditentukan secara pecahan pasti (seperti 1/2 atau 1/4), melainkan menerima seluruh sisa harta setelah dzawil furudh mengambil bagiannya.",
+        q: "Kelompok ahli waris penerima sisa harta tersebut dalam ilmu faraid dinamakan...",
+        opts: [
+          "Asabah",
+          "Dzawil Furudh",
+          "Mahjub",
+          "Gharimin"
+        ],
+        ans: 0,
+        whyRight: "Asabah adalah ahli waris (seperti anak laki-laki) yang berhak menerima seluruh harta atau sisa harta setelah bagian dzawil furudh.",
+        wrongDiag: { 1: "Dzawil furudh adalah ahli waris dengan bagian pecahan tertentu.", 2: "Mahjub adalah ahli waris yang terhalang haknya.", 3: "Gharimin adalah orang yang terlilit utang (mustahik zakat)." }
+      },
+      {
+        topic: "MUNAKAHAT (PERNIKAHAN)",
+        passage: "Tujuan utama disyariatkannya pernikahan dalam Islam sebagaimana termaktub dalam Q.S. Ar-Rum ayat 21 adalah terwujudnya keluarga yang...",
+        q: "Tiga pilar ketenteraman keluarga dalam ayat tersebut adalah...",
+        opts: [
+          "Sakinah (ketenangan), mawaddah (cinta kasih), dan rahmah (kasih sayang).",
+          "Kekayaan melimpah, kedudukan tinggi, dan popularitas.",
+          "Kebebasan mutlak tanpa tanggung jawab bersama.",
+          "Persaingan karier antara suami dan istri."
+        ],
+        ans: 0,
+        whyRight: "Q.S. Ar-Rum: 21 menegaskan tujuan pernikahan untuk meraih ketenteraman (sakinah) yang diliputi mawaddah dan rahmah.",
+        wrongDiag: { 1: "Materi bukan tujuan utama pernikahan.", 2: "Pernikahan melahirkan tanggung jawab bersama.", 3: "Bukan ajang persaingan." }
+      },
+      {
+        topic: "ETIKA KERJA & INTEGRITAS",
+        passage: "Seorang pedagang menimbang barang dagangannya secara tepat tanpa mengurangi takaran sedikit pun serta menjelaskan kondisi barang secara jujur kepada pembeli.",
+        q: "Perilaku pedagang tersebut sesuai dengan prinsip muamalah Islam berupa...",
+        opts: [
+          "Shiddiq (kejujuran) dan keadilan dalam transaksi ekonomi",
+          "Tadlis (menyembunyikan cacat barang)",
+          "Gharar (ketidakjelasan objek jual beli)",
+          "Ihtikar (penimbunan barang pokok)"
+        ],
+        ans: 0,
+        whyRight: "Kejujuran (shiddiq) dan ketepatan timbangan mendatangkan keberkahan dalam jual beli.",
+        wrongDiag: { 1: "Tadlis adalah penipuan yang diharamkan.", 2: "Gharar adalah ketidakpastian yang dilarang.", 3: "Ihtikar adalah penimbunan yang merugikan masyarakat." }
+      },
+      {
+        topic: "SEJARAH ISLAM NUSANTARA",
+        passage: "Kerajaan Islam pertama di Nusantara yang berperan besar sebagai pusat perdagangan dan penyebaran Islam di wilayah Sumatra bagian utara pada abad ke-13 adalah...",
+        q: "Nama kesultanan Islam yang dimaksud adalah...",
+        opts: [
+          "Kesultanan Samudera Pasai",
+          "Kesultanan Demak",
+          "Kesultanan Ternate",
+          "Kesultanan Banten"
+        ],
+        ans: 0,
+        whyRight: "Kesultanan Samudera Pasai di Aceh merupakan kerajaan Islam pertama di Nusantara.",
+        wrongDiag: { 1: "Demak adalah kesultanan Islam pertama di Pulau Jawa.", 2: "Ternate berada di Kepulauan Maluku.", 3: "Banten berada di ujung barat Pulau Jawa." }
+      },
+      {
+        topic: "TINGKATAN NAFSU",
+        passage: "Upaya seorang muslim untuk merenungi dan mengevaluasi amal perbuatannya setiap hari sebelum tidur agar hari esok lebih baik dikenal dengan istilah...",
+        q: "Istilah akhlak yang tepat untuk kegiatan evaluasi diri tersebut adalah...",
+        opts: [
+          "Muhasabah",
+          "Mubahalah",
+          "Muraqabah",
+          "Mujahadah"
+        ],
+        ans: 0,
+        whyRight: "Muhasabah adalah introspeksi dan perhitungan amal diri sendiri secara berkala.",
+        wrongDiag: { 1: "Mubahalah adalah sumpah saling melaknat dalam pembuktian kebenaran.", 2: "Muraqabah adalah kesadaran merasa diawasi Allah.", 3: "Mujahadah adalah kesungguhan melawan hawa nafsu." }
+      }
+    ];
+
+    // -------------------------------------------------------------------------
+    // 4. CORE 25 ITEMS: PENDIDIKAN PANCASILA / PPKN (x10 = 250 SOAL)
+    // -------------------------------------------------------------------------
+    const CORE_PPKN_25 = [
+      {
+        topic: "PANCASILA IDEOLOGI TERBUKA",
+        passage: "Pancasila sebagai ideologi terbuka mampu menyesuaikan diri dengan perkembangan zaman tanpa harus kehilangan nilai dasar yang dianutnya. Hal ini dimungkinkan karena Pancasila memiliki tiga dimensi keterbukaan.",
+        q: "Makna dari dimensi fleksibilitas dalam kedudukan Pancasila sebagai ideologi terbuka adalah...",
+        opts: [
+          "Memiliki keluwesan untuk merangsang pengembangan pemikiran baru yang relevan tanpa mengubah hakikat nilai dasarnya.",
+          "Dapat diubah susunan kelima silanya menyesuaikan kepentingan partai politik yang sedang berkuasa.",
+          "Menolak seluruh bentuk ilmu pengetahuan dan teknologi yang berasal dari luar negeri.",
+          "Bersifat kaku dan mutlak dalam menjabarkan seluruh aturan teknis operasional."
+        ],
+        ans: 0,
+        whyRight: "Dimensi fleksibilitas memberikan ruang bagi ideologi untuk senantiasa aktual dan dinamis menghadapi perkembangan zaman tanpa mengubah nilai dasar.",
+        wrongDiag: { 1: "Nilai dasar Pancasila bersifat tetap dan tidak boleh diubah.", 2: "Ideologi terbuka menyaring budaya luar, bukan menutup diri mutlak.", 3: "Sifat kaku adalah ciri ideologi tertutup." }
+      },
+      {
+        topic: "PANCASILA IDEOLOGI TERBUKA",
+        passage: "Dalam penjabaran nilai-nilai Pancasila, terdapat nilai yang diwujudkan dalam bentuk peraturan perundang-undangan seperti UUD NRI Tahun 1945, Tap MPR, dan Undang-Undang.",
+        q: "Tingkatan nilai Pancasila yang diwujudkan dalam bentuk norma hukum dan kebijakan negara tersebut dinamakan...",
+        opts: [
+          "Nilai instrumental",
+          "Nilai dasar",
+          "Nilai praksis",
+          "Nilai vital"
+        ],
+        ans: 0,
+        whyRight: "Nilai instrumental adalah penjabaran lebih lanjut dari nilai dasar Pancasila dalam bentuk ketentuan konstitusional dan peraturan perundang-undangan.",
+        wrongDiag: { 1: "Nilai dasar merupakan hakikat kelima sila yang bersifat universal.", 2: "Nilai praksis adalah realisasi nyata dalam perilaku sehari-hari.", 3: "Nilai vital adalah klasifikasi nilai menurut Notonagoro terkait aktivitas manusia." }
+      },
+      {
+        topic: "PANCASILA IDEOLOGI TERBUKA",
+        passage: "Warga desa secara sukarela bergotong royong memperbaiki jembatan penghubung yang rusak akibat banjir tanpa membedakan latar belakang suku maupun agama.",
+        q: "Perilaku warga tersebut merupakan wujud nyata pengamalan Pancasila pada tataran...",
+        opts: [
+          "Nilai praksis",
+          "Nilai instrumental",
+          "Nilai normatif formal",
+          "Nilai dogmatis"
+        ],
+        ans: 0,
+        whyRight: "Nilai praksis adalah pelaksanaan nilai-nilai Pancasila secara nyata dalam kehidupan bermasyarakat sehari-hari.",
+        wrongDiag: { 1: "Nilai instrumental berbentuk regulasi atau undang-undang.", 2: "Bukan sekadar norma tertulis.", 3: "Pancasila bukan ideologi dogmatis." }
+      },
+      {
+        topic: "HAK & KEWAJIBAN WARGA NEGARA",
+        passage: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara yang diwujudkan dalam penyelenggaraan pertahanan dan keamanan negara.",
+        q: "Ketentuan konstitusional mengenai hak dan kewajiban bela negara tercantum secara tegas dalam UUD NRI Tahun 1945 pada...",
+        opts: [
+          "Pasal 27 Ayat (3)",
+          "Pasal 28I Ayat (4)",
+          "Pasal 29 Ayat (2)",
+          "Pasal 31 Ayat (1)"
+        ],
+        ans: 0,
+        whyRight: "Pasal 27 Ayat (3) UUD NRI Tahun 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+        wrongDiag: { 1: "Pasal 28I mengatur hak asasi manusia yang tidak dapat dikurangi.", 2: "Pasal 29 Ayat (2) menjamin kemerdekaan memeluk agama dan beribadat.", 3: "Pasal 31 Ayat (1) mengatur hak setiap warga negara mendapat pendidikan." }
+      },
+      {
+        topic: "HAK & KEWAJIBAN WARGA NEGARA",
+        passage: "Membayar pajak tepat waktu, mematuhi rambu lalu lintas, serta menjaga kelestarian fasilitas umum merupakan kewajiban konstitusional setiap warga negara.",
+        q: "Perilaku warga negara yang dengan sengaja mengabaikan kewajiban membayar pajak padahal mampu secara ekonomi termasuk bentuk...",
+        opts: [
+          "Pengingkaran kewajiban warga negara",
+          "Pelaksanaan kebebasan berpendapat",
+          "Perlindungan hak asasi ekonomi",
+          "Penerapan otonomi daerah"
+        ],
+        ans: 0,
+        whyRight: "Tidak melaksanakan kewajiban yang telah ditetapkan undang-undang merupakan pengingkaran kewajiban warga negara.",
+        wrongDiag: { 1: "Bukan bagian dari kebebasan berpendapat.", 2: "Justru merugikan pembiayaan pembangunan nasional.", 3: "Tidak berkaitan dengan otonomi daerah." }
+      },
+      {
+        topic: "HAK & KEWAJIBAN WARGA NEGARA",
+        passage: "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu.",
+        q: "Jaminan kebebasan beragama tersebut diatur dalam UUD NRI Tahun 1945 pada...",
+        opts: [
+          "Pasal 29 Ayat (2)",
+          "Pasal 27 Ayat (1)",
+          "Pasal 30 Ayat (2)",
+          "Pasal 33 Ayat (3)"
+        ],
+        ans: 0,
+        whyRight: "Pasal 29 Ayat (2) UUD NRI Tahun 1945 secara eksplisit menjamin kebebasan beragama dan beribadat.",
+        wrongDiag: { 1: "Pasal 27 Ayat (1) mengatur kesamaan kedudukan di dalam hukum dan pemerintahan.", 2: "Pasal 30 Ayat (2) mengatur sistem pertahanan keamanan rakyat semesta.", 3: "Pasal 33 Ayat (3) mengatur penguasaan bumi, air, dan kekayaan alam." }
+      },
+      {
+        topic: "DEMOKRASI PANCASILA",
+        passage: "Dalam pengambilan keputusan di forum musyawarah, pemungutan suara (voting) baru ditempuh apabila musyawarah untuk mufakat benar-benar tidak tercapai setelah seluruh pandangan didengarkan.",
+        q: "Praktik tersebut mencerminkan prinsip utama Demokrasi Pancasila, yaitu...",
+        opts: [
+          "Mengutamakan musyawarah mufakat yang dilandasi semangat kekeluargaan dan hikmat kebijaksanaan.",
+          "Dominasi kelompok mayoritas mutlak atas hak-hak kelompok minoritas.",
+          "Penyerahan seluruh keputusan akhir kepada pimpinan sidang secara otoriter.",
+          "Penolakan terhadap kritik dan perbedaan pendapat warga negara."
+        ],
+        ans: 0,
+        whyRight: "Musyawarah untuk mufakat merupakan ciri khas Demokrasi Pancasila yang berakar pada sila keempat.",
+        wrongDiag: { 1: "Demokrasi Pancasila menolak tirani mayoritas.", 2: "Bertentangan dengan prinsip kedaulatan rakyat.", 3: "Perbedaan pendapat dijamin secara konstitusional." }
+      },
+      {
+        topic: "DEMOKRASI PANCASILA",
+        passage: "Pemilihan umum di Indonesia diselenggarakan secara berkala berdasarkan asas Langsung, Umum, Bebas, Rahasia, Jujur, dan Adil (Luber Jurdil).",
+        q: "Makna asas 'Rahasia' dalam penyelenggaraan pemilihan umum di Indonesia adalah...",
+        opts: [
+          "Pemilih dijamin bahwa pilihannya tidak akan diketahui oleh pihak mana pun dan dengan jalan apa pun.",
+          "Hasil penghitungan suara di TPS tidak boleh diumumkan kepada publik.",
+          "Identitas calon peserta pemilu disembunyikan hingga hari pelantikan.",
+          "Pemilih wajib memberitahukan pilihannya kepada petugas pemungutan suara."
+        ],
+        ans: 0,
+        whyRight: "Asas Rahasia menjamin kerahasiaan pilihan setiap warga negara di bilik suara agar bebas dari intimidasi.",
+        wrongDiag: { 1: "Penghitungan suara justru dilakukan secara terbuka dan transparan.", 2: "Profil calon peserta pemilu terbuka untuk umum.", 3: "Bertentangan dengan prinsip kerahasiaan pemilih." }
+      },
+      {
+        topic: "DEMOKRASI PANCASILA",
+        passage: "Penyampaian aspirasi melalui unjuk rasa di muka umum merupakan hak konstitusional warga negara yang harus dilaksanakan sesuai peraturan perundang-undangan.",
+        q: "Batasan utama dalam pelaksanaan kebebasan menyampaikan pendapat di muka umum adalah...",
+        opts: [
+          "Menghormati hak-hak orang lain, menjaga ketertiban umum, serta keutuhan persatuan bangsa.",
+          "Bebas merusak fasilitas umum sebagai bentuk tekanan politik.",
+          "Boleh dilakukan di objek vital nasional tanpa pemberitahuan.",
+          "Tidak terikat pada norma moral dan aturan hukum."
+        ],
+        ans: 0,
+        whyRight: "Kebebasan dalam Demokrasi Pancasila adalah kebebasan yang bertanggung jawab dengan menghormati hak orang lain dan ketertiban umum.",
+        wrongDiag: { 1: "Perusakan fasilitas umum merupakan tindak pidana.", 2: "Objek vital nasional dilindungi undang-undang.", 3: "Setiap hak dibatasi oleh hukum dan moral." }
+      },
+      {
+        topic: "SISTEM HUKUM & PERADILAN",
+        passage: "Mahkamah Konstitusi merupakan salah satu pelaku kekuasaan kehakiman di Indonesia yang memiliki kewenangan konstitusional khusus.",
+        q: "Berikut ini yang merupakan kewenangan Mahkamah Konstitusi sesuai Pasal 24C UUD NRI Tahun 1945 adalah...",
+        opts: [
+          "Menguji undang-undang terhadap UUD NRI Tahun 1945 dan memutus perselisihan hasil pemilihan umum.",
+          "Menguji peraturan pemerintah dan peraturan daerah terhadap undang-undang.",
+          "Mengadili perkara kasasi pidana dan perdata di tingkat tertinggi.",
+          "Memberikan grasi, amnesti, abolisi, dan rehabilitasi."
+        ],
+        ans: 0,
+        whyRight: "MK berwenang menguji UU terhadap UUD 1945, memutus sengketa kewenangan lembaga negara, pembubaran parpol, dan sengketa hasil pemilu.",
+        wrongDiag: { 1: "Pengujian peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung.", 2: "Kasasi merupakan kewenangan Mahkamah Agung.", 3: "Grasi dan amnesti merupakan hak prerogatif Presiden." }
+      },
+      {
+        topic: "SISTEM HUKUM & PERADILAN",
+        passage: "Lembaga negara yang bersifat mandiri dan berwenang mengusulkan pengangkatan hakim agung serta menjaga kehormatan dan keluhuran martabat hakim adalah...",
+        q: "Nama lembaga negara yang menjalankan fungsi tersebut adalah...",
+        opts: [
+          "Komisi Yudisial (KY)",
+          "Komisi Pemberantasan Korupsi (KPK)",
+          "Badan Pemeriksa Keuangan (BPK)",
+          "Dewan Perwakilan Daerah (DPD)"
+        ],
+        ans: 0,
+        whyRight: "Pasal 24B UUD NRI Tahun 1945 menetapkan Komisi Yudisial berwenang mengusulkan calon hakim agung dan menegakkan kode etik hakim.",
+        wrongDiag: { 1: "KPK berfokus pada pemberantasan tindak pidana korupsi.", 2: "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.", 3: "DPD adalah lembaga legislatif perwakilan daerah." }
+      },
+      {
+        topic: "SISTEM HUKUM & PERADILAN",
+        passage: "Supremasi hukum berarti hukum menempati posisi tertinggi dalam penyelenggaraan kehidupan bernegara sehingga semua warga negara maupun pejabat tunduk pada hukum yang sama.",
+        q: "Perwujudan nyata prinsip persamaan di hadapan hukum (equality before the law) adalah...",
+        opts: [
+          "Proses peradilan berjalan objektif tanpa membedakan status sosial, jabatan, maupun kekayaan terdakwa.",
+          "Pejabat negara memiliki kekebalan hukum penuh atas pelanggaran pidana umum.",
+          "Sanksi hukum hanya berlaku tegas bagi masyarakat berpenghasilan rendah.",
+          "Putusan hakim dapat diubah berdasarkan tekanan opini media."
+        ],
+        ans: 0,
+        whyRight: "Equality before the law menjamin setiap orang diperlakukan setara di depan hukum tanpa diskriminasi.",
+        wrongDiag: { 1: "Bertentangan dengan prinsip negara hukum.", 2: "Hukum berlaku adil bagi seluruh lapisan masyarakat.", 3: "Kekuasaan kehakiman bersifat merdeka dan bebas intervensi." }
+      },
+      {
+        topic: "PERAN DALAM PERDAMAIAN DUNIA",
+        passage: "Politik luar negeri Indonesia menganut prinsip 'bebas aktif'. Indonesia tidak bergabung dalam pakta pertahanan militer blok mana pun, namun aktif berkontribusi menciptakan perdamaian abadi.",
+        q: "Bentuk partisipasi konkret Indonesia dalam menjaga perdamaian dunia di bawah naungan PBB adalah...",
+        opts: [
+          "Mengirimkan Kontingen Garuda dalam misi pemeliharaan perdamaian di wilayah konflik internasional.",
+          "Membentuk aliansi militer ofensif untuk memperluas batas wilayah.",
+          "Menutup seluruh hubungan diplomatik dengan negara maju.",
+          "Menolak keterlibatan dalam organisasi kerja sama regional."
+        ],
+        ans: 0,
+        whyRight: "Kontingen Garuda merupakan wujud nyata kontribusi militer-kemanusiaan Indonesia dalam misi perdamaian PBB.",
+        wrongDiag: { 1: "Indonesia menolak segala bentuk agresi dan ekspansi.", 2: "Bebas aktif menjalin persahabatan dengan semua negara.", 3: "Indonesia merupakan pendiri ASEAN dan Gerakan Non-Blok." }
+      },
+      {
+        topic: "PERAN DALAM PERDAMAIAN DUNIA",
+        passage: "Penyelenggaraan Konferensi Asia-Afrika (KAA) tahun 1955 di Bandung melahirkan Dasasila Bandung yang menginspirasi kemerdekaan bangsa-bangsa terjajah.",
+        q: "Peran strategis Indonesia dalam Konferensi Asia-Afrika dan Gerakan Non-Blok (GNB) membuktikan bahwa...",
+        opts: [
+          "Indonesia konsisten menentang kolonialisme serta mendorong solidaritas negara-negara berkembang.",
+          "Indonesia memihak blok kekuatan militer tertentu pada masa Perang Dingin.",
+          "Indonesia mengisolasi diri dari dinamika politik internasional.",
+          "Indonesia mengutamakan kepentingan ekonomi negara adidaya."
+        ],
+        ans: 0,
+        whyRight: "KAA dan GNB menegaskan posisi Indonesia yang menolak penjajahan serta menjaga netralitas aktif di tengah rivalitas blok dunia.",
+        wrongDiag: { 1: "GNB justru lahir untuk tidak memihak Blok Barat maupun Blok Timur.", 2: "Indonesia sangat aktif mempelopori diplomasi global.", 3: "Berfokus pada kemerdekaan dan kesetaraan bangsa." }
+      },
+      {
+        topic: "PERAN DALAM PERDAMAIAN DUNIA",
+        passage: "Sebagai salah satu negara pendiri ASEAN, Indonesia aktif memprakarsai penyelesaian sengketa kawasan secara damai melalui jalur dialog dan diplomasi.",
+        q: "Landasan konstitusional keterlibatan Indonesia dalam menciptakan ketertiban dunia tercantum dalam...",
+        opts: [
+          "Pembukaan UUD NRI Tahun 1945 Alinea Keempat",
+          "Pembukaan UUD NRI Tahun 1945 Alinea Pertama",
+          "Pasal 1 Ayat (1) UUD NRI Tahun 1945",
+          "Pasal 36 UUD NRI Tahun 1945"
+        ],
+        ans: 0,
+        whyRight: "Alinea keempat Pembukaan UUD 1945 memuat tujuan negara, termasuk ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial.",
+        wrongDiag: { 1: "Alinea pertama menegaskan kemerdekaan adalah hak segala bangsa.", 2: "Pasal 1 Ayat (1) mengatur bentuk negara kesatuan.", 3: "Pasal 36 mengatur bahasa negara." }
+      },
+      {
+        topic: "ANCAMAN INTEGRASI NASIONAL",
+        passage: "Maraknya penyebaran berita bohong (hoaks), ujaran kebencian berbasis SARA, serta infiltrasi paham radikalisme melalui ruang digital berpotensi memecah belah persatuan bangsa.",
+        q: "Fenomena tersebut dikategorikan sebagai ancaman nir-militer yang menyasar dimensi...",
+        opts: [
+          "Ideologi dan sosial budaya",
+          "Pertahanan militer konvensional",
+          "Kedaulatan ruang udara",
+          "Perbatasan maritim fisik"
+        ],
+        ans: 0,
+        whyRight: "Infiltrasi radikalisme dan polarisasi SARA mengancam ketahanan ideologi Pancasila dan keharmonisan sosial budaya.",
+        wrongDiag: { 1: "Bukan serangan fisik bersenjata.", 2: "Bukan pelanggaran wilayah udara.", 3: "Bukan sengketa batas laut." }
+      },
+      {
+        topic: "ANCAMAN INTEGRASI NASIONAL",
+        passage: "Ketergantungan tinggi terhadap produk impor serta penguasaan sektor ekonomi strategis oleh pemodal asing tanpa kendali dapat melemahkan kemandirian bangsa.",
+        q: "Bentuk ancaman terhadap integrasi nasional pada ilustrasi tersebut termasuk dalam bidang...",
+        opts: [
+          "Ekonomi",
+          "Pertahanan dan keamanan",
+          "Geografi wilayah",
+          "Bahasa dan sastra"
+        ],
+        ans: 0,
+        whyRight: "Ketergantungan impor dan lemahnya daya saing produk nasional merupakan ancaman berdimensi ekonomi.",
+        wrongDiag: { 1: "Bukan ancaman fisik bersenjata.", 2: "Tidak membahas kondisi geografis.", 3: "Tidak terkait kebahasaan." }
+      },
+      {
+        topic: "ANCAMAN INTEGRASI NASIONAL",
+        passage: "Tindakan pencurian data rahasia pertahanan negara oleh agen asing serta peretasan infrastruktur digital vital termasuk ancaman di bidang pertahanan keamanan.",
+        q: "Istilah bagi aktivitas pengumpulan informasi rahasia negara secara ilegal oleh pihak asing adalah...",
+        opts: [
+          "Spionase",
+          "Sabotase",
+          "Agresi",
+          "Infiltrasi budaya"
+        ],
+        ans: 0,
+        whyRight: "Spionase adalah kegiatan memata-matai atau mencuri informasi rahasia militer/negara oleh agen asing.",
+        wrongDiag: { 1: "Sabotase adalah perusakan objek vital atau instalasi penting.", 2: "Agresi adalah serangan militer terbuka.", 3: "Infiltrasi budaya menyasar nilai sosial." }
+      },
+      {
+        topic: "STRATEGI MENGATASI ANCAMAN",
+        passage: "Dalam menghadapi berbagai ancaman terhadap kedaulatan negara, Republik Indonesia menerapkan Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata).",
+        q: "Komposisi kekuatan dalam Sishankamrata sesuai Pasal 30 Ayat (2) UUD NRI Tahun 1945 adalah...",
+        opts: [
+          "TNI dan Polri sebagai kekuatan utama, serta rakyat sebagai kekuatan pendukung.",
+          "Rakyat sipil sebagai kekuatan utama dan TNI sebagai cadangan.",
+          "Seluruh tugas pertahanan diserahkan kepada pasukan bayaran asing.",
+          "Hanya kepolisian yang bertugas menghadapi ancaman militer luar negeri."
+        ],
+        ans: 0,
+        whyRight: "Pasal 30 Ayat (2) menetapkan TNI dan Kepolisian Negara RI sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
+        wrongDiag: { 1: "Posisinya terbalik antara kekuatan utama dan pendukung.", 2: "Indonesia mandiri dengan kekuatan rakyat semesta.", 3: "Ancaman militer luar negeri merupakan tugas utama TNI." }
+      },
+      {
+        topic: "STRATEGI MENGATASI ANCAMAN",
+        passage: "Upaya bela negara tidak hanya diwujudkan melalui wajib militer, tetapi dapat dilakukan oleh setiap warga negara sesuai profesi dan perannya masing-masing.",
+        q: "Contoh nyata wujud bela negara yang dapat dilakukan oleh seorang pelajar SMA adalah...",
+        opts: [
+          "Belajar dengan tekun, menolak penyalahgunaan narkoba, serta menjaga kerukunan antarpelajar.",
+          "Membentuk kelompok tertutup yang menolak bergaul dengan siswa berbeda suku.",
+          "Menyebarkan informasi yang belum terverifikasi kebenarannya di media sosial.",
+          "Mengabaikan tata tertib sekolah demi kebebasan individu."
+        ],
+        ans: 0,
+        whyRight: "Ketekunan belajar, menjauhi narkoba, dan merawat persatuan merupakan pengabdian bela negara di lingkungan pendidikan.",
+        wrongDiag: { 1: "Sikap eksklusif merusak persatuan.", 2: "Menyebar hoaks melemahkan ketahanan informasi.", 3: "Melanggar disiplin bertentangan dengan kesadaran hukum." }
+      },
+      {
+        topic: "STRATEGI MENGATASI ANCAMAN",
+        passage: "Untuk menangkal ancaman di bidang ekonomi akibat arus perdagangan bebas, pemerintah mendorong gerakan bangga buatan Indonesia serta penguatan UMKM.",
+        q: "Dampak positif dari penerapan strategi ekonomi kerakyatan tersebut bagi ketahanan nasional adalah...",
+        opts: [
+          "Memperkuat kemandirian ekonomi domestik dan memperluas lapangan kerja nasional.",
+          "Menghapus seluruh kerja sama ekspor dengan negara mitra.",
+          "Menurunkan standar mutu produk lokal karena tidak ada persaingan.",
+          "Meningkatkan ketergantungan pada utang luar negeri."
+        ],
+        ans: 0,
+        whyRight: "Penguatan UMKM dan konsumsi produk dalam negeri memperkokoh fondasi ekonomi nasional.",
+        wrongDiag: { 1: "Ekspor tetap didorong untuk meningkatkan devisa.", 2: "Justru kualitas produk lokal terus ditingkatkan.", 3: "Bertujuan meningkatkan kemandirian, bukan ketergantungan utang." }
+      },
+      {
+        topic: "PERSATUAN & KESATUAN NKRI",
+        passage: "Sikap memandang kebudayaan atau suku bangsanya sendiri sebagai yang paling unggul dan merendahkan kebudayaan suku lain dalam masyarakat majemuk dapat memicu konflik horizontal.",
+        q: "Istilah sosiologis untuk sikap negatif yang menganggap suku sendiri lebih unggul tersebut adalah...",
+        opts: [
+          "Etnosentrisme",
+          "Patriotisme",
+          "Nasionalisme",
+          "Pluralisme"
+        ],
+        ans: 0,
+        whyRight: "Etnosentrisme adalah penilaian yang berpusat pada keunggulan suku sendiri dan meremehkan kelompok lain.",
+        wrongDiag: { 1: "Patriotisme adalah semangat rela berkorban untuk tanah air.", 2: "Nasionalisme adalah rasa cinta bangsa dan negara.", 3: "Pluralisme adalah penghargaan terhadap keberagaman." }
+      },
+      {
+        topic: "PERSATUAN & KESATUAN NKRI",
+        passage: "Wawasan Nusantara merupakan cara pandang bangsa Indonesia mengenai diri dan lingkungannya yang serba beragam dan bernilai strategis dengan mengutamakan persatuan dan kesatuan.",
+        q: "Perwujudan Kepulauan Nusantara sebagai satu kesatuan politik mengandung makna bahwa...",
+        opts: [
+          "Seluruh wilayah nasional dengan segala isi dan kekayaannya merupakan satu kesatuan wilayah, wadah, dan ruang hidup seluruh bangsa.",
+          "Setiap provinsi berhak membentuk mata uang dan kebijakan luar negeri sendiri.",
+          "Hukum nasional hanya berlaku di wilayah ibu kota negara.",
+          "Kekayaan alam daerah hanya boleh dinikmati oleh penduduk asli setempat."
+        ],
+        ans: 0,
+        whyRight: "Kesatuan politik dalam Wawasan Nusantara menegaskan keutuhan wilayah NKRI dan berlakunya satu hukum nasional yang mengabdi pada kepentingan nasional.",
+        wrongDiag: { 1: "Mata uang dan politik luar negeri merupakan kewenangan pemerintah pusat.", 2: "Satu hukum nasional berlaku di seluruh wilayah NKRI.", 3: "Kekayaan alam dikelola untuk kemakmuran seluruh rakyat Indonesia." }
+      },
+      {
+        topic: "PERSATUAN & KESATUAN NKRI",
+        passage: "Peristiwa Sumpah Pemuda tanggal 28 Oktober 1928 menjadi tonggak bersejarah yang mengikat berbagai organisasi kepemudaan daerah ke dalam satu identitas kebangsaan.",
+        q: "Nilai utama Sumpah Pemuda yang tetap relevan untuk memperkokoh NKRI di era digital adalah...",
+        opts: [
+          "Menempatkan kepentingan persatuan bangsa di atas kepentingan golongan atau kedaerahan.",
+          "Menghapus penggunaan seluruh bahasa daerah di lingkungan keluarga.",
+          "Menyeragamkan seluruh adat istiadat nusantara menjadi satu budaya tunggal.",
+          "Membatasi interaksi antarwarga lintas pulau."
+        ],
+        ans: 0,
+        whyRight: "Sumpah Pemuda mengajarkan komitmen persatuan nasional di tengah kemajemukan suku, bahasa, dan daerah.",
+        wrongDiag: { 1: "Bahasa daerah tetap dilestarikan sebagai kekayaan budaya nasional.", 2: "Bhinneka Tunggal Ika menghargai keberagaman adat.", 3: "Interaksi lintas daerah justru mempererat integrasi." }
+      },
+      {
+        topic: "PERSATUAN & KESATUAN NKRI",
+        passage: "Pasal 1 Ayat (1) UUD NRI Tahun 1945 menyatakan bahwa Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik.",
+        q: "Konsekuensi ketatanegaraan dari bentuk Negara Kesatuan Republik Indonesia adalah...",
+        opts: [
+          "Kedaulatan tertinggi berada di tangan rakyat dan dilaksanakan menurut UUD, dengan pemerintah pusat memegang kedaulatan ke dalam dan ke luar.",
+          "Terdapat negara-negara bagian yang memiliki konstitusi terpisah dari UUD 1945.",
+          "Kepala negara diwariskan secara turun-temurun berdasarkan garis keturunan.",
+          "Pemerintah daerah berhak memisahkan diri secara sepihak dari NKRI."
+        ],
+        ans: 0,
+        whyRight: "Dalam negara kesatuan berbentuk republik, tidak ada negara bagian di dalam negara dan kepala negara dipilih secara demokratis.",
+        wrongDiag: { 1: "Negara bagian adalah ciri negara serikat/federal.", 2: "Pewarisan takhta adalah ciri monarki, bukan republik.", 3: "Pasal 37 Ayat (5) menegaskan bentuk NKRI tidak dapat dilakukan perubahan." }
+      }
+    ];
+
+    // Generate exactly 250 unique items per subject (25 core items x 10 distinct framings)
+    const FULL_BANK_BINDO = build250Bank(CORE_BINDO_25, "QBIND", ID_FRAMES);
+    const FULL_BANK_BING = build250Bank(CORE_BING_25, "QBING", EN_FRAMES);
+    const FULL_BANK_PAIBP = build250Bank(CORE_PAIBP_25, "QPAI", ID_FRAMES);
+    const FULL_BANK_PPKN = build250Bank(CORE_PPKN_25, "QPPKN", ID_FRAMES);
+
+    // =========================================================================
+    // NAVIGATION & UI CONTROLLERS
+    // =========================================================================
     window.showView = function(viewId) {
       ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
@@ -853,9 +2402,10 @@
     }
 
     window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + "). Bank soal per mapel kini lengkap 250 soal!");
+      alert(`Aplikasi berjalan pada versi v${APP_VERSION}.\nBank soal lengkap: 250 soal per mata pelajaran (Total 1.000 soal).`);
     };
 
+    // Auth & Profile
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
@@ -945,7 +2495,35 @@
       else goHome();
     }
 
-    // STRICT QUIZ RANDOMIZER FIX: FULL COUNT (30, 40, 50) & NO DUPLICATE
+    // =========================================================================
+    // QUIZ RANDOMIZER: STRATIFIED DISTRIBUTION, EXACT COUNT & NO CONSECUTIVE SAME TYPE
+    // =========================================================================
+    function arrangeNonConsecutive(questions) {
+      if (questions.length <= 2) return questions;
+      const remaining = [...questions];
+      const result = [];
+
+      const firstIdx = Math.floor(Math.random() * remaining.length);
+      result.push(remaining.splice(firstIdx, 1)[0]);
+
+      while (remaining.length > 0) {
+        const prev = result[result.length - 1];
+        let candidates = remaining.filter(q => q.coreGroup !== prev.coreGroup && q.topic !== prev.topic);
+        if (candidates.length === 0) {
+          candidates = remaining.filter(q => q.coreGroup !== prev.coreGroup);
+        }
+        if (candidates.length === 0) {
+          candidates = remaining;
+        }
+
+        const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+        const removeIdx = remaining.findIndex(q => q.id === chosen.id);
+        result.push(remaining.splice(removeIdx, 1)[0]);
+      }
+
+      return result;
+    }
+
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
 
@@ -954,6 +2532,7 @@
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
       else if (currentSubject === "ppkn") activeSourceBank = FULL_BANK_PPKN;
 
+      // Track previously seen question IDs for this user & subject across sessions
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
@@ -961,30 +2540,57 @@
         }
       });
 
-      const unseenPool = shuffle(activeSourceBank.filter(q => !seenIds.has(q.id)));
-      const seenPool = shuffle(activeSourceBank.filter(q => seenIds.has(q.id)));
+      const unseenGlobal = activeSourceBank.filter(q => !seenIds.has(q.id));
+      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
+
+      // Stratified distribution across all topics in the subject
+      const topics = shuffle([...new Set(activeSourceBank.map(q => q.topic))]);
+      const baseQuota = Math.floor(count / topics.length);
+      let remainder = count % topics.length;
 
       let selected = [];
       const usedIds = new Set();
+      const usedStems = new Set();
 
-      // Prioritize unseen questions
-      for (let i = 0; i < unseenPool.length && selected.length < count; i++) {
-        if (!usedIds.has(unseenPool[i].id)) {
-          selected.push(unseenPool[i]);
-          usedIds.add(unseenPool[i].id);
+      topics.forEach((t) => {
+        const quota = baseQuota + (remainder > 0 ? 1 : 0);
+        if (remainder > 0) remainder--;
+
+        const topicPool = activeSourceBank.filter(q => q.topic === t);
+        const unseenTopic = shuffle(topicPool.filter(q => !effectiveSeen.has(q.id)));
+        const seenTopic = shuffle(topicPool.filter(q => effectiveSeen.has(q.id)));
+        const orderedPool = [...unseenTopic, ...seenTopic];
+
+        let addedForTopic = 0;
+        for (let i = 0; i < orderedPool.length && addedForTopic < quota && selected.length < count; i++) {
+          const item = orderedPool[i];
+          if (!usedIds.has(item.id) && !usedStems.has(item.q)) {
+            selected.push(item);
+            usedIds.add(item.id);
+            usedStems.add(item.q);
+            addedForTopic++;
+          }
+        }
+      });
+
+      // Guarantee exact requested count (30, 40, or 50) without any duplicate ID or stem
+      if (selected.length < count) {
+        const remainingUnseen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && !effectiveSeen.has(q.id)));
+        const remainingSeen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && effectiveSeen.has(q.id)));
+        const fillers = [...remainingUnseen, ...remainingSeen];
+
+        for (let i = 0; i < fillers.length && selected.length < count; i++) {
+          const item = fillers[i];
+          if (!usedIds.has(item.id) && !usedStems.has(item.q)) {
+            selected.push(item);
+            usedIds.add(item.id);
+            usedStems.add(item.q);
+          }
         }
       }
 
-      // If needed, take from seen pool to strictly meet requested count (30, 40, 50)
-      for (let i = 0; i < seenPool.length && selected.length < count; i++) {
-        if (!usedIds.has(seenPool[i].id)) {
-          selected.push(seenPool[i]);
-          usedIds.add(seenPool[i].id);
-        }
-      }
-
-      // Final shuffle of the exact subset
-      selected = shuffle(selected);
+      // Arrange so no two consecutive questions share the same coreGroup or topic
+      selected = arrangeNonConsecutive(selected);
 
       activeQuiz = {
         userId: activeUser.id,
@@ -1233,6 +2839,9 @@
       return "B. Inggris Lanjut";
     }
 
+    // =========================================================================
+    // HISTORY VIEW & PER-PROFILE DELETE
+    // =========================================================================
     window.openHistoryView = function() {
       if (!activeUser) { openAuthModal("history"); return; }
       renderHistory();
@@ -1317,6 +2926,9 @@
       if (record && activeUser && record.userId === activeUser.id) displayResultScreen(record);
     };
 
+    // =========================================================================
+    // RANKING VIEW
+    // =========================================================================
     window.openRankingView = function() {
       switchRankTab(currentRankPackage);
       showView("viewRanking");
