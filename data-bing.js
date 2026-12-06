@@ -2806,7 +2806,8 @@ export const FULL_BANK_BING = [
     passage: "According to precinct commander Chief Inspector Harsono, the suspect surrendered voluntarily after negotiators established contact via telephone early Wednesday.",
     q: "In the structure of a news item text, what specific role do attributed statements from officials play?",
     opts: [
-      "They serve as reliable sources supporting the background and credibility of the report",
+      "The
+y serve as reliable sources supporting the background and credibility of the report",
       "They function as fictional dialogue advancing a mystery novel plot",
       "They provide subjective poetic imagery for an analytical essay",
       "They act as imperative commands directing the reader's personal behavior"
