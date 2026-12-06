@@ -308,16 +308,16 @@ export const FULL_BANK_BINDO = [
     topic: "TEKS EDITORIAL",
     difficulty: "mudah",
     passage: "Kualitas pelayanan kesehatan di puskesmas pembantu harus terus ditingkatkan demi kepuasan masyarakat.",
-    q: "Antonim kata 'kualitas' dalam konteks kalimat tersebut adalah...",
+    q: "Antonim kontekstual dari kata 'kualitas' dalam kalimat tersebut adalah...",
     opts: [
-      "Kuantitas (dalam arti mutu rendah vs tinggi, atau padanan umum mutu)",
+      "Keburukan mutu",
       "Jumlah keseluruhan",
       "Kecepatan layanan",
       "Biaya pengobatan"
     ],
     ans: 0,
-    whyRight: "Kualitas berkaitan dengan mutu, yang antonim utamanya dalam konteks mutu adalah buruk/rendahnya mutu (meskipun secara umum kuantitas sering jadi pasangan kata, kualitas bermakna mutu).",
-    wrongDiag: { 1: "Jumlah bukan antonim mutu.", 2: "Kecepatan adalah ukuran waktu.", 3: "Biaya adalah tarif." }
+    whyRight: "Dalam konteks pelayanan kesehatan, 'kualitas' bermakna tingkat baik buruknya mutu, sehingga antonim kontekstualnya adalah keburukan atau rendahnya mutu.",
+    wrongDiag: { 1: "Jumlah berkaitan dengan kuantitas, bukan lawan mutu pelayanan.", 2: "Kecepatan adalah ukuran waktu.", 3: "Biaya adalah tarif." }
   },
   {
     id: "QBIND_021",
@@ -339,17 +339,17 @@ export const FULL_BANK_BINDO = [
     id: "QBIND_022",
     topic: "TEKS EDITORIAL",
     difficulty: "mudah",
-    passage: "Peningkatan volume kendaraan pribadi memicu kemacetan parah di jalan tol lintas kota.",
-    q: "Manakah penulisan kata baku yang tepat sesuai kaidah EYD Edisi V?",
+    passage: "Peningkatan aktifitas kendaraan pribadi pada jam berangkat kerja memicu kemacetan parah di jalan tol lintas kota.",
+    q: "Perbaikan kata tidak baku yang terdapat dalam kalimat di atas sesuai EYD Edisi V adalah...",
     opts: [
-      "Sistem (bukan sistim)",
-      "Jadual (bukan jadwal)",
-      "Praktek (bukan praktik)",
-      "Aktifitas (bukan aktivitas)"
+      "aktivitas",
+      "aktipitas",
+      "aktifasi",
+      "aktivasi"
     ],
     ans: 0,
-    whyRight: "Kata 'sistem' adalah bentuk baku yang benar sesuai KBBI dan EYD V.",
-    wrongDiag: { 1: "Yang baku adalah 'jadwal'.", 2: "Yang baku adalah 'praktik'.", 3: "Yang baku adalah 'aktivitas'." }
+    whyRight: "Kata dasar 'aktif' jika mendapat akhiran serapan '-itas' berubah menjadi bentuk baku 'aktivitas' (menggunakan huruf v).",
+    wrongDiag: { 1: "Bentuk tidak baku.", 2: "Salah bentuk kata dan tidak baku.", 3: "'Aktivasi' bermakna pengaktifan, tidak sesuai konteks kalimat." }
   },
   {
     id: "QBIND_023",
@@ -876,8 +876,8 @@ export const FULL_BANK_BINDO = [
       "Pustaka Utama. 2023. Bahasa Indonesia untuk SMA/MA oleh Kridalaksana."
     ],
     ans: 0,
-    whyRight: "Format baku daftar pustaka: Nama pengarang (dibalik jika lebih dari satu kata), tahun, judul buku (miring), kota terbit diikuti titik dua, dan penerbit.",
-    wrongDiag: { 1: "Penggunaan koma dan posisi penerbit salah.", 2: "Tahun tidak diletakkan di depan nama pengarang.", 3: "Penerbit tidak diletakkan sebagai penulis utama." }
+    whyRight: "Format baku daftar pustaka berurutan: Nama pengarang. Tahun terbit. Judul buku (cetak miring). Kota terbit: Nama penerbit.",
+    wrongDiag: { 1: "Penggunaan tanda koma dan posisi penerbit terbalik.", 2: "Tahun tidak diletakkan di depan nama pengarang.", 3: "Penerbit tidak diletakkan di posisi nama pengarang." }
   },
   {
     id: "QBIND_056",
@@ -2835,17 +2835,17 @@ export const FULL_BANK_BINDO = [
     id: "QBIND_178",
     topic: "SURAT LAMARAN KERJA",
     difficulty: "sulit",
-    passage: "Cermati draf surat lamaran pekerjaan berikut secara saksama:\nYogyakarta, 5 Desember 2026.\nHal : Lamaran Pekerjaan\nLampiran : Satu berkas\n\nKepada Yth. Direktur Utama PT. Cipta Karya Mandiri\nJln. Malioboro No. 112\nYogyakarta\n\nDengan hormat,\nSehubungan dengan informasi yang saya peroleh dari situs resmi Kementerian Ketenagakerjaan pada tanggal 1 Desember 2026, maka dengan ini saya bermaksud ingin mengajukan lamaran pekerjaan sebagai Analis Kebijakan Publik.\nAdapun data diri saya adalah sebagai berikut:\nNama : Rian Prakoso, S.Sos.\nTempat, tanggal lahir : Sleman, 10 Oktober 2003\nPendidikan : S-1 Ilmu Administrasi Negara\nAlamat : Jalan Kaliurang Km 5, Sleman.\n\nDemikian surat lamaran ini saya buat. Atas perhatiannya, saya ucapkan terima kasih.",
+    passage: "Cermati draf surat lamaran pekerjaan berikut secara saksama:\nYogyakarta, 5 Desember 2026.\nHal : Lamaran Pekerjaan\nLampiran : Satu berkas\n\nKepada Yth. Direktur Utama PT. Cipta Karya Mandiri\nJln. Malioboro No. 112\nYogyakarta\n\nDengan hormat,\nSehubungan dengan informasi yang saya peroleh dari situs resmi Kementerian Ketenagakerjaan pada tanggal 1 Desember 2026, maka dengan ini saya bermaksud ingin mengajukan lamaran pekerjaan sebagai Analis Kebijakan Publik.\nAdapun data diri saya adalah sebagai berikut:\nNama : Rian Prakoso, S.Sos.\nTempat, tanggal lahir : Sleman, 10 Oktober 2003\nPendidikan : S-1 Ilmu Administrasi Negara\nAlamat : Jalan Kaliurang km 5, Sleman.\n\nDemikian surat lamaran ini saya buat. Atas perhatiannya, saya ucapkan terima kasih.",
     q: "Kesalahan penerapan EYD V pada bagian pemerian identitas diri pelamar di atas terletak pada...",
     opts: [
       "Penggunaan huruf kapital pada awal rincian ('Nama, Tempat, Pendidikan, Alamat') yang seharusnya huruf kecil serta penggunaan tanda titik setelah kata 'Sleman.'",
       "Penggunaan tanda koma setelah kata 'Rian Prakoso' sebelum gelar sarjana 'S.Sos.'",
       "Penulisan tanda hubung pada jenjang pendidikan 'S-1'",
-      "Penggunaan huruf kapital pada singkatan satuan jarak 'Km'"
+      "Penggunaan huruf kecil pada singkatan satuan jarak 'km'"
     ],
     ans: 0,
     whyRight: "Karena melanjutkan kalimat belum selesai (bertitik dua), awal rincian ditulis huruf nonkapital, dan pada rincian identitas nonkalimat tidak diakhiri titik.",
-    wrongDiag: { 1: "Tanda koma sebelum gelar di belakang nama orang sudah benar.", 2: "Penulisan 'S-1' dengan tanda hubung sudah baku.", 3: "Singkatan kilometer yang baku adalah 'km' (huruf kecil), sedangkan opsi A mencakup kesalahan struktural utama pemerian." }
+    wrongDiag: { 1: "Tanda koma sebelum gelar di belakang nama orang sudah benar.", 2: "Penulisan 'S-1' dengan tanda hubung sudah baku.", 3: "Penulisan singkatan satuan jarak 'km' dengan huruf kecil sudah sesuai kaidah EYD V." }
   },
   {
     id: "QBIND_179",
@@ -3123,10 +3123,10 @@ export const FULL_BANK_BINDO = [
     id: "QBIND_196",
     topic: "TEKS CERITA SEJARAH",
     difficulty: "sulit",
-    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antar-pulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
+    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antarpulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
     q: "Alasan strategis para pemuda memilih bahasa Melayu sebagai dasar bahasa persatuan (bahasa Indonesia) berdasarkan paragraf kedua adalah...",
     opts: [
-      "Karena bahasa Melayu telah lama menjadi bahasa perhubungan antar-pulau dan sifatnya egaliter sehingga mencegah kecemburuan kultural antarsuku",
+      "Karena bahasa Melayu telah lama menjadi bahasa perhubungan antarpulau dan sifatnya egaliter sehingga mencegah kecemburuan kultural antarsuku",
       "Karena bahasa Melayu memiliki jumlah penutur asli terbesar dibandingkan seluruh bahasa daerah di Pulau Jawa",
       "Karena pemerintah kolonial Belanda mewajibkan penggunaan bahasa Melayu dalam seluruh sidang kongres",
       "Karena bahasa-bahasa daerah di nusantara tidak memiliki kosakata yang memadai untuk kegiatan sastra"
@@ -3139,7 +3139,7 @@ export const FULL_BANK_BINDO = [
     id: "QBIND_197",
     topic: "TEKS CERITA SEJARAH",
     difficulty: "sulit",
-    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antar-pulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
+    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antarpulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
     q: "Makna istilah 'lingua franca' dalam konteks sejarah kebahasaan pada paragraf kedua adalah...",
     opts: [
       "Bahasa pengantar atau bahasa pergaulan yang digunakan untuk berkomunikasi antarpenutur bahasa yang berbeda-beda",
@@ -3155,23 +3155,23 @@ export const FULL_BANK_BINDO = [
     id: "QBIND_198",
     topic: "TEKS CERITA SEJARAH",
     difficulty: "sulit",
-    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antar-pulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
+    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antarpulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
     q: "Nilai kebangsaan utama yang tercermin dari peristiwa Kongres Pemuda II dalam kutipan tersebut adalah...",
     opts: [
       "Kesediaan menanggalkan ego kedaerahan demi persatuan dan kesetaraan seluruh elemen bangsa",
       "Upaya menyeragamkan seluruh adat istiadat daerah menjadi satu budaya tunggal",
       "Dominasi organisasi pemuda dari Batavia terhadap utusan wilayah luar Jawa",
-      "Penolakan terhadap seluruh bentuk hubungan perdagangan antar-pulau di nusantara"
+      "Penolakan terhadap seluruh bentuk hubungan perdagangan antarpulau di nusantara"
     ],
     ans: 0,
     whyRight: "Keputusan menjunjung bahasa persatuan yang egaliter menunjukkan kesadaran menanggalkan sentimen kesukuan demi persatuan nasional.",
-    wrongDiag: { 1: "Bahasa persatuan mengikat keberagaman tanpa menghapus adat daerah.", 2: "Kongres justru mengedepankan kesetaraan utusan daerah.", 3: "Perdagangan antar-pulau justru menjadi faktor sejarah penyebaran bahasa Melayu." }
+    wrongDiag: { 1: "Bahasa persatuan mengikat keberagaman tanpa menghapus adat daerah.", 2: "Kongres justru mengedepankan kesetaraan utusan daerah.", 3: "Perdagangan antarpulau justru menjadi faktor sejarah penyebaran bahasa Melayu." }
   },
   {
     id: "QBIND_199",
     topic: "TEKS CERITA SEJARAH",
     difficulty: "sulit",
-    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antar-pulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
+    passage: "Pada malam penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Gedung Indonesische Clubhuis, Jalan Kramat Raya 106, Batavia, suasana ruangan yang sesak oleh utusan berbagai perkumpulan daerah mendadak hening ketika Mohammad Yamin menyerahkan secarik kertas rumusan putusan kongres kepada ketua rapat, Soegondo Djojopoespito. Di dalam kertas itu tercantum tiga ikrar monumental yang kelak dikenal sebagai Sumpah Pemuda, termasuk penegasan menjunjung bahasa persatuan, bahasa Indonesia.\n\nPemilihan bahasa Melayu yang kemudian disepakati sebagai bahasa Indonesia bukanlah keputusan tanpa perhitungan strategis. Di tengah ratusan bahasa daerah yang tersebar dari Sabang hingga Merauke, para pemuda menyadari bahwa mengangkat satu bahasa daerah mayoritas berpotensi memicu kecemburuan kultural antarsuku. Bahasa Melayu yang telah berabad-abad menjadi lingua franca perdagangan antarpulau dipilih sebagai jalan tengah yang egaliter, demokratis, dan mampu mengikat beragam identitas menjadi satu kesadaran kebangsaan.",
     q: "Kata 'egaliter' dalam kalimat terakhir bacaan tersebut memiliki makna...",
     opts: [
       "Bersifat sederajat dan memandang semua golongan memiliki kedudukan yang sama",
