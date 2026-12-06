@@ -765,7 +765,7 @@
     </section>
   </div>
 
-  <script type="module">
+    <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
@@ -780,37 +780,21 @@
       measurementId: "G-4VY5N4WBK6"
     };
 
-      const app = initializeApp(firebaseConfig);
-  const db = getDatabase(app);
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
 
-  // [TAMBAHAN v1.7.2] State Penanda Mata Pelajaran
-  let currentSubject = "bing"; // 'bing' atau 'paibp'
+    // [v1.7.2] State Penanda Mata Pelajaran & Handler Utama
+    let currentSubject = "bing"; // 'bing' atau 'paibp'
 
-  // Sesuai fungsi openSubjectsFor
-  window.openSubjectsFor = function(mode) {
-    selectedMode = mode;
-    const titleEl = document.getElementById("subjectHeaderTitle");
-    if (titleEl) {
-      titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
-    }
-    showView("viewSubjects");
-  };
-
-  // [TAMBAHAN v1.7.2] Handler Pemilihan Mapel
-  window.handleSubjectSelected = function(subjectKey) {
-    currentSubject = subjectKey;
-    if (selectedMode === "materi") {
-      if (currentSubject === "paibp") {
-        openStudyBookPaibp(0);
-      } else {
-        openStudyBook(0);
+    window.openSubjectsFor = function(mode) {
+      selectedMode = mode;
+      const titleEl = document.getElementById("subjectHeaderTitle");
+      if (titleEl) {
+        titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
       }
-    } else {
-      showView("viewPackages");
-    }
-  };
+      showView("viewSubjects");
+    };
 
-    // [TAMBAHAN v1.7.2] Handler Pemilihan Mapel
     window.handleSubjectSelected = function(subjectKey) {
       currentSubject = subjectKey;
       if (selectedMode === "materi") {
@@ -825,7 +809,7 @@
     };
 
     // State Management
-    const APP_VERSION = "1.7.1";
+    const APP_VERSION = "1.7.2";
     const LS_USER_KEY = "sas_bing_active_user_v163";
     const LS_SESSION_KEY = "sas_bing_autosave_v163";
     const LS_USERS_CACHE = "sas_bing_users_cache_v163";
