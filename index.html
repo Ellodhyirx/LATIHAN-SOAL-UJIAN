@@ -780,19 +780,35 @@
       measurementId: "G-4VY5N4WBK6"
     };
 
-    const app = initializeApp(firebaseConfig);
-    const db = getDatabase(app);
+      const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
 
-        // [TAMBAHAN v1.7.2] State Penanda Mata Pelajaran Aktif
-    let currentSubject = "bing"; // 'bing' atau 'paibp'
+  // [TAMBAHAN v1.7.2] State Penanda Mata Pelajaran
+  let currentSubject = "bing"; // 'bing' atau 'paibp'
 
-    // Sesuaikan fungsi openSubjectsFor
-    window.openSubjectsFor = function(mode) {
-      selectedMode = mode;
-      document.getElementById("subjectHeaderTitle").textContent =
-        mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
-      showView("viewSubjects");
-    };
+  // Sesuai fungsi openSubjectsFor
+  window.openSubjectsFor = function(mode) {
+    selectedMode = mode;
+    const titleEl = document.getElementById("subjectHeaderTitle");
+    if (titleEl) {
+      titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
+    }
+    showView("viewSubjects");
+  };
+
+  // [TAMBAHAN v1.7.2] Handler Pemilihan Mapel
+  window.handleSubjectSelected = function(subjectKey) {
+    currentSubject = subjectKey;
+    if (selectedMode === "materi") {
+      if (currentSubject === "paibp") {
+        openStudyBookPaibp(0);
+      } else {
+        openStudyBook(0);
+      }
+    } else {
+      showView("viewPackages");
+    }
+  };
 
     // [TAMBAHAN v1.7.2] Handler Pemilihan Mapel
     window.handleSubjectSelected = function(subjectKey) {
