@@ -607,18 +607,29 @@
       </div>
     </section>
 
-    <!-- SUBJECT SELECTION VIEW -->
+        <!-- SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="subjectHeaderTitle">PILIHAN MATA PELAJARAN</h2>
         <button class="btn-back" onclick="showView('viewModeSelect')">&larr; Mode</button>
       </div>
       <div class="menu-stack">
-        <button class="menu-card" onclick="handleSubjectSelected()">
+        <!-- Tombol Mapel 1: Bahasa Inggris -->
+        <button class="menu-card" onclick="handleSubjectSelected('bing')">
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
-            <p id="subjectSubDesc">Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
+            <p>Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <!-- [TAMBAHAN v1.7.2] Tombol Mapel 2: PAIBP -->
+        <button class="menu-card" onclick="handleSubjectSelected('paibp')">
+          <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
+          <div class="menu-info">
+            <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
+            <p>Kelas XII &bull; ASAS Semester 1 (Kisi-Kisi &amp; Materi Terperinci)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
