@@ -149,7 +149,7 @@
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif (200 Soal per Mapel).</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan kisi-kisi resmi dan bank soal variatif.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -165,7 +165,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout (30/40/50 Soal)</p>
+            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -273,7 +273,7 @@
         <div class="hub-card" onclick="openCurrentPackages()">
           <div style="display:flex; align-items:center; gap:14px;">
             <div class="menu-icon amber">&#128337;</div>
-            <div><h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT (200 BANK SOAL)</h3></div>
+            <div><h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT</h3></div>
           </div>
           <span class="chevron">&rsaquo;</span>
         </div>
@@ -295,11 +295,11 @@
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Ringkas</h3>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(40)">
-          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Standar</h3>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(50)">
@@ -381,7 +381,7 @@
   </div>
 
   <script type="module">
-    // 1. Impor Modul Wajib & 200 Bank Soal Eksternal
+    // 1. Impor Modul Wajib di Bagian Paling Atas
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
     
@@ -430,9 +430,9 @@
     window.openCurrentPackages = function() {
       const pkgTitle = document.getElementById("pkgSubjectTitle");
       if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA (200 BANK SOAL)";
+        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
         else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT (200 BANK SOAL)";
+        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
       }
       showView("viewPackages");
     };
@@ -777,9 +777,51 @@
       if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
 
-      // Ambil soal dengan pengacakan penuh dari bank soal 200 soal
-      const shuffledAll = shuffle([...activeSourceBank]);
-      let selected = shuffledAll.slice(0, count);
+      // Pengamanan: Jika bank soal kurang dari count yang diminta (misal file data-bing.js lama baru ada 10 soal),
+      // sistem otomatis melakukan duplikasi/looping pengacakan agar tetap mencukupi jumlah 30, 40, atau 50 soal persis.
+      let sourcePool = [...activeSourceBank];
+      while (sourcePool.length < count && sourcePool.length > 0) {
+        sourcePool = sourcePool.concat([...activeSourceBank]);
+      }
+
+      const seenIds = new Set();
+      Object.values(allScores || {}).forEach(att => {
+        if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
+          att.questionIds.forEach(qid => seenIds.add(qid));
+        }
+      });
+
+      const unseenGlobal = sourcePool.filter(q => !seenIds.has(q.id));
+      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
+
+      const topics = [...new Set(sourcePool.map(q => q.topic))];
+      const perTopic = Math.max(1, Math.floor(count / topics.length));
+      let selected = [];
+      const usedIds = new Set();
+
+      topics.forEach(t => {
+        const pool = sourcePool.filter(q => q.topic === t);
+        const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.id)));
+        const seen = shuffle(pool.filter(q => effectiveSeen.has(q.id)));
+        const picked = [...unseen, ...seen].slice(0, perTopic);
+        picked.forEach(item => {
+          if (selected.length < count) {
+            selected.push({ ...item, id: item.id + "_" + Math.random() }); // unique key safeguard if duplicated
+            usedIds.add(item.id);
+          }
+        });
+      });
+
+      if (selected.length < count) {
+        const remainingUnseen = shuffle(sourcePool.filter(q => !effectiveSeen.has(q.id)));
+        const remainingSeen = shuffle(sourcePool.filter(q => effectiveSeen.has(q.id)));
+        const fillers = [...remainingUnseen, ...remainingSeen];
+        for (let i = 0; i < fillers.length && selected.length < count; i++) {
+          selected.push({ ...fillers[i], id: fillers[i].id + "_" + Math.random() });
+        }
+      }
+
+      selected = shuffle(selected).slice(0, count);
 
       activeQuiz = {
         userId: activeUser.id,
@@ -1003,7 +1045,7 @@
         const userChoiceText = it.userAns !== null ? `${letters[it.userAns]}. ${escapeHtml(it.opts[it.userAns])}` : "Tidak dijawab";
         const rightChoiceText = `${letters[it.ans]}. ${escapeHtml(it.opts[it.ans])}`;
         const wrongSpecific = (it.userAns !== null && !it.isCorrect && it.wrongDiag && it.wrongDiag[it.userAns])
-          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}):</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>` : "";
+          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}:</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>` : "";
 
         return `
           <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
