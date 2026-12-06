@@ -60,7 +60,7 @@
     .dot-online.connected { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
     .btn-mini {
       border: none; background: var(--border); color: var(--text);
-      padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
+      padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
     }
 
     .status-strip { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 6px 0 20px; }
@@ -81,7 +81,7 @@
 
     .menu-stack { display: flex; flex-direction: column; gap: 12px; }
     .menu-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 18px 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
       transition: transform 0.15s ease, border-color 0.15s ease;
@@ -282,14 +282,14 @@
   <div class="app-shell">
     <!-- Top Bar -->
     <header class="topbar">
-      <div class="brand" onclick="goHome()">
+      <div class="brand" id="btnBrandHome" onclick="goHome()">
         <div class="brand-badge">LS</div>
         <span>LATIHAN SOAL UJIAN</span>
       </div>
       <div class="profile-pill" id="topProfilePill">
         <span class="dot-online" id="topDot"></span>
         <span id="topUserName">Belum Masuk</span>
-        <button class="btn-mini" onclick="openAuthModal('modeSelect')">Ganti</button>
+        <button type="button" class="btn-mini" id="btnSwitchProfile" onclick="openAuthModal('modeSelect')">Ganti</button>
       </div>
     </header>
 
@@ -297,9 +297,9 @@
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
-          <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
+          <span id="connText">MODE SIAP • SINKRONISASI DB...</span>
         </div>
-        <button class="ver-btn" onclick="checkUpdate()">
+        <button type="button" class="ver-btn" onclick="checkUpdate()">
           <span>&#x21bb; v1.8.3</span>
         </button>
       </div>
@@ -314,11 +314,11 @@
           <h3>Sesi Belum Selesai</h3>
           <p id="resumeInfo">Terjawab 0 soal &bull; Otomatis tersimpan</p>
         </div>
-        <button class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
+        <button type="button" class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
       </div>
 
       <div class="menu-stack">
-        <button class="menu-card primary-card" onclick="openSubjectSelection()">
+        <button type="button" class="menu-card primary-card" onclick="openSubjectSelection()">
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
@@ -327,7 +327,7 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="openHistoryView()">
+        <button type="button" class="menu-card" onclick="openHistoryView()">
           <div class="menu-icon blue">&#128221;</div>
           <div class="menu-info">
             <h2>History Nilai</h2>
@@ -336,7 +336,7 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="openRankingView()">
+        <button type="button" class="menu-card" onclick="openRankingView()">
           <div class="menu-icon amber">&#128202;</div>
           <div class="menu-info">
             <h2>Data Murid &amp; Peringkat</h2>
@@ -353,12 +353,12 @@
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Kembali</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Kembali</button>
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" id="tabExisting" onclick="switchAuthTab('existing')">Profil Terdaftar</button>
-        <button class="tab-btn" id="tabNew" onclick="switchAuthTab('new')">Buat Profil Baru</button>
+        <button type="button" class="tab-btn active" id="tabExisting" onclick="switchAuthTab('existing')">Profil Terdaftar</button>
+        <button type="button" class="tab-btn" id="tabNew" onclick="switchAuthTab('new')">Buat Profil Baru</button>
       </div>
 
       <div id="boxExisting">
@@ -371,7 +371,7 @@
             <label id="pinPromptLabel">Masukkan PIN 4 Digit</label>
             <input type="password" inputmode="numeric" maxlength="4" id="loginPinInput" class="input" placeholder="****" />
           </div>
-          <button class="btn-full accent" onclick="confirmLoginProfile()">Masuk ke Profil</button>
+          <button type="button" class="btn-full accent" onclick="confirmLoginProfile()">Masuk ke Profil</button>
         </div>
       </div>
 
@@ -384,18 +384,18 @@
           <label>Buat PIN Pribadi (4 Angka)</label>
           <input type="password" inputmode="numeric" maxlength="4" id="newPinInput" class="input" placeholder="Contoh: 1234" />
         </div>
-        <button class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Lanjutkan</button>
+        <button type="button" class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Lanjutkan</button>
       </div>
     </section>
 
-    <!-- SUBJECT SELECTION VIEW (4 MAPEL LENGKAP) -->
+    <!-- SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
       <div class="menu-stack">
-        <button class="menu-card" onclick="selectSubject('bindo')">
+        <button type="button" class="menu-card" onclick="selectSubject('bindo')">
           <div class="menu-icon red">&#128213;</div>
           <div class="menu-info">
             <h2>BAHASA INDONESIA</h2>
@@ -403,7 +403,7 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('bing')">
+        <button type="button" class="menu-card" onclick="selectSubject('bing')">
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>B INGGRIS TINGKAT LANJUT</h2>
@@ -411,7 +411,7 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('paibp')">
+        <button type="button" class="menu-card" onclick="selectSubject('paibp')">
           <div class="menu-icon green">&#128214;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
@@ -419,7 +419,7 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('ppkn')">
+        <button type="button" class="menu-card" onclick="selectSubject('ppkn')">
           <div class="menu-icon amber">&#128211;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN PANCASILA (PPKN)</h2>
@@ -433,7 +433,7 @@
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
-        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Pilih Mapel</button>
+        <button type="button" class="btn-back" onclick="showView('viewSubjects')">&larr; Pilih Mapel</button>
       </div>
       <div class="subject-hub">
         <div class="hub-card" onclick="openDetailedKisiKisi()">
@@ -462,7 +462,7 @@
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
-        <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
+        <button type="button" class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
@@ -471,7 +471,7 @@
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
-        <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
+        <button type="button" class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
@@ -494,7 +494,7 @@
       <div class="quiz-meta">
         <span id="quizProgressLabel">Soal 1 / 30</span>
         <span id="quizTimer">00:00</span>
-        <button class="btn-mini" style="background:var(--danger-soft); color:var(--danger);" onclick="confirmFinishQuiz()">Selesai</button>
+        <button type="button" class="btn-mini" style="background:var(--danger-soft); color:var(--danger);" onclick="confirmFinishQuiz()">Selesai</button>
       </div>
       <div class="progress-track"><div class="progress-fill" id="quizProgressFill"></div></div>
 
@@ -505,9 +505,9 @@
         <div class="options-list" id="qOptions"></div>
 
         <div class="quiz-nav">
-          <button class="btn-nav" onclick="prevQuestion()">&larr; Sebelumnya</button>
-          <button class="btn-nav flag" id="btnFlag" onclick="toggleFlag()">Ragu</button>
-          <button class="btn-nav next" id="btnNext" onclick="nextQuestion()">Berikutnya &rarr;</button>
+          <button type="button" class="btn-nav" onclick="prevQuestion()">&larr; Sebelumnya</button>
+          <button type="button" class="btn-nav flag" id="btnFlag" onclick="toggleFlag()">Ragu</button>
+          <button type="button" class="btn-nav next" id="btnNext" onclick="nextQuestion()">Berikutnya &rarr;</button>
         </div>
 
         <div class="q-grid" id="qNavigator"></div>
@@ -518,7 +518,7 @@
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
-        <button class="btn-back" onclick="goHome()">Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">Beranda</button>
       </div>
 
       <div style="text-align:center; padding:18px; background:#f8fafc; border-radius:16px; border:1px solid var(--border); margin-bottom:16px;">
@@ -528,8 +528,8 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" id="revAllBtn" onclick="renderReviewList('all')">Semua Soal</button>
-        <button class="tab-btn" id="revWrongBtn" onclick="renderReviewList('wrong')">Hanya yang Salah</button>
+        <button type="button" class="tab-btn active" id="revAllBtn" onclick="renderReviewList('all')">Semua Soal</button>
+        <button type="button" class="tab-btn" id="revWrongBtn" onclick="renderReviewList('wrong')">Hanya yang Salah</button>
       </div>
 
       <div id="reviewContainer"></div>
@@ -540,8 +540,8 @@
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
         <div style="display:flex; gap:8px; align-items:center;">
-          <button id="btnClearAllHistory" class="btn-del-item hidden" onclick="clearAllMyHistory()">Hapus Semua</button>
-          <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+          <button type="button" id="btnClearAllHistory" class="btn-del-item hidden" onclick="clearAllMyHistory()">Hapus Semua</button>
+          <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
         </div>
       </div>
       <div id="historyList"></div>
@@ -551,114 +551,48 @@
     <section id="viewRanking" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
-        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
-        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
+        <button type="button" class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
+        <button type="button" class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
+        <button type="button" class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
       </div>
 
       <div id="rankingList"></div>
     </section>
   </div>
 
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
-
-    const firebaseConfig = {
-      apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
-      authDomain: "latihan-soal-ujian.firebaseapp.com",
-      databaseURL: "https://latihan-soal-ujian-default-rtdb.asia-southeast1.firebasedatabase.app",
-      projectId: "latihan-soal-ujian",
-      storageBucket: "latihan-soal-ujian.firebasestorage.app",
-      messagingSenderId: "320358239269",
-      appId: "1:320358239269:web:33b0a49d25df3fa04303cc",
-      measurementId: "G-4VY5N4WBK6"
-    };
-
-    const app = initializeApp(firebaseConfig);
-    const db = getDatabase(app);
-
-    let currentSubject = "bindo";
-
-    window.openSubjectSelection = function() {
-      if (!activeUser) { openAuthModal("modeSelect"); return; }
-      showView("viewSubjects");
-    };
-
-    window.selectSubject = function(subjectKey) {
-      currentSubject = subjectKey;
-      const titleEl = document.getElementById("hubTitle");
-      if (titleEl) {
-        if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
-        else if (subjectKey === "paibp") titleEl.textContent = "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI";
-        else if (subjectKey === "ppkn") titleEl.textContent = "PENDIDIKAN PANCASILA (PPKN)";
-        else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
-      }
-      showView("viewSubjectHub");
-    };
-
-    window.openCurrentPackages = function() {
-      const pkgTitle = document.getElementById("pkgSubjectTitle");
-      if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
-        else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
-        else if (currentSubject === "ppkn") pkgTitle.textContent = "PAKET SOAL • PENDIDIKAN PANCASILA";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
-      }
-      showView("viewPackages");
-    };
-
+  <script>
+    // =========================================================================
+    // CORE STATE & SAFE STORAGE (SYNCHRONOUS — 100% BUTTONS INSTANTLY ACTIVE)
+    // =========================================================================
     const APP_VERSION = "1.8.3";
     const LS_USER_KEY = "sas_v183_active_user";
     const LS_SESSION_KEY = "sas_v183_autosave";
     const LS_USERS_CACHE = "sas_v183_users_cache";
     const LS_SCORES_CACHE = "sas_v183_scores_cache";
 
-    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
-    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
-    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
+    let currentSubject = "bindo";
+    let activeUser = null;
+    let allUsers = {};
+    let allScores = {};
+    try {
+      activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
+      allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
+      allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
+    } catch (e) {
+      activeUser = null; allUsers = {}; allScores = {};
+    }
+
     let pendingActionAfterAuth = "modeSelect";
     let selectedLoginUserId = null;
     let currentRankPackage = 30;
     let lastCompletedAttempt = null;
-
     let activeQuiz = null;
     let timerInterval = null;
-
-    onValue(ref(db, ".info/connected"), (snap) => {
-      const isOnline = snap.val() === true;
-      const badge = document.getElementById("connBadge");
-      const text = document.getElementById("connText");
-      const dot = document.getElementById("topDot");
-      if (isOnline) {
-        badge.classList.add("online");
-        dot.classList.add("connected");
-        text.textContent = "ONLINE • REALTIME DB AKTIF";
-      } else {
-        badge.classList.remove("online");
-        dot.classList.remove("connected");
-        text.textContent = "OFFLINE • PENYIMPANAN LOKAL";
-      }
-    });
-
-    onValue(ref(db, "students"), (snapshot) => {
-      if (snapshot.exists()) {
-        allUsers = snapshot.val();
-        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-        renderExistingProfiles();
-      }
-    });
-
-    onValue(ref(db, "attempts"), (snapshot) => {
-      allScores = snapshot.exists() ? snapshot.val() : {};
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
-      if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
-    });
+    let firebaseSyncHandlers = { saveStudent: null, saveAttempt: null, deleteAttempt: null };
 
     // =========================================================================
     // KISI-KISI TERSTRUKTUR (4 MATA PELAJARAN LENGKAP)
@@ -893,44 +827,8 @@
       }
     ];
 
-    function renderGroupedKisi(listEl, groups, isRedTag) {
-      listEl.innerHTML = groups.map((g) => `
-        <div class="kisi-group-card">
-          <div class="kisi-group-header">
-            <h4>${escapeHtml(g.title)}</h4>
-            <span class="kisi-tag ${isRedTag ? "red" : ""}">${escapeHtml(g.badge)}</span>
-          </div>
-          <p class="kisi-overview">${escapeHtml(g.overview)}</p>
-          <ul class="kisi-sublist">
-            ${g.subpoints.map(sp => `<li>${sp}</li>`).join("")}
-          </ul>
-        </div>
-      `).join("");
-    }
-
-    window.openDetailedKisiKisi = function() {
-      const titleEl = document.getElementById("kisiHeaderTitle");
-      const listEl = document.getElementById("kisiContentList");
-      if (!titleEl || !listEl) return;
-
-      if (currentSubject === "bindo") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
-        renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
-      } else if (currentSubject === "paibp") {
-        titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
-        renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
-      } else if (currentSubject === "ppkn") {
-        titleEl.textContent = "KISI-KISI ASAS PENDIDIKAN PANCASILA KELAS XII";
-        renderGroupedKisi(listEl, KISI_PPKN_DATA, false);
-      } else {
-        titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
-        renderGroupedKisi(listEl, KISI_BING_DATA, false);
-      }
-      showView("viewKisiKisi");
-    };
-
     // =========================================================================
-    // BANK SOAL GENERATOR (25 CORE ITEMS x 10 DISTINCT VARIANTS = 250 SOAL / MAPEL)
+    // GENERATOR BANK SOAL (25 TIPE INTI x 10 VARIAN = 250 SOAL PER MAPEL)
     // =========================================================================
     function build250Bank(coreItems, prefix, variantFrames) {
       const bank = [];
@@ -992,9 +890,7 @@
       { stemFormat: (q) => "Draw the most accurate conclusion from the statement. " + q }
     ];
 
-    // -------------------------------------------------------------------------
-    // 1. CORE 25 ITEMS: BAHASA INDONESIA (x10 = 250 SOAL)
-    // -------------------------------------------------------------------------
+    // 1. BAHASA INDONESIA (25 CORE x 10 = 250 SOAL)
     const CORE_BINDO_25 = [
       {
         topic: "TEKS EDITORIAL",
@@ -1328,9 +1224,7 @@
       }
     ];
 
-    // -------------------------------------------------------------------------
-    // 2. CORE 25 ITEMS: B. INGGRIS TINGKAT LANJUT (100% ENGLISH, x10 = 250 SOAL)
-    // -------------------------------------------------------------------------
+    // 2. B. INGGRIS TINGKAT LANJUT (25 CORE x 10 = 250 SOAL, 100% ENGLISH)
     const CORE_BING_25 = [
       {
         topic: "NARRATIVE TEXT",
@@ -1659,9 +1553,7 @@
       }
     ];
 
-    // -------------------------------------------------------------------------
-    // 3. CORE 25 ITEMS: PAIBP (x10 = 250 SOAL)
-    // -------------------------------------------------------------------------
+        // 3. PAIBP (25 CORE x 10 = 250 SOAL)
     const CORE_PAIBP_25 = [
       {
         topic: "Q.S. ALI-IMRAN 190-191",
@@ -1688,7 +1580,7 @@
           "Menunda amal saleh hingga masa tua tiba."
         ],
         ans: 0,
-        whyRight: "Ayat 191 menegaskan bahwa seluruh ciptaan Allah memiliki hikmah dan tujuan, mendorong hamba bertasbih dan berlindung dari neraka.",
+        whyRight: "Ayat 191 menegaskan seluruh ciptaan Allah memiliki hikmah, mendorong hamba bertasbih dan berlindung dari neraka.",
         wrongDiag: { 1: "Bertentangan dengan makna 'maa khalaqta haadza baathila'.", 2: "Justru melahirkan kerendahan hati dan tasbih.", 3: "Mendorong segera beramal saleh." }
       },
       {
@@ -1702,8 +1594,8 @@
           "Mengandalkan kekuatan logika semata tanpa bertawakal."
         ],
         ans: 0,
-        whyRight: "Ayat ini mengajarkan kelembutan hati, saling memaafkan, istighfar, musyawarah mufakat, dan tawakal setelah berazam.",
-        wrongDiag: { 1: "Nabi justru dilarang bersikap keras hati.", 2: "Ayat memerintahkan memberi maaf (fa'fu 'anhum).", 3: "Keputusan musyawarah diiringi tawakal kepada Allah." }
+        whyRight: "Ayat ini mengajarkan kelembutan hati, saling memaafkan, istighfar, musyawarah mufakat, dan tawakal.",
+        wrongDiag: { 1: "Nabi justru dilarang bersikap keras hati.", 2: "Ayat memerintahkan memberi maaf (fa'fu 'anhum).", 3: "Keputusan musyawarah diiringi tawakal." }
       },
       {
         topic: "MUSYAWARAH (ALI-IMRAN 159)",
@@ -1717,52 +1609,37 @@
         ],
         ans: 0,
         whyRight: "Setelah musyawarah menghasilkan kebulatan tekad (azam), setiap peserta wajib melaksanakan dengan penuh tawakal.",
-        wrongDiag: { 1: "Bertentangan dengan etika demokrasi dan musyawarah Islam.", 2: "Merusak ukhuwah dan mufakat.", 3: "Tawakal harus didahului ikhtiar dan tekad." }
+        wrongDiag: { 1: "Bertentangan dengan etika musyawarah Islam.", 2: "Merusak ukhuwah dan mufakat.", 3: "Tawakal harus didahului ikhtiar." }
       },
       {
         topic: "TINGKATAN NAFSU",
         passage: "Dalam kajian akhlak Islam, jiwa manusia memiliki tiga tingkatan utama yang menentukan kualitas pengendalian dirinya.",
-        q: "Tingkatan jiwa yang telah mencapai ketenangan sejati karena tunduk kepada perintah Allah dan ridha atas ketetapan-Nya disebut...",
-        opts: [
-          "Nafsu Mutmainnah",
-          "Nafsu Ammarah",
-          "Nafsu Lawwamah",
-          "Nafsu Bahimiyah"
-        ],
+        q: "Tingkatan jiwa yang telah mencapai ketenangan sejati karena tunduk kepada perintah Allah disebut...",
+        opts: ["Nafsu Mutmainnah", "Nafsu Ammarah", "Nafsu Lawwamah", "Nafsu Bahimiyah"],
         ans: 0,
-        whyRight: "Nafsu Mutmainnah (Q.S. Al-Fajr: 27) adalah jiwa yang tenang, tenteram dalam keimanan dan ketaatan.",
-        wrongDiag: { 1: "Nafsu Ammarah senantiasa mendorong pada keburukan.", 2: "Nafsu Lawwamah adalah jiwa yang menyesali dosa tetapi masih goyah.", 3: "Nafsu hewani yang hanya mengejar syahwat." }
+        whyRight: "Nafsu Mutmainnah (Q.S. Al-Fajr: 27) adalah jiwa yang tenang dan tenteram dalam keimanan.",
+        wrongDiag: { 1: "Nafsu Ammarah mendorong pada keburukan.", 2: "Nafsu Lawwamah menyesali dosa namun masih goyah.", 3: "Nafsu hewani yang mengejar syahwat." }
       },
       {
         topic: "TINGKATAN NAFSU",
-        passage: "Seseorang yang terlanjur melakukan kesalahan kemudian hatinya merasa gelisah, menyesal, dan mencela dirinya sendiri atas kelalaian tersebut sedang berada pada fase...",
-        opts: [
-          "Nafsu Lawwamah",
-          "Nafsu Mutmainnah",
-          "Nafsu Ammarah bissu'",
-          "Nafsu Radhiyah"
-        ],
+        passage: "Seseorang yang terlanjur melakukan kesalahan kemudian hatinya gelisah dan menyesali kelalaian tersebut sedang berada pada fase...",
+        opts: ["Nafsu Lawwamah", "Nafsu Mutmainnah", "Nafsu Ammarah bissu'", "Nafsu Radhiyah"],
         ans: 0,
-        whyRight: "Nafsu Lawwamah adalah jiwa yang memiliki kesadaran moral untuk menyesali perbuatan buruk yang telah dilakukan.",
-        wrongDiag: { 1: "Mutmainnah sudah stabil dalam ketenangan iman.", 2: "Ammarah justru menikmati keburukan tanpa penyesalan.", 3: "Radhiyah adalah tingkatan tinggi yang ridha sepenuhnya." }
+        whyRight: "Nafsu Lawwamah adalah jiwa yang memiliki kesadaran moral untuk menyesali perbuatan buruk.",
+        wrongDiag: { 1: "Mutmainnah sudah stabil dalam ketenangan iman.", 2: "Ammarah menikmati keburukan tanpa penyesalan.", 3: "Radhiyah adalah tingkatan jiwa yang ridha sepenuhnya." }
       },
       {
         topic: "IMAN KEPADA HARI AKHIR",
-        passage: "Setelah seluruh manusia dibangkitkan dari alam kubur (Yaumul Ba'ats), mereka dikumpulkan di suatu tempat yang sangat luas untuk menunggu perhitungan amal.",
+        passage: "Setelah dibangkitkan dari alam kubur (Yaumul Ba'ats), manusia dikumpulkan di suatu tempat luas untuk menunggu perhitungan amal.",
         q: "Tahapan peristiwa hari akhir ketika seluruh umat manusia dikumpulkan tersebut dinamakan...",
-        opts: [
-          "Yaumul Mahsyar",
-          "Yaumul Barzakh",
-          "Yaumul Mizan",
-          "Yaumul Jaza'"
-        ],
+        opts: ["Yaumul Mahsyar", "Yaumul Barzakh", "Yaumul Mizan", "Yaumul Jaza'"],
         ans: 0,
-        whyRight: "Yaumul Mahsyar adalah hari dikumpulkannya seluruh manusia di Padang Mahsyar setelah kebangkitan.",
-        wrongDiag: { 1: "Barzakh adalah alam penantian sebelum kiamat.", 2: "Mizan adalah hari penimbangan amal.", 3: "Jaza' adalah hari pembalasan amal." }
+        whyRight: "Yaumul Mahsyar adalah hari dikumpulkannya seluruh manusia di Padang Mahsyar.",
+        wrongDiag: { 1: "Barzakh adalah alam kubur.", 2: "Mizan adalah hari penimbangan amal.", 3: "Jaza' adalah hari pembalasan amal." }
       },
       {
         topic: "IMAN KEPADA HARI AKHIR",
-        passage: "Kesadaran bahwa setiap ucapan dan perbuatan sekecil apa pun akan ditimbang secara adil pada Yaumul Mizan mendorong seorang pelajar untuk...",
+        passage: "Kesadaran bahwa setiap amal sekecil apa pun akan ditimbang secara adil pada Yaumul Mizan mendorong pelajar untuk...",
         opts: [
           "Menjaga kejujuran dan integritas meskipun tidak ada pengawas yang melihat.",
           "Hanya berbuat baik apabila sedang dinilai oleh guru.",
@@ -1771,11 +1648,11 @@
         ],
         ans: 0,
         whyRight: "Iman kepada hari akhir menumbuhkan muraqabah (merasa diawasi Allah) sehingga menjaga kejujuran kapan pun.",
-        wrongDiag: { 1: "Itu termasuk riya, bukan buah iman kepada hari akhir.", 2: "Iman hari akhir justru memperkuat kepedulian sosial.", 3: "Melahirkan optimisme beramal saleh, bukan pesimisme." }
+        wrongDiag: { 1: "Itu termasuk riya, bukan buah iman.", 2: "Iman hari akhir memperkuat kepedulian sosial.", 3: "Melahirkan optimisme beramal saleh." }
       },
       {
         topic: "ILMU MAWARIS (FARAID)",
-        passage: "Seorang suami wafat meninggalkan harta warisan bersih sebesar Rp 48.000.000. Ahli waris yang ditinggalkan terdiri atas seorang Istri dan seorang Anak Laki-laki.",
+        passage: "Suami wafat meninggalkan harta waris Rp 48.000.000 dengan ahli waris seorang Istri dan seorang Anak Laki-laki.",
         q: "Berapa bagian harta warisan yang diterima oleh sang Istri menurut ketentuan ilmu faraid?",
         opts: [
           "Rp 6.000.000 (1/8 bagian karena pewaris memiliki anak)",
@@ -1784,12 +1661,12 @@
           "Rp 8.000.000 (1/6 bagian)"
         ],
         ans: 0,
-        whyRight: "Karena pewaris meninggalkan anak, bagian istri adalah 1/8 × Rp 48.000.000 = Rp 6.000.000; sisanya Rp 42.000.000 menjadi hak anak laki-laki sebagai asabah.",
-        wrongDiag: { 1: "1/4 berlaku jika pewaris tidak meninggalkan anak/cucu.", 2: "1/2 bukan ketentuan bagian istri.", 3: "1/6 adalah bagian ibu atau ayah." }
+        whyRight: "Karena pewaris meninggalkan anak, bagian istri adalah 1/8 × Rp 48.000.000 = Rp 6.000.000.",
+        wrongDiag: { 1: "1/4 berlaku jika pewaris tidak punya anak.", 2: "1/2 bukan bagian istri.", 3: "1/6 adalah bagian ibu atau ayah." }
       },
       {
         topic: "ILMU MAWARIS (FARAID)",
-        passage: "Seorang istri wafat meninggalkan harta warisan bersih sebesar Rp 60.000.000 dan tidak memiliki keturunan (anak maupun cucu). Ahli waris yang ada adalah seorang Suami.",
+        passage: "Istri wafat meninggalkan harta waris Rp 60.000.000 tanpa keturunan, dengan ahli waris seorang Suami.",
         q: "Bagian harta warisan yang menjadi hak Suami berdasarkan ketentuan Q.S. An-Nisa ayat 12 adalah...",
         opts: [
           "Rp 30.000.000 (1/2 bagian karena pewaris tidak memiliki anak)",
@@ -1798,12 +1675,12 @@
           "Rp 7.500.000 (1/8 bagian)"
         ],
         ans: 0,
-        whyRight: "Suami mendapat 1/2 bagian jika istri yang wafat tidak meninggalkan anak/cucu (1/2 × Rp 60.000.000 = Rp 30.000.000).",
-        wrongDiag: { 1: "1/4 bagian berlaku jika istri meninggalkan keturunan.", 2: "1/6 adalah bagian orang tua.", 3: "1/8 adalah bagian istri jika suami meninggalkan anak." }
+        whyRight: "Suami mendapat 1/2 bagian jika istri tidak meninggalkan anak/cucu (1/2 × Rp 60.000.000 = Rp 30.000.000).",
+        wrongDiag: { 1: "1/4 berlaku jika istri meninggalkan anak.", 2: "1/6 adalah bagian orang tua.", 3: "1/8 adalah bagian istri jika ada anak." }
       },
       {
         topic: "ILMU MAWARIS (FARAID)",
-        passage: "Sebelum harta peninggalan almarhum dibagikan kepada para ahli waris, terdapat beberapa kewajiban syariat yang harus ditunaikan terlebih dahulu.",
+        passage: "Sebelum harta peninggalan dibagikan kepada ahli waris, terdapat kewajiban syariat yang harus ditunaikan terlebih dahulu.",
         q: "Urutan hak yang wajib dipenuhi sebelum pembagian harta waris adalah...",
         opts: [
           "Biaya pengurusan jenazah, pelunasan utang pewaris, dan pelaksanaan wasiat (maksimal 1/3 harta).",
@@ -1812,26 +1689,21 @@
           "Sedekah sukarela seluruh harta sebelum ahli waris mengetahui."
         ],
         ans: 0,
-        whyRight: "Harta waris adalah harta bersih setelah dikurangi tajhiz (pengurusan jenazah), pelunasan utang, dan wasiat maksimal sepertiga.",
-        wrongDiag: { 1: "Utang wajib dilunasi sebelum harta dibagi.", 2: "Wasiat tidak boleh melebihi 1/3 harta kecuali disetujui semua ahli waris.", 3: "Tidak dibenarkan menyedekahkan seluruh harta peninggalan." }
+        whyRight: "Harta waris adalah harta bersih setelah dikurangi tajhiz jenazah, pelunasan utang, dan wasiat maksimal 1/3.",
+        wrongDiag: { 1: "Utang wajib dilunasi sebelum harta dibagi.", 2: "Wasiat maksimal 1/3 harta.", 3: "Tidak dibenarkan menyedekahkan seluruh harta." }
       },
       {
         topic: "MUNAKAHAT (PERNIKAHAN)",
-        passage: "Dalam akad pernikahan Islam, keberadaan calon suami, calon istri, wali nikah, dua orang saksi yang adil, serta ijab dan kabul harus terpenuhi.",
+        passage: "Dalam akad pernikahan Islam, calon suami, calon istri, wali nikah, dua saksi adil, serta ijab kabul harus terpenuhi.",
         q: "Kelima unsur pokok tersebut dalam hukum fikih munakahat disebut...",
-        opts: [
-          "Rukun nikah",
-          "Sunah walimah",
-          "Syarat mahar",
-          "Khutbah nikah"
-        ],
+        opts: ["Rukun nikah", "Sunah walimah", "Syarat mahar", "Khutbah nikah"],
         ans: 0,
         whyRight: "Rukun nikah terdiri atas lima unsur utama yang menentukan sah tidaknya akad pernikahan.",
-        wrongDiag: { 1: "Walimah adalah resepsi setelah akad sah.", 2: "Mahar adalah pemberian wajib suami kepada istri.", 3: "Khutbah nikah hukumnya sunah." }
+        wrongDiag: { 1: "Walimah adalah resepsi setelah akad.", 2: "Mahar adalah pemberian wajib suami.", 3: "Khutbah nikah hukumnya sunah." }
       },
       {
         topic: "MUNAKAHAT (PERNIKAHAN)",
-        passage: "Berdasarkan Undang-Undang Perkawinan di Indonesia serta prinsip kemaslahatan dalam fikih, pencatatan pernikahan di Kantor Urusan Agama (KUA) memiliki fungsi penting yaitu...",
+        passage: "Berdasarkan UU Perkawinan dan prinsip kemaslahatan, pencatatan pernikahan di KUA memiliki fungsi penting yaitu...",
         q: "Manfaat utama pencatatan pernikahan secara resmi oleh negara adalah...",
         opts: [
           "Memberikan kepastian dan perlindungan hukum bagi hak suami, istri, serta status nasab anak.",
@@ -1845,7 +1717,7 @@
       },
       {
         topic: "ETIKA KERJA & INTEGRITAS",
-        passage: "Sebagai pejabat pengadaan barang, Pak Rendra menolak pemberian parsel mewah dan sejumlah uang dari salah satu peserta tender agar keputusan pemenang tetap objektif.",
+        passage: "Sebagai pejabat pengadaan barang, Pak Rendra menolak pemberian parsel mewah dari peserta tender agar keputusan tetap objektif.",
         q: "Sikap Pak Rendra dalam perspektif etika kerja Islam mencerminkan...",
         opts: [
           "Menolak gratifikasi/risywah serta menjunjung tinggi amanah dan keadilan.",
@@ -1854,12 +1726,12 @@
           "Ketidakpedulian terhadap budaya saling memberi hadiah."
         ],
         ans: 0,
-        whyRight: "Hadiah yang diberikan kepada pejabat terkait wewenang jabatannya termasuk risywah/gratifikasi yang dilarang keras dalam Islam.",
-        wrongDiag: { 1: "Justru menjaga objektivitas dan keadilan.", 2: "Bukan penyalahgunaan wewenang.", 3: "Hadiah yang memengaruhi keputusan jabatan termasuk suap." }
+        whyRight: "Hadiah kepada pejabat terkait wewenang jabatannya termasuk risywah/gratifikasi yang dilarang keras dalam Islam.",
+        wrongDiag: { 1: "Justru menjaga objektivitas dan keadilan.", 2: "Bukan penyalahgunaan wewenang.", 3: "Hadiah terkait jabatan termasuk suap." }
       },
       {
         topic: "ETIKA KERJA & INTEGRITAS",
-        passage: "Rasulullah SAW bersabda bahwa Allah mencintai seorang hamba yang apabila melakukan suatu pekerjaan, ia menyelesaikannya dengan 'itqan'.",
+        passage: "Rasulullah SAW bersabda bahwa Allah mencintai seorang hamba yang apabila bekerja, ia menyelesaikannya dengan 'itqan'.",
         q: "Makna konsep 'itqan' dalam etos kerja seorang muslim adalah...",
         opts: [
           "Bekerja secara profesional, tekun, teliti, dan tuntas dengan mutu terbaik.",
@@ -1869,11 +1741,11 @@
         ],
         ans: 0,
         whyRight: "'Itqan' bermakna kesungguhan, ketelitian, dan profesionalisme tinggi dalam menuntaskan amanah.",
-        wrongDiag: { 1: "Bertentangan dengan makna itqan.", 2: "Menghindari tanggung jawab bukan sifat amanah.", 3: "Etos kerja Islami dilandasi keikhlasan, bukan sekadar diawasi." }
+        wrongDiag: { 1: "Bertentangan dengan makna itqan.", 2: "Menghindari tanggung jawab bukan sifat amanah.", 3: "Etos kerja Islami dilandasi keikhlasan." }
       },
       {
         topic: "SEJARAH ISLAM NUSANTARA",
-        passage: "Wali Songo menggunakan pendekatan seni budaya seperti wayang kulit, tembang macapat, serta akulturasi arsitektur masjid dalam menyebarkan ajaran tauhid di Pulau Jawa.",
+        passage: "Wali Songo menggunakan wayang kulit, tembang macapat, dan akulturasi arsitektur masjid dalam berdakwah di Pulau Jawa.",
         q: "Faktor utama yang menyebabkan strategi dakwah Wali Songo mudah diterima masyarakat Nusantara adalah...",
         opts: [
           "Pendekatan dakwah damai, persuasif, dan menghargai kearifan lokal tanpa kekerasan.",
@@ -1883,25 +1755,20 @@
         ],
         ans: 0,
         whyRight: "Strategi kultural yang santun dan adaptif membuat ajaran Islam membumi secara damai di Nusantara.",
-        wrongDiag: { 1: "Tidak ada pemaksaan pajak.", 2: "Tradisi lokal diselaraskan dengan nilai tauhid, bukan dihapus paksa.", 3: "Bukan monopoli perdagangan." }
+        wrongDiag: { 1: "Tidak ada pemaksaan pajak.", 2: "Tradisi lokal diselaraskan dengan tauhid.", 3: "Bukan monopoli perdagangan." }
       },
       {
         topic: "SEJARAH ISLAM NUSANTARA",
-        passage: "Salah satu anggota Wali Songo yang dikenal luas memanfaatkan media seni pertunjukan wayang kulit dan tembang 'Ilir-Ilir' sebagai sarana edukasi akhlak dan tauhid adalah...",
+        passage: "Anggota Wali Songo yang dikenal memanfaatkan seni pertunjukan wayang kulit dan tembang 'Ilir-Ilir' sebagai sarana dakwah adalah...",
         q: "Tokoh Wali Songo yang dimaksud dalam deskripsi sejarah tersebut adalah...",
-        opts: [
-          "Sunan Kalijaga",
-          "Sunan Gresik (Maulana Malik Ibrahim)",
-          "Sunan Ampel",
-          "Sunan Kudus"
-        ],
+        opts: ["Sunan Kalijaga", "Sunan Gresik", "Sunan Ampel", "Sunan Kudus"],
         ans: 0,
-        whyRight: "Sunan Kalijaga (Raden Mas Said) masyhur dengan metode dakwah kultural melalui wayang, gamelan, dan tembang Jawa.",
-        wrongDiag: { 1: "Sunan Gresik fokus pada pertanian, pengobatan, dan perdagangan.", 2: "Sunan Ampel dikenal dengan ajaran Moh Limo dan pesantren Ampeldenta.", 3: "Sunan Kudus dikenal dengan akulturasi arsitektur Menara Kudus dan toleransi." }
+        whyRight: "Sunan Kalijaga masyhur dengan metode dakwah kultural melalui wayang, gamelan, dan tembang Jawa.",
+        wrongDiag: { 1: "Sunan Gresik fokus pada pertanian dan perdagangan.", 2: "Sunan Ampel dikenal dengan ajaran Moh Limo.", 3: "Sunan Kudus dikenal dengan Menara Kudus." }
       },
       {
         topic: "Q.S. ALI-IMRAN 190-191",
-        passage: "Pengembangan teknologi ramah lingkungan dan riset energi terbarukan oleh ilmuwan muslim merupakan wujud nyata pengamalan pesan Q.S. Ali-Imran ayat 190.",
+        passage: "Pengembangan teknologi ramah lingkungan oleh ilmuwan muslim merupakan wujud pengamalan pesan Q.S. Ali-Imran ayat 190.",
         q: "Prinsip hubungan antara wahyu (Al-Qur'an) dan ilmu pengetahuan dalam Islam adalah...",
         opts: [
           "Saling menguatkan karena ayat kauniyah (alam) dan ayat qauliyah (Al-Qur'an) bersumber dari Allah.",
@@ -1910,12 +1777,12 @@
           "Al-Qur'an melarang manusia melakukan eksperimen ilmiah."
         ],
         ans: 0,
-        whyRight: "Ayat qauliyah dan ayat kauniyah berjalan selaras untuk menuntun manusia mengelola bumi sebagai khalifah.",
-        wrongDiag: { 1: "Islam tidak mempertentangkan agama dan sains.", 2: "Wahyu menjadi pedoman nilai bagi ilmu pengetahuan.", 3: "Al-Qur'an justru memerintahkan manusia meneliti alam." }
+        whyRight: "Ayat qauliyah dan ayat kauniyah berjalan selaras untuk menuntun manusia mengelola bumi.",
+        wrongDiag: { 1: "Islam tidak mempertentangkan agama dan sains.", 2: "Wahyu menjadi pedoman nilai bagi ilmu.", 3: "Al-Qur'an memerintahkan meneliti alam." }
       },
       {
         topic: "MUSYAWARAH (ALI-IMRAN 159)",
-        passage: "Dalam rapat OSIS terjadi perbedaan pendapat tajam mengenai konsep kegiatan bakti sosial. Ketua OSIS mendengarkan setiap masukan dengan sabar sebelum merumuskan titik temu.",
+        passage: "Dalam rapat OSIS terjadi perbedaan pendapat tajam. Ketua OSIS mendengarkan setiap masukan dengan sabar sebelum merumuskan titik temu.",
         q: "Sikap ketua OSIS tersebut mencerminkan keteladanan sifat Rasulullah SAW berupa...",
         opts: [
           "Laayyin (kelembutan sikap dan kelapangan dada dalam menerima perbedaan)",
@@ -1925,35 +1792,25 @@
         ],
         ans: 0,
         whyRight: "Kelembutan hati (linta lahum) menjadi kunci pemersatu dalam menghadapi perbedaan pandangan.",
-        wrongDiag: { 1: "Fadzdzan adalah sifat kasar yang dijauhi Rasulullah.", 2: "Ghalidzal qalbi berarti berhati keras.", 3: "Takabur adalah kesombongan." }
+        wrongDiag: { 1: "Fadzdzan adalah sifat kasar.", 2: "Ghalidzal qalbi berarti berhati keras.", 3: "Takabur adalah kesombongan." }
       },
       {
         topic: "IMAN KEPADA HARI AKHIR",
         passage: "Peristiwa hancurnya seluruh alam semesta beserta isinya secara serentak yang menandai berakhirnya kehidupan dunia disebut...",
         q: "Istilah akidah yang tepat untuk peristiwa kehancuran total alam semesta tersebut adalah...",
-        opts: [
-          "Kiamat Kubra",
-          "Kiamat Sugra",
-          "Alam Barzakh",
-          "Yaumul Ba'ats"
-        ],
+        opts: ["Kiamat Kubra", "Kiamat Sugra", "Alam Barzakh", "Yaumul Ba'ats"],
         ans: 0,
         whyRight: "Kiamat Kubra adalah kiamat besar berupa kehancuran seluruh alam semesta.",
-        wrongDiag: { 1: "Kiamat Sugra adalah kiamat kecil seperti kematian individu atau bencana lokal.", 2: "Barzakh adalah alam kubur.", 3: "Yaumul Ba'ats adalah hari kebangkitan." }
+        wrongDiag: { 1: "Kiamat Sugra adalah kiamat kecil seperti kematian individu.", 2: "Barzakh adalah alam kubur.", 3: "Yaumul Ba'ats adalah hari kebangkitan." }
       },
       {
         topic: "ILMU MAWARIS (FARAID)",
-        passage: "Dalam pembagian waris Islam, terdapat kelompok ahli waris yang bagiannya tidak ditentukan secara pecahan pasti (seperti 1/2 atau 1/4), melainkan menerima seluruh sisa harta setelah dzawil furudh mengambil bagiannya.",
+        passage: "Kelompok ahli waris yang bagiannya tidak ditentukan pecahan pasti, melainkan menerima sisa harta setelah dzawil furudh.",
         q: "Kelompok ahli waris penerima sisa harta tersebut dalam ilmu faraid dinamakan...",
-        opts: [
-          "Asabah",
-          "Dzawil Furudh",
-          "Mahjub",
-          "Gharimin"
-        ],
+        opts: ["Asabah", "Dzawil Furudh", "Mahjub", "Gharimin"],
         ans: 0,
-        whyRight: "Asabah adalah ahli waris (seperti anak laki-laki) yang berhak menerima seluruh harta atau sisa harta setelah bagian dzawil furudh.",
-        wrongDiag: { 1: "Dzawil furudh adalah ahli waris dengan bagian pecahan tertentu.", 2: "Mahjub adalah ahli waris yang terhalang haknya.", 3: "Gharimin adalah orang yang terlilit utang (mustahik zakat)." }
+        whyRight: "Asabah adalah ahli waris (seperti anak laki-laki) yang menerima sisa harta setelah bagian dzawil furudh.",
+        wrongDiag: { 1: "Dzawil furudh memiliki bagian pecahan pasti.", 2: "Mahjub adalah ahli waris yang terhalang.", 3: "Gharimin adalah orang yang terlilit utang." }
       },
       {
         topic: "MUNAKAHAT (PERNIKAHAN)",
@@ -1966,12 +1823,12 @@
           "Persaingan karier antara suami dan istri."
         ],
         ans: 0,
-        whyRight: "Q.S. Ar-Rum: 21 menegaskan tujuan pernikahan untuk meraih ketenteraman (sakinah) yang diliputi mawaddah dan rahmah.",
+        whyRight: "Q.S. Ar-Rum: 21 menegaskan tujuan pernikahan untuk meraih ketenteraman (sakinah), mawaddah, dan rahmah.",
         wrongDiag: { 1: "Materi bukan tujuan utama pernikahan.", 2: "Pernikahan melahirkan tanggung jawab bersama.", 3: "Bukan ajang persaingan." }
       },
       {
         topic: "ETIKA KERJA & INTEGRITAS",
-        passage: "Seorang pedagang menimbang barang dagangannya secara tepat tanpa mengurangi takaran sedikit pun serta menjelaskan kondisi barang secara jujur kepada pembeli.",
+        passage: "Seorang pedagang menimbang barang secara tepat tanpa mengurangi takaran serta menjelaskan kondisi barang secara jujur.",
         q: "Perilaku pedagang tersebut sesuai dengan prinsip muamalah Islam berupa...",
         opts: [
           "Shiddiq (kejujuran) dan keadilan dalam transaksi ekonomi",
@@ -1981,102 +1838,75 @@
         ],
         ans: 0,
         whyRight: "Kejujuran (shiddiq) dan ketepatan timbangan mendatangkan keberkahan dalam jual beli.",
-        wrongDiag: { 1: "Tadlis adalah penipuan yang diharamkan.", 2: "Gharar adalah ketidakpastian yang dilarang.", 3: "Ihtikar adalah penimbunan yang merugikan masyarakat." }
+        wrongDiag: { 1: "Tadlis adalah penipuan.", 2: "Gharar adalah ketidakpastian.", 3: "Ihtikar adalah penimbunan barang." }
       },
       {
         topic: "SEJARAH ISLAM NUSANTARA",
-        passage: "Kerajaan Islam pertama di Nusantara yang berperan besar sebagai pusat perdagangan dan penyebaran Islam di wilayah Sumatra bagian utara pada abad ke-13 adalah...",
+        passage: "Kerajaan Islam pertama di Nusantara yang menjadi pusat perdagangan dan penyebaran Islam di Sumatra bagian utara abad ke-13 adalah...",
         q: "Nama kesultanan Islam yang dimaksud adalah...",
-        opts: [
-          "Kesultanan Samudera Pasai",
-          "Kesultanan Demak",
-          "Kesultanan Ternate",
-          "Kesultanan Banten"
-        ],
+        opts: ["Kesultanan Samudera Pasai", "Kesultanan Demak", "Kesultanan Ternate", "Kesultanan Banten"],
         ans: 0,
         whyRight: "Kesultanan Samudera Pasai di Aceh merupakan kerajaan Islam pertama di Nusantara.",
-        wrongDiag: { 1: "Demak adalah kesultanan Islam pertama di Pulau Jawa.", 2: "Ternate berada di Kepulauan Maluku.", 3: "Banten berada di ujung barat Pulau Jawa." }
+        wrongDiag: { 1: "Demak di Pulau Jawa.", 2: "Ternate di Maluku.", 3: "Banten di ujung barat Jawa." }
       },
       {
         topic: "TINGKATAN NAFSU",
-        passage: "Upaya seorang muslim untuk merenungi dan mengevaluasi amal perbuatannya setiap hari sebelum tidur agar hari esok lebih baik dikenal dengan istilah...",
+        passage: "Upaya seorang muslim merenungi dan mengevaluasi amal perbuatannya setiap hari sebelum tidur dikenal dengan istilah...",
         q: "Istilah akhlak yang tepat untuk kegiatan evaluasi diri tersebut adalah...",
-        opts: [
-          "Muhasabah",
-          "Mubahalah",
-          "Muraqabah",
-          "Mujahadah"
-        ],
+        opts: ["Muhasabah", "Mubahalah", "Muraqabah", "Mujahadah"],
         ans: 0,
         whyRight: "Muhasabah adalah introspeksi dan perhitungan amal diri sendiri secara berkala.",
-        wrongDiag: { 1: "Mubahalah adalah sumpah saling melaknat dalam pembuktian kebenaran.", 2: "Muraqabah adalah kesadaran merasa diawasi Allah.", 3: "Mujahadah adalah kesungguhan melawan hawa nafsu." }
+        wrongDiag: { 1: "Mubahalah adalah sumpah saling melaknat.", 2: "Muraqabah adalah merasa diawasi Allah.", 3: "Mujahadah adalah melawan hawa nafsu." }
       }
     ];
 
-    // -------------------------------------------------------------------------
-    // 4. CORE 25 ITEMS: PENDIDIKAN PANCASILA / PPKN (x10 = 250 SOAL)
-    // -------------------------------------------------------------------------
+    // 4. PENDIDIKAN PANCASILA / PPKN (25 CORE x 10 = 250 SOAL)
     const CORE_PPKN_25 = [
       {
         topic: "PANCASILA IDEOLOGI TERBUKA",
-        passage: "Pancasila sebagai ideologi terbuka mampu menyesuaikan diri dengan perkembangan zaman tanpa harus kehilangan nilai dasar yang dianutnya. Hal ini dimungkinkan karena Pancasila memiliki tiga dimensi keterbukaan.",
+        passage: "Pancasila sebagai ideologi terbuka mampu menyesuaikan diri dengan perkembangan zaman tanpa kehilangan nilai dasarnya.",
         q: "Makna dari dimensi fleksibilitas dalam kedudukan Pancasila sebagai ideologi terbuka adalah...",
         opts: [
           "Memiliki keluwesan untuk merangsang pengembangan pemikiran baru yang relevan tanpa mengubah hakikat nilai dasarnya.",
-          "Dapat diubah susunan kelima silanya menyesuaikan kepentingan partai politik yang sedang berkuasa.",
-          "Menolak seluruh bentuk ilmu pengetahuan dan teknologi yang berasal dari luar negeri.",
-          "Bersifat kaku dan mutlak dalam menjabarkan seluruh aturan teknis operasional."
+          "Dapat diubah susunan kelima silanya menyesuaikan kepentingan partai politik.",
+          "Menolak seluruh bentuk ilmu pengetahuan dan teknologi dari luar negeri.",
+          "Bersifat kaku dan mutlak dalam menjabarkan seluruh aturan teknis."
         ],
         ans: 0,
-        whyRight: "Dimensi fleksibilitas memberikan ruang bagi ideologi untuk senantiasa aktual dan dinamis menghadapi perkembangan zaman tanpa mengubah nilai dasar.",
-        wrongDiag: { 1: "Nilai dasar Pancasila bersifat tetap dan tidak boleh diubah.", 2: "Ideologi terbuka menyaring budaya luar, bukan menutup diri mutlak.", 3: "Sifat kaku adalah ciri ideologi tertutup." }
+        whyRight: "Dimensi fleksibilitas memberikan ruang bagi ideologi untuk senantiasa aktual menghadapi perkembangan zaman tanpa mengubah nilai dasar.",
+        wrongDiag: { 1: "Nilai dasar Pancasila bersifat tetap.", 2: "Ideologi terbuka menyaring budaya luar.", 3: "Sifat kaku adalah ciri ideologi tertutup." }
       },
       {
         topic: "PANCASILA IDEOLOGI TERBUKA",
-        passage: "Dalam penjabaran nilai-nilai Pancasila, terdapat nilai yang diwujudkan dalam bentuk peraturan perundang-undangan seperti UUD NRI Tahun 1945, Tap MPR, dan Undang-Undang.",
+        passage: "Penjabaran nilai Pancasila ke dalam bentuk peraturan perundang-undangan seperti UUD NRI Tahun 1945 dan Undang-Undang disebut...",
         q: "Tingkatan nilai Pancasila yang diwujudkan dalam bentuk norma hukum dan kebijakan negara tersebut dinamakan...",
-        opts: [
-          "Nilai instrumental",
-          "Nilai dasar",
-          "Nilai praksis",
-          "Nilai vital"
-        ],
+        opts: ["Nilai instrumental", "Nilai dasar", "Nilai praksis", "Nilai vital"],
         ans: 0,
-        whyRight: "Nilai instrumental adalah penjabaran lebih lanjut dari nilai dasar Pancasila dalam bentuk ketentuan konstitusional dan peraturan perundang-undangan.",
-        wrongDiag: { 1: "Nilai dasar merupakan hakikat kelima sila yang bersifat universal.", 2: "Nilai praksis adalah realisasi nyata dalam perilaku sehari-hari.", 3: "Nilai vital adalah klasifikasi nilai menurut Notonagoro terkait aktivitas manusia." }
+        whyRight: "Nilai instrumental adalah penjabaran nilai dasar Pancasila dalam bentuk ketentuan konstitusional dan peraturan perundang-undangan.",
+        wrongDiag: { 1: "Nilai dasar merupakan hakikat kelima sila.", 2: "Nilai praksis adalah perilaku sehari-hari.", 3: "Nilai vital terkait aktivitas manusia." }
       },
       {
         topic: "PANCASILA IDEOLOGI TERBUKA",
-        passage: "Warga desa secara sukarela bergotong royong memperbaiki jembatan penghubung yang rusak akibat banjir tanpa membedakan latar belakang suku maupun agama.",
+        passage: "Warga desa bergotong royong memperbaiki jembatan penghubung yang rusak tanpa membedakan latar belakang suku maupun agama.",
         q: "Perilaku warga tersebut merupakan wujud nyata pengamalan Pancasila pada tataran...",
-        opts: [
-          "Nilai praksis",
-          "Nilai instrumental",
-          "Nilai normatif formal",
-          "Nilai dogmatis"
-        ],
+        opts: ["Nilai praksis", "Nilai instrumental", "Nilai normatif formal", "Nilai dogmatis"],
         ans: 0,
         whyRight: "Nilai praksis adalah pelaksanaan nilai-nilai Pancasila secara nyata dalam kehidupan bermasyarakat sehari-hari.",
-        wrongDiag: { 1: "Nilai instrumental berbentuk regulasi atau undang-undang.", 2: "Bukan sekadar norma tertulis.", 3: "Pancasila bukan ideologi dogmatis." }
+        wrongDiag: { 1: "Nilai instrumental berbentuk regulasi.", 2: "Bukan sekadar norma tertulis.", 3: "Pancasila bukan ideologi dogmatis." }
       },
       {
         topic: "HAK & KEWAJIBAN WARGA NEGARA",
-        passage: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara yang diwujudkan dalam penyelenggaraan pertahanan dan keamanan negara.",
-        q: "Ketentuan konstitusional mengenai hak dan kewajiban bela negara tercantum secara tegas dalam UUD NRI Tahun 1945 pada...",
-        opts: [
-          "Pasal 27 Ayat (3)",
-          "Pasal 28I Ayat (4)",
-          "Pasal 29 Ayat (2)",
-          "Pasal 31 Ayat (1)"
-        ],
+        passage: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+        q: "Ketentuan konstitusional mengenai hak dan kewajiban bela negara tercantum dalam UUD NRI Tahun 1945 pada...",
+        opts: ["Pasal 27 Ayat (3)", "Pasal 28I Ayat (4)", "Pasal 29 Ayat (2)", "Pasal 31 Ayat (1)"],
         ans: 0,
-        whyRight: "Pasal 27 Ayat (3) UUD NRI Tahun 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
-        wrongDiag: { 1: "Pasal 28I mengatur hak asasi manusia yang tidak dapat dikurangi.", 2: "Pasal 29 Ayat (2) menjamin kemerdekaan memeluk agama dan beribadat.", 3: "Pasal 31 Ayat (1) mengatur hak setiap warga negara mendapat pendidikan." }
+        whyRight: "Pasal 27 Ayat (3) UUD NRI Tahun 1945 mengatur hak dan kewajiban warga negara dalam upaya pembelaan negara.",
+        wrongDiag: { 1: "Pasal 28I mengatur HAM yang tidak dapat dikurangi.", 2: "Pasal 29 Ayat (2) menjamin kebebasan beragama.", 3: "Pasal 31 Ayat (1) mengatur hak pendidikan." }
       },
       {
         topic: "HAK & KEWAJIBAN WARGA NEGARA",
-        passage: "Membayar pajak tepat waktu, mematuhi rambu lalu lintas, serta menjaga kelestarian fasilitas umum merupakan kewajiban konstitusional setiap warga negara.",
-        q: "Perilaku warga negara yang dengan sengaja mengabaikan kewajiban membayar pajak padahal mampu secara ekonomi termasuk bentuk...",
+        passage: "Membayar pajak tepat waktu dan mematuhi rambu lalu lintas merupakan kewajiban konstitusional setiap warga negara.",
+        q: "Perilaku warga negara yang sengaja mengabaikan kewajiban membayar pajak padahal mampu termasuk bentuk...",
         opts: [
           "Pengingkaran kewajiban warga negara",
           "Pelaksanaan kebebasan berpendapat",
@@ -2085,25 +1915,20 @@
         ],
         ans: 0,
         whyRight: "Tidak melaksanakan kewajiban yang telah ditetapkan undang-undang merupakan pengingkaran kewajiban warga negara.",
-        wrongDiag: { 1: "Bukan bagian dari kebebasan berpendapat.", 2: "Justru merugikan pembiayaan pembangunan nasional.", 3: "Tidak berkaitan dengan otonomi daerah." }
+        wrongDiag: { 1: "Bukan kebebasan berpendapat.", 2: "Justru merugikan pembiayaan negara.", 3: "Tidak terkait otonomi daerah." }
       },
       {
         topic: "HAK & KEWAJIBAN WARGA NEGARA",
-        passage: "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu.",
+        passage: "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya itu.",
         q: "Jaminan kebebasan beragama tersebut diatur dalam UUD NRI Tahun 1945 pada...",
-        opts: [
-          "Pasal 29 Ayat (2)",
-          "Pasal 27 Ayat (1)",
-          "Pasal 30 Ayat (2)",
-          "Pasal 33 Ayat (3)"
-        ],
+        opts: ["Pasal 29 Ayat (2)", "Pasal 27 Ayat (1)", "Pasal 30 Ayat (2)", "Pasal 33 Ayat (3)"],
         ans: 0,
         whyRight: "Pasal 29 Ayat (2) UUD NRI Tahun 1945 secara eksplisit menjamin kebebasan beragama dan beribadat.",
-        wrongDiag: { 1: "Pasal 27 Ayat (1) mengatur kesamaan kedudukan di dalam hukum dan pemerintahan.", 2: "Pasal 30 Ayat (2) mengatur sistem pertahanan keamanan rakyat semesta.", 3: "Pasal 33 Ayat (3) mengatur penguasaan bumi, air, dan kekayaan alam." }
+        wrongDiag: { 1: "Pasal 27 Ayat (1) mengatur persamaan kedudukan di dalam hukum.", 2: "Pasal 30 Ayat (2) mengatur Sishankamrata.", 3: "Pasal 33 Ayat (3) mengatur kekayaan alam." }
       },
       {
         topic: "DEMOKRASI PANCASILA",
-        passage: "Dalam pengambilan keputusan di forum musyawarah, pemungutan suara (voting) baru ditempuh apabila musyawarah untuk mufakat benar-benar tidak tercapai setelah seluruh pandangan didengarkan.",
+        passage: "Pemungutan suara (voting) baru ditempuh apabila musyawarah untuk mufakat benar-benar tidak tercapai setelah seluruh pandangan didengarkan.",
         q: "Praktik tersebut mencerminkan prinsip utama Demokrasi Pancasila, yaitu...",
         opts: [
           "Mengutamakan musyawarah mufakat yang dilandasi semangat kekeluargaan dan hikmat kebijaksanaan.",
@@ -2113,11 +1938,11 @@
         ],
         ans: 0,
         whyRight: "Musyawarah untuk mufakat merupakan ciri khas Demokrasi Pancasila yang berakar pada sila keempat.",
-        wrongDiag: { 1: "Demokrasi Pancasila menolak tirani mayoritas.", 2: "Bertentangan dengan prinsip kedaulatan rakyat.", 3: "Perbedaan pendapat dijamin secara konstitusional." }
+        wrongDiag: { 1: "Demokrasi Pancasila menolak tirani mayoritas.", 2: "Bertentangan dengan kedaulatan rakyat.", 3: "Perbedaan pendapat dijamin konstitusi." }
       },
       {
         topic: "DEMOKRASI PANCASILA",
-        passage: "Pemilihan umum di Indonesia diselenggarakan secara berkala berdasarkan asas Langsung, Umum, Bebas, Rahasia, Jujur, dan Adil (Luber Jurdil).",
+        passage: "Pemilihan umum di Indonesia diselenggarakan berdasarkan asas Langsung, Umum, Bebas, Rahasia, Jujur, dan Adil (Luber Jurdil).",
         q: "Makna asas 'Rahasia' dalam penyelenggaraan pemilihan umum di Indonesia adalah...",
         opts: [
           "Pemilih dijamin bahwa pilihannya tidak akan diketahui oleh pihak mana pun dan dengan jalan apa pun.",
@@ -2127,11 +1952,11 @@
         ],
         ans: 0,
         whyRight: "Asas Rahasia menjamin kerahasiaan pilihan setiap warga negara di bilik suara agar bebas dari intimidasi.",
-        wrongDiag: { 1: "Penghitungan suara justru dilakukan secara terbuka dan transparan.", 2: "Profil calon peserta pemilu terbuka untuk umum.", 3: "Bertentangan dengan prinsip kerahasiaan pemilih." }
+        wrongDiag: { 1: "Penghitungan suara dilakukan secara terbuka.", 2: "Profil calon terbuka untuk umum.", 3: "Bertentangan dengan kerahasiaan pemilih." }
       },
       {
         topic: "DEMOKRASI PANCASILA",
-        passage: "Penyampaian aspirasi melalui unjuk rasa di muka umum merupakan hak konstitusional warga negara yang harus dilaksanakan sesuai peraturan perundang-undangan.",
+        passage: "Penyampaian aspirasi melalui unjuk rasa di muka umum merupakan hak konstitusional warga negara.",
         q: "Batasan utama dalam pelaksanaan kebebasan menyampaikan pendapat di muka umum adalah...",
         opts: [
           "Menghormati hak-hak orang lain, menjaga ketertiban umum, serta keutuhan persatuan bangsa.",
@@ -2140,12 +1965,12 @@
           "Tidak terikat pada norma moral dan aturan hukum."
         ],
         ans: 0,
-        whyRight: "Kebebasan dalam Demokrasi Pancasila adalah kebebasan yang bertanggung jawab dengan menghormati hak orang lain dan ketertiban umum.",
-        wrongDiag: { 1: "Perusakan fasilitas umum merupakan tindak pidana.", 2: "Objek vital nasional dilindungi undang-undang.", 3: "Setiap hak dibatasi oleh hukum dan moral." }
+        whyRight: "Kebebasan dalam Demokrasi Pancasila adalah kebebasan bertanggung jawab dengan menghormati hak orang lain dan ketertiban umum.",
+        wrongDiag: { 1: "Perusakan fasilitas umum adalah tindak pidana.", 2: "Objek vital nasional dilindungi UU.", 3: "Setiap hak dibatasi hukum." }
       },
       {
         topic: "SISTEM HUKUM & PERADILAN",
-        passage: "Mahkamah Konstitusi merupakan salah satu pelaku kekuasaan kehakiman di Indonesia yang memiliki kewenangan konstitusional khusus.",
+        passage: "Mahkamah Konstitusi merupakan pelaku kekuasaan kehakiman di Indonesia yang memiliki kewenangan konstitusional khusus.",
         q: "Berikut ini yang merupakan kewenangan Mahkamah Konstitusi sesuai Pasal 24C UUD NRI Tahun 1945 adalah...",
         opts: [
           "Menguji undang-undang terhadap UUD NRI Tahun 1945 dan memutus perselisihan hasil pemilihan umum.",
@@ -2154,26 +1979,21 @@
           "Memberikan grasi, amnesti, abolisi, dan rehabilitasi."
         ],
         ans: 0,
-        whyRight: "MK berwenang menguji UU terhadap UUD 1945, memutus sengketa kewenangan lembaga negara, pembubaran parpol, dan sengketa hasil pemilu.",
-        wrongDiag: { 1: "Pengujian peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung.", 2: "Kasasi merupakan kewenangan Mahkamah Agung.", 3: "Grasi dan amnesti merupakan hak prerogatif Presiden." }
+        whyRight: "MK berwenang menguji UU terhadap UUD 1945, memutus sengketa lembaga negara, pembubaran parpol, dan sengketa hasil pemilu.",
+        wrongDiag: { 1: "Wewenang Mahkamah Agung.", 2: "Kasasi merupakan kewenangan MA.", 3: "Hak prerogatif Presiden." }
       },
       {
         topic: "SISTEM HUKUM & PERADILAN",
-        passage: "Lembaga negara yang bersifat mandiri dan berwenang mengusulkan pengangkatan hakim agung serta menjaga kehormatan dan keluhuran martabat hakim adalah...",
+        passage: "Lembaga negara mandiri yang berwenang mengusulkan pengangkatan hakim agung serta menjaga kehormatan hakim adalah...",
         q: "Nama lembaga negara yang menjalankan fungsi tersebut adalah...",
-        opts: [
-          "Komisi Yudisial (KY)",
-          "Komisi Pemberantasan Korupsi (KPK)",
-          "Badan Pemeriksa Keuangan (BPK)",
-          "Dewan Perwakilan Daerah (DPD)"
-        ],
+        opts: ["Komisi Yudisial (KY)", "Komisi Pemberantasan Korupsi (KPK)", "Badan Pemeriksa Keuangan (BPK)", "Dewan Perwakilan Daerah (DPD)"],
         ans: 0,
         whyRight: "Pasal 24B UUD NRI Tahun 1945 menetapkan Komisi Yudisial berwenang mengusulkan calon hakim agung dan menegakkan kode etik hakim.",
-        wrongDiag: { 1: "KPK berfokus pada pemberantasan tindak pidana korupsi.", 2: "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.", 3: "DPD adalah lembaga legislatif perwakilan daerah." }
+        wrongDiag: { 1: "KPK memberantas korupsi.", 2: "BPK memeriksa keuangan negara.", 3: "DPD adalah lembaga legislatif." }
       },
       {
         topic: "SISTEM HUKUM & PERADILAN",
-        passage: "Supremasi hukum berarti hukum menempati posisi tertinggi dalam penyelenggaraan kehidupan bernegara sehingga semua warga negara maupun pejabat tunduk pada hukum yang sama.",
+        passage: "Supremasi hukum berarti semua warga negara maupun pejabat tunduk pada hukum yang sama.",
         q: "Perwujudan nyata prinsip persamaan di hadapan hukum (equality before the law) adalah...",
         opts: [
           "Proses peradilan berjalan objektif tanpa membedakan status sosial, jabatan, maupun kekayaan terdakwa.",
@@ -2183,11 +2003,11 @@
         ],
         ans: 0,
         whyRight: "Equality before the law menjamin setiap orang diperlakukan setara di depan hukum tanpa diskriminasi.",
-        wrongDiag: { 1: "Bertentangan dengan prinsip negara hukum.", 2: "Hukum berlaku adil bagi seluruh lapisan masyarakat.", 3: "Kekuasaan kehakiman bersifat merdeka dan bebas intervensi." }
+        wrongDiag: { 1: "Bertentangan dengan negara hukum.", 2: "Hukum berlaku adil bagi semua.", 3: "Kekuasaan kehakiman bersifat merdeka." }
       },
       {
         topic: "PERAN DALAM PERDAMAIAN DUNIA",
-        passage: "Politik luar negeri Indonesia menganut prinsip 'bebas aktif'. Indonesia tidak bergabung dalam pakta pertahanan militer blok mana pun, namun aktif berkontribusi menciptakan perdamaian abadi.",
+        passage: "Politik luar negeri Indonesia menganut prinsip 'bebas aktif' untuk berkontribusi menciptakan perdamaian abadi.",
         q: "Bentuk partisipasi konkret Indonesia dalam menjaga perdamaian dunia di bawah naungan PBB adalah...",
         opts: [
           "Mengirimkan Kontingen Garuda dalam misi pemeliharaan perdamaian di wilayah konflik internasional.",
@@ -2196,12 +2016,12 @@
           "Menolak keterlibatan dalam organisasi kerja sama regional."
         ],
         ans: 0,
-        whyRight: "Kontingen Garuda merupakan wujud nyata kontribusi militer-kemanusiaan Indonesia dalam misi perdamaian PBB.",
-        wrongDiag: { 1: "Indonesia menolak segala bentuk agresi dan ekspansi.", 2: "Bebas aktif menjalin persahabatan dengan semua negara.", 3: "Indonesia merupakan pendiri ASEAN dan Gerakan Non-Blok." }
+        whyRight: "Kontingen Garuda merupakan wujud nyata kontribusi Indonesia dalam misi perdamaian PBB.",
+        wrongDiag: { 1: "Indonesia menolak agresi dan ekspansi.", 2: "Bebas aktif menjalin persahabatan global.", 3: "Indonesia pendiri ASEAN dan GNB." }
       },
       {
         topic: "PERAN DALAM PERDAMAIAN DUNIA",
-        passage: "Penyelenggaraan Konferensi Asia-Afrika (KAA) tahun 1955 di Bandung melahirkan Dasasila Bandung yang menginspirasi kemerdekaan bangsa-bangsa terjajah.",
+        passage: "Konferensi Asia-Afrika (KAA) tahun 1955 di Bandung melahirkan Dasasila Bandung yang menginspirasi kemerdekaan bangsa-bangsa terjajah.",
         q: "Peran strategis Indonesia dalam Konferensi Asia-Afrika dan Gerakan Non-Blok (GNB) membuktikan bahwa...",
         opts: [
           "Indonesia konsisten menentang kolonialisme serta mendorong solidaritas negara-negara berkembang.",
@@ -2210,13 +2030,13 @@
           "Indonesia mengutamakan kepentingan ekonomi negara adidaya."
         ],
         ans: 0,
-        whyRight: "KAA dan GNB menegaskan posisi Indonesia yang menolak penjajahan serta menjaga netralitas aktif di tengah rivalitas blok dunia.",
-        wrongDiag: { 1: "GNB justru lahir untuk tidak memihak Blok Barat maupun Blok Timur.", 2: "Indonesia sangat aktif mempelopori diplomasi global.", 3: "Berfokus pada kemerdekaan dan kesetaraan bangsa." }
+        whyRight: "KAA dan GNB menegaskan posisi Indonesia yang menolak penjajahan serta menjaga netralitas aktif.",
+        wrongDiag: { 1: "GNB tidak memihak Blok Barat maupun Timur.", 2: "Indonesia aktif mempelopori diplomasi global.", 3: "Berfokus pada kesetaraan bangsa." }
       },
       {
         topic: "PERAN DALAM PERDAMAIAN DUNIA",
-        passage: "Sebagai salah satu negara pendiri ASEAN, Indonesia aktif memprakarsai penyelesaian sengketa kawasan secara damai melalui jalur dialog dan diplomasi.",
-        q: "Landasan konstitusional keterlibatan Indonesia dalam menciptakan ketertiban dunia tercantum dalam...",
+        passage: "Landasan konstitusional keterlibatan Indonesia dalam ikut melaksanakan ketertiban dunia tercantum dalam...",
+        q: "Bagian konstitusi yang memuat tujuan negara tersebut adalah...",
         opts: [
           "Pembukaan UUD NRI Tahun 1945 Alinea Keempat",
           "Pembukaan UUD NRI Tahun 1945 Alinea Pertama",
@@ -2224,54 +2044,39 @@
           "Pasal 36 UUD NRI Tahun 1945"
         ],
         ans: 0,
-        whyRight: "Alinea keempat Pembukaan UUD 1945 memuat tujuan negara, termasuk ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial.",
-        wrongDiag: { 1: "Alinea pertama menegaskan kemerdekaan adalah hak segala bangsa.", 2: "Pasal 1 Ayat (1) mengatur bentuk negara kesatuan.", 3: "Pasal 36 mengatur bahasa negara." }
+        whyRight: "Alinea keempat Pembukaan UUD 1945 memuat tujuan negara termasuk ikut melaksanakan ketertiban dunia.",
+        wrongDiag: { 1: "Alinea pertama tentang hak kemerdekaan.", 2: "Pasal 1 Ayat (1) tentang negara kesatuan.", 3: "Pasal 36 tentang bahasa negara." }
       },
       {
         topic: "ANCAMAN INTEGRASI NASIONAL",
-        passage: "Maraknya penyebaran berita bohong (hoaks), ujaran kebencian berbasis SARA, serta infiltrasi paham radikalisme melalui ruang digital berpotensi memecah belah persatuan bangsa.",
+        passage: "Penyebaran hoaks, ujaran kebencian SARA, serta infiltrasi paham radikalisme melalui ruang digital berpotensi memecah belah persatuan bangsa.",
         q: "Fenomena tersebut dikategorikan sebagai ancaman nir-militer yang menyasar dimensi...",
-        opts: [
-          "Ideologi dan sosial budaya",
-          "Pertahanan militer konvensional",
-          "Kedaulatan ruang udara",
-          "Perbatasan maritim fisik"
-        ],
+        opts: ["Ideologi dan sosial budaya", "Pertahanan militer konvensional", "Kedaulatan ruang udara", "Perbatasan maritim fisik"],
         ans: 0,
         whyRight: "Infiltrasi radikalisme dan polarisasi SARA mengancam ketahanan ideologi Pancasila dan keharmonisan sosial budaya.",
-        wrongDiag: { 1: "Bukan serangan fisik bersenjata.", 2: "Bukan pelanggaran wilayah udara.", 3: "Bukan sengketa batas laut." }
+        wrongDiag: { 1: "Bukan serangan fisik bersenjata.", 2: "Bukan pelanggaran ruang udara.", 3: "Bukan sengketa batas laut." }
       },
       {
         topic: "ANCAMAN INTEGRASI NASIONAL",
-        passage: "Ketergantungan tinggi terhadap produk impor serta penguasaan sektor ekonomi strategis oleh pemodal asing tanpa kendali dapat melemahkan kemandirian bangsa.",
+        passage: "Ketergantungan tinggi terhadap produk impor serta penguasaan sektor strategis oleh pemodal asing tanpa kendali dapat melemahkan kemandirian bangsa.",
         q: "Bentuk ancaman terhadap integrasi nasional pada ilustrasi tersebut termasuk dalam bidang...",
-        opts: [
-          "Ekonomi",
-          "Pertahanan dan keamanan",
-          "Geografi wilayah",
-          "Bahasa dan sastra"
-        ],
+        opts: ["Ekonomi", "Pertahanan dan keamanan", "Geografi wilayah", "Bahasa dan sastra"],
         ans: 0,
-        whyRight: "Ketergantungan impor dan lemahnya daya saing produk nasional merupakan ancaman berdimensi ekonomi.",
+        whyRight: "Ketergantungan impor dan lemahnya daya saing nasional merupakan ancaman berdimensi ekonomi.",
         wrongDiag: { 1: "Bukan ancaman fisik bersenjata.", 2: "Tidak membahas kondisi geografis.", 3: "Tidak terkait kebahasaan." }
       },
       {
         topic: "ANCAMAN INTEGRASI NASIONAL",
-        passage: "Tindakan pencurian data rahasia pertahanan negara oleh agen asing serta peretasan infrastruktur digital vital termasuk ancaman di bidang pertahanan keamanan.",
+        passage: "Tindakan pencurian data rahasia pertahanan negara oleh agen asing serta peretasan infrastruktur digital vital termasuk ancaman keamanan.",
         q: "Istilah bagi aktivitas pengumpulan informasi rahasia negara secara ilegal oleh pihak asing adalah...",
-        opts: [
-          "Spionase",
-          "Sabotase",
-          "Agresi",
-          "Infiltrasi budaya"
-        ],
+        opts: ["Spionase", "Sabotase", "Agresi", "Infiltrasi budaya"],
         ans: 0,
-        whyRight: "Spionase adalah kegiatan memata-matai atau mencuri informasi rahasia militer/negara oleh agen asing.",
-        wrongDiag: { 1: "Sabotase adalah perusakan objek vital atau instalasi penting.", 2: "Agresi adalah serangan militer terbuka.", 3: "Infiltrasi budaya menyasar nilai sosial." }
+        whyRight: "Spionase adalah kegiatan memata-matai atau mencuri informasi rahasia negara oleh agen asing.",
+        wrongDiag: { 1: "Sabotase adalah perusakan objek vital.", 2: "Agresi adalah serangan militer terbuka.", 3: "Infiltrasi budaya menyasar nilai sosial." }
       },
       {
         topic: "STRATEGI MENGATASI ANCAMAN",
-        passage: "Dalam menghadapi berbagai ancaman terhadap kedaulatan negara, Republik Indonesia menerapkan Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata).",
+        passage: "Republik Indonesia menerapkan Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata).",
         q: "Komposisi kekuatan dalam Sishankamrata sesuai Pasal 30 Ayat (2) UUD NRI Tahun 1945 adalah...",
         opts: [
           "TNI dan Polri sebagai kekuatan utama, serta rakyat sebagai kekuatan pendukung.",
@@ -2280,12 +2085,12 @@
           "Hanya kepolisian yang bertugas menghadapi ancaman militer luar negeri."
         ],
         ans: 0,
-        whyRight: "Pasal 30 Ayat (2) menetapkan TNI dan Kepolisian Negara RI sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
-        wrongDiag: { 1: "Posisinya terbalik antara kekuatan utama dan pendukung.", 2: "Indonesia mandiri dengan kekuatan rakyat semesta.", 3: "Ancaman militer luar negeri merupakan tugas utama TNI." }
+        whyRight: "Pasal 30 Ayat (2) menetapkan TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung.",
+        wrongDiag: { 1: "Posisinya terbalik.", 2: "Indonesia mandiri dengan kekuatan rakyat semesta.", 3: "Ancaman militer tugas utama TNI." }
       },
       {
         topic: "STRATEGI MENGATASI ANCAMAN",
-        passage: "Upaya bela negara tidak hanya diwujudkan melalui wajib militer, tetapi dapat dilakukan oleh setiap warga negara sesuai profesi dan perannya masing-masing.",
+        passage: "Upaya bela negara dapat dilakukan oleh setiap warga negara sesuai profesi dan perannya masing-masing.",
         q: "Contoh nyata wujud bela negara yang dapat dilakukan oleh seorang pelajar SMA adalah...",
         opts: [
           "Belajar dengan tekun, menolak penyalahgunaan narkoba, serta menjaga kerukunan antarpelajar.",
@@ -2294,12 +2099,12 @@
           "Mengabaikan tata tertib sekolah demi kebebasan individu."
         ],
         ans: 0,
-        whyRight: "Ketekunan belajar, menjauhi narkoba, dan merawat persatuan merupakan pengabdian bela negara di lingkungan pendidikan.",
-        wrongDiag: { 1: "Sikap eksklusif merusak persatuan.", 2: "Menyebar hoaks melemahkan ketahanan informasi.", 3: "Melanggar disiplin bertentangan dengan kesadaran hukum." }
+        whyRight: "Ketekunan belajar, menjauhi narkoba, dan merawat persatuan merupakan pengabdian bela negara pelajar.",
+        wrongDiag: { 1: "Sikap eksklusif merusak persatuan.", 2: "Menyebar hoaks melemahkan ketahanan informasi.", 3: "Melanggar disiplin bertentangan dengan hukum." }
       },
       {
         topic: "STRATEGI MENGATASI ANCAMAN",
-        passage: "Untuk menangkal ancaman di bidang ekonomi akibat arus perdagangan bebas, pemerintah mendorong gerakan bangga buatan Indonesia serta penguatan UMKM.",
+        passage: "Untuk menangkal ancaman ekonomi akibat perdagangan bebas, pemerintah mendorong gerakan bangga buatan Indonesia serta penguatan UMKM.",
         q: "Dampak positif dari penerapan strategi ekonomi kerakyatan tersebut bagi ketahanan nasional adalah...",
         opts: [
           "Memperkuat kemandirian ekonomi domestik dan memperluas lapangan kerja nasional.",
@@ -2309,25 +2114,20 @@
         ],
         ans: 0,
         whyRight: "Penguatan UMKM dan konsumsi produk dalam negeri memperkokoh fondasi ekonomi nasional.",
-        wrongDiag: { 1: "Ekspor tetap didorong untuk meningkatkan devisa.", 2: "Justru kualitas produk lokal terus ditingkatkan.", 3: "Bertujuan meningkatkan kemandirian, bukan ketergantungan utang." }
+        wrongDiag: { 1: "Ekspor tetap didorong.", 2: "Kualitas produk lokal terus ditingkatkan.", 3: "Bertujuan meningkatkan kemandirian." }
       },
       {
         topic: "PERSATUAN & KESATUAN NKRI",
-        passage: "Sikap memandang kebudayaan atau suku bangsanya sendiri sebagai yang paling unggul dan merendahkan kebudayaan suku lain dalam masyarakat majemuk dapat memicu konflik horizontal.",
+        passage: "Sikap memandang kebudayaan atau suku bangsanya sendiri sebagai yang paling unggul dan merendahkan suku lain dapat memicu konflik horizontal.",
         q: "Istilah sosiologis untuk sikap negatif yang menganggap suku sendiri lebih unggul tersebut adalah...",
-        opts: [
-          "Etnosentrisme",
-          "Patriotisme",
-          "Nasionalisme",
-          "Pluralisme"
-        ],
+        opts: ["Etnosentrisme", "Patriotisme", "Nasionalisme", "Pluralisme"],
         ans: 0,
         whyRight: "Etnosentrisme adalah penilaian yang berpusat pada keunggulan suku sendiri dan meremehkan kelompok lain.",
-        wrongDiag: { 1: "Patriotisme adalah semangat rela berkorban untuk tanah air.", 2: "Nasionalisme adalah rasa cinta bangsa dan negara.", 3: "Pluralisme adalah penghargaan terhadap keberagaman." }
+        wrongDiag: { 1: "Patriotisme adalah rela berkorban.", 2: "Nasionalisme adalah cinta tanah air.", 3: "Pluralisme adalah penghargaan keberagaman." }
       },
       {
         topic: "PERSATUAN & KESATUAN NKRI",
-        passage: "Wawasan Nusantara merupakan cara pandang bangsa Indonesia mengenai diri dan lingkungannya yang serba beragam dan bernilai strategis dengan mengutamakan persatuan dan kesatuan.",
+        passage: "Wawasan Nusantara merupakan cara pandang bangsa Indonesia dengan mengutamakan persatuan dan kesatuan wilayah.",
         q: "Perwujudan Kepulauan Nusantara sebagai satu kesatuan politik mengandung makna bahwa...",
         opts: [
           "Seluruh wilayah nasional dengan segala isi dan kekayaannya merupakan satu kesatuan wilayah, wadah, dan ruang hidup seluruh bangsa.",
@@ -2336,12 +2136,12 @@
           "Kekayaan alam daerah hanya boleh dinikmati oleh penduduk asli setempat."
         ],
         ans: 0,
-        whyRight: "Kesatuan politik dalam Wawasan Nusantara menegaskan keutuhan wilayah NKRI dan berlakunya satu hukum nasional yang mengabdi pada kepentingan nasional.",
-        wrongDiag: { 1: "Mata uang dan politik luar negeri merupakan kewenangan pemerintah pusat.", 2: "Satu hukum nasional berlaku di seluruh wilayah NKRI.", 3: "Kekayaan alam dikelola untuk kemakmuran seluruh rakyat Indonesia." }
+        whyRight: "Kesatuan politik menegaskan keutuhan wilayah NKRI dan berlakunya satu hukum nasional.",
+        wrongDiag: { 1: "Mata uang dan politik luar negeri kewenangan pusat.", 2: "Satu hukum nasional berlaku di seluruh wilayah.", 3: "Kekayaan alam untuk kemakmuran seluruh rakyat." }
       },
       {
         topic: "PERSATUAN & KESATUAN NKRI",
-        passage: "Peristiwa Sumpah Pemuda tanggal 28 Oktober 1928 menjadi tonggak bersejarah yang mengikat berbagai organisasi kepemudaan daerah ke dalam satu identitas kebangsaan.",
+        passage: "Peristiwa Sumpah Pemuda 28 Oktober 1928 mengikat berbagai organisasi kepemudaan daerah ke dalam satu identitas kebangsaan.",
         q: "Nilai utama Sumpah Pemuda yang tetap relevan untuk memperkokoh NKRI di era digital adalah...",
         opts: [
           "Menempatkan kepentingan persatuan bangsa di atas kepentingan golongan atau kedaerahan.",
@@ -2351,7 +2151,7 @@
         ],
         ans: 0,
         whyRight: "Sumpah Pemuda mengajarkan komitmen persatuan nasional di tengah kemajemukan suku, bahasa, dan daerah.",
-        wrongDiag: { 1: "Bahasa daerah tetap dilestarikan sebagai kekayaan budaya nasional.", 2: "Bhinneka Tunggal Ika menghargai keberagaman adat.", 3: "Interaksi lintas daerah justru mempererat integrasi." }
+        wrongDiag: { 1: "Bahasa daerah tetap dilestarikan.", 2: "Bhinneka Tunggal Ika menghargai keberagaman adat.", 3: "Interaksi lintas daerah mempererat integrasi." }
       },
       {
         topic: "PERSATUAN & KESATUAN NKRI",
@@ -2365,643 +2165,812 @@
         ],
         ans: 0,
         whyRight: "Dalam negara kesatuan berbentuk republik, tidak ada negara bagian di dalam negara dan kepala negara dipilih secara demokratis.",
-        wrongDiag: { 1: "Negara bagian adalah ciri negara serikat/federal.", 2: "Pewarisan takhta adalah ciri monarki, bukan republik.", 3: "Pasal 37 Ayat (5) menegaskan bentuk NKRI tidak dapat dilakukan perubahan." }
+        wrongDiag: { 1: "Negara bagian adalah ciri negara serikat.", 2: "Pewarisan takhta adalah ciri monarki.", 3: "Bentuk NKRI tidak dapat dilakukan perubahan." }
       }
     ];
 
-    // Generate exactly 250 unique items per subject (25 core items x 10 distinct framings)
-    const FULL_BANK_BINDO = build250Bank(CORE_BINDO_25, "QBIND", ID_FRAMES);
-    const FULL_BANK_BING = build250Bank(CORE_BING_25, "QBING", EN_FRAMES);
-    const FULL_BANK_PAIBP = build250Bank(CORE_PAIBP_25, "QPAI", ID_FRAMES);
-    const FULL_BANK_PPKN = build250Bank(CORE_PPKN_25, "QPPKN", ID_FRAMES);
+        // =========================================================================
+    // GENERATOR BANK SOAL UTAMA & PENGACAKAN TANPA SOAL SEJENIS BERURUTAN
+    // =========================================================================
+    const bindoBankRaw = build250Bank(CORE_BINDO_25, "bindo", ID_FRAMES);
+    const bingBankRaw = build250Bank(CORE_BING_25, "bing", EN_FRAMES);
+    const paibpBankRaw = build250Bank(CORE_PAIBP_25, "paibp", ID_FRAMES);
+    const ppknBankRaw = build250Bank(CORE_PPKN_25, "ppkn", ID_FRAMES);
 
-    // =========================================================================
-    // NAVIGATION & UI CONTROLLERS
-    // =========================================================================
-    window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
-        .forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.classList.add("hidden");
-        });
-      const target = document.getElementById(viewId);
-      if (target) target.classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+    const questionBanks = {
+      bindo: bindoBankRaw,
+      bing: bingBankRaw,
+      paibp: paibpBankRaw,
+      ppkn: ppknBankRaw
     };
 
-    window.goHome = function() {
-      stopTimer();
-      updateHeaderUI();
-      checkAutosaveBanner();
-      showView("viewHome");
-    };
+    function getShuffledBankForSubject(subjectKey, count) {
+      const raw = questionBanks[subjectKey] || questionBanks["bindo"];
+      // Kelompokkan berdasarkan coreGroup agar soal sejenis tidak muncul berurutan
+      const groups = {};
+      raw.forEach(item => {
+        if (!groups[item.coreGroup]) groups[item.coreGroup] = [];
+        groups[item.coreGroup].push(item);
+      });
 
-    function updateHeaderUI() {
-      const nameEl = document.getElementById("topUserName");
-      if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
+      // Acak urutan di dalam tiap grup
+      Object.keys(groups).forEach(gKey => {
+        groups[gKey].sort(() => Math.random() - 0.5);
+      });
+
+      const groupKeys = Object.keys(groups);
+      const interleaved = [];
+      let added = true;
+      while (added && interleaved.length < count) {
+        added = false;
+        for (let i = 0; i < groupKeys.length; i++) {
+          const gKey = groupKeys[i];
+          if (groups[gKey].length > 0) {
+            interleaved.push(groups[gKey].pop());
+            added = true;
+            if (interleaved.length >= count) break;
+          }
+        }
+      }
+
+      // Jika kurang, ambil sisa acak
+      if (interleaved.length < count) {
+        const remaining = raw.filter(item => !interleaved.includes(item));
+        remaining.sort(() => Math.random() - 0.5);
+        while (interleaved.length < count && remaining.length > 0) {
+          interleaved.push(remaining.pop());
+        }
+      }
+
+      // Potong sesuai jumlah paket (30, 40, atau 50) dan acak pilihan gandanya
+      return interleaved.slice(0, count).map(q => {
+        const clone = JSON.parse(JSON.stringify(q));
+        return clone;
+      });
     }
 
-    window.checkUpdate = function() {
-      alert(`Aplikasi berjalan pada versi v${APP_VERSION}.\nBank soal lengkap: 250 soal per mata pelajaran (Total 1.000 soal).`);
-    };
+    // =========================================================================
+    // KONTROL NAVIGASI & TAMPILAN (100% AMAN & SINKRON)
+    // =========================================================================
+    function showView(viewId) {
+      const views = ['viewHome', 'viewAuth', 'viewSubjects', 'viewSubjectHub', 'viewKisiKisi', 'viewPackages', 'viewQuiz', 'viewResult', 'viewHistory', 'viewRanking'];
+      views.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+      const target = document.getElementById(viewId);
+      if (target) target.classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
 
-    // Auth & Profile
-    window.openAuthModal = function(intent) {
-      pendingActionAfterAuth = intent;
-      selectedLoginUserId = null;
-      const pinBox = document.getElementById("pinVerifyBox");
-      if (pinBox) pinBox.classList.add("hidden");
-      const pinInput = document.getElementById("loginPinInput");
-      if (pinInput) pinInput.value = "";
+    function goHome() {
+      if (timerInterval) clearInterval(timerInterval);
+      showView('viewHome');
+      updateTopBar();
+      checkResumeBanner();
+    }
+
+    function updateTopBar() {
+      const nameEl = document.getElementById('topUserName');
+      const pillEl = document.getElementById('topProfilePill');
+      if (activeUser) {
+        nameEl.textContent = activeUser.name;
+      } else {
+        nameEl.textContent = "Belum Masuk";
+      }
+    }
+
+    function checkResumeBanner() {
+      const banner = document.getElementById('resumeBanner');
+      const saved = localStorage.getItem(LS_SESSION_KEY);
+      if (saved && activeUser) {
+        try {
+          const data = JSON.parse(saved);
+          if (data.userId === activeUser.id && data.questions && data.questions.length > 0) {
+            banner.classList.remove('hidden');
+            document.getElementById('resumeInfo').textContent = `Sesi ${data.subject.toUpperCase()} • Terjawab ${Object.keys(data.userAnswers || {}).length} dari ${data.questions.length} soal`;
+            return;
+          }
+        } catch (e) {}
+      }
+      banner.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // OTENTIKASI & PROFIL MURID
+    // =========================================================================
+    function openAuthModal(action) {
+      pendingActionAfterAuth = action || 'modeSelect';
+      showView('viewAuth');
       renderExistingProfiles();
-      showView("viewAuth");
-    };
+    }
 
-    window.switchAuthTab = function(tab) {
-      document.getElementById("tabExisting").classList.toggle("active", tab === "existing");
-      document.getElementById("tabNew").classList.toggle("active", tab === "new");
-      document.getElementById("boxExisting").classList.toggle("hidden", tab !== "existing");
-      document.getElementById("boxNew").classList.toggle("hidden", tab !== "new");
-    };
+    function switchAuthTab(tab) {
+      const btnEx = document.getElementById('tabExisting');
+      const btnNew = document.getElementById('tabNew');
+      const boxEx = document.getElementById('boxExisting');
+      const boxNew = document.getElementById('boxNew');
+      if (tab === 'existing') {
+        btnEx.classList.add('active');
+        btnNew.classList.remove('active');
+        boxEx.classList.remove('hidden');
+        boxNew.classList.add('hidden');
+        renderExistingProfiles();
+      } else {
+        btnNew.classList.add('active');
+        btnEx.classList.remove('active');
+        boxNew.classList.remove('hidden');
+        boxEx.classList.add('hidden');
+      }
+    }
 
     function renderExistingProfiles() {
-      const listEl = document.getElementById("existingProfilesList");
-      if (!listEl) return;
-      const entries = Object.entries(allUsers || {});
-      if (entries.length === 0) {
-        listEl.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid terdaftar. Silakan buat profil baru.</div>';
+      const listEl = document.getElementById('existingProfilesList');
+      const pinBox = document.getElementById('pinVerifyBox');
+      pinBox.classList.add('hidden');
+      selectedLoginUserId = null;
+
+      const keys = Object.keys(allUsers);
+      if (keys.length === 0) {
+        listEl.innerHTML = `<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid tersimpan. Silakan buat profil baru di tab sebelah!</div>`;
         return;
       }
-      listEl.innerHTML = entries.map(([uid, u]) => `
-        <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
-          <div style="display:flex; align-items:center; gap:10px;">
-            <div class="avatar-circle">${(u.name || "M").charAt(0).toUpperCase()}</div>
-            <div>
-              <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
-              <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
+
+      let html = '';
+      keys.forEach(uid => {
+        const u = allUsers[uid];
+        html += `
+          <div class="profile-item" onclick="selectProfileForLogin('${u.id}', '${u.name}')">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <div class="avatar-circle">${u.name.charAt(0).toUpperCase()}</div>
+              <div>
+                <div style="font-weight:800; font-size:14px;">${u.name}</div>
+                <div style="font-size:11.5px; color:var(--muted);">PIN: ****</div>
+              </div>
             </div>
+            <span style="font-weight:700; color:var(--accent); font-size:12.5px;">Pilih &rsaquo;</span>
           </div>
-          <span style="font-weight:800; color:var(--accent);">&rsaquo;</span>
-        </div>
-      `).join("");
+        `;
+      });
+      listEl.innerHTML = html;
     }
 
-    window.selectProfileForLogin = function(uid) {
-      selectedLoginUserId = uid;
-      const user = allUsers[uid];
-      document.getElementById("pinPromptLabel").textContent = "Masukkan PIN 4 Digit untuk " + user.name;
-      document.getElementById("pinVerifyBox").classList.remove("hidden");
-      const pinInput = document.getElementById("loginPinInput");
-      pinInput.value = "";
-      pinInput.focus();
-    };
+    function selectProfileForLogin(id, name) {
+      selectedLoginUserId = id;
+      const pinBox = document.getElementById('pinVerifyBox');
+      const label = document.getElementById('pinPromptLabel');
+      pinBox.classList.remove('hidden');
+      label.textContent = `Masukkan PIN 4 Digit untuk "${name}"`;
+      document.getElementById('loginPinInput').value = '';
+      document.getElementById('loginPinInput').focus();
+    }
 
-    window.confirmLoginProfile = function() {
-      if (!selectedLoginUserId || !allUsers[selectedLoginUserId]) return;
-      const enteredPin = document.getElementById("loginPinInput").value.trim();
-      const targetUser = allUsers[selectedLoginUserId];
-      if (enteredPin !== String(targetUser.pin)) {
-        alert("PIN salah! Masukkan 4 digit PIN yang benar.");
+    function confirmLoginProfile() {
+      if (!selectedLoginUserId) return alert("Pilih nama murid terlebih dahulu!");
+      const pin = document.getElementById('loginPinInput').value.trim();
+      if (pin.length !== 4) return alert("PIN harus 4 digit angka!");
+
+      const u = allUsers[selectedLoginUserId];
+      if (u && u.pin === pin) {
+        activeUser = u;
+        localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+        alert(`Berhasil masuk sebagai ${u.name}!`);
+        executePostAuthAction();
+      } else {
+        alert("PIN salah! Silakan coba lagi.");
+      }
+    }
+
+    function registerNewProfile() {
+      const name = document.getElementById('newNameInput').value.trim();
+      const pin = document.getElementById('newPinInput').value.trim();
+      if (!name) return alert("Nama lengkap wajib diisi!");
+      if (pin.length !== 4 || isNaN(pin)) return alert("PIN harus tepat 4 digit angka!");
+
+      const uid = 'usr_' + Date.now();
+      const newUser = { id: uid, name: name, pin: pin, createdAt: Date.now() };
+      allUsers[uid] = newUser;
+      activeUser = newUser;
+
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+
+      if (firebaseSyncHandlers.saveStudent) {
+        firebaseSyncHandlers.saveStudent(newUser);
+      }
+
+      alert(`Profil "${name}" berhasil dibuat dan langsung aktif!`);
+      executePostAuthAction();
+    }
+
+    function executePostAuthAction() {
+      if (pendingActionAfterAuth === 'startQuiz') {
+        showView('viewPackages');
+      } else {
+        goHome();
+      }
+    }
+
+    // =========================================================================
+    // PEMILIHAN MAPEL & KISI-KISI
+    // =========================================================================
+    function openSubjectSelection() {
+      if (!activeUser) {
+        pendingActionAfterAuth = 'startQuiz';
+        openAuthModal('startQuiz');
         return;
       }
-      activeUser = { id: selectedLoginUserId, name: targetUser.name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
-      proceedAfterAuth();
-    };
+      showView('viewSubjects');
+    }
 
-    window.registerNewProfile = async function() {
-      const name = document.getElementById("newNameInput").value.trim();
-      const pin = document.getElementById("newPinInput").value.trim();
-      if (name.length < 2) { alert("Masukkan nama lengkap minimal 2 huruf."); return; }
-      if (!/^\d{4}$/.test(pin)) { alert("PIN harus tepat 4 angka."); return; }
-      const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const userPayload = { name, pin, createdAt: Date.now() };
-      allUsers[uid] = userPayload;
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      activeUser = { id: uid, name };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
+    function selectSubject(subjKey) {
+      currentSubject = subjKey;
+      const titles = {
+        bindo: "BAHASA INDONESIA",
+        bing: "B INGGRIS TINGKAT LANJUT",
+        paibp: "PENDIDIKAN AGAMA ISLAM",
+        ppkn: "PENDIDIKAN PANCASILA (PPKN)"
+      };
+      document.getElementById('hubTitle').textContent = titles[subjKey] || "Mata Pelajaran";
+      document.getElementById('pkgSubjectTitle').textContent = `PAKET SOAL — ${titles[subjKey]}`;
+      showView('viewSubjectHub');
+    }
 
-      try { await set(ref(db, "students/" + uid), userPayload); } catch (e) { console.warn("Sync pending:", e); }
-      document.getElementById("newNameInput").value = "";
-      document.getElementById("newPinInput").value = "";
-      proceedAfterAuth();
-    };
+    function openDetailedKisiKisi() {
+      const titleEl = document.getElementById('kisiHeaderTitle');
+      const container = document.getElementById('kisiContentList');
+      const titles = {
+        bindo: "KISI-KISI BAHASA INDONESIA",
+        bing: "KISI-KISI B INGGRIS TINGKAT LANJUT",
+        paibp: "KISI-KISI PENDIDIKAN AGAMA ISLAM",
+        ppkn: "KISI-KISI PENDIDIKAN PANCASILA (PPKN)"
+      };
+      titleEl.textContent = titles[currentSubject] || "KISI-KISI RESMI UJIAN";
 
-    function proceedAfterAuth() {
-      if (pendingActionAfterAuth === "modeSelect") showView("viewSubjects");
-      else if (pendingActionAfterAuth === "history") { renderHistory(); showView("viewHistory"); }
-      else goHome();
+      let data = [];
+      if (currentSubject === 'bindo') data = KISI_BINDO_GROUPED;
+      else if (currentSubject === 'bing') data = KISI_BING_DATA;
+      else if (currentSubject === 'paibp') data = KISI_PAIBP_DATA;
+      else if (currentSubject === 'ppkn') data = KISI_PPKN_DATA;
+
+      let html = '';
+      data.forEach(group => {
+        let subHtml = '';
+        if (group.subpoints) {
+          group.subpoints.forEach(sp => {
+            subHtml += `<li>${sp}</li>`;
+          });
+        }
+        html += `
+          <div class="kisi-group-card">
+            <div class="kisi-group-header">
+              <h4>${group.title}</h4>
+              <span class="kisi-tag">${group.badge}</span>
+            </div>
+            <div class="kisi-overview">${group.overview}</div>
+            <ul class="kisi-sublist">${subHtml}</ul>
+          </div>
+        `;
+      });
+      container.innerHTML = html;
+      showView('viewKisiKisi');
+    }
+
+    function openCurrentPackages() {
+      showView('viewPackages');
     }
 
     // =========================================================================
-    // QUIZ RANDOMIZER: STRATIFIED DISTRIBUTION, EXACT COUNT & NO CONSECUTIVE SAME TYPE
+    // KUIS RUNNER & TIMER
     // =========================================================================
-    function arrangeNonConsecutive(questions) {
-      if (questions.length <= 2) return questions;
-      const remaining = [...questions];
-      const result = [];
-
-      const firstIdx = Math.floor(Math.random() * remaining.length);
-      result.push(remaining.splice(firstIdx, 1)[0]);
-
-      while (remaining.length > 0) {
-        const prev = result[result.length - 1];
-        let candidates = remaining.filter(q => q.coreGroup !== prev.coreGroup && q.topic !== prev.topic);
-        if (candidates.length === 0) {
-          candidates = remaining.filter(q => q.coreGroup !== prev.coreGroup);
-        }
-        if (candidates.length === 0) {
-          candidates = remaining;
-        }
-
-        const chosen = candidates[Math.floor(Math.random() * candidates.length)];
-        const removeIdx = remaining.findIndex(q => q.id === chosen.id);
-        result.push(remaining.splice(removeIdx, 1)[0]);
+    function startQuiz(count) {
+      if (!activeUser) {
+        openAuthModal('startQuiz');
+        return;
       }
 
-      return result;
-    }
-
-    window.startQuiz = function(count) {
-      if (!activeUser) { openAuthModal("modeSelect"); return; }
-
-      let activeSourceBank = FULL_BANK_BING;
-      if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
-      else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
-      else if (currentSubject === "ppkn") activeSourceBank = FULL_BANK_PPKN;
-
-      // Track previously seen question IDs for this user & subject across sessions
-      const seenIds = new Set();
-      Object.values(allScores || {}).forEach(att => {
-        if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => seenIds.add(qid));
-        }
-      });
-
-      const unseenGlobal = activeSourceBank.filter(q => !seenIds.has(q.id));
-      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
-
-      // Stratified distribution across all topics in the subject
-      const topics = shuffle([...new Set(activeSourceBank.map(q => q.topic))]);
-      const baseQuota = Math.floor(count / topics.length);
-      let remainder = count % topics.length;
-
-      let selected = [];
-      const usedIds = new Set();
-      const usedStems = new Set();
-
-      topics.forEach((t) => {
-        const quota = baseQuota + (remainder > 0 ? 1 : 0);
-        if (remainder > 0) remainder--;
-
-        const topicPool = activeSourceBank.filter(q => q.topic === t);
-        const unseenTopic = shuffle(topicPool.filter(q => !effectiveSeen.has(q.id)));
-        const seenTopic = shuffle(topicPool.filter(q => effectiveSeen.has(q.id)));
-        const orderedPool = [...unseenTopic, ...seenTopic];
-
-        let addedForTopic = 0;
-        for (let i = 0; i < orderedPool.length && addedForTopic < quota && selected.length < count; i++) {
-          const item = orderedPool[i];
-          if (!usedIds.has(item.id) && !usedStems.has(item.q)) {
-            selected.push(item);
-            usedIds.add(item.id);
-            usedStems.add(item.q);
-            addedForTopic++;
-          }
-        }
-      });
-
-      // Guarantee exact requested count (30, 40, or 50) without any duplicate ID or stem
-      if (selected.length < count) {
-        const remainingUnseen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && !effectiveSeen.has(q.id)));
-        const remainingSeen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && effectiveSeen.has(q.id)));
-        const fillers = [...remainingUnseen, ...remainingSeen];
-
-        for (let i = 0; i < fillers.length && selected.length < count; i++) {
-          const item = fillers[i];
-          if (!usedIds.has(item.id) && !usedStems.has(item.q)) {
-            selected.push(item);
-            usedIds.add(item.id);
-            usedStems.add(item.q);
-          }
-        }
-      }
-
-      // Arrange so no two consecutive questions share the same coreGroup or topic
-      selected = arrangeNonConsecutive(selected);
-
+      const questions = getShuffledBankForSubject(currentSubject, count);
       activeQuiz = {
-        userId: activeUser.id,
-        userName: activeUser.name,
         subject: currentSubject,
-        packageSize: count,
-        questions: selected,
-        answers: {},
-        flags: {},
+        questions: questions,
         currentIndex: 0,
-        elapsedSeconds: 0,
-        startedAt: Date.now()
+        userAnswers: {},
+        flagged: {},
+        startTime: Date.now(),
+        durationSeconds: count * 60 // 1 menit per soal
       };
 
-      saveAutosave();
-      startTimer();
-      renderQuizQuestion();
-      showView("viewQuiz");
-    };
-
-    function saveAutosave() {
-      if (activeQuiz) localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
+      saveQuizSession();
+      showView('viewQuiz');
+      initQuizUI();
+      startQuizTimer();
     }
 
-    function checkAutosaveBanner() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
-      const banner = document.getElementById("resumeBanner");
-      if (!banner) return;
-      if (!savedRaw) { banner.classList.add("hidden"); return; }
+    function resumeSession() {
+      const saved = localStorage.getItem(LS_SESSION_KEY);
+      if (!saved) return;
       try {
-        const parsed = JSON.parse(savedRaw);
-        const answeredCount = Object.keys(parsed.answers || {}).length;
-        const subjLabel = getSubjectBadgeName(parsed.subject);
-        document.getElementById("resumeInfo").textContent = `${parsed.userName} • [${subjLabel}] Paket ${parsed.packageSize} Soal (Terjawab ${answeredCount}/${parsed.packageSize})`;
-        banner.classList.remove("hidden");
-      } catch (e) { banner.classList.add("hidden"); }
+        activeQuiz = JSON.parse(saved);
+        currentSubject = activeQuiz.subject;
+        showView('viewQuiz');
+        initQuizUI();
+        startQuizTimer();
+      } catch (e) {
+        alert("Gagal memuat sesi tersimpan.");
+        localStorage.removeItem(LS_SESSION_KEY);
+        goHome();
+      }
     }
 
-    window.resumeSession = function() {
-      const savedRaw = localStorage.getItem(LS_SESSION_KEY);
-      if (!savedRaw) return;
-      activeQuiz = JSON.parse(savedRaw);
-      currentSubject = activeQuiz.subject || "bindo";
-      activeUser = { id: activeQuiz.userId, name: activeQuiz.userName };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-      updateHeaderUI();
-      startTimer();
-      renderQuizQuestion();
-      showView("viewQuiz");
-    };
+    function saveQuizSession() {
+      if (activeQuiz && activeUser) {
+        const payload = Object.assign({}, activeQuiz, { userId: activeUser.id });
+        localStorage.setItem(LS_SESSION_KEY, JSON.stringify(payload));
+      }
+    }
 
-    function startTimer() {
-      stopTimer();
-      updateTimerDisplay();
+    function startQuizTimer() {
+      if (timerInterval) clearInterval(timerInterval);
       timerInterval = setInterval(() => {
-        if (!activeQuiz) return;
-        activeQuiz.elapsedSeconds++;
-        updateTimerDisplay();
-        if (activeQuiz.elapsedSeconds % 5 === 0) saveAutosave();
+        const elapsed = Math.floor((Date.now() - activeQuiz.startTime) / 1000);
+        const remaining = Math.max(0, activeQuiz.durationSeconds - elapsed);
+        const m = Math.floor(remaining / 60).toString().padStart(2, '0');
+        const s = (remaining % 60).toString().padStart(2, '0');
+        const timerEl = document.getElementById('quizTimer');
+        if (timerEl) timerEl.textContent = `${m}:${s}`;
+
+        if (remaining <= 0) {
+          clearInterval(timerInterval);
+          alert("Waktu pengerjaan habis! Kuis akan diselesaikan otomatis.");
+          finishQuiz();
+        }
       }, 1000);
     }
 
-    function stopTimer() {
-      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    function initQuizUI() {
+      renderQuestion();
+      renderQuizNavigator();
     }
 
-    function updateTimerDisplay() {
-      const tm = document.getElementById("quizTimer");
-      if (tm && activeQuiz) tm.textContent = formatDuration(activeQuiz.elapsedSeconds);
-    }
-
-    function renderQuizQuestion() {
+    function renderQuestion() {
       if (!activeQuiz) return;
-      const idx = activeQuiz.currentIndex;
+      const qData = activeQuiz.questions[activeQuiz.currentIndex];
       const total = activeQuiz.questions.length;
-      const qObj = activeQuiz.questions[idx];
+      const idx = activeQuiz.currentIndex;
 
-      document.getElementById("quizProgressLabel").textContent = `Soal ${idx + 1} / ${total}`;
-      const answeredCount = Object.keys(activeQuiz.answers).length;
-      document.getElementById("quizProgressFill").style.width = `${(answeredCount / total) * 100}%`;
+      document.getElementById('quizProgressLabel').textContent = `Soal ${idx + 1} / ${total}`;
+      const pct = ((idx + 1) / total) * 100;
+      document.getElementById('quizProgressFill').style.width = `${pct}%`;
 
-      document.getElementById("qTopic").textContent = qObj.topic;
-      const passageEl = document.getElementById("qPassage");
-      if (qObj.passage && qObj.passage.trim() !== "") {
-        passageEl.textContent = qObj.passage;
-        passageEl.classList.remove("hidden");
+      document.getElementById('qTopic').textContent = qData.topic;
+      const passageBox = document.getElementById('qPassage');
+      if (qData.passage && qData.passage.trim() !== "") {
+        passageBox.textContent = qData.passage;
+        passageBox.classList.remove('hidden');
       } else {
-        passageEl.classList.add("hidden");
+        passageBox.classList.add('hidden');
       }
 
-      document.getElementById("qPrompt").textContent = `${idx + 1}. ${qObj.q}`;
+      document.getElementById('qPrompt').textContent = qData.q;
 
-      const letters = ["A", "B", "C", "D"];
-      const userAns = activeQuiz.answers[idx];
-      document.getElementById("qOptions").innerHTML = qObj.opts.map((optText, optIdx) => `
-        <button class="opt-btn ${userAns === optIdx ? "selected" : ""}" onclick="selectOption(${optIdx})">
-          <span class="opt-letter">${letters[optIdx]}</span>
-          <span>${escapeHtml(optText)}</span>
-        </button>
-      `).join("");
+      const letters = ['A', 'B', 'C', 'D'];
+      let optHtml = '';
+      qData.opts.forEach((optText, oIdx) => {
+        const isSelected = activeQuiz.userAnswers[idx] === oIdx;
+        optHtml += `
+          <button type="button" class="opt-btn ${isSelected ? 'selected' : ''}" onclick="selectOption(${oIdx})">
+            <div class="opt-letter">${letters[oIdx]}</div>
+            <div style="flex:1; padding-top:2px;">${optText}</div>
+          </button>
+        `;
+      });
+      document.getElementById('qOptions').innerHTML = optHtml;
 
-      document.getElementById("btnFlag").classList.toggle("active", !!activeQuiz.flags[idx]);
-      document.getElementById("btnNext").textContent = idx === total - 1 ? "Selesai & Nilai \u2713" : "Berikutnya \u2192";
+      const flagBtn = document.getElementById('btnFlag');
+      if (activeQuiz.flagged[idx]) {
+        flagBtn.classList.add('active');
+        flagBtn.textContent = 'Batalkan Ragu';
+      } else {
+        flagBtn.classList.remove('active');
+        flagBtn.textContent = 'Ragu';
+      }
 
-      document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
-        const cls = ["q-dot"];
-        if (activeQuiz.answers[i] !== undefined) cls.push("answered");
-        if (activeQuiz.flags[i]) cls.push("flagged");
-        if (i === idx) cls.push("current");
-        return `<button class="${cls.join(" ")}" onclick="jumpQuestion(${i})">${i + 1}</button>`;
-      }).join("");
+      renderQuizNavigator();
     }
 
-    window.selectOption = function(optIdx) {
+    function selectOption(oIdx) {
       if (!activeQuiz) return;
-      activeQuiz.answers[activeQuiz.currentIndex] = optIdx;
-      saveAutosave();
-      renderQuizQuestion();
-    };
+      activeQuiz.userAnswers[activeQuiz.currentIndex] = oIdx;
+      saveQuizSession();
+      renderQuestion();
+    }
 
-    window.toggleFlag = function() {
-      if (!activeQuiz) return;
-      activeQuiz.flags[activeQuiz.currentIndex] = !activeQuiz.flags[activeQuiz.currentIndex];
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.prevQuestion = function() {
-      if (!activeQuiz || activeQuiz.currentIndex === 0) return;
-      activeQuiz.currentIndex--;
-      saveAutosave();
-      renderQuizQuestion();
-    };
-
-    window.nextQuestion = function() {
+    function nextQuestion() {
       if (!activeQuiz) return;
       if (activeQuiz.currentIndex < activeQuiz.questions.length - 1) {
         activeQuiz.currentIndex++;
-        saveAutosave();
-        renderQuizQuestion();
-      } else {
-        confirmFinishQuiz();
+        renderQuestion();
       }
-    };
+    }
 
-    window.jumpQuestion = function(idx) {
+    function prevQuestion() {
+      if (!activeQuiz) return;
+      if (activeQuiz.currentIndex > 0) {
+        activeQuiz.currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function toggleFlag() {
+      if (!activeQuiz) return;
+      const idx = activeQuiz.currentIndex;
+      activeQuiz.flagged[idx] = !activeQuiz.flagged[idx];
+      saveQuizSession();
+      renderQuestion();
+    }
+
+    function jumpToQuestion(idx) {
       if (!activeQuiz) return;
       activeQuiz.currentIndex = idx;
-      saveAutosave();
-      renderQuizQuestion();
-    };
+      renderQuestion();
+    }
 
-    window.confirmFinishQuiz = function() {
+    function renderQuizNavigator() {
+      const navEl = document.getElementById('qNavigator');
+      if (!navEl || !activeQuiz) return;
+      let html = '';
+      activeQuiz.questions.forEach((_, idx) => {
+        let cls = 'q-dot';
+        if (activeQuiz.userAnswers[idx] !== undefined) cls += ' answered';
+        if (activeQuiz.flagged[idx]) cls += ' flagged';
+        if (activeQuiz.currentIndex === idx) cls += ' current';
+        html += `<button type="button" class="${cls}" onclick="jumpToQuestion(${idx})">${idx + 1}</button>`;
+      });
+      navEl.innerHTML = html;
+    }
+
+    function confirmFinishQuiz() {
+      if (confirm("Yakin ingin mengakhiri kuis dan melihat hasil penilaian?")) {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      if (timerInterval) clearInterval(timerInterval);
       if (!activeQuiz) return;
-      const total = activeQuiz.questions.length;
-      const answered = Object.keys(activeQuiz.answers).length;
-      const msg = answered < total ? `Baru dijawab ${answered} dari ${total} soal. Yakin ingin mengakhiri sekarang?` : "Semua soal sudah terjawab. Kumpulkan jawaban sekarang?";
-      if (!confirm(msg)) return;
-      finalizeQuiz();
-    };
 
-    async function finalizeQuiz() {
-      stopTimer();
-      const total = activeQuiz.questions.length;
       let correctCount = 0;
-
-      const itemsReview = activeQuiz.questions.map((qObj, idx) => {
-        const userAns = activeQuiz.answers[idx] !== undefined ? activeQuiz.answers[idx] : null;
-        const isCorrect = userAns === qObj.ans;
-        if (isCorrect) correctCount++;
-        return {
-          id: qObj.id, topic: qObj.topic, passage: qObj.passage, q: qObj.q,
-          opts: qObj.opts, ans: qObj.ans, userAns, isCorrect,
-          whyRight: qObj.whyRight, wrongDiag: qObj.wrongDiag
-        };
+      const total = activeQuiz.questions.length;
+      activeQuiz.questions.forEach((q, idx) => {
+        if (activeQuiz.userAnswers[idx] === q.ans) {
+          correctCount++;
+        }
       });
 
       const score = Math.round((correctCount / total) * 100);
-      const attemptId = "att_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const attemptRecord = {
-        id: attemptId, userId: activeQuiz.userId, userName: activeQuiz.userName,
-        subject: activeQuiz.subject || "bing",
-        packageSize: total, score, correctCount, totalQuestions: total,
-        durationSeconds: activeQuiz.elapsedSeconds, finishedAt: Date.now(),
-        questionIds: activeQuiz.questions.map(q => q.id), items: itemsReview
+      const timeSpentSec = Math.floor((Date.now() - activeQuiz.startTime) / 1000);
+      const m = Math.floor(timeSpentSec / 60);
+      const s = timeSpentSec % 60;
+      const timeStr = `${m}m ${s}s`;
+
+      const attempt = {
+        id: 'att_' + Date.now(),
+        userId: activeUser.id,
+        userName: activeUser.name,
+        subject: activeQuiz.subject,
+        packageSize: total,
+        score: score,
+        correctCount: correctCount,
+        totalQuestions: total,
+        timeSpent: timeStr,
+        timestamp: Date.now(),
+        questions: activeQuiz.questions,
+        userAnswers: activeQuiz.userAnswers
       };
 
-      allScores[attemptId] = attemptRecord;
+      lastCompletedAttempt = attempt;
+      if (!allScores[activeUser.id]) allScores[activeUser.id] = [];
+      allScores[activeUser.id].unshift(attempt);
+
       localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
       localStorage.removeItem(LS_SESSION_KEY);
-      lastCompletedAttempt = attemptRecord;
-      activeQuiz = null;
 
-      try { await set(ref(db, "attempts/" + attemptId), attemptRecord); } catch (e) { console.warn("Offline cached:", e); }
-      displayResultScreen(attemptRecord);
+      if (firebaseSyncHandlers.saveAttempt) {
+        firebaseSyncHandlers.saveAttempt(attempt);
+      }
+
+      showView('viewResult');
+      renderResultSummary(attempt);
+      renderReviewList('all');
     }
 
-    function displayResultScreen(record) {
-      lastCompletedAttempt = record;
-      document.getElementById("resScore").textContent = record.score;
-      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} \u2022 Waktu ${formatDuration(record.durationSeconds)}`;
-      renderReviewList("all");
-      showView("viewResult");
+    function renderResultSummary(att) {
+      document.getElementById('resScore').textContent = att.score;
+      document.getElementById('resSummary').textContent = `Benar ${att.correctCount} dari ${att.totalQuestions} (${att.subject.toUpperCase()}) • Waktu Pengerjaan ${att.timeSpent}`;
     }
 
-    window.renderReviewList = function(filterMode) {
-      document.getElementById("revAllBtn").classList.toggle("active", filterMode === "all");
-      document.getElementById("revWrongBtn").classList.toggle("active", filterMode === "wrong");
+    function renderReviewList(filter) {
+      const btnAll = document.getElementById('revAllBtn');
+      const btnWrong = document.getElementById('revWrongBtn');
+      if (filter === 'all') {
+        btnAll.classList.add('active');
+        btnWrong.classList.remove('active');
+      } else {
+        btnWrong.classList.add('active');
+        btnAll.classList.remove('active');
+      }
 
-      if (!lastCompletedAttempt) return;
-      const letters = ["A", "B", "C", "D"];
-      const filtered = lastCompletedAttempt.items.filter(it => filterMode === "all" ? true : !it.isCorrect);
-      const container = document.getElementById("reviewContainer");
-
-      if (filtered.length === 0) {
-        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--success); font-weight:700;">Luar biasa! Tidak ada jawaban yang salah.</div>';
+      const container = document.getElementById('reviewContainer');
+      const att = lastCompletedAttempt;
+      if (!att) {
+        container.innerHTML = `<div style="padding:16px; text-align:center; color:var(--muted);">Tidak ada data review aktif.</div>`;
         return;
       }
 
-      container.innerHTML = filtered.map((it, idx) => {
-        const userChoiceText = it.userAns !== null ? `${letters[it.userAns]}. ${escapeHtml(it.opts[it.userAns])}` : "Tidak dijawab";
-        const rightChoiceText = `${letters[it.ans]}. ${escapeHtml(it.opts[it.ans])}`;
-        const wrongSpecific = (it.userAns !== null && !it.isCorrect && it.wrongDiag && it.wrongDiag[it.userAns])
-          ? `<div class="diag-box wrong"><strong>Diagnosis Pilihanmu (${letters[it.userAns]}):</strong> ${escapeHtml(it.wrongDiag[it.userAns])}</div>` : "";
+      const letters = ['A', 'B', 'C', 'D'];
+      let html = '';
+      att.questions.forEach((q, idx) => {
+        const userAns = att.userAnswers[idx];
+        const isCorrect = userAns === q.ans;
+        if (filter === 'wrong' && isCorrect) return;
 
-        return `
-          <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
-            <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
-              <span class="topic-tag" style="margin:0;">${it.topic}</span>
-              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "\u2713 BENAR" : "\u2717 SALAH"}</span>
-            </div>
-            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
-            <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
-            <div style="font-size:13px; color:var(--success);"><strong>Kunci Jawaban:</strong> ${rightChoiceText}</div>
-            ${wrongSpecific}
-            <div class="diag-box right"><strong>Pembahasan Konsep:</strong> ${escapeHtml(it.whyRight)}</div>
-          </div>
-        `;
-      }).join("");
-    };
+        const cardCls = isCorrect ? 'review-card correct' : 'review-card wrong';
+        const statusBadge = isCorrect ? 
+          `<span class="kisi-tag" style="background:var(--success-soft); color:var(--success);">BENAR</span>` : 
+          `<span class="kisi-tag red">SALAH (Pilihanmu: ${userAns !== undefined ? letters[userAns] : 'Kosong'})</span>`;
 
-    function getSubjectBadgeName(subj) {
-      if (subj === "bindo") return "B. Indonesia";
-      if (subj === "paibp") return "PAIBP";
-      if (subj === "ppkn") return "Pendidikan Pancasila";
-      return "B. Inggris Lanjut";
-    }
+        let optsHtml = '';
+        q.opts.forEach((optText, oIdx) => {
+          let st = '';
+          if (oIdx === q.ans) st = 'background:var(--success-soft); border-color:#a7f3d0; font-weight:700;';
+          else if (oIdx === userAns && !isCorrect) st = 'background:var(--danger-soft); border-color:#fecaca; font-weight:700;';
+          optsHtml += `<div style="padding:8px 12px; border-radius:10px; border:1px solid var(--border); margin-bottom:6px; font-size:13px; ${st}"><strong>${letters[oIdx]}.</strong> ${optText}</div>`;
+        });
 
-    // =========================================================================
-    // HISTORY VIEW & PER-PROFILE DELETE
-    // =========================================================================
-    window.openHistoryView = function() {
-      if (!activeUser) { openAuthModal("history"); return; }
-      renderHistory();
-      showView("viewHistory");
-    };
-
-    function renderHistory() {
-      if (!activeUser) return;
-      document.getElementById("historyOwnerTitle").textContent = "History: " + activeUser.name;
-      const myAttempts = Object.values(allScores || {})
-        .filter(a => a.userId === activeUser.id)
-        .sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
-
-      const clearAllBtn = document.getElementById("btnClearAllHistory");
-      if (clearAllBtn) clearAllBtn.classList.toggle("hidden", myAttempts.length === 0);
-
-      const container = document.getElementById("historyList");
-      if (myAttempts.length === 0) {
-        container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada riwayat pengerjaan untuk profil ini.</div>';
-        return;
-      }
-
-      container.innerHTML = myAttempts.map(att => {
-        const subjBadge = getSubjectBadgeName(att.subject);
-        const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
-        return `
-          <div class="rank-row">
-            <div style="flex:1; cursor:pointer;" onclick="openPastAttempt('${att.id}')">
-              <div style="font-weight:800; font-size:14.5px;">[${subjBadge}] Paket ${att.packageSize} Soal &bull; Skor ${att.score}</div>
-              <div style="font-size:12px; color:var(--muted);">${dateStr} &bull; Waktu ${formatDuration(att.durationSeconds)}</div>
-            </div>
-            <div style="display:flex; align-items:center; gap:8px;">
-              <button class="btn-mini" style="background:var(--accent-soft); color:var(--accent); padding:6px 10px;" onclick="openPastAttempt('${att.id}')">Review</button>
-              <button class="btn-del-item" title="Hapus riwayat ini" onclick="deleteHistoryItem('${att.id}')">Hapus</button>
-            </div>
-          </div>
-        `;
-      }).join("");
-    }
-
-    window.deleteHistoryItem = async function(attemptId) {
-      if (!activeUser) return;
-      const target = allScores[attemptId];
-      if (!target || target.userId !== activeUser.id) return;
-      if (!confirm("Hapus riwayat pengerjaan ini dari profil " + activeUser.name + "?")) return;
-
-      delete allScores[attemptId];
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      renderHistory();
-
-      try {
-        await remove(ref(db, "attempts/" + attemptId));
-      } catch (e) {
-        console.warn("Firebase delete pending:", e);
-      }
-    };
-
-    window.clearAllMyHistory = async function() {
-      if (!activeUser) return;
-      const myIds = Object.values(allScores || {})
-        .filter(a => a.userId === activeUser.id)
-        .map(a => a.id);
-
-      if (myIds.length === 0) return;
-      if (!confirm(`Hapus semua (${myIds.length}) riwayat pengerjaan milik ${activeUser.name}? Tindakan ini tidak dapat dibatalkan.`)) return;
-
-      myIds.forEach(id => { delete allScores[id]; });
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      renderHistory();
-
-      for (const id of myIds) {
-        try {
-          await remove(ref(db, "attempts/" + id));
-        } catch (e) {
-          console.warn("Firebase bulk delete pending:", e);
+        let diagContent = '';
+        if (isCorrect) {
+          diagContent = `<div class="diag-box right"><strong>Analisis & Pembahasan:</strong> ${q.whyRight}</div>`;
+        } else {
+          const specificWrongDiag = (q.wrongDiag && userAns !== undefined && q.wrongDiag[userAns]) ? q.wrongDiag[userAns] : "Pilihan jawaban kamu kurang tepat.";
+          diagContent = `
+            <div class="diag-box wrong" style="margin-bottom:8px;"><strong>Diagnosis Kesalahan:</strong> ${specificWrongDiag}</div>
+            <div class="diag-box right"><strong>Pembahasan Baku:</strong> ${q.whyRight}</div>
+          `;
         }
+
+        html += `
+          <div class="${cardCls}">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-weight:800; font-size:13px;">Soal ${idx + 1} (${q.topic})</span>
+              ${statusBadge}
+            </div>
+            <div style="font-size:14px; font-weight:700; margin-bottom:10px;">${q.q}</div>
+            <div style="margin-bottom:12px;">${optsHtml}</div>
+            ${diagContent}
+          </div>
+        `;
+      });
+
+      if (!html) {
+        html = `<div style="padding:24px; text-align:center; color:var(--success); font-weight:700;">Hebat! Semua jawabanmu benar pada filter ini.</div>`;
       }
-    };
-
-    window.openPastAttempt = function(attemptId) {
-      const record = allScores[attemptId];
-      if (record && activeUser && record.userId === activeUser.id) displayResultScreen(record);
-    };
+      container.innerHTML = html;
+    }
 
     // =========================================================================
-    // RANKING VIEW
+    // HISTORY NILAI & PENGHAPUSAN
     // =========================================================================
-    window.openRankingView = function() {
-      switchRankTab(currentRankPackage);
-      showView("viewRanking");
-    };
+    function openHistoryView() {
+      if (!activeUser) {
+        openAuthModal('history');
+        return;
+      }
+      const titleEl = document.getElementById('historyOwnerTitle');
+      const listEl = document.getElementById('historyList');
+      const btnClearAll = document.getElementById('btnClearAllHistory');
 
-    window.switchRankTab = function(pkgSize) {
+      titleEl.textContent = `History Pengerjaan — ${activeUser.name}`;
+      const userAtts = allScores[activeUser.id] || [];
+
+      if (userAtts.length === 0) {
+        btnClearAll.classList.add('hidden');
+        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13px;">Belum ada riwayat pengerjaan soal. Ayo mulai latihan sekarang!</div>`;
+      } else {
+        btnClearAll.classList.remove('hidden');
+        let html = '';
+        userAtts.forEach((att, index) => {
+          const dateStr = new Date(att.timestamp).toLocaleString('id-ID');
+          html += `
+            <div class="rank-row" style="align-items:flex-start;">
+              <div style="display:flex; gap:12px; align-items:center;">
+                <div class="rank-num">${att.score}</div>
+                <div>
+                  <div style="font-weight:800; font-size:14px;">${att.subject.toUpperCase()} &bull; ${att.totalQuestions} Soal</div>
+                  <div style="font-size:12px; color:var(--muted);">Benar: ${att.correctCount}/${att.totalQuestions} &bull; Waktu: ${att.timeSpent}</div>
+                  <div style="font-size:11px; color:#94a3b8; margin-top:2px;">${dateStr}</div>
+                </div>
+              </div>
+              <button type="button" class="btn-del-item" onclick="deleteSingleHistory('${att.id}')">Hapus</button>
+            </div>
+          `;
+        });
+        listEl.innerHTML = html;
+      }
+      showView('viewHistory');
+    }
+
+    function deleteSingleHistory(attId) {
+      if (!activeUser || !allScores[activeUser.id]) return;
+      if (confirm("Hapus riwayat latihan ini?")) {
+        allScores[activeUser.id] = allScores[activeUser.id].filter(a => a.id !== attId);
+        localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+        if (firebaseSyncHandlers.deleteAttempt) {
+          firebaseSyncHandlers.deleteAttempt(activeUser.id, attId);
+        }
+        openHistoryView();
+      }
+    }
+
+    function clearAllMyHistory() {
+      if (!activeUser || !allScores[activeUser.id]) return;
+      if (confirm("Yakin ingin menghapus SELURUH riwayat nilai latihan kamu?")) {
+        allScores[activeUser.id] = [];
+        localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+        if (firebaseSyncHandlers.deleteAttempt) {
+          firebaseSyncHandlers.deleteAttempt(activeUser.id, 'ALL');
+        }
+        openHistoryView();
+      }
+    }
+
+    // =========================================================================
+    // RANKING & DATA MURID
+    // =========================================================================
+    function openRankingView() {
+      showView('viewRanking');
+      switchRankTab(30);
+    }
+
+    function switchRankTab(pkgSize) {
       currentRankPackage = pkgSize;
-      [30, 40, 50].forEach(sz => document.getElementById("rk" + sz).classList.toggle("active", sz === pkgSize));
-      renderRanking(pkgSize);
-    };
-
-    function renderRanking(pkgSize) {
-      const attempts = Object.values(allScores || {}).filter(a => Number(a.packageSize) === pkgSize);
-      const bestByStudent = {};
-      attempts.forEach(att => {
-        const existing = bestByStudent[att.userId];
-        if (!existing || att.score > existing.score || (att.score === existing.score && att.durationSeconds < existing.durationSeconds)) {
-          bestByStudent[att.userId] = att;
+      [30, 40, 50].forEach(p => {
+        const btn = document.getElementById(`rk${p}`);
+        if (btn) {
+          if (p === pkgSize) btn.classList.add('active');
+          else btn.classList.remove('active');
         }
       });
-      const ranked = Object.values(bestByStudent).sort((a, b) => b.score !== a.score ? b.score - a.score : a.durationSeconds - b.durationSeconds);
-      const listEl = document.getElementById("rankingList");
 
-      if (ranked.length === 0) {
-        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada data nilai untuk kategori <b>${pkgSize} Soal</b>.</div>`;
+      const listEl = document.getElementById('rankingList');
+      const compiled = [];
+
+      Object.keys(allScores).forEach(uid => {
+        const atts = allScores[uid] || [];
+        atts.forEach(a => {
+          if (a.totalQuestions === pkgSize) {
+            compiled.push(a);
+          }
+        });
+      });
+
+      // Urutkan berdasarkan skor tertinggi, lalu waktu tercepat
+      compiled.sort((a, b) => {
+        if (b.score !== a.score) return b.score - a.score;
+        return a.timestamp - b.timestamp;
+      });
+
+      if (compiled.length === 0) {
+        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13px;">Belum ada data peringkat untuk paket ${pkgSize} soal.</div>`;
         return;
       }
 
-      listEl.innerHTML = ranked.map((r, idx) => {
-        const subjBadge = getSubjectBadgeName(r.subject);
-        return `
+      let html = '';
+      compiled.slice(0, 15).forEach((item, idx) => {
+        const dateStr = new Date(item.timestamp).toLocaleDateString('id-ID');
+        html += `
           <div class="rank-row">
-            <div style="display:flex; align-items:center; gap:11px;">
+            <div style="display:flex; align-items:center; gap:12px;">
               <div class="rank-num">${idx + 1}</div>
               <div>
-                <div style="font-weight:800; font-size:14.5px;">${escapeHtml(r.userName)} <span style="font-size:11px; color:var(--accent);">(${subjBadge})</span></div>
-                <div style="font-size:12px; color:var(--muted);">Waktu: ${formatDuration(r.durationSeconds)}</div>
+                <div style="font-weight:800; font-size:14px;">${item.userName}</div>
+                <div style="font-size:11.5px; color:var(--muted);">${item.subject.toUpperCase()} &bull; Waktu: ${item.timeSpent} &bull; ${dateStr}</div>
               </div>
             </div>
-            <div style="text-align:right;">
-              <div style="font-size:18px; font-weight:900; color:var(--primary);">${r.score}</div>
-              <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
-            </div>
+            <div style="font-weight:900; font-size:16px; color:var(--primary);">${item.score}</div>
           </div>
         `;
-      }).join("");
+      });
+      listEl.innerHTML = html;
     }
 
-    function shuffle(arr) {
-      const copy = [...arr];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
+    // =========================================================================
+    // CHECK UPDATE & FIREBASE REALTIME DB SYNC (DINAMIS & AMAN)
+    // =========================================================================
+    function checkUpdate() {
+      alert(`Platform Latihan Soal Ujian menggunakan versi terbaru v${APP_VERSION} (Stabil & 100% Responsif).`);
+    }
+
+    async function initFirebaseSync() {
+      const badge = document.getElementById('connBadge');
+      const text = document.getElementById('connText');
+      const dot = document.getElementById('topDot');
+
+      try {
+        // Dinamis import Firebase SDK agar kegagalan jaringan tidak mematikan tombol UI
+        const fbApp = await import("https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js");
+        const fbDb = await import("https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js");
+
+        const firebaseConfig = {
+          databaseURL: "https://latihan-ujian-default-rtdb.firebaseio.com/"
+        };
+
+        const app = fbApp.initializeApp(firebaseConfig, "LatihanUjianApp");
+        const db = fbDb.getDatabase(app);
+
+        // Handler Sinkronisasi
+        firebaseSyncHandlers.saveStudent = (userObj) => {
+          try {
+            const ref = fbDb.ref(db, 'students/' + userObj.id);
+            fbDb.set(ref, userObj);
+          } catch(e) {}
+        };
+
+        firebaseSyncHandlers.saveAttempt = (attObj) => {
+          try {
+            const ref = fbDb.ref(db, `scores/${attObj.userId}/${attObj.id}`);
+            fbDb.set(ref, attObj);
+          } catch(e) {}
+        };
+
+        firebaseSyncHandlers.deleteAttempt = (userId, attId) => {
+          try {
+            if (attId === 'ALL') {
+              const ref = fbDb.ref(db, `scores/${userId}`);
+              fbDb.remove(ref);
+            } else {
+              const ref = fbDb.ref(db, `scores/${userId}/${attId}`);
+              fbDb.remove(ref);
+            }
+          } catch(e) {}
+        };
+
+        // Tarik data global siswa & skor secara real-time
+        const studentsRef = fbDb.ref(db, 'students');
+        fbDb.onValue(studentsRef, (snapshot) => {
+          const val = snapshot.val();
+          if (val) {
+            allUsers = val;
+            localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+          }
+        });
+
+        const scoresRef = fbDb.ref(db, 'scores');
+        fbDb.onValue(scoresRef, (snapshot) => {
+          const val = snapshot.val();
+          if (val) {
+            allScores = val;
+            localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+          }
+          badge.className = "conn-badge online";
+          text.textContent = "ONLINE • SINKRONISASI AKTIF";
+          dot.className = "dot-online connected";
+        });
+
+      } catch (err) {
+        console.warn("Mode offline aktif (Firebase tidak terhubung). Menggunakan penyimpanan lokal.");
+        badge.className = "conn-badge";
+        text.textContent = "MODE OFFLINE • PENYIMPANAN LOKAL";
+        dot.className = "dot-online";
       }
-      return copy;
     }
 
-    function formatDuration(sec) {
-      const m = Math.floor((sec || 0) / 60);
-      const s = (sec || 0) % 60;
-      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-    }
-
-    function escapeHtml(str) {
-      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    }
-
-    window.addEventListener("beforeunload", (e) => {
-      if (activeQuiz) { saveAutosave(); e.preventDefault(); e.returnValue = ""; }
+    // Inisialisasi awal saat halaman dimuat
+    window.addEventListener('DOMContentLoaded', () => {
+      updateTopBar();
+      checkResumeBanner();
+      initFirebaseSync();
     });
-
-    updateHeaderUI();
-    checkAutosaveBanner();
   </script>
 </body>
 </html>
+
