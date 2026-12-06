@@ -1,4 +1,3 @@
-// Bank Soal Interaktif PAI & Budi Pekerti Kelas XII (200 Soal: 70 Mudah, 70 Sedang, 60 Sulit)
 export const FULL_BANK_PAIBP = [
   {
     "id": "QPAI_M_1",
