@@ -509,24 +509,24 @@
         <button class="btn-resume" onclick="resumeSession()">Lanjutkan</button>
       </div>
 
-      <div class="menu-stack">
-        <button class="menu-card primary-card" onclick="handleStartMenu()">
-          <div class="menu-icon">&#9654;</div>
-          <div class="menu-info">
-            <h2>Mulai</h2>
-            <p>Akses materi pelajaran &amp; latihan soal ujian</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
+        <div class="menu-stack">
+      <button class="menu-card primary-card" onclick="openSubjectsFor('materi')">
+        <div class="menu-icon">&#9654;</div>
+        <div class="menu-info">
+          <h2>Mulai</h2>
+          <p>Akses materi pelajaran &amp; latihan soal</p>
+        </div>
+        <span class="chevron">&rsaquo;</span>
+      </button>
 
-        <button class="menu-card" onclick="handleHistoryMenu()">
-          <div class="menu-icon blue">&#128337;</div>
-          <div class="menu-info">
-            <h2>History Pengerjaan</h2>
-            <p>Riwayat nilai &amp; pembahasan pribadi</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
+      <button class="menu-card" onclick="openSubjectsFor('quiz')">
+        <div class="menu-icon blue">&#128337;</div>
+        <div class="menu-info">
+          <h2>Latihan Soal (ASAS)</h2>
+          <p>Riwayat nilai &amp; pembahasan tryout</p>
+        </div>
+        <span class="chevron">&rsaquo;</span>
+      </button>
 
         <button class="menu-card" onclick="openRankingView()">
           <div class="menu-icon amber">&#128202;</div>
