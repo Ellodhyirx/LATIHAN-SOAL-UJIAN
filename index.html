@@ -1906,6 +1906,9 @@
         return;
       }
 
+            // [PENYESUAIAN v1.7.2] Pilih bank soal sesuai mapel aktif
+      const activeSourceBank = (currentSubject === "paibp") ? FULL_BANK_PAIBP : FULL_BANK;
+
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && Array.isArray(att.questionIds)) {
@@ -1913,12 +1916,13 @@
         }
       });
 
-      const topics = ["NARRATIVE TEXT", "EXPOSITION TEXT", "DISCUSSION TEXT", "REVIEW TEXT", "GRAMMAR & VOCABULARY"];
+      // Ambil topik unik dari bank soal aktif
+      const topics = [...new Set(activeSourceBank.map(q => q.topic))];
       const perTopic = Math.floor(count / topics.length);
       let selected = [];
 
       topics.forEach(t => {
-        const pool = FULL_BANK.filter(q => q.topic === t);
+        const pool = activeSourceBank.filter(q => q.topic === t);
         const unseen = shuffle(pool.filter(q => !seenIds.has(q.id)));
         const seen = shuffle(pool.filter(q => seenIds.has(q.id)));
         const combined = [...unseen, ...seen];
@@ -1927,7 +1931,7 @@
 
       if (selected.length < count) {
         const usedSet = new Set(selected.map(q => q.id));
-        const remainder = shuffle(FULL_BANK.filter(q => !usedSet.has(q.id)));
+        const remainder = shuffle(activeSourceBank.filter(q => !usedSet.has(q.id)));
         selected.push(...remainder.slice(0, count - selected.length));
       }
 
