@@ -4,153 +4,153 @@ export const FULL_BANK_BING = [
   // ==========================================
   {
     id: "QBING_E01",
-    topic: "NARRATIVE TEXT",
-    passage: "Long ago, in a secluded village nestled deep within the emerald mountains, lived a humble weaver named Kaelen. Every day, he spun silk threads infused with glowing pigments of twilight.",
-    q: "What is the primary function of the opening paragraph in a narrative text?",
+    topic: "ANNOUNCEMENT TEXT",
+    passage: "Attention all students: The school library will be closed this Friday afternoon for routine pest control maintenance.",
+    q: "What is the primary purpose of this announcement?",
     opts: [
-      "To introduce the characters, setting, and time of the story (Orientation)",
-      "To present a major moral dilemma and resolve the central conflict",
-      "To provide statistical data regarding weaving production in ancient times",
-      "To argue against the industrialization of traditional handicrafts"
+      "To inform students about the temporary library closure and its reason",
+      "To invite students to join the school pest control team",
+      "To advertise new books arriving at the library on Friday",
+      "To announce a change in school starting hours"
     ],
     ans: 0,
-    whyRight: "The opening paragraph serves as the orientation, introducing characters, time, and setting.",
-    wrongDiag: { 1: "Resolving conflict occurs in the resolution, not the opening.", 2: "Statistical data belongs to reports.", 3: "Argumentation belongs to exposition." }
+    whyRight: "The announcement directly informs students about the closure and reason.",
+    wrongDiag: { 1: "It is not an invitation to join.", 2: "It announces a closure, not new books.", 3: "School starting hours are not mentioned." }
   },
   {
     id: "QBING_E02",
-    topic: "NARRATIVE TEXT",
-    passage: "Long ago, in a secluded village nestled deep within the emerald mountains, lived a humble weaver named Kaelen. Every day, he spun silk threads infused with glowing pigments of twilight.",
-    q: "Based on the text, what material did Kaelen use for his weaving?",
+    topic: "ANNOUNCEMENT TEXT",
+    passage: "Attention all students: The school library will be closed this Friday afternoon for routine pest control maintenance.",
+    q: "When will the library be closed?",
     opts: [
-      "Silk threads infused with glowing pigments of twilight",
-      "Rough cotton fibers dyed in dark shades of midnight",
-      "Golden metallic wires collected from ancient ruins",
-      "Synthetic polymers created in modern laboratories"
+      "This Friday afternoon",
+      "Next Monday morning",
+      "Every weekend",
+      "Throughout the entire month"
     ],
     ans: 0,
-    whyRight: "The passage explicitly states he spun silk threads infused with glowing pigments of twilight.",
-    wrongDiag: { 1: "Cotton is not mentioned.", 2: "Golden wires are not mentioned.", 3: "Synthetic polymers are anachronistic." }
+    whyRight: "The text states the library will close this Friday afternoon.",
+    wrongDiag: { 1: "Monday is not mentioned.", 2: "Weekends are not mentioned.", 3: "The entire month is incorrect." }
   },
   {
     id: "QBING_E03",
-    topic: "NARRATIVE TEXT",
-    passage: "Long ago, in a secluded village nestled deep within the emerald mountains, lived a humble weaver named Kaelen. Every day, he spun silk threads infused with glowing pigments of twilight.",
-    q: "Where did Kaelen live according to the story?",
+    topic: "PROCEDURAL TEXT",
+    passage: "To operate the instant camera, first insert two AA batteries, load the film cartridge matching the yellow marks, and close the back cover securely.",
+    q: "What should be done immediately after inserting the batteries?",
     opts: [
-      "In a secluded village nestled deep within the emerald mountains",
-      "In a bustling metropolitan city near the coastal harbor",
-      "Inside a royal castle guarded by armored knights",
-      "At the bottom of a deep oceanic trench"
+      "Load the film cartridge matching the yellow marks",
+      "Turn on the flash and take a test photo",
+      "Clean the glass lens with a wet cloth",
+      "Store the camera back in its original box"
     ],
     ans: 0,
-    whyRight: "The text states he lived in a secluded village nestled deep within the emerald mountains.",
-    wrongDiag: { 1: "Metropolitan city is incorrect.", 2: "Royal castle is incorrect.", 3: "Oceanic trench is incorrect." }
+    whyRight: "The instructions state: first insert batteries, next load film matching yellow marks.",
+    wrongDiag: { 1: "Taking a test photo is not mentioned as the immediate step.", 2: "Cleaning lenses is not instructed here.", 3: "Storing the camera contradicts operation." }
   },
   {
     id: "QBING_E04",
-    topic: "SENSORY DETAIL",
-    passage: "The damp morning air carried the sharp fragrance of crushed pine needles, mingling with the low, distant rumble of a cascading waterfall.",
-    q: "Which sensory detail is most prominently emphasized in the passage?",
+    topic: "PROCEDURAL TEXT",
+    passage: "To operate the instant camera, first insert two AA batteries, load the film cartridge matching the yellow marks, and close the back cover securely.",
+    q: "How many batteries are required to operate the camera?",
     opts: [
-      "Olfactory and auditory details (smell and sound)",
-      "Gustatory and tactile details (taste and touch)",
-      "Visual and statistical details (sight and data)",
-      "Kinesthetic and chronological details (movement and time)"
+      "Two AA batteries",
+      "Four AAA batteries",
+      "A rechargeable lithium pack",
+      "One button cell battery"
     ],
     ans: 0,
-    whyRight: "Fragrance relates to smell (olfactory) and rumble relates to sound (auditory).",
-    wrongDiag: { 1: "No taste or physical touch is described.", 2: "No statistics are presented.", 3: "Time and movement are not the primary sensory focus." }
+    whyRight: "The text explicitly specifies two AA batteries.",
+    wrongDiag: { 1: "Four AAA is incorrect.", 2: "Lithium pack is not mentioned.", 3: "Button cell is incorrect." }
   },
   {
     id: "QBING_E05",
-    topic: "SENSORY DETAIL",
-    passage: "The damp morning air carried the sharp fragrance of crushed pine needles, mingling with the low, distant rumble of a cascading waterfall.",
-    q: "What element in the passage indicates an auditory sensation?",
+    topic: "RECOUNT TEXT",
+    passage: "Last weekend, my family and I visited Mount Merbabu. We started our trek early Saturday morning and reached the campsite by noon.",
+    q: "What is the primary function of a recount text like this?",
     opts: [
-      "The low, distant rumble of a cascading waterfall",
-      "The sharp fragrance of crushed pine needles",
-      "The damp morning air",
-      "The visual brightness of the sunlight"
+      "To retell past events or experiences in chronological order",
+      "To argue for the preservation of mountain forests",
+      "To give instructions on how to climb mountains safely",
+      "To describe the physical traits of Mount Merbabu"
     ],
     ans: 0,
-    whyRight: "A 'rumble' is a sound perceived by the ear.",
-    wrongDiag: { 1: "Fragrance is related to smell.", 2: "Air condition is tactile/atmospheric.", 3: "Sunlight is visual." }
+    whyRight: "Recount texts retell past experiences chronologically.",
+    wrongDiag: { 1: "Arguing preservation belongs to exposition.", 2: "Instructions belong to procedures.", 3: "Physical description belongs to descriptive text." }
   },
   {
     id: "QBING_E06",
-    topic: "GRAMMAR AND ADVERBS",
-    passage: "Silently and cautiously, the investigator crept across the creaking wooden floorboards to inspect the open window.",
-    q: "What grammatical role do the words 'Silently' and 'cautiously' play in the sentence?",
+    topic: "RECOUNT TEXT",
+    passage: "Last weekend, my family and I visited Mount Merbabu. We started our trek early Saturday morning and reached the campsite by noon.",
+    q: "When did the family reach the campsite?",
     opts: [
-      "They function as adverbs of manner, describing how the action was performed",
-      "They function as adjectives modifying the noun 'investigator'",
-      "They function as conjunctions linking two independent clauses",
-      "They function as temporal markers indicating when the event took place"
+      "By noon on Saturday",
+      "Late Sunday evening",
+      "Early Friday morning",
+      "Midnight on Saturday"
     ],
     ans: 0,
-    whyRight: "Adverbs of manner explain how an action is carried out.",
-    wrongDiag: { 1: "Adjectives modify nouns; these modify the verb 'crept'.", 2: "They do not link clauses.", 3: "They describe manner, not time." }
+    whyRight: "The text states they reached the campsite by noon.",
+    wrongDiag: { 1: "Sunday evening is incorrect.", 2: "Friday is incorrect.", 3: "Midnight is incorrect." }
   },
   {
     id: "QBING_E07",
-    topic: "CONDITIONAL SENTENCES",
-    passage: "Had the research team calibrated the spectrometer prior to the experiment, they would have detected the anomalous isotope signature.",
-    q: "What type of conditional structure is used here, and what is its implied factual meaning?",
+    topic: "DESCRIPTIVE TEXT",
+    passage: "Orangutans are great apes characterized by their distinctive reddish-brown hair, long powerful arms, and arboreal lifestyle in tropical rainforests.",
+    q: "Which tense is predominantly used in descriptive texts to state facts about animals?",
     opts: [
-      "Inverted Conditional Type 3, implying they did not calibrate it and missed the signature",
-      "Conditional Type 1, implying a high probability of future scientific discovery",
-      "Conditional Type 2, indicating an ongoing present inability to measure isotopes",
-      "Zero Conditional, stating an invariable law of chemical reactions"
+      "Simple Present Tense",
+      "Past Continuous Tense",
+      "Future Perfect Tense",
+      "Past Perfect Tense"
     ],
     ans: 0,
-    whyRight: "Inverted Type 3 conditional expresses a past unreal condition and its past unreal result.",
-    wrongDiag: { 1: "Type 1 deals with real future possibilities.", 2: "Type 2 refers to present hypothetical states.", 3: "Zero conditional states universal facts." }
+    whyRight: "Simple present tense is used for permanent facts and characteristics.",
+    wrongDiag: { 1: "Past continuous is for past ongoing actions.", 2: "Future perfect is for future timelines.", 3: "Past perfect is for prior past actions." }
   },
   {
     id: "QBING_E08",
-    topic: "REPORT TEXT",
-    passage: "Photosynthesis is the biochemical pathway by which phototrophs convert light energy into chemical energy. Oxygen is liberated as a primary byproduct.",
-    q: "Which linguistic feature is most characteristic of scientific report texts in this passage?",
+    topic: "DESCRIPTIVE TEXT",
+    passage: "Orangutans are great apes characterized by their distinctive reddish-brown hair, long powerful arms, and arboreal lifestyle in tropical rainforests.",
+    q: "What color hair do orangutans have according to the passage?",
     opts: [
-      "The extensive use of technical nomenclature and timeless present tense verbs",
-      "The heavy reliance on subjective emotional anecdotes and suspenseful plotting",
-      "The presence of direct character dialogue and first-person pronouns",
-      "The use of past continuous tense to describe historical legends"
+      "Reddish-brown",
+      "Jet black",
+      "Snow white",
+      "Golden yellow"
     ],
     ans: 0,
-    whyRight: "Scientific reports utilize technical vocabulary and timeless present tense to state universal facts.",
-    wrongDiag: { 1: "Emotional anecdotes belong to recounts.", 2: "First-person pronouns belong to narratives.", 3: "Past continuous describes ongoing past actions." }
+    whyRight: "The passage explicitly mentions reddish-brown hair.",
+    wrongDiag: { 1: "Black is incorrect.", 2: "White is incorrect.", 3: "Yellow is incorrect." }
   },
   {
     id: "QBING_E09",
-    topic: "DISCUSSION TEXT",
-    passage: "Proponents of artificial intelligence in education argue that personalized algorithms maximize student engagement. Conversely, detractors contend that excessive screen time degrades human mentorship.",
-    q: "What transitional function do words like 'Conversely' serve in a discussion text?",
+    topic: "REPORT TEXT",
+    passage: "Earthquakes are sudden tremors caused by the release of stress along tectonic plate boundaries, sending seismic waves through the earth's crust.",
+    q: "What is the main purpose of an informational report text?",
     opts: [
-      "To signal a strong contrast or opposition between arguments",
-      "To summarize numerical data chronologically",
-      "To introduce a direct supporting example",
-      "To indicate a concluding personal opinion"
+      "To present factual information about a general class of things objectively",
+      "To entertain readers with fictional adventure stories",
+      "To persuade citizens to donate to earthquake victims",
+      "To recount personal memories of past natural disasters"
     ],
     ans: 0,
-    whyRight: "Words like 'Conversely' signal contrast between differing viewpoints in a discussion.",
-    wrongDiag: { 1: "Chronological summary requires temporal markers.", 2: "Supporting examples use 'for instance'.", 3: "Conclusions use 'in conclusion'." }
+    whyRight: "Reports present objective, factual information about phenomena or classes of things.",
+    wrongDiag: { 1: "Fictional adventure belongs to narrative.", 2: "Persuasion belongs to hortatory text.", 3: "Personal memories belong to recount." }
   },
   {
     id: "QBING_E10",
-    topic: "HORTATORY EXPOSITION",
-    passage: "It is imperative that municipal governments restrict heavy commercial trucks from residential zones during peak commuting hours. Lives are needlessly endangered daily.",
-    q: "Which modal construction establishes the strong recommendation characteristic of hortatory exposition?",
+    topic: "REPORT TEXT",
+    passage: "Earthquakes are sudden tremors caused by the release of stress along tectonic plate boundaries, sending seismic waves through the earth's crust.",
+    q: "What causes earthquakes according to the passage?",
     opts: [
-      "The mandatory modal construction 'It is imperative that ... restrict'",
-      "The past conditional structure 'might have restricted'",
-      "The interrogative inquiry 'Should trucks be allowed?'",
-      "The passive descriptive observation 'Trucks were parked'"
+      "The release of stress along tectonic plate boundaries",
+      "Strong winds blowing across desert sand dunes",
+      "Heavy rainfall saturating mountain soil",
+      "Melting polar ice caps rising sea levels"
     ],
     ans: 0,
-    whyRight: "'It is imperative that' acts as a strong deontic modal expression demanding action.",
-    wrongDiag: { 1: "Past conditional expresses counterfactuals.", 2: "Interrogatives ask questions.", 3: "Passive observations state facts." }
+    whyRight: "The text states earthquakes are caused by the release of stress along tectonic plate boundaries.",
+    wrongDiag: { 1: "Winds do not cause earthquakes.", 2: "Rainfall does not cause tectonic tremors.", 3: "Melting ice is unrelated." }
   },
   {
     id: "QBING_E11",
@@ -2171,7 +2171,7 @@ export const FULL_BANK_BING = [
   {
     id: "QBING_H05",
     topic: "EDITORIAL REVIEW",
-    passage: "While the director’s stylistic penchant for labyrinthine non-linear narratives yields moments of breathtaking kinetic energy, the overarching cinematic edifice ultimately collapses under the weight of its own pretentious ambiguity.",
+    passage: "While the director\u2019s stylistic penchant for labyrinthine non-linear narratives yields moments of breathtaking kinetic energy, the overarching cinematic edifice ultimately collapses under the weight of its own pretentious ambiguity.",
     q: "What is the reviewer's ultimate verdict on the film's artistic execution?",
     opts: [
       "Initial stylistic flair is ultimately ruined by excessive and pretentious ambiguity",
@@ -2261,7 +2261,7 @@ export const FULL_BANK_BING = [
   {
     id: "QBING_H11",
     topic: "EXPLANATION TEXT",
-    passage: "Biomagnetic navigation in migratory avians relies on cryptochromes—light-sensitive proteins in the retina that undergo quantum-entangled radical pair reactions influenced by geomagnetic field vectors.",
+    passage: "Biomagnetic navigation in migratory avians relies on cryptochromes\u2014light-sensitive proteins in the retina that undergo quantum-entangled radical pair reactions influenced by geomagnetic field vectors.",
     q: "According to the passage, what microscopic mechanism underlies avian biomagnetic navigation?",
     opts: [
       "Quantum-entangled radical pair reactions within retinal cryptochromes",
@@ -2375,7 +2375,7 @@ export const FULL_BANK_BING = [
       "Permanent, immutable, and mathematically absolute"
     ],
     ans: 0,
-    whyRight: "Given 'overwhelming empirical refutation', the theorist's hypotheses are false or unsound ('spurious').",
+    whyRight: "Given 'overwhelming empirical refutation', arguments described as 'spurious' appear plausible on the surface but are false.",
     wrongDiag: { 1: "Validated is the opposite of spurious.", 2: "They were refuted, not brilliant or accepted.", 3: "They are false, not absolute truth." }
   },
   {
@@ -2426,8 +2426,8 @@ export const FULL_BANK_BING = [
   {
     id: "QBING_H22",
     topic: "DISCUSSION TEXT",
-    passage: "Proponents of centralized digital currencies argue that cryptographic ledgers enhance transactional velocity and eradicate illicit laundering networks. Conversely, privacy advocates warn that state-monitored ledgers constitute an unprecedented apparatus of total financial surveillance.",
-    q: "How does the author frame the debate surrounding centralized digital currencies?",
+    passage: "Proponents of centralized digital surveillance argue that intercepting encrypted communications is essential for preempting transnational terrorism. Conversely, privacy advocates warn that state-monitored ledgers constitute an unprecedented apparatus of total financial surveillance.",
+    q: "How does the author frame the debate surrounding centralized digital surveillance?",
     opts: [
       "By weighing efficiency and anti-crime benefits against the threat of total financial surveillance",
       "By proving that cryptographic ledgers have completely eliminated all global financial crime",
@@ -2709,294 +2709,294 @@ export const FULL_BANK_BING = [
     wrongDiag: { 1: "It mixes past condition with present result, not habit with future.", 2: "It is counterfactual, not a regular past action.", 3: "The condition is past, not future." }
   },
   {
-    id: "QBING_H21",
+    id: "QBING_H41",
     topic: "ANALYTICAL EXPOSITION",
-    passage: "The commodification of cognitive labor through generative AI models creates a profound systemic vulnerability. As proprietary algorithms ingest public intellectual output without attribution or compensation, the economic viability of independent scholarship faces an existential threat.",
-    q: "What is the primary economic argument presented regarding generative AI models?",
+    passage: "The commodification of academic publishing through exorbitant journal subscription fees creates a profound systemic barrier to scientific progress. When publicly funded research is locked behind corporate paywalls, dissemination slows, obstructing global collaboration and innovation.",
+    q: "What is the core argument presented against the commodification of academic publishing?",
     opts: [
-      "Uncompensated ingestion of intellectual output threatens the economic viability of independent scholarship",
-      "Algorithmic generation completely eliminates the need for human intellectual labor in all sectors",
-      "Proprietary algorithms guarantee fair compensation for every scholar whose work is ingested",
-      "Scholarly output has no economic value in modern technology-driven markets"
+      "Paywalls restrict access to publicly funded research, slowing global collaboration and innovation",
+      "Corporate publishers guarantee free public access to all scientific discoveries worldwide",
+      "Academic research does not require external funding or journal publication platforms",
+      "Subscription fees permanently eliminate the need for peer review processes"
     ],
     ans: 0,
-    whyRight: "The text states that ingesting public output without attribution/compensation threatens the economic viability of independent scholarship.",
-    wrongDiag: { 1: "It threatens scholarship rather than eliminating all labor universally.", 2: "The text highlights ingestion *without* compensation.", 3: "Scholarship is acknowledged as having economic viability that is threatened." }
+    whyRight: "The text states locking research behind paywalls obstructs collaboration and innovation.",
+    wrongDiag: { 1: "Paywalls do the opposite of guarantee free access.", 2: "Research requires funding and publishing platforms.", 3: "Subscription fees do not eliminate peer review." }
   },
   {
-    id: "QBING_H22",
+    id: "QBING_H42",
     topic: "DISCUSSION TEXT",
-    passage: "Proponents of centralized digital currencies argue that cryptographic ledgers enhance transactional velocity and eradicate illicit laundering networks. Conversely, privacy advocates warn that state-monitored ledgers constitute an unprecedented apparatus of total financial surveillance.",
-    q: "How does the author frame the debate surrounding centralized digital currencies?",
+    passage: "Proponents of centralized digital surveillance argue that intercepting encrypted communications is essential for preempting transnational terrorism. Conversely, civil liberties advocates contend that institutionalizing backdoor access destroys fundamental encryption standards, exposing all citizens to pervasive espionage.",
+    q: "How does the author construct the dialectical tension between national security and privacy?",
     opts: [
-      "By weighing efficiency and anti-crime benefits against the threat of total financial surveillance",
-      "By proving that cryptographic ledgers have completely eliminated all global financial crime",
-      "By arguing that privacy advocates support state-monitored surveillance apparatuses",
-      "By concluding that transaction speeds are entirely irrelevant to modern monetary systems"
+      "By balancing the anti-terrorism security claims against the threat of compromised encryption and pervasive espionage",
+      "By proving that encryption standards have never been targeted by intelligence agencies",
+      "By arguing that civil liberties advocates support transnational terrorist organizations",
+      "By concluding that privacy rights are entirely irrelevant in modern digital societies"
     ],
     ans: 0,
-    whyRight: "The text contrasts transactional velocity/anti-crime benefits with privacy warnings about state surveillance.",
-    wrongDiag: { 1: "It presents crime-fighting as an argument, not a proven complete eradication.", 2: "Privacy advocates warn *against* surveillance, not support it.", 3: "Transaction speeds are cited as a benefit by proponents." }
+    whyRight: "The text weighs anti-terrorism security claims against civil liberties warnings of compromised encryption.",
+    wrongDiag: { 1: "Intelligence agencies targeting encryption is the central premise of the debate.", 2: "Advocates oppose backdoors, they don't support terrorism.", 3: "It presents privacy as a major argument, not irrelevant." }
   },
   {
-    id: "QBING_H23",
+    id: "QBING_H43",
     topic: "ADVANCED CONDITIONALS",
-    passage: "Had the geopolitical negotiators anticipated the systemic supply chain bottlenecks, the trade treaty would have incorporated flexible contingency clauses years ago.",
+    passage: "Had international regulatory bodies enforced strict ecological standards decades earlier, the current rate of coral reef degradation could have been significantly curtailed.",
     q: "What counterfactual reality is established by this Type 3 conditional sentence?",
     opts: [
-      "Negotiators failed to anticipate bottlenecks, and the treaty lacked flexible contingency clauses",
-      "Negotiators anticipated the bottlenecks, so the treaty successfully incorporated flexibility",
-      "Supply chain bottlenecks were completely avoided because of flexible treaty clauses",
-      "The trade treaty will incorporate contingency clauses in future diplomatic rounds"
+      "Regulatory bodies failed to enforce strict standards early, and coral reefs experienced severe degradation",
+      "Strict standards were enforced early, successfully halting all coral reef degradation",
+      "Coral reefs were completely protected because ecological standards were universally adopted",
+      "Regulatory bodies plan to enforce ecological standards in the coming centuries"
     ],
     ans: 0,
-    whyRight: "Type 3 counterfactuals express past unreal conditions: negotiators did not anticipate them, so the treaty did not have clauses.",
-    wrongDiag: { 1: "Anticipation and flexibility were missed.", 2: "Bottlenecks were not avoided.", 3: "It refers to an unrealized past scenario, not future plans." }
+    whyRight: "Type 3 counterfactuals express past unreal conditions: standards were not enforced, so degradation occurred.",
+    wrongDiag: { 1: "Standards were *not* enforced early.", 2: "Degradation was not halted.", 3: "It refers to an unrealized past scenario." }
   },
   {
-    id: "QBING_H24",
+    id: "QBING_H44",
     topic: "SYNTACTIC INVERSION",
-    passage: "Scarcely had the archaeological excavation team secured the perimeter when torrential monsoon rains washed away the exposed trench strata.",
+    passage: "Scarcely had the diplomatic delegation signed the ceasefire accord when renewed artillery exchanges erupted along the contested border.",
     q: "What rhetorical and grammatical effect is achieved by the inverted structure 'Scarcely had... when...'?",
     opts: [
-      "It emphasizes the immediate, disruptive succession of the rainfall right after securing the perimeter",
-      "It turns the sentence into an interrogative question about monsoon weather patterns",
-      "It expresses a permanent scientific law governing meteorological phenomena",
-      "It provides step-by-step instructions on how to set up archaeological tents"
+      "It emphasizes the immediate, disruptive occurrence of artillery exchanges right after signing the accord",
+      "It transforms the narrative statement into an interrogative question about military strategy",
+      "It expresses a permanent scientific law governing atmospheric acoustics",
+      "It provides step-by-step instructions on how to draft international treaties"
     ],
     ans: 0,
     whyRight: "Fronting 'Scarcely had' with subject-auxiliary inversion highlights an action happening immediately before another past event.",
-    wrongDiag: { 1: "It is a declarative narrative statement, not a question.", 2: "It describes a specific historical event, not a permanent law.", 3: "It is not an instruction manual." }
+    wrongDiag: { 1: "It is a declarative narrative statement, not a question.", 2: "It describes a specific historical event, not a scientific law.", 3: "It is not an instruction manual." }
   },
   {
-    id: "QBING_H25",
+    id: "QBING_H45",
     topic: "EDITORIAL CRITIQUE",
-    passage: "While the philosophical underpinnings of the documentary offer a compelling critique of digital alienation, the heavy-handed editorializing and repetitive visual motifs reduce its intellectual resonance to a tedious lecture.",
-    q: "What is the reviewer's critical evaluation of the documentary?",
+    passage: "While the filmmaker\u2019s ambition to deconstruct historical mythmaking is commendable, the turgid pacing and overly didactic screenplay smother any genuine emotional engagement.",
+    q: "What is the reviewer's critical evaluation of the film?",
     opts: [
-      "A compelling philosophical critique is undermined by heavy-handed and tedious presentation",
-      "The documentary achieves flawless intellectual resonance through varied visual motifs",
-      "Editorializing successfully elevated the film beyond its initial philosophical themes",
-      "Digital alienation is praised as a universally positive technological milestone"
+      "Ambitious thematic goals are undermined by slow pacing and a preachy, didactic script",
+      "The film successfully achieves deep emotional engagement through lightning-fast pacing",
+      "The didactic screenplay elevates the emotional resonance of the historical mythmaking",
+      "Historical mythmaking is praised as an accurate representation of past events"
     ],
     ans: 0,
-    whyRight: "The reviewer contrasts compelling philosophical underpinnings with heavy-handed editing reducing resonance to a tedious lecture.",
-    wrongDiag: { 1: "Repetitive motifs and tediousness are criticized, not praised.", 2: "Editorializing is criticized as heavy-handed.", 3: "Digital alienation is critiqued, not praised." }
+    whyRight: "The reviewer praises ambition but criticizes turgid pacing and didactic writing for smothering emotion.",
+    wrongDiag: { 1: "Pacing is criticized as turgid (slow/swollen), not lightning-fast.", 2: "A didactic script is criticized for smothering emotion.", 3: "The goal is to *deconstruct* mythmaking." }
   },
   {
-    id: "QBING_H26",
+    id: "QBING_H46",
     topic: "IMPERSONAL PASSIVE",
-    passage: "It is frequently posited that anthropogenic climate shifts accelerate biodiversity loss by disrupting delicate ecological interdependencies.",
+    passage: "It is frequently posited that deep subsurface aquifers on Mars could sustain chemolithoautotrophic microbial ecosystems.",
     q: "What is the function of the introductory impersonal structure 'It is frequently posited'?",
     opts: [
-      "To attribute scientific claims to collective academic discourse while maintaining formal objective distance",
-      "To give a direct imperative command to environmental policy makers",
-      "To recount an isolated personal anecdote from a researcher's childhood",
-      "To deny that anthropogenic climate shifts have any measurable ecological impact"
+      "To attribute scientific claims to collective academic discourse while maintaining objective scholarly distance",
+      "To give a direct imperative command to planetary space exploration engineers",
+      "To recount an isolated personal anecdote from an astronomer's youth",
+      "To deny that Martian aquifers contain any water or chemical compounds"
     ],
     ans: 0,
-    whyRight: "Impersonal passive constructions allow authors to present academic hypotheses objectively.",
-    wrongDiag: { 1: "It is a hypothesis, not a direct command.", 2: "It is general scientific theory, not a personal anecdote.", 3: "It affirms ecological disruption rather than denying it." }
+    whyRight: "Impersonal passive reporting allows authors to present academic hypotheses objectively.",
+    wrongDiag: { 1: "It is a hypothesis, not a command.", 2: "It is scientific theory, not a personal anecdote.", 3: "It affirms the potential of aquifers rather than denying water." }
   },
   {
-    id: "QBING_H27",
+    id: "QBING_H47",
     topic: "MANDATIVE SUBJUNCTIVE",
-    passage: "The corporate governance charter insists that every executive officer divest from competing commercial ventures before assuming office.",
-    q: "Why is the base verb 'divest' used instead of 'divests' after 'every executive officer'?",
+    passage: "The institutional ethics code dictates that every clinical researcher disclose potential financial conflicts before patient enrollment commences.",
+    q: "Why is the base verb 'disclose' used instead of 'discloses' after 'every clinical researcher'?",
     opts: [
-      "The mandative subjunctive mood is triggered by the governing verb 'insists that'",
-      "The phrase 'every executive officer' is grammatically treated as a plural pronoun",
+      "The governing verb phrase 'dictates that' triggers the mandative subjunctive mood",
+      "The phrase 'every clinical researcher' is grammatically treated as a plural pronoun",
       "The sentence is written in the past perfect passive tense",
-      "It represents a conditional clause expressing unreal past regret"
+      "It represents a conditional clause expressing past unreal regret"
     ],
     ans: 0,
-    whyRight: "Verbs of insistence ('insists that') require the mandative subjunctive (base verb) regardless of subject singularity.",
-    wrongDiag: { 1: "Executive officer is singular.", 2: "It is in active present subjunctive, not past passive.", 3: "It is not a conditional clause." }
+    whyRight: "Verbs of requirement or dictation ('dictates that') require the mandative subjunctive (base verb).",
+    wrongDiag: { 1: "Clinical researcher is singular.", 2: "It is in active present subjunctive, not past passive.", 3: "It is not a conditional clause." }
   },
   {
-    id: "QBING_H28",
+    id: "QBING_H48",
     topic: "PARTICIPLE CLAUSES",
-    passage: "Having been thoroughly vetted by independent auditing committees, the financial restructuring plan received unanimous board approval.",
+    passage: "Having been extensively scrutinized by international auditors, the fiscal reform package secured final legislative ratification.",
     q: "What syntactic role does the introductory participle phrase play in the sentence?",
     opts: [
-      "It provides a causal precondition that occurred prior to board approval",
-      "It functions as a relative clause identifying specific auditing committee members",
-      "It expresses a future contingency that might happen during the next fiscal year",
-      "It serves as the direct object of the verb 'received'"
+      "It provides a causal precondition that occurred prior to legislative ratification",
+      "It functions as a relative clause identifying specific international auditors",
+      "It expresses a future contingency that might happen during the next fiscal session",
+      "It serves as the direct object of the verb 'secured'"
     ],
     ans: 0,
-    whyRight: "The perfect passive participle phrase shows an action completed prior to the main clause, explaining the cause of approval.",
-    wrongDiag: { 1: "It modifies the restructuring plan, not identifying individual members.", 2: "It refers to a completed past precondition, not future contingency.", 3: "'The financial restructuring plan' is the subject." }
+    whyRight: "The perfect passive participle phrase shows an action completed prior to the main clause, explaining the cause for ratification.",
+    wrongDiag: { 1: "It modifies the reform package, not individual auditors.", 2: "It refers to a completed past precondition, not future contingency.", 3: "'The fiscal reform package' is the subject." }
   },
   {
-    id: "QBING_H29",
+    id: "QBING_H49",
     topic: "CLEFT SENTENCES",
-    passage: "It was through meticulous multi-spectral analysis that the conservators uncovered the hidden Renaissance sketch beneath the oil painting.",
+    passage: "It was through relentless empirical falsification that the scientific paradigm was ultimately revolutionized.",
     q: "What is the primary rhetorical objective of this cleft sentence construction?",
     opts: [
-      "To emphasize the specific method ('meticulous multi-spectral analysis') responsible for the discovery",
-      "To ask an interrogative question about the chemical composition of oil paints",
-      "To suggest that the hidden Renaissance sketch was never actually discovered",
-      "To deny that conservators played any role in restoring the artwork"
+      "To emphasize the specific mechanism ('relentless empirical falsification') responsible for the paradigm shift",
+      "To ask an interrogative question about laboratory testing procedures",
+      "To suggest that scientific paradigms never actually change over time",
+      "To deny that empirical falsification played any role in scientific progress"
     ],
     ans: 0,
-    whyRight: "Cleft sentences ('It was through... that...') focus attention on a specific adjunct or instrument (multi-spectral analysis).",
-    wrongDiag: { 1: "It is a declarative historical statement, not a question.", 2: "It confirms the sketch was uncovered.", 3: "It confirms conservators performed the analysis." }
+    whyRight: "Cleft sentences ('It was through... that...') focus attention on a specific adjunct or instrument (empirical falsification).",
+    wrongDiag: { 1: "It is a declarative historical statement, not a question.", 2: "It confirms the paradigm was revolutionized.", 3: "It confirms falsification drove the revolution." }
   },
   {
-    id: "QBING_H30",
+    id: "QBING_H50",
     topic: "VOCABULARY IN CONTEXT",
-    passage: "The politician's circuitous explanation of campaign contributions managed to obfuscate the core financial discrepancies.",
-    q: "In this passage, what does the word 'circuitous' mean?",
+    passage: "The philosopher's labyrinthine arguments served only to obfuscate the foundational tenets of his ethical framework.",
+    q: "In this passage, what does the word 'obfuscate' mean?",
     opts: [
-      "Indirect, convoluted, and unnecessarily long",
-      "Direct, transparent, and mathematically precise",
-      "Concise, honest, and thoroughly detailed",
-      "Aggressive, confrontational, and hostile"
+      "To render obscure, unclear, or intentionally confusing",
+      "To clarify, illuminate, and explain transparently",
+      "To validate scientifically through peer-reviewed trials",
+      "To summarize concisely in a professional manual"
     ],
     ans: 0,
-    whyRight: "A circuitous explanation is indirect, winding, and convoluted, which helps obfuscate facts.",
-    wrongDiag: { 1: "Direct and transparent are antonyms of circuitous.", 2: "Concise is the opposite of a winding explanation.", 3: "It describes style, not hostility." }
+    whyRight: "To obfuscate means to make something obscure, unclear, or difficult to understand.",
+    wrongDiag: { 1: "Clarify is the opposite of obfuscate.", 2: "Validation is unrelated to obfuscation.", 3: "Summarizing makes things clear, not obscure." }
   },
   {
-    id: "QBING_H31",
+    id: "QBING_H51",
     topic: "EXPLANATION TEXT",
-    passage: "Magnetoreception in homing pigeons involves ophthalmic iron-oxide platelets that mechanically gate stretch-sensitive ion channels, translating geomagnetic variations into neural impulses.",
-    q: "According to the passage, how are geomagnetic variations translated into neural impulses?",
+    passage: "Photosynthetic carbon fixation in C4 plants minimizes photorespiratory loss by spatially separating initial carbon capture in mesophyll cells from the Calvin cycle in bundle-sheath cells.",
+    q: "How do C4 plants minimize photorespiratory loss according to the passage?",
     opts: [
-      "Through iron-oxide platelets mechanically gating stretch-sensitive ion channels in the eye",
-      "Through thermal expansion of cranial bone structures during solar radiation",
-      "Through chemical digestion of mineral deposits within the olfactory bulb",
-      "Through auditory resonance produced by atmospheric pressure fluctuations"
+      "By spatially separating initial carbon capture from the Calvin cycle across different cell types",
+      "By completely shutting down cellular respiration during intense daylight hours",
+      "By storing chemical energy exclusively in subterranean root tubers",
+      "By absorbing ultraviolet radiation directly through specialized leaf hairs"
     ],
     ans: 0,
-    whyRight: "The text explains that iron-oxide platelets mechanically gate stretch-sensitive ion channels to translate variations into impulses.",
-    wrongDiag: { 1: "Thermal expansion is incorrect.", 2: "Olfactory digestion is incorrect.", 3: "Auditory resonance is incorrect." }
+    whyRight: "The text explains they minimize loss by 'spatially separating initial carbon capture... from the Calvin cycle'.",
+    wrongDiag: { 1: "Cellular respiration is not shut down completely.", 2: "Root tubers are not the mechanism described.", 3: "Ultraviolet absorption is incorrect." }
   },
   {
-    id: "QBING_H32",
+    id: "QBING_H52",
     topic: "HORTATORY EXPOSITION",
-    passage: "International regulatory bodies ought to enforce binding carbon tariffs on high-emission imports to prevent domestic industries from relocating to lax jurisdictions.",
-    q: "What strategic rationale justifies the author's call for carbon tariffs?",
+    passage: "Metropolitan municipalities must implement comprehensive congestion pricing models to internalize the societal costs of vehicular emissions and reduce urban traffic gridlock.",
+    q: "What strategic policy action is advocated in the passage?",
     opts: [
-      "To prevent carbon leakage and discourage industrial relocation to lax jurisdictions",
-      "To subsidize fossil fuel extraction in developing global economies",
-      "To eliminate international trade treaties entirely from global markets",
-      "To reward high-emission corporations with tax exemptions"
+      "Implementing comprehensive congestion pricing models in metropolitan areas",
+      "Banning all commercial freight transport from entering urban city centers",
+      "Subsidizing private automobile purchases for suburban commuters",
+      "Abolishing public mass transit networks to reduce municipal budgets"
     ],
     ans: 0,
-    whyRight: "The text explicitly states carbon tariffs prevent industries from relocating to jurisdictions with lax rules.",
-    wrongDiag: { 1: "It penalizes high emissions rather than subsidizing fossil fuels.", 2: "It advocates tariffs, not eliminating trade treaties.", 3: "It penalizes high emissions rather than giving tax exemptions." }
+    whyRight: "The text explicitly urges municipalities to implement congestion pricing models.",
+    wrongDiag: { 1: "Banning all freight is not recommended.", 2: "Subsidizing private cars contradicts reducing gridlock.", 3: "Abolishing mass transit contradicts reducing congestion." }
   },
   {
-    id: "QBING_H33",
+    id: "QBING_H53",
     topic: "DISCUSSION TEXT",
-    passage: "Advocates of artificial intelligence in jurisprudence claim it standardizes sentencing consistency. Conversely, critics argue that algorithmic sentencing codifies systemic bias under an illusion of mathematical neutrality.",
-    q: "What core intellectual conflict is highlighted in this discussion of jurisprudence?",
+    passage: "Proponents of universal basic services argue that state-guaranteed housing, healthcare, and transit eradicate systemic precarity more effectively than cash stipends. Conversely, fiscal conservatives warn that state monopolies stifle service innovation and impose unsustainable taxation burdens.",
+    q: "What fundamental economic debate is addressed in the passage?",
     opts: [
-      "Standardized sentencing consistency versus the codification of systemic bias under mathematical guise",
-      "The complete abolition of criminal law in favor of computerized automation",
-      "The exorbitant cost of purchasing supercomputers for municipal courthouses",
-      "The total absence of historical crime data in modern judicial databases"
+      "State-guaranteed provision of essential services versus fiscal risks of taxation and stagnant innovation",
+      "The complete abolition of all taxation in favor of private philanthropic donations",
+      "The absolute superiority of cash stipends over every form of government intervention",
+      "The total eradication of housing markets across global metropolitan centers"
     ],
     ans: 0,
-    whyRight: "The passage weighs AI's claimed consistency against critics' warnings of disguised systemic bias.",
-    wrongDiag: { 1: "Criminal law is not abolished.", 2: "Hardware costs are not discussed.", 3: "The critique relies on historical data being encoded." }
+    whyRight: "The text weighs universal basic services (housing, healthcare, transit) against fiscal conservative warnings of tax burdens and stifled innovation.",
+    wrongDiag: { 1: "Abolishing all taxation is not discussed.", 2: "Cash stipends are mentioned as a comparison by proponents, not absolute superiority.", 3: "Housing markets are not entirely eradicated." }
   },
   {
-    id: "QBING_H34",
+    id: "QBING_H54",
     topic: "ANALYTICAL EXPOSITION",
-    passage: "The financialization of housing has transformed residential real estate from a social safety net into an extractive asset class, pricing out wage-earning demographics in global metropolitan centers.",
-    q: "How does the author characterize the financialization of housing?",
+    passage: "The gamification of financial trading platforms exploits behavioral vulnerabilities, transforming high-risk speculative instruments into addictive recreational pastimes for retail investors.",
+    q: "How does the author characterize the gamification of trading platforms?",
     opts: [
-      "As a structural shift turning homes into extractive assets that price out wage earners",
-      "As a philanthropic initiative designed to provide affordable housing for all citizens",
-      "As a temporary housing market fluctuation with zero long-term consequence",
-      "As a government-funded social welfare program run by municipal cooperatives"
+      "As an exploitative mechanism turning high-risk speculation into addictive retail pastimes",
+      "As a beneficial educational tool teaching financial literacy to young adults",
+      "As a strictly regulated banking procedure overseen by international monetary funds",
+      "As a philanthropic initiative designed to eliminate national debt"
     ],
     ans: 0,
-    whyRight: "The text describes housing transforming from a safety net into an extractive asset class pricing out workers.",
-    wrongDiag: { 1: "It prices people out rather than providing affordable housing.", 2: "It is described as a fundamental transformation, not temporary.", 3: "It describes asset extraction, not public welfare cooperatives." }
+    whyRight: "The text characterizes it as exploiting vulnerabilities to turn speculation into addictive pastimes.",
+    wrongDiag: { 1: "It characterizes it as exploitative, not educational.", 2: "It is criticized for exploitation, not praised as regulated banking.", 3: "National debt is not mentioned." }
   },
   {
-    id: "QBING_H35",
+    id: "QBING_H55",
     topic: "ADVANCED PASSIVE",
-    passage: "Substantial regulatory penalties are rumored to have been levied against the multinational conglomerate for antitrust violations.",
-    q: "What does the passive construction 'are rumored to have been levied' imply about the information?",
+    passage: "Key architectural flaws in the encryption framework are alleged to have been exploited by state-sponsored cyber actors prior to public disclosure.",
+    q: "What does the passive construction 'are alleged to have been exploited' convey about the security breach?",
     opts: [
-      "The claim is circulating as unverified speculation rather than an official confirmation",
-      "The multinational conglomerate publicly verified the penalty payment yesterday",
-      "Regulatory bodies have officially dropped all antitrust investigations",
-      "The penalties were paid in full prior to the antitrust violation occurring"
+      "Unverified third-party claims suggest exploitation occurred before public disclosure",
+      "Software engineers publicly confessed to intentionally inserting backdoors",
+      "Security researchers have conclusively proven that no breach ever took place",
+      "The public disclosure occurred months before any cyber actors noticed the flaws"
     ],
     ans: 0,
-    whyRight: "'Are rumored to have been' indicates unverified hearsay or speculation.",
-    wrongDiag: { 1: "Rumors differ from public verification.", 2: "Investigations resulted in rumored penalties, not dropped charges.", 3: "Penalties follow violations, they cannot precede them." }
+    whyRight: "'Are alleged to have been' indicates unverified claims or reports of past actions.",
+    wrongDiag: { 1: "Allegations differ from public engineer confessions.", 2: "It alleges a breach occurred, not that none took place.", 3: "Exploitation occurred *prior* to disclosure." }
   },
   {
-    id: "QBING_H36",
+    id: "QBING_H56",
     topic: "SUBJUNCTIVE MOOD",
-    passage: "It is essential that every candidate demonstrate rigorous analytical proficiency before advancing to the final interview round.",
-    q: "Why is the base verb 'demonstrate' used rather than 'demonstrates' after 'every candidate'?",
+    passage: "It is crucial that the biomedical research team publish all raw datasets before the peer-review symposium convenes.",
+    q: "Why is the base verb 'publish' used rather than 'publishes' after 'the biomedical research team'?",
     opts: [
-      "The evaluative necessity marker 'It is essential that' triggers the mandative subjunctive",
-      "The word 'candidate' is treated as an irregular plural noun in academic prose",
+      "The evaluative necessity marker 'It is crucial that' triggers the mandative subjunctive",
+      "The research team is treated as an irregular plural noun in technical prose",
       "The sentence is written in the past continuous tense",
       "It represents a conditional clause expressing past unreal regret"
     ],
     ans: 0,
-    whyRight: "Expressions of essential necessity ('It is essential that') trigger the mandative subjunctive (base verb).",
-    wrongDiag: { 1: "Candidate is singular.", 2: "It is in subjunctive mood, not past continuous.", 3: "It is not conditional." }
+    whyRight: "Expressions of critical necessity ('It is crucial that') trigger the mandative subjunctive (base verb).",
+    wrongDiag: { 1: "It follows subjunctive rules regardless of team noun singularity/plurality.", 2: "It is in subjunctive mood, not past continuous.", 3: "It is not conditional." }
   },
   {
-    id: "QBING_H37",
+    id: "QBING_H57",
     topic: "COHESION AND REFERENCE",
-    passage: "Epigenetic modifications alter gene expression without changing the underlying DNA sequence. These chemical tags respond dynamically to environmental stimuli, shaping cellular phenotypes over time.",
-    q: "What do the phrase 'These chemical tags' refer to in the second sentence?",
+    passage: "Telomeres protect linear chromosomes from degradation during cellular replication. With each mitotic division, these terminal DNA sequences progressively shorten.",
+    q: "What do the phrase 'these terminal DNA sequences' refer to in the second sentence?",
     opts: [
-      "Epigenetic modifications",
-      "Underlying DNA sequences",
-      "Environmental stimuli",
-      "Cellular phenotypes"
+      "Telomeres",
+      "Linear chromosomes",
+      "Cellular replication events",
+      "Mitotic divisions"
     ],
     ans: 0,
-    whyRight: "'These chemical tags' is an anaphoric noun phrase referring back to 'Epigenetic modifications'.",
-    wrongDiag: { 1: "DNA sequences are contrasted with the modifications.", 2: "Environmental stimuli are external triggers, not the tags themselves.", 3: "Cellular phenotypes are the resulting outcome." }
+    whyRight: "'These terminal DNA sequences' is an anaphoric noun phrase referring back to 'Telomeres'.",
+    wrongDiag: { 1: "Chromosomes contain telomeres, but telomeres specifically are the terminal sequences.", 2: "Replication events are processes.", 3: "Mitotic divisions are cellular processes." }
   },
   {
-    id: "QBING_H38",
+    id: "QBING_H58",
     topic: "VOCABULARY IN CONTEXT",
-    passage: "Despite facing incontrovertible empirical refutation, the demagogue stubbornly adhered to his specious arguments.",
-    q: "In this sentence, what does the word 'specious' mean?",
+    passage: "Despite overwhelming empirical refutation, the pseudoscientist tenaciously clung to his mendacious assertions.",
+    q: "In this sentence, what does the word 'mendacious' mean?",
     opts: [
-      "Superficially plausible but actually fallacious and unsound",
-      "Rigorously tested, verified, and empirically proven true",
-      "Brilliant, innovative, and universally accepted by scientists",
-      "Permanent, immutable, and mathematically absolute"
+      "Untruthful, deceptive, or intentionally fraudulent",
+      "Empirically validated, honest, and peer-reviewed",
+      "Brilliant, innovative, and universally accepted",
+      "Mathematically absolute and immutable"
     ],
     ans: 0,
-    whyRight: "Given 'empirical refutation', arguments described as 'specious' appear plausible on the surface but are false.",
-    wrongDiag: { 1: "Verified is the opposite of specious.", 2: "They were refuted, not accepted.", 3: "They are false arguments, not absolute truth." }
+    whyRight: "Given 'empirical refutation', assertions described as 'mendacious' are untruthful or deceptive.",
+    wrongDiag: { 1: "Validated and honest are antonyms of mendacious.", 2: "They were refuted, not brilliant or accepted.", 3: "They are false claims, not absolute truth." }
   },
   {
-    id: "QBING_H39",
+    id: "QBING_H59",
     topic: "INVERSION FOR EMPHASIS",
-    passage: "Seldom has a technological paradigm shift elicited such profound societal reconfiguration in so short a timeframe.",
-    q: "What rhetorical effect is achieved by fronting the negative adverb 'Seldom' and inverting subject and auxiliary?",
+    passage: "Nowhere is the tension between technological acceleration and ecological preservation more acutely felt than in the Arctic circle.",
+    q: "What rhetorical purpose is served by fronting the negative locative adverbial 'Nowhere'?",
     opts: [
-      "It maximizes rhetorical emphasis by underscoring the exceptional nature of the paradigm shift",
-      "It converts the declarative statement into an interrogative question about technology",
-      "It introduces a counterfactual past conditional scenario that failed to occur",
-      "It establishes a spatial coordinate for parliamentary committee hearings"
+      "It creates dramatic emphasis by asserting the absolute extremity of the regional tension",
+      "It inquires about the geographical coordinates of the Arctic circle",
+      "It introduces a hypothetical counterfactual past condition",
+      "It describes a procedural step in meteorological data collection"
     ],
     ans: 0,
-    whyRight: "Fronting restrictive/negative adverbs like 'Seldom' triggers inversion to create strong rhetorical emphasis.",
-    wrongDiag: { 1: "It remains a declarative statement ending in a period.", 2: "No conditional structure is present.", 3: "It concerns temporal significance, not spatial coordinates." }
+    whyRight: "Fronting 'Nowhere' and inverting the verb maximizes rhetorical emphasis on the extreme tension.",
+    wrongDiag: { 1: "It is a declarative assertion, not a geographic inquiry.", 2: "It has no conditional structure.", 3: "It is rhetorical analysis, not a procedure manual." }
   },
   {
-    id: "QBING_H40",
+    id: "QBING_H60",
     topic: "MIXED CONDITIONALS",
-    passage: "Had the central bank intervened with quantitative tightening sooner, asset price inflation would be far less volatile today.",
+    passage: "Had international climate accords incorporated binding enforcement mechanisms decades ago, global carbon emissions would be significantly lower today.",
     q: "What temporal elements are combined in this mixed conditional sentence?",
     opts: [
       "A past unreal condition (Type 3) combined with a present ongoing result (Type 2)",
@@ -3005,8 +3005,7 @@ export const FULL_BANK_BING = [
       "A future hypothetical scenario combined with a past error"
     ],
     ans: 0,
-    whyRight: "Mixed conditionals blend past unreal conditions ('Had... intervened') with present results ('would be').",
+    whyRight: "Mixed conditionals blend past unreal conditions ('Had... incorporated') with present results ('would be').",
     wrongDiag: { 1: "It mixes past condition with present result, not habit with future.", 2: "It is counterfactual, not a regular past action.", 3: "The condition is past, not future." }
-  }};
-  })
+  }
 ];
