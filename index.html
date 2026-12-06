@@ -381,14 +381,15 @@
   </div>
 
   <script type="module">
+    // 1. Impor Modul Wajib di Bagian Paling Atas
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
     
-    // Impor Bank Soal Eksternal (ES Modules)
     import { FULL_BANK_BINDO } from "./data-bindo.js";
     import { FULL_BANK_BING } from "./data-bing.js";
     import { FULL_BANK_PAIBP } from "./data-paibp.js";
 
+    // 2. Inisialisasi Firebase Database
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
       authDomain: "latihan-soal-ujian.firebaseapp.com",
@@ -1015,7 +1016,7 @@
     function displayResultScreen(record) {
       lastCompletedAttempt = record;
       document.getElementById("resScore").textContent = record.score;
-      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} \u2022 Waktu ${formatDuration(record.durationSeconds)}`;
+      document.getElementById("resSummary").textContent = `Benar ${record.correctCount} dari ${record.totalQuestions} • Waktu ${formatDuration(record.durationSeconds)}`;
       renderReviewList("all");
       showView("viewResult");
     }
@@ -1044,7 +1045,7 @@
           <div class="review-card ${it.isCorrect ? "correct" : "wrong"}">
             <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
               <span class="topic-tag" style="margin:0;">${it.topic}</span>
-              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "\u2713 BENAR" : "\u2717 SALAH"}</span>
+              <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "✓ BENAR" : "✗ SALAH"}</span>
             </div>
             <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
             <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
