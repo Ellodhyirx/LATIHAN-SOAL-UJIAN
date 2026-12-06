@@ -84,6 +84,7 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      transition: transform 0.15s ease;
     }
     .menu-card:active { transform: scale(0.985); }
     .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
@@ -179,6 +180,15 @@
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       padding: 13px 16px; background: #f8fafc; border-top: 1px solid var(--border);
     }
+
+    /* Hub Menu Inside Subject */
+    .subject-hub { display: flex; flex-direction: column; gap: 14px; }
+    .hub-card {
+      background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px;
+      padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+      transition: all 0.15s ease;
+    }
+    .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
 
     /* Forms & Inputs */
     .form-group { margin-bottom: 14px; }
@@ -303,20 +313,20 @@
       </div>
     </header>
 
-    <!-- HOME VIEW -->
+    <!-- HOME VIEW (Unified) -->
     <main id="viewHome">
       <div class="status-strip">
         <div class="conn-badge" id="connBadge">
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.7.2 &bull; B. Inggris &amp; PAIBP Aktif</span>
+          <span>&#x21bb; v1.7.2 &bull; Materi Lengkap &amp; Kisi-Kisi Aktif</span>
         </button>
       </div>
 
       <div class="hero">
         <h1>LATIHAN SOAL UJIAN</h1>
-        <p>Platform evaluasi mandiri berdasarkan kisi-kisi serta buku mata pelajaran terkini.</p>
+        <p>Platform belajar mandiri &amp; evaluasi ujian akhir semester dengan materi lengkap dan kisi-kisi resmi.</p>
       </div>
 
       <div id="resumeBanner" class="resume-card hidden">
@@ -328,20 +338,12 @@
       </div>
 
       <div class="menu-stack">
-        <button class="menu-card primary-card" onclick="openSubjectsFor('materi')">
+        <!-- TOMBOL MULAI (Digabung dengan pilihan mapel & latihan soal di dalamnya) -->
+        <button class="menu-card primary-card" onclick="openSubjectSelection()">
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
-            <h2>Mulai</h2>
-            <p>Akses materi pelajaran &amp; latihan soal</p>
-          </div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="openSubjectsFor('quiz')">
-          <div class="menu-icon blue">&#128337;</div>
-          <div class="menu-info">
-            <h2>Latihan Soal (ASAS)</h2>
-            <p>Uji kemampuan &amp; pembahasan tryout</p>
+            <h2>Mulai (Materi &amp; Latihan Soal)</h2>
+            <p>Pilih mata pelajaran untuk akses buku materi, kisi-kisi, &amp; tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -350,7 +352,7 @@
           <div class="menu-icon blue">&#128221;</div>
           <div class="menu-info">
             <h2>History Nilai</h2>
-            <p>Riwayat pengerjaan soal pribadi</p>
+            <p>Riwayat pengerjaan soal tryout pribadi</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -358,8 +360,8 @@
         <button class="menu-card" onclick="openRankingView()">
           <div class="menu-icon amber">&#128202;</div>
           <div class="menu-info">
-            <h2>Data Murid</h2>
-            <p>Peringkat nilai tertinggi &amp; tercepat</p>
+            <h2>Data Murid &amp; Peringkat</h2>
+            <p>Peringkat skor tertinggi antar siswa</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -410,27 +412,58 @@
     <!-- SUBJECT SELECTION VIEW -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
-        <h2 class="panel-title" id="subjectHeaderTitle">PILIHAN MATA PELAJARAN</h2>
+        <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
         <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
       <div class="menu-stack">
-        <button class="menu-card" onclick="handleSubjectSelected('bing')">
+        <button class="menu-card" onclick="selectSubject('bing')">
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
-            <p>Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
+            <p>Kelas XII &bull; Kisi-Kisi PSAS &amp; Materi Lengkap Unit 1&ndash;4</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="handleSubjectSelected('paibp')">
+        <button class="menu-card" onclick="selectSubject('paibp')">
           <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
-            <p>Kelas XII &bull; ASAS Semester 1 (Kisi-Kisi &amp; Materi Terperinci)</p>
+            <p>Kelas XII &bull; Kisi-Kisi ASAS &amp; Materi Lengkap Bab 1&ndash;7</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
+      </div>
+    </section>
+
+    <!-- SUBJECT DASHBOARD / HUB (Materi & Latihan Soal dijadikan satu per mapel) -->
+    <section id="viewSubjectHub" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
+        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Pilih Mapel</button>
+      </div>
+      <div class="subject-hub">
+        <div class="hub-card" onclick="openCurrentStudyBook()">
+          <div style="display:flex; align-items:center; gap:14px;">
+            <div class="menu-icon blue">&#128214;</div>
+            <div>
+              <h3 style="font-size:16px; font-weight:800; margin-bottom:2px;">Buku Materi &amp; Kisi-Kisi Resmi</h3>
+              <p style="font-size:13px; color:var(--muted);">Baca rangkuman materi lengkap &amp; tabel sebaran kisi-kisi ujian</p>
+            </div>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </div>
+
+        <div class="hub-card" onclick="openCurrentPackages()">
+          <div style="display:flex; align-items:center; gap:14px;">
+            <div class="menu-icon amber">&#128337;</div>
+            <div>
+              <h3 style="font-size:16px; font-weight:800; margin-bottom:2px;">Latihan Soal Tryout (ASAS / PSAS)</h3>
+              <p style="font-size:13px; color:var(--muted);">Kerjakan paket soal 30, 40, atau 50 soal dengan pembahasan dua arah</p>
+            </div>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </div>
       </div>
     </section>
 
@@ -439,12 +472,12 @@
       <div class="book-wrapper">
         <div class="book-topbar">
           <div>
-            <div style="font-size:11px; opacity:0.8; font-weight:700;">BUKU MATERI DIGITAL</div>
+            <div style="font-size:11px; opacity:0.8; font-weight:700;">BUKU MATERI DIGITAL &amp; KISI-KISI</div>
             <div style="font-size:14px; font-weight:800;" id="bookHeaderSubTitle">Modul Pembelajaran</div>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
             <span class="book-page-indicator" id="bookPageBadge">Hal 1 / 6</span>
-            <button class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="showView('viewSubjects')">Tutup</button>
+            <button class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="showView('viewSubjectHub')">Tutup</button>
           </div>
         </div>
 
@@ -463,27 +496,27 @@
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
-        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Mapel</button>
+        <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
           <div>
             <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Dasar</h3>
-            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi ujian</p>
+            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi ujian (30 Soal)</p>
           </div>
           <div class="pkg-badge">30 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(40)">
           <div>
             <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Menengah</h3>
-            <p style="font-size:13px; color:var(--muted);">Pendalaman teks &amp; materi komprehensif</p>
+            <p style="font-size:13px; color:var(--muted);">Pendalaman teks &amp; materi komprehensif (40 Soal)</p>
           </div>
           <div class="pkg-badge">40 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(50)">
           <div>
             <h3 style="font-size:17px; font-weight:800;">Paket Simulasi Penuh</h3>
-            <p style="font-size:13px; color:var(--muted);">Simulasi komprehensif standar ujian akhir</p>
+            <p style="font-size:13px; color:var(--muted);">Simulasi komprehensif standar ujian akhir (50 Soal)</p>
           </div>
           <div class="pkg-badge">50 SOAL</div>
         </div>
@@ -580,34 +613,34 @@
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
 
-    // [v1.7.2] State Penanda Mata Pelajaran & Handler Utama
+    // [v1.7.2] State Penanda Mata Pelajaran & Navigasi Terpadu
     let currentSubject = "bing"; // 'bing' atau 'paibp'
-    let selectedMode = "materi"; // 'materi' atau 'quiz'
 
-    window.openSubjectsFor = function(mode) {
-      selectedMode = mode;
-      const titleEl = document.getElementById("subjectHeaderTitle");
-      if (titleEl) {
-        titleEl.textContent = mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
-      }
+    window.openSubjectSelection = function() {
+      if (!activeUser) { openAuthModal("modeSelect"); return; }
       showView("viewSubjects");
     };
 
-    window.handleSubjectSelected = function(subjectKey) {
+    window.selectSubject = function(subjectKey) {
       currentSubject = subjectKey;
-      if (selectedMode === "materi") {
-        if (currentSubject === "paibp") {
-          openStudyBookPaibp(0);
-        } else {
-          openStudyBook(0);
-        }
-      } else {
-        const pkgTitle = document.getElementById("pkgSubjectTitle");
-        if (pkgTitle) {
-          pkgTitle.textContent = subjectKey === "paibp" ? "PAKET SOAL • PAIBP XII" : "PAKET SOAL • B. INGGRIS XII";
-        }
-        showView("viewPackages");
+      const titleEl = document.getElementById("hubTitle");
+      if (titleEl) {
+        titleEl.textContent = subjectKey === "paibp" ? "PAI & Budi Pekerti XII" : "B. Inggris Tingkat Lanjut XII";
       }
+      showView("viewSubjectHub");
+    };
+
+    window.openCurrentStudyBook = function() {
+      if (currentSubject === "paibp") openStudyBookPaibp(0);
+      else openStudyBook(0);
+    };
+
+    window.openCurrentPackages = function() {
+      const pkgTitle = document.getElementById("pkgSubjectTitle");
+      if (pkgTitle) {
+        pkgTitle.textContent = currentSubject === "paibp" ? "PAKET SOAL • PAIBP XII" : "PAKET SOAL • B. INGGRIS XII";
+      }
+      showView("viewPackages");
     };
 
     // State Management
@@ -665,17 +698,28 @@
     });
 
     // =========================================================================
-    // STUDY BOOK DATA: BAHASA INGGRIS
+    // STUDY BOOK DATA: BAHASA INGGRIS (LENGKAP + TABEL KISI-KISI)
     // =========================================================================
     const BOOK_PAGES = [
       {
         toc: "Kisi-Kisi PSAS",
         tag: "PANDUAN UTAMA PSAS 2026",
-        title: "MATERI SESUAI KISI-KISI PSAS 2026",
+        title: "KISI-KISI & SEBARAN MATERI B. INGGRIS KELAS XII",
         html: `
           <div class="book-section">
-            <h4>Peta Materi Bahasa Inggris Tingkat Lanjut Kelas XII</h4>
-            <p style="font-size:13.5px; color:var(--muted);">Disusun berdasarkan kisi-kisi revisi PSAS 2026 serta materi buku paket Train of Thoughts (Unit 1 &ndash; Unit 3).</p>
+            <h4>Peta Sebaran Indikator Soal PSAS 2026</h4>
+            <div class="kisi-table-wrap">
+              <table class="kisi-table">
+                <thead><tr><th>Jenis Teks / Materi</th><th>Fungsi Sosial &amp; Struktur</th><th>Indikator &amp; Fokus Soal</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Narrative Text</b></td><td>Menghibur &amp; menyampaikan pesan moral (Orientation, Complication, Resolution).</td><td>Menganalisis konflik utama, watak tokoh, dan pesan moral cerita rakyat Kalimantan.</td></tr>
+                  <tr><td><b>Analytical / Hortatory Exposition</b></td><td>Memberi argumen objektif &amp; rekomendasi kuat (Thesis, Arguments, Recommendation).</td><td>Menilai fungsi konjungsi penambah (*moreover, furthermore*) dan argumen persuasi.</td></tr>
+                  <tr><td><b>Discussion Text</b></td><td>Menyajikan dua sudut pandang pro &amp; kontra terhadap isu kontroversial.</td><td>Membedakan argumen pendukung dan penentang menggunakan konjungsi kontras (*nevertheless, however*).</td></tr>
+                  <tr><td><b>Review Text</b></td><td>Mengevaluasi kualitas karya seni, film, atau destinasi wisata.</td><td>Menilai ulasan evaluatif, sinonim kosakata, dan tanggapan kritikus.</td></tr>
+                  <tr><td><b>Grammar &amp; Sentence Structure</b></td><td>Conditional Type 1 &amp; 3, Reported Speech, Causative Verbs.</td><td>Melengkapi struktur kalimat pengandaian masa lampau (*had + V3*) dan kalimat tak langsung.</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         `
       },
@@ -688,7 +732,7 @@
             <h4>1. Generic Structure &amp; Complication Analysis</h4>
             <div class="bilingual-card">
               <div class="en-block"><span class="lang-pill lang-en">EN</span><b>Narrative Text</b> entertains readers and conveys moral values through past events: Orientation, Complication, Resolution, and Re-orientation.</div>
-              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Naratif</b> menghibur pembaca dan menyampaikan nilai moral melalui peristiwa lampau: Orientation, Complication, Resolution, dan Re-orientation.</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Naratif</b> menghibur pembaca dan menyampaikan nilai moral melalui peristiwa lampau: Orientation (pengenalan), Complication (konflik), Resolution (penyelesaian), dan Re-orientation (kesimpulan).</div>
             </div>
           </div>
         `
@@ -700,7 +744,7 @@
         html: `
           <div class="book-section">
             <h4>1. Analytical vs Hortatory Exposition</h4>
-            <p style="font-size:13.5px;">Analytical berfokus pada argumen objektif &amp; reiterasi. Hortatory berfokus pada rekomendasi kuat (should/must) dan ajakan bertindak.</p>
+            <p style="font-size:13.5px;">Analytical berfokus pada argumen objektif &amp; reiterasi. Hortatory berfokus pada rekomendasi kuat (should/must) dan ajakan bertindak bagi pembaca.</p>
           </div>
         `
       },
@@ -722,8 +766,8 @@
         html: `
           <div class="book-section">
             <h4>1. Ringkasan Tata Bahasa Utama</h4>
-            <p style="font-size:13.5px;">Conditional Type 1 (Real present/future) dan Type 3 (Unreal past with had + V3), serta perubahan kalimat langsung ke tidak langsung.</p>
-            <button class="btn-full accent" onclick="openPackagesFromBook()" style="margin-top:12px;">Selesai Membaca &rarr; Lanjut Latihan Soal</button>
+            <p style="font-size:13.5px;">Conditional Type 1 (Real present/future) dan Type 3 (Unreal past with had + V3), serta perubahan bentuk kalimat langsung ke tidak langsung.</p>
+            <button class="btn-full accent" onclick="selectSubject('bing'); openCurrentPackages();" style="margin-top:12px;">Mulai Latihan Soal B. Inggris &rarr;</button>
           </div>
         `
       }
@@ -752,20 +796,15 @@
       const nextBtn = document.getElementById("bookNextBtn");
       if (currentBookPage === BOOK_PAGES.length - 1) {
         nextBtn.textContent = "Mulai Latihan Soal \u2192";
-        nextBtn.onclick = openPackagesFromBook;
+        nextBtn.onclick = () => { selectSubject('bing'); openCurrentPackages(); };
       } else {
         nextBtn.textContent = "Hal. Berikutnya \u2192";
         nextBtn.onclick = nextBookPage;
       }
     }
 
-    window.openPackagesFromBook = function() {
-      selectedMode = "quiz";
-      showView("viewPackages");
-    };
-
     // =========================================================================
-    // STUDY BOOK DATA: PAIBP
+    // STUDY BOOK DATA: PAIBP (LENGKAP + TABEL KISI-KISI)
     // =========================================================================
     const BOOK_PAGES_PAIBP = [
       {
@@ -873,7 +912,7 @@
           <div class="book-section">
             <h4>1. Strategi Dakwah Damai</h4>
             <p style="font-size:13.5px;">Islam masuk melalui perdagangan dan tasawuf. Wali Songo berdakwah dengan memadukan kearifan lokal secara damai.</p>
-            <button class="btn-full accent" onclick="openPaibpPackagesFromBook()" style="margin-top:12px;">Selesai Membaca &rarr; Lanjut Latihan Soal PAIBP</button>
+            <button class="btn-full accent" onclick="selectSubject('paibp'); openCurrentPackages();" style="margin-top:12px;">Mulai Latihan Soal PAIBP &rarr;</button>
           </div>
         `
       }
@@ -902,17 +941,12 @@
       const nextBtn = document.getElementById("bookNextBtn");
       if (currentPaibpBookPage === BOOK_PAGES_PAIBP.length - 1) {
         nextBtn.textContent = "Mulai Latihan Soal PAIBP \u2192";
-        nextBtn.onclick = openPaibpPackagesFromBook;
+        nextBtn.onclick = () => { selectSubject('paibp'); openCurrentPackages(); };
       } else {
         nextBtn.textContent = "Hal. Berikutnya \u2192";
         nextBtn.onclick = nextBookPage;
       }
     }
-
-    window.openPaibpPackagesFromBook = function() {
-      selectedMode = "quiz";
-      showView("viewPackages");
-    };
 
     window.prevBookPage = function() {
       if (currentSubject === "paibp") {
@@ -931,7 +965,7 @@
     };
 
     // =========================================================================
-    // QUESTION BANK: BAHASA INGGRIS & PAIBP
+    // QUESTION BANK & STRATIFIED RANDOMIZER
     // =========================================================================
     const CORE_QUESTIONS = [
       {
@@ -1083,7 +1117,7 @@
     // NAVIGATION & UI CONTROLLERS
     // =========================================================================
     window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewSubjects", "viewBook", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+      ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewBook", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
           const el = document.getElementById(id);
           if (el) el.classList.add("hidden");
@@ -1106,7 +1140,7 @@
     }
 
     window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") lengkap dengan Modul B. Inggris & PAIBP 2026.");
+      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") lengkap dengan Modul Lengkap & Kisi-Kisi.");
     };
 
     // Auth & Profile
