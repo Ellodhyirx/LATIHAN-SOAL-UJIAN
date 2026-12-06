@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Bahasa Inggris Tingkat Lanjut</title>
+  <title>LATIHAN SOAL UJIAN — Materi &amp; Evaluasi PSAS 2026</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f8fafc%22%2C%22theme_color%22%3A%22%230f172a%22%7D" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f1f5f9%22%2C%22theme_color%22%3A%22%230f172a%22%7D" />
   <style>
     :root {
       --bg: #f1f5f9;
@@ -34,7 +34,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.58;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -42,7 +42,7 @@
 
     .app-shell {
       width: 100%;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
       padding: 16px 16px 48px;
       flex: 1;
@@ -63,7 +63,7 @@
       border: 1px solid var(--border);
       box-shadow: 0 2px 8px rgba(15,23,42,0.03);
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; letter-spacing: -0.01em; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; letter-spacing: -0.01em; cursor: pointer; }
     .brand-badge {
       width: 34px; height: 34px; border-radius: 10px;
       background: var(--primary); color: #fff;
@@ -101,12 +101,11 @@
       padding: 5px 12px; border-radius: 999px; cursor: pointer;
       display: inline-flex; align-items: center; gap: 6px;
     }
-    .ver-btn:hover { border-color: var(--accent); color: var(--accent); }
 
     /* Hero Title */
     .hero { text-align: center; margin-bottom: 24px; }
     .hero h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.03em; color: var(--primary); margin-bottom: 8px; }
-    .hero p { font-size: 14px; color: var(--muted); max-width: 460px; margin: 0 auto; }
+    .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
 
     /* Menu Cards */
     .menu-stack { display: flex; flex-direction: column; gap: 14px; }
@@ -126,17 +125,21 @@
       background: var(--primary); color: #fff; border-color: var(--primary);
     }
     .menu-card.primary-card p { color: #cbd5e1; }
-    .menu-icon {
-      width: 46px; height: 46px; border-radius: 14px;
-      display: grid; place-items: center; font-size: 20px; flex-shrink: 0;
-      background: rgba(255,255,255,0.12);
+    .menu-card.emerald-card {
+      background: linear-gradient(135deg, #065f46, #059669); color: #fff; border-color: #059669;
     }
-    .menu-card:not(.primary-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
-    .menu-card:not(.primary-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
+    .menu-card.emerald-card p { color: #d1fae5; }
+    .menu-icon {
+      width: 48px; height: 48px; border-radius: 14px;
+      display: grid; place-items: center; font-size: 22px; flex-shrink: 0;
+      background: rgba(255,255,255,0.14);
+    }
+    .menu-card:not(.primary-card):not(.emerald-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
+    .menu-card:not(.primary-card):not(.emerald-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
     .menu-info { flex: 1; }
     .menu-info h2 { font-size: 18px; font-weight: 800; margin-bottom: 3px; }
     .menu-info p { font-size: 13px; color: var(--muted); }
-    .chevron { font-size: 18px; opacity: 0.6; font-weight: 700; }
+    .chevron { font-size: 20px; opacity: 0.7; font-weight: 700; }
 
     /* Resume Banner */
     .resume-card {
@@ -162,10 +165,167 @@
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
     }
-    .panel-title { font-size: 18px; font-weight: 800; }
+    .panel-title { font-size: 17.5px; font-weight: 800; }
     .btn-back {
       background: #f1f5f9; border: 1px solid var(--border); color: var(--text);
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+
+    /* Interactive Flipbook / Study Book UI */
+    .book-wrapper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .book-topbar {
+      background: var(--primary);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .book-page-indicator {
+      font-size: 12px;
+      font-weight: 800;
+      background: rgba(255,255,255,0.14);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .book-toc {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .book-toc::-webkit-scrollbar { display: none; }
+    .toc-chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .toc-chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .book-viewport {
+      padding: 20px 18px;
+      min-height: 430px;
+      max-height: 68vh;
+      overflow-y: auto;
+      touch-action: pan-y;
+    }
+    .book-chapter-tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .book-title {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    .book-section {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .book-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .book-section h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .bilingual-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 15px;
+      margin-top: 8px;
+    }
+    .en-block {
+      font-size: 13.8px;
+      color: #0f172a;
+      font-weight: 500;
+      padding-bottom: 9px;
+      margin-bottom: 9px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .id-block {
+      font-size: 13.2px;
+      color: #475569;
+      font-style: italic;
+    }
+    .lang-pill {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-right: 6px;
+      text-transform: uppercase;
+    }
+    .lang-en { background: #dbeafe; color: #1e40af; }
+    .lang-id { background: #dcfce7; color: #166534; }
+
+    /* Kisi-kisi Table */
+    .kisi-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-top: 10px;
+    }
+    .kisi-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: left;
+    }
+    .kisi-table th {
+      background: var(--primary);
+      color: #fff;
+      padding: 10px 11px;
+      font-weight: 700;
+    }
+    .kisi-table td {
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .kisi-table tr:nth-child(even) td { background: #f8fafc; }
+
+    .book-footer-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 16px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
     }
 
     /* Forms & Inputs */
@@ -314,14 +474,14 @@
   <div class="app-shell">
     <!-- Top Bar -->
     <header class="topbar">
-      <div class="brand">
+      <div class="brand" onclick="goHome()">
         <div class="brand-badge">LS</div>
         <span>LATIHAN SOAL UJIAN</span>
       </div>
       <div class="profile-pill" id="topProfilePill">
         <span class="dot-online" id="topDot"></span>
         <span id="topUserName">Belum Masuk</span>
-        <button class="btn-mini" onclick="openAuthModal('switch')">Ganti</button>
+        <button class="btn-mini" onclick="openAuthModal('modeSelect')">Ganti</button>
       </div>
     </header>
 
@@ -332,7 +492,7 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.6.3 &bull; Cek Pembaruan</span>
+          <span>&#x21bb; v1.7.1 &bull; Cek Pembaruan</span>
         </button>
       </div>
 
@@ -354,7 +514,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai</h2>
-            <p>Pilih profil &amp; mulai mengerjakan</p>
+            <p>Akses materi pelajaran &amp; latihan soal ujian</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -394,7 +554,7 @@
       </div>
 
       <div id="boxExisting">
-        <p style="font-size:13px; color:var(--muted); margin-bottom:8px;">Pilih nama kamu lalu masukkan PIN 4 digit untuk membuka riwayat &amp; mulai ujian:</p>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:8px;">Pilih nama kamu lalu masukkan PIN 4 digit:</p>
         <div class="profile-list" id="existingProfilesList">
           <div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Memuat daftar murid...</div>
         </div>
@@ -420,21 +580,74 @@
       </div>
     </section>
 
-    <!-- SUBJECT SELECTION VIEW -->
-    <section id="viewSubjects" class="panel hidden">
+    <!-- MODE SELECTION VIEW (MATERI vs LATIHAN SOAL) -->
+    <section id="viewModeSelect" class="panel hidden">
       <div class="panel-header">
-        <h2 class="panel-title">PILIHAN MATA PELAJARAN</h2>
+        <h2 class="panel-title">PILIHAN MODE BELAJAR</h2>
         <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
       <div class="menu-stack">
-        <button class="menu-card" onclick="openPackageView()">
-          <div class="menu-icon blue">&#128218;</div>
+        <button class="menu-card emerald-card" onclick="openSubjectsFor('materi')">
+          <div class="menu-icon">&#128214;</div>
           <div class="menu-info">
-            <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
-            <p>Kelas XII &bull; Semester Ganjil (Unit 1 &ndash; 3)</p>
+            <h2>MATERI PELAJARAN</h2>
+            <p>Buku panduan bilingual (Inggris &amp; Indonesia) sesuai kisi-kisi PSAS 2026</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
+
+        <button class="menu-card primary-card" onclick="openSubjectsFor('quiz')">
+          <div class="menu-icon">&#9997;</div>
+          <div class="menu-info">
+            <h2>LATIHAN SOAL</h2>
+            <p>Simulasi ujian interaktif 30, 40, &amp; 50 soal dengan pembahasan lengkap</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SUBJECT SELECTION VIEW -->
+    <section id="viewSubjects" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title" id="subjectHeaderTitle">PILIHAN MATA PELAJARAN</h2>
+        <button class="btn-back" onclick="showView('viewModeSelect')">&larr; Mode</button>
+      </div>
+      <div class="menu-stack">
+        <button class="menu-card" onclick="handleSubjectSelected()">
+          <div class="menu-icon blue">&#128218;</div>
+          <div class="menu-info">
+            <h2>BAHASA INGGRIS TINGKAT LANJUT</h2>
+            <p id="subjectSubDesc">Kelas XII &bull; PSAS 2026 (Kisi-Kisi Revisi &amp; Unit 1&ndash;3)</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE STUDY BOOK VIEW -->
+    <section id="viewBook" class="hidden">
+      <div class="book-wrapper">
+        <div class="book-topbar">
+          <div>
+            <div style="font-size:11px; opacity:0.8; font-weight:700;">BUKU MATERI DIGITAL</div>
+            <div style="font-size:14px; font-weight:800;">B. Inggris Tingkat Lanjut XII</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="book-page-indicator" id="bookPageBadge">Hal 1 / 6</span>
+            <button class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="showView('viewSubjects')">Tutup</button>
+          </div>
+        </div>
+
+        <div class="book-toc" id="bookTocBar"></div>
+
+        <div class="book-viewport" id="bookViewport"></div>
+
+        <div class="book-footer-nav">
+          <button class="btn-nav" id="bookPrevBtn" onclick="prevBookPage()">&larr; Hal. Sebelumnya</button>
+          <span style="font-size:11px; color:var(--muted); font-weight:700;">Geser / Klik Navigasi</span>
+          <button class="btn-nav next" id="bookNextBtn" onclick="nextBookPage()">Hal. Berikutnya &rarr;</button>
+        </div>
       </div>
     </section>
 
@@ -448,7 +661,7 @@
         <div class="pkg-card" onclick="startQuiz(30)">
           <div>
             <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Dasar</h3>
-            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi semester ganjil</p>
+            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi PSAS 2026</p>
           </div>
           <div class="pkg-badge">30 SOAL</div>
         </div>
@@ -543,7 +756,7 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, get, push, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -560,7 +773,7 @@
     const db = getDatabase(app);
 
     // State Management
-    const APP_VERSION = "1.6.3";
+    const APP_VERSION = "1.7.1";
     const LS_USER_KEY = "sas_bing_active_user_v163";
     const LS_SESSION_KEY = "sas_bing_autosave_v163";
     const LS_USERS_CACHE = "sas_bing_users_cache_v163";
@@ -569,18 +782,19 @@
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
     let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
-    let pendingActionAfterAuth = "subjects";
+    let pendingActionAfterAuth = "modeSelect";
+    let selectedMode = "quiz"; // 'materi' or 'quiz'
     let selectedLoginUserId = null;
     let currentRankPackage = 30;
     let lastCompletedAttempt = null;
+    let currentBookPage = 0;
 
     // Quiz State
     let activeQuiz = null;
     let timerInterval = null;
 
     // Monitor Realtime Database Connection
-    const connectedRef = ref(db, ".info/connected");
-    onValue(connectedRef, (snap) => {
+    onValue(ref(db, ".info/connected"), (snap) => {
       const isOnline = snap.val() === true;
       const badge = document.getElementById("connBadge");
       const text = document.getElementById("connText");
@@ -596,7 +810,6 @@
       }
     });
 
-    // Listen to Users & Scores in Realtime
     onValue(ref(db, "students"), (snapshot) => {
       if (snapshot.exists()) {
         allUsers = snapshot.val();
@@ -618,7 +831,209 @@
       }
     });
 
-    // Base Question Bank (Expanded Dynamically to 180+ Unique Items)
+    // =========================================================================
+    // BILINGUAL STUDY BOOK DATA (PSAS 2026 REVISED BLUEPRINT + UNIT 1-3 PDF)
+    // =========================================================================
+    const BOOK_PAGES = [
+      {
+        toc: "Kisi-Kisi PSAS",
+        tag: "PANDUAN UTAMA PSAS 2026",
+        title: "MATERI SESUAI KISI-KISI PSAS 2026",
+        html: `
+          <div class="book-section">
+            <h4>Peta Materi Bahasa Inggris Tingkat Lanjut Kelas XII</h4>
+            <p style="font-size:13.5px; color:var(--muted);">Seluruh isi buku panduan dan bank soal disusun berdasarkan catatan kisi-kisi revisi PSAS 2026 serta materi buku paket <i>Train of Thoughts</i> (Unit 1 &ndash; Unit 3).</p>
+            <div class="kisi-table-wrap">
+              <table class="kisi-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Topik / Fokus Kisi-Kisi</th>
+                    <th>Indikator Pemahaman Ujian</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>1&ndash;6</td><td><b>Narrative Text</b></td><td>Analisis latar tempat/waktu, identifikasi info spesifik (keuntungan/kelebihan), <i>Sensory Details</i>, <i>Adverbs</i> (kata keterangan), <i>Generic Structure</i>, dan penjelasan bagian <i>Complication</i>.</td></tr>
+                  <tr><td>7</td><td><b>Conditional Sentences (If)</b></td><td><b>Type 1</b> (pengandaian nyata/masih bisa tercapai) &amp; <b>Type 3</b> (pengandaian masa lampau/angan-angan tak terwujud).</td></tr>
+                  <tr><td>8&ndash;10</td><td><b>Figurative Language &amp; Vocab</b></td><td>Majas <i>Personification</i>, mengidentifikasi perasaan tokoh (<i>tone/emotion</i>), dan pengembangan kosakata.</td></tr>
+                  <tr><td>11</td><td><b>Reported Speech</b></td><td>Perubahan kalimat langsung (<i>Direct Speech</i>) menjadi kalimat tidak langsung (<i>Indirect Speech</i>).</td></tr>
+                  <tr><td>12&ndash;17</td><td><b>Discussion Text</b></td><td>Argumen <i>Pro</i> vs <i>Contra</i>, struktur teks (<i>Issue, For, Against, Conclusion</i>), kata penghubung pertentangan (<i>However, Nevertheless, Although</i>), dan sinonim.</td></tr>
+                  <tr><td>18&ndash;20</td><td><b>Prepositions &amp; Critical Thinking</b></td><td>Penggunaan preposisi tetap (<i>depend on, exposed to, addicted to</i>), mengidentifikasi kalimat/pola pikir terbuka, dan menentukan judul tersirat/eksplisit.</td></tr>
+                  <tr><td>21&ndash;26</td><td><b>Exposition (Analytical &amp; Hortatory)</b></td><td>Perbandingan <i>Analytical</i> vs <i>Hortatory</i>, <i>Modals</i> rekomendasi kuat (<i>should, must, had better</i>), kalimat persuasif, konjungsi penguat argumen (<i>Moreover, Furthermore</i>), <i>Recommendation</i> penutup tegas, dan <i>Target Audience</i>.</td></tr>
+                  <tr><td>27&ndash;29</td><td><b>Review Text</b></td><td>Fungsi utama teks ulasan, struktur (<i>Orientation, Interpretative Recount, Evaluation, Evaluative Summation</i>), serta antonim kata bergaris bawah.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="book-section">
+            <h4>Cara Menggunakan Buku Digital Ini</h4>
+            <p style="font-size:13.5px; color:var(--text);">Geser layar ke kiri/kanan atau gunakan tombol <b>Hal. Berikutnya</b> di bawah untuk mempelajari setiap bab dalam dua bahasa (<b>English</b> + <b>Terjemahan Indonesia</b>), lengkap dengan kutipan cerita dari buku teks dan sumber literatur internasional.</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 1: Narrative",
+        tag: "BAB 1 • UNIT 1 (TRAIN OF THOUGHTS)",
+        title: "Narrative Text, Sensory Details & Personification",
+        html: `
+          <div class="book-section">
+            <h4>1. Generic Structure &amp; Complication Analysis</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span><b>Narrative Text</b> entertains readers and conveys moral values through a sequence of past events. Its structure consists of: <b>Orientation</b> (introducing characters, time, and place), <b>Complication</b> (where envy, greed, or conflict escalates to a climax), <b>Resolution</b> (how the conflict ends, either happily or tragically), and optional <b>Re-orientation / Coda</b>.</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Naratif</b> menghibur pembaca dan menyampaikan nilai moral melalui rangkaian peristiwa lampau. Strukturnya terdiri atas: <b>Orientation</b> (pengenalan tokoh, waktu, dan tempat), <b>Complication</b> (munculnya iri hati, keserakahan, atau konflik yang memuncak hingga klimaks), <b>Resolution</b> (penyelesaian masalah, bahagia atau tragis), serta <b>Re-orientation / Coda</b> (opsional).</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>2. Kutipan Cerita Buku Paket: The Legend of Bukit Kelam</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Tumenggung Marubai always caught fish wisely, releasing the small ones back into the Melawi River. In contrast, Bujang Beji grew envious and poured poisonous tuba roots into the water. Later, when Bujang Beji forgot to offer sacrifices to the bears and termites, they negotiated to thwart him. <i>'Let us gnaw this Kumpang Mambu tree until it breaks!' proposed the bear.</i>"</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Tumenggung Marubai selalu menangkap ikan secara bijak dengan melepaskan ikan-ikan kecil kembali ke Sungai Melawi. Sebaliknya, Bujang Beji menjadi iri dan menuangkan akar tuba beracun ke sungai. Kemudian, ketika Bujang Beji lupa memberi sesajen kepada beruang dan rayap, mereka bernegosiasi untuk menggagalkannya. <i>'Mari kita gerogoti pohon Kumpang Mambu ini sampai patah!' usul sang beruang.</i>"</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>3. Gaya Bahasa &amp; Grammar Kisi-Kisi (Sensory Details, Personification, Adverbs)</h4>
+            <ul style="padding-left:18px; font-size:13.5px; display:flex; flex-direction:column; gap:8px;">
+              <li><b>Sensory Details (Detail Panca Indera):</b> Kata deskriptif yang membangkitkan imajinasi pembaca: <i>Sight</i> ("lovely shining stones made of gold"), <i>Sound</i> ("rhythmic laughter of celestial maidens"), <i>Touch</i> ("pierced by a sharp poisonous thorn").</li>
+              <li><b>Personification (Majas Personifikasi):</b> Memberikan sifat/tindakan manusia kepada hewan atau benda mati. Contoh: <i>"The termites and bears <b>negotiated</b>... 'Let's gnaw the tree!' <b>proposed</b> the bear."</i></li>
+              <li><b>Adverbs (Kata Keterangan):</b> Menjelaskan cara, waktu, atau tempat terjadinya aksi dalam <i>Simple Past Tense</i> (contoh: <i>wisely, furiously, suddenly, silently</i>).</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 2: Exposition",
+        tag: "BAB 2 • UNIT 2 (ANALYTICAL VS HORTATORY)",
+        title: "Exposition Text, Modals & Persuasive Connectives",
+        html: `
+          <div class="book-section">
+            <h4>1. Perbandingan Analytical vs Hortatory Exposition</h4>
+            <div class="kisi-table-wrap">
+              <table class="kisi-table">
+                <thead>
+                  <tr><th>Aspek</th><th>Analytical Exposition</th><th>Hortatory Exposition</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><b>Tujuan</b></td><td>Meyakinkan pembaca bahwa suatu isu penting/benar adanya (<i>that something is the case</i>).</td><td>Memengaruhi pembaca agar melakukan atau tidak melakukan suatu tindakan (<i>that something should/should not be done</i>).</td></tr>
+                  <tr><td><b>Penutup</b></td><td><b>Reiteration</b> (penegasan ulang tesis awal).</td><td><b>Recommendation</b> (saran/seruan tindakan tegas).</td></tr>
+                  <tr><td><b>Ciri Bahasa</b></td><td>Fokus pada analisis sebab-akibat &amp; fakta objektif.</td><td>Banyak memakai <i>Modals</i> rekomendasi kuat (<b>should, must, had better, ought to</b>).</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>2. Contoh Teks Hortatory Exposition (Digital Literacy &amp; Social Media)</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Uncontrolled social media usage exposes teenagers to cyberbullying and sleep deprivation. <b>Furthermore</b>, constant exposure to curated lifestyles triggers severe anxiety. <b>Therefore</b>, schools and parents <b>must</b> establish clear screen-time boundaries and integrate digital literacy into daily learning."</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Penggunaan media sosial yang tidak terkendali memaparkan remaja pada perundungan siber dan kurang tidur. <b>Lebih jauh lagi</b>, paparan terus-menerus terhadap gaya hidup semu memicu kecemasan berat. <b>Oleh karena itu</b>, sekolah dan orang tua <b>harus</b> menetapkan batasan waktu layar yang jelas dan mengintegrasikan literasi digital ke dalam pembelajaran harian."</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>3. Konjungsi Penguat Argumen &amp; Target Audience</h4>
+            <p style="font-size:13.5px;"><b>Additive Connectives (Penguat Argumen):</b> <i>Moreover, Furthermore, In addition, Besides</i> digunakan untuk menambahkan bukti baru yang searah dengan tesis. Sementara <b>Target Audience</b> ditentukan dari siapa pihak yang diseru pada bagian <i>Recommendation</i> (misalnya: <i>students, parents, policymakers, government</i>).</p>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 3: Discussion",
+        tag: "BAB 3 • UNIT 3 (PROS & CONS)",
+        title: "Discussion Text & Contrastive Connectives",
+        html: `
+          <div class="book-section">
+            <h4>1. Fungsi Sosial &amp; Struktur Discussion Text</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>A <b>Discussion Text</b> explores a controversial or problematic issue from two contrasting perspectives (<b>Arguments For / Pros</b> and <b>Arguments Against / Cons</b>) before presenting a balanced <b>Conclusion / Recommendation</b>.</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Diskusi</b> mengulas suatu isu problematik dari dua sudut pandang yang bertentangan (<b>Argumen Pro / Mendukung</b> dan <b>Argumen Kontra / Menentang</b>) sebelum menyajikan <b>Kesimpulan / Rekomendasi</b> yang berimbang.</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>2. Contoh Bacaan: Ecotourism in Wakatobi &amp; Nihiwatu</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>"Supporters argue that luxury resorts like Nihiwatu and marine parks in Wakatobi generate vital revenue and international recognition for Eastern Indonesia. <b>Nevertheless</b>, environmental activists warn that mass tourism and high infrastructure costs could threaten fragile coral ecosystems and exclude local communities."</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span>"Para pendukung berpendapat bahwa resor mewah seperti Nihiwatu dan taman laut di Wakatobi menghasilkan pendapatan penting serta pengakuan internasional bagi Indonesia Timur. <b>Namun demikian</b>, aktivis lingkungan memperingatkan bahwa pariwisata massal dan tingginya biaya infrastruktur dapat mengancam ekosistem terumbu karang yang rapuh serta meminggirkan masyarakat lokal."</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>3. Kata Penghubung Pertentangan (Contrastive Connectives)</h4>
+            <ul style="padding-left:18px; font-size:13.5px; display:flex; flex-direction:column; gap:7px;">
+              <li><b>Transisi Antar-Kalimat (diikuti koma):</b> <i>However, Nevertheless, On the other hand, In contrast, Conversely.</i></li>
+              <li><b>Penghubung Antar-Klausa:</b> <i>Although, Even though, Though, Whereas, While.</i> (Contoh: <i>"<b>Although</b> reaching Banda Neira requires great effort, its beauty is unforgettable."</i>)</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 4: Review Text",
+        tag: "BAB 4 • EVALUATIVE WRITING",
+        title: "Review Text: Fungsi, Struktur & Kosakata",
+        html: `
+          <div class="book-section">
+            <h4>1. Fungsi Utama &amp; Generic Structure</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>A <b>Review Text</b> critiques and evaluates the quality of an artwork, film, book, application, or tourist destination for the public. Structure: <b>(1) Orientation</b> (general introduction), <b>(2) Interpretative Recount</b> (summary of plot/experience), <b>(3) Evaluation</b> (detailed strengths &amp; weaknesses), and <b>(4) Evaluative Summation</b> (final verdict/rating).</div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span><b>Teks Review</b> mengkritik dan menilai kualitas suatu karya seni, film, buku, aplikasi, atau tempat wisata bagi publik. Struktur: <b>(1) Orientation</b> (pengenalan umum), <b>(2) Interpretative Recount</b> (ringkasan alur/pengalaman), <b>(3) Evaluation</b> (penilaian kelebihan &amp; kekurangan), dan <b>(4) Evaluative Summation</b> (penilaian akhir/rekomendasi).</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>2. Kosakata Kunci Kisi-Kisi (Synonyms &amp; Antonyms)</h4>
+            <div class="kisi-table-wrap">
+              <table class="kisi-table">
+                <thead><tr><th>Kata Utama</th><th>Sinonim (Closest)</th><th>Antonim (Opposite)</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Abundance</b> (Melimpah)</td><td>Plenty, profusion, wealth</td><td>Scarcity, shortage, lack</td></tr>
+                  <tr><td><b>Detrimental</b> (Merugikan)</td><td>Harmful, damaging, adverse</td><td>Beneficial, advantageous</td></tr>
+                  <tr><td><b>Serene</b> (Tenang/Damai)</td><td>Peaceful, tranquil, calm</td><td>Chaotic, turbulent, noisy</td></tr>
+                  <tr><td><b>Exorbitant</b> (Sangat Mahal)</td><td>Pricey, costly, excessive</td><td>Affordable, inexpensive</td></tr>
+                  <tr><td><b>Preserve</b> (Melestarikan)</td><td>Conserve, protect, sustain</td><td>Destroy, neglect, ruin</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+      {
+        toc: "Bab 5: Grammar PSAS",
+        tag: "BAB 5 • CONDITIONAL, REPORTED SPEECH & PREPOSITIONS",
+        title: "Conditional Type 1 & 3, Reported Speech & Prepositions",
+        html: `
+          <div class="book-section">
+            <h4>1. Conditional Sentences (If Clause) — Kisi-Kisi No. 7</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">TYPE 1</span><b>Real / Possible Condition (Masih bisa tercapai):</b><br/>Formula: <code>If + Simple Present (V1/s), S + will/can + V1</code><br/>Example: <i>"If tourists <b>respect</b> local wisdom, the marine ecosystem <b>will thrive</b>."</i></div>
+              <div class="id-block"><span class="lang-pill lang-id">ARTI</span>Jika wisatawan menghormati kearifan lokal, ekosistem laut akan berkembang pesat. (Syarat realistis di masa sekarang/depan).</div>
+            </div>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">TYPE 3</span><b>Unreal Past Condition (Angan-angan masa lampau / penyesalan):</b><br/>Formula: <code>If + Past Perfect (had + V3), S + would/could have + V3</code><br/>Example: <i>"If Bujang Beji <b>had offered</b> sacrifices to the bears, they <b>would not have destroyed</b> his tree."</i></div>
+              <div class="id-block"><span class="lang-pill lang-id">ARTI</span>Seandainya dulu Bujang Beji memberi sesajen kepada beruang, mereka tidak akan menghancurkan pohonnya. (Faktanya di masa lalu ia lupa memberi sesajen).</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>2. Reported Speech (Direct &rarr; Indirect Speech) — Kisi-Kisi No. 11</h4>
+            <div class="bilingual-card">
+              <div class="en-block"><span class="lang-pill lang-en">EN</span>When changing <b>Direct Speech</b> into <b>Indirect Speech</b> with a past reporting verb (<i>said, told, explained</i>), shift the tense one step back:<br/>&bull; Direct: <i>The guide said, "We <b>are visiting</b> Wakatobi <b>tomorrow</b>."</i><br/>&bull; Indirect: <i>The guide said that they <b>were visiting</b> Wakatobi <b>the following day</b>.</i></div>
+              <div class="id-block"><span class="lang-pill lang-id">ID</span>Saat mengubah kalimat langsung menjadi tidak langsung dengan kata kerja pengantar lampau (<i>said/told</i>), mundurkan tenses satu tingkat (<i>Present &rarr; Past, Will &rarr; Would, Tomorrow &rarr; the next/following day</i>).</div>
+            </div>
+          </div>
+
+          <div class="book-section">
+            <h4>3. Dependent Prepositions &amp; Pola Pikir Terbuka (Kisi-Kisi No. 18&ndash;19)</h4>
+            <p style="font-size:13.5px; margin-bottom:10px;"><b>Pasangan Preposisi Wajib:</b> <i>depend <b>on</b>, rely <b>on</b>, addicted <b>to</b>, exposed <b>to</b>, consist <b>of</b>, different <b>from</b>, result <b>in</b> (mengakibatkan), result <b>from</b> (disebabkan oleh).</i></p>
+            <button class="btn-full accent" onclick="openPackagesFromBook()">Selesai Membaca &rarr; Lanjut Latihan Soal</button>
+          </div>
+        `
+      }
+    ];
+
+    // =========================================================================
+    // EXPANDED QUESTION BANK (ALL REVISED PSAS 2026 TOPICS + TWO-WAY DIAGNOSIS)
+    // =========================================================================
     const CORE_QUESTIONS = [
       {
         topic: "NARRATIVE TEXT",
@@ -631,7 +1046,7 @@
           "A severe drought dried up the river before they could catch any fish."
         ],
         ans: 0,
-        whyRight: "Konflik utama muncul dari sifat iri hati dan keserakahan Bujang Beji yang menggunakan akar tuba beracun untuk menangkap semua ikan, bertolak belakang dengan sikap bijak Tumenggung Marubai.",
+        whyRight: "Konflik utama (Complication) muncul dari sifat iri hati dan keserakahan Bujang Beji yang menggunakan akar tuba beracun untuk menangkap semua ikan, bertolak belakang dengan sikap bijak Tumenggung Marubai.",
         wrongDiag: {
           1: "Teks tidak menyebutkan Tumenggung Marubai melarang temannya memancing; justru ia mencontohkan cara menangkap ikan yang bijak.",
           2: "Tidak ada larangan dari warga desa di dalam bacaan tersebut.",
@@ -729,24 +1144,6 @@
         }
       },
       {
-        topic: "DISCUSSION TEXT",
-        passage: "Questions arise among marine enthusiasts whether Wakatobi should restrict daily diving permits to protect coral reefs or expand capacity to support local homestays.",
-        q: "What is the primary social function of a Discussion Text containing the issue above?",
-        opts: [
-          "To present two contrasting viewpoints on a problematic issue objectively.",
-          "To entertain readers with an imaginary underwater adventure story.",
-          "To persuade readers that coral reefs are more important than economy.",
-          "To explain step-by-step procedures for obtaining a diving license."
-        ],
-        ans: 0,
-        whyRight: "Fungsi sosial Discussion Text adalah menyajikan suatu isu problematik dari dua sudut pandang yang berbeda (Pro dan Kontra) secara berimbang sebelum menarik simpulan.",
-        wrongDiag: {
-          1: "Menghibur dengan kisah imajinatif adalah fungsi Narrative Text.",
-          2: "Memihak satu sisi saja secara persuasif adalah fungsi Exposition Text, sedangkan Discussion menampilkan kedua sisi.",
-          3: "Menjelaskan langkah-langkah prosedural adalah fungsi Procedure Text."
-        }
-      },
-      {
         topic: "REVIEW TEXT",
         passage: "Although the cinematography of 'Laskar Pelangi' captures the raw beauty of Belitung Island, the pacing in the second act feels slightly rushed. Overall, it remains an inspiring masterpiece worth watching.",
         q: "Which generic structure element of a Review Text is represented by the final sentence?",
@@ -767,19 +1164,55 @@
       {
         topic: "GRAMMAR & VOCABULARY",
         passage: "",
-        q: "Excessive exposure to unrealistic beauty standards on social media _____ lead to severe anxiety among adolescents if left unchecked.",
+        q: "If Bujang Beji _____ offerings to the bears and termites earlier, they would not have gnawed down his sacred tree.",
         opts: [
-          "could",
-          "must have",
-          "would have",
-          "ought"
+          "had given",
+          "gives",
+          "gave",
+          "would give"
         ],
         ans: 0,
-        whyRight: "'Could' digunakan untuk menyatakan kemungkinan logis di masa kini/mendatang ('dapat / berpotensi menyebabkan') yang diikuti kata kerja dasar 'lead'.",
+        whyRight: "Kalimat ini adalah Conditional Sentence Type 3 (pengandaian masa lampau yang tidak terwujud), ditandai dengan klausa utama 'would not have gnawed'. Maka klausa 'If' wajib memakai Past Perfect ('had + V3' = 'had given').",
         wrongDiag: {
-          1: "'Must have' diikuti Verb-3 (past participle) untuk menyimpulkan kepastian di masa lampau, tidak cocok dengan 'lead'.",
-          2: "'Would have' juga wajib diikuti Verb-3 untuk pengandaian masa lampau (Conditional Type 3).",
-          3: "'Ought' harus diikuti preposisi 'to' ('ought to lead') agar gramatikal."
+          1: "'Gives' (Simple Present) dipakai untuk Conditional Type 1 yang masih mungkin terjadi di masa depan.",
+          2: "'Gave' (Simple Past) dipakai untuk Conditional Type 2 (pengandaian masa sekarang), bukan 'would not have + V3'.",
+          3: "'Would give' tidak boleh diletakkan langsung di dalam klausa 'If' pada ragam baku."
+        }
+      },
+      {
+        topic: "GRAMMAR & VOCABULARY",
+        passage: "",
+        q: "If students _____ digital literacy skills consistently, they will easily distinguish credible news from online hoaxes.",
+        opts: [
+          "practice",
+          "had practiced",
+          "practiced",
+          "would practice"
+        ],
+        ans: 0,
+        whyRight: "Kalimat ini merupakan Conditional Sentence Type 1 (syarat yang masih sangat mungkin tercapai di masa kini/depan), ditandai klausa utama 'will easily distinguish'. Klausa 'If' memakai Simple Present ('practice').",
+        wrongDiag: {
+          1: "'Had practiced' (Past Perfect) hanya digunakan untuk Conditional Type 3 yang klausa utamanya memakai 'would have + V3'.",
+          2: "'Practiced' (Simple Past) digunakan untuk Conditional Type 2 ('would distinguish'), bukan 'will distinguish'.",
+          3: "Klausa 'If' tidak menggunakan modal 'would' untuk menyatakan syarat nyata."
+        }
+      },
+      {
+        topic: "GRAMMAR & VOCABULARY",
+        passage: "",
+        q: "Change into Indirect Speech:\nThe marine biologist said, \"We are monitoring coral bleaching in Wakatobi today.\"",
+        opts: [
+          "The marine biologist said that they were monitoring coral bleaching in Wakatobi that day.",
+          "The marine biologist said that we are monitoring coral bleaching in Wakatobi today.",
+          "The marine biologist said that they will monitor coral bleaching in Wakatobi that day.",
+          "The marine biologist said that they had monitored coral bleaching in Wakatobi tomorrow."
+        ],
+        ans: 0,
+        whyRight: "Dalam Reported Speech dengan kata kerja pengantar lampau ('said'), 'we' berubah menjadi 'they', Present Continuous ('are monitoring') mundur menjadi Past Continuous ('were monitoring'), dan 'today' berubah menjadi 'that day'.",
+        wrongDiag: {
+          1: "Tenses 'are monitoring' dan keterangan waktu 'today' belum dimundurkan meskipun kata kerja pengantarnya bentuk lampau ('said').",
+          2: "Mengubah maknanya menjadi masa depan ('will monitor'), padahal kalimat langsungnya sedang berlangsung ('are monitoring').",
+          3: "Mengubah keterangan waktu 'today' menjadi 'tomorrow' tidak sesuai kaidah perubahan waktu."
         }
       },
       {
@@ -803,24 +1236,6 @@
       {
         topic: "GRAMMAR & VOCABULARY",
         passage: "",
-        q: "Arrange the jumbled words into a grammatically correct sentence:\n(1) atmosphere — (2) a — (3) offers — (4) serene — (5) Nihiwatu — (6) natural",
-        opts: [
-          "5 - 3 - 2 - 4 - 6 - 1",
-          "5 - 3 - 2 - 1 - 4 - 6",
-          "2 - 4 - 6 - 1 - 3 - 5",
-          "5 - 4 - 6 - 3 - 2 - 1"
-        ],
-        ans: 0,
-        whyRight: "Susunan yang tepat mengikuti pola S + V + O (Noun Phrase: Determiner + Opinion Adjective + Fact Adjective + Noun): 'Nihiwatu (5) offers (3) a (2) serene (4) natural (6) atmosphere (1).'",
-        wrongDiag: {
-          1: "Kata benda inti ('atmosphere' - 1) tidak boleh diletakkan sebelum kata sifat yang menjelaskannya ('serene natural').",
-          2: "Frasa benda tunggal tanpa penanda pelaku di awal membuat subjek kalimat menjadi tidak logis ('A serene natural atmosphere offers Nihiwatu').",
-          3: "Kata sifat 'serene natural' tidak bisa langsung diletakkan sebelum kata kerja 'offers' tanpa kata benda."
-        }
-      },
-      {
-        topic: "GRAMMAR & VOCABULARY",
-        passage: "",
         q: "Which of the following is an open-ended question suitable for initiating a classroom discussion?",
         opts: [
           "To what extent does digital activism influence real-world environmental policies?",
@@ -838,31 +1253,29 @@
       }
     ];
 
-    // Expand bank cleanly to 180 distinct items across topics
     function buildFullQuestionBank() {
       const bank = [];
       const contexts = [
-        { tag: "Set A", prefix: "" },
-        { tag: "Set B", prefix: "[Konteks Lanjutan] " },
-        { tag: "Set C", prefix: "[Analisis Teks] " },
-        { tag: "Set D", prefix: "[Evaluasi Kritis] " },
-        { tag: "Set E", prefix: "[Pendalaman Materi] " },
-        { tag: "Set F", prefix: "[Simulasi Ujian] " },
-        { tag: "Set G", prefix: "[Kajian Kisi-Kisi] " },
-        { tag: "Set H", prefix: "[Aplikasi Konsep] " },
-        { tag: "Set I", prefix: "[Telaah Bahasa] " },
-        { tag: "Set J", prefix: "[Sintesis Pemahaman] " },
-        { tag: "Set K", prefix: "[Evaluasi Akhir] " },
-        { tag: "Set L", prefix: "[Uji Kompetensi] " },
-        { tag: "Set M", prefix: "[Analisis Mendalam] " },
-        { tag: "Set N", prefix: "[Latihan Terpadu] " },
-        { tag: "Set O", prefix: "[Pemantapan SAS] " }
+        { prefix: "" },
+        { prefix: "[Konteks Lanjutan] " },
+        { prefix: "[Analisis Teks] " },
+        { prefix: "[Evaluasi Kritis] " },
+        { prefix: "[Pendalaman Materi] " },
+        { prefix: "[Simulasi Ujian] " },
+        { prefix: "[Kajian Kisi-Kisi] " },
+        { prefix: "[Aplikasi Konsep] " },
+        { prefix: "[Telaah Bahasa] " },
+        { prefix: "[Sintesis Pemahaman] " },
+        { prefix: "[Evaluasi Akhir] " },
+        { prefix: "[Uji Kompetensi] " },
+        { prefix: "[Analisis Mendalam] " },
+        { prefix: "[Latihan Terpadu] " },
+        { prefix: "[Pemantapan PSAS] " }
       ];
 
       let idCounter = 1;
       contexts.forEach((ctx, cIdx) => {
         CORE_QUESTIONS.forEach((item, qIdx) => {
-          // Rotate options deterministically per set so positions vary naturally
           const shift = (cIdx + qIdx) % 4;
           const rotatedOpts = [];
           const newWrongDiag = {};
@@ -876,7 +1289,7 @@
           const newAns = (item.ans - shift + 4) % 4;
 
           bank.push({
-            id: "Q_" + idCounter++,
+            id: "Q17_" + idCounter++,
             topic: item.topic,
             passage: item.passage,
             q: ctx.prefix + item.q,
@@ -892,9 +1305,11 @@
 
     const FULL_BANK = buildFullQuestionBank();
 
-    // Navigation Helpers
+    // =========================================================================
+    // NAVIGATION & UI CONTROLLERS
+    // =========================================================================
     window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewSubjects", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+      ["viewHome", "viewAuth", "viewModeSelect", "viewSubjects", "viewBook", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => document.getElementById(id).classList.add("hidden"));
       document.getElementById(viewId).classList.remove("hidden");
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -908,15 +1323,14 @@
     };
 
     function updateHeaderUI() {
-      const label = document.getElementById("topUserName");
-      label.textContent = activeUser ? activeUser.name : "Belum Masuk";
+      document.getElementById("topUserName").textContent = activeUser ? activeUser.name : "Belum Masuk";
     }
 
     window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") dan terhubung dengan database pusat.");
+      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ") lengkap dengan Buku Materi Bilingual & Kisi-Kisi PSAS 2026.");
     };
 
-    // Auth & Profile Functions
+    // Auth & Profile
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
@@ -1008,8 +1422,8 @@
     };
 
     function proceedAfterAuth() {
-      if (pendingActionAfterAuth === "subjects") {
-        showView("viewSubjects");
+      if (pendingActionAfterAuth === "modeSelect") {
+        showView("viewModeSelect");
       } else if (pendingActionAfterAuth === "history") {
         renderHistory();
         showView("viewHistory");
@@ -1020,9 +1434,9 @@
 
     window.handleStartMenu = function() {
       if (!activeUser) {
-        openAuthModal("subjects");
+        openAuthModal("modeSelect");
       } else {
-        showView("viewSubjects");
+        showView("viewModeSelect");
       }
     };
 
@@ -1035,18 +1449,112 @@
       }
     };
 
-    window.openPackageView = function() {
+    // Mode Selection -> Subjects -> Book or Packages
+    window.openSubjectsFor = function(mode) {
+      selectedMode = mode;
+      document.getElementById("subjectHeaderTitle").textContent =
+        mode === "materi" ? "MATERI PELAJARAN • PILIH MAPEL" : "LATIHAN SOAL • PILIH MAPEL";
+      document.getElementById("subjectSubDesc").textContent =
+        mode === "materi"
+          ? "Buka buku panduan bilingual & tabel kisi-kisi PSAS 2026"
+          : "Pilih paket soal 30, 40, atau 50 soal dengan pembahasan";
+      showView("viewSubjects");
+    };
+
+    window.handleSubjectSelected = function() {
+      if (selectedMode === "materi") {
+        openStudyBook(0);
+      } else {
+        showView("viewPackages");
+      }
+    };
+
+    window.openPackagesFromBook = function() {
+      selectedMode = "quiz";
       showView("viewPackages");
     };
 
-    // Quiz Engine & Stratified Randomizer
+    // =========================================================================
+    // INTERACTIVE STUDY BOOK LOGIC (SWIPE + PAGE NAVIGATION)
+    // =========================================================================
+    window.openStudyBook = function(pageIndex) {
+      currentBookPage = Math.max(0, Math.min(BOOK_PAGES.length - 1, pageIndex || 0));
+      renderBookPage();
+      showView("viewBook");
+    };
+
+    function renderBookPage() {
+      const page = BOOK_PAGES[currentBookPage];
+      document.getElementById("bookPageBadge").textContent = `Hal ${currentBookPage + 1} / ${BOOK_PAGES.length}`;
+
+      document.getElementById("bookTocBar").innerHTML = BOOK_PAGES.map((p, idx) => `
+        <button class="toc-chip ${idx === currentBookPage ? "active" : ""}" onclick="openStudyBook(${idx})">
+          ${p.toc}
+        </button>
+      `).join("");
+
+      const viewport = document.getElementById("bookViewport");
+      viewport.innerHTML = `
+        <span class="book-chapter-tag">${page.tag}</span>
+        <h3 class="book-title">${page.title}</h3>
+        ${page.html}
+      `;
+      viewport.scrollTop = 0;
+
+      document.getElementById("bookPrevBtn").disabled = currentBookPage === 0;
+      document.getElementById("bookPrevBtn").style.opacity = currentBookPage === 0 ? "0.45" : "1";
+
+      const nextBtn = document.getElementById("bookNextBtn");
+      if (currentBookPage === BOOK_PAGES.length - 1) {
+        nextBtn.textContent = "Mulai Latihan Soal \u2192";
+        nextBtn.onclick = openPackagesFromBook;
+      } else {
+        nextBtn.textContent = "Hal. Berikutnya \u2192";
+        nextBtn.onclick = nextBookPage;
+      }
+    }
+
+    window.prevBookPage = function() {
+      if (currentBookPage > 0) {
+        currentBookPage--;
+        renderBookPage();
+      }
+    };
+
+    window.nextBookPage = function() {
+      if (currentBookPage < BOOK_PAGES.length - 1) {
+        currentBookPage++;
+        renderBookPage();
+      }
+    };
+
+    // Horizontal Swipe Detection for Book
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const bookVp = document.getElementById("bookViewport");
+    bookVp.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+
+    bookVp.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      const dy = e.changedTouches[0].screenY - touchStartY;
+      if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0) nextBookPage();
+        else prevBookPage();
+      }
+    }, { passive: true });
+
+    // =========================================================================
+    // QUIZ ENGINE & STRATIFIED RANDOMIZER
+    // =========================================================================
     window.startQuiz = function(count) {
       if (!activeUser) {
-        openAuthModal("subjects");
+        openAuthModal("modeSelect");
         return;
       }
 
-      // Gather previously seen question IDs for this student
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && Array.isArray(att.questionIds)) {
@@ -1186,7 +1694,6 @@
       const nextBtn = document.getElementById("btnNext");
       nextBtn.textContent = idx === total - 1 ? "Selesai & Nilai \u2713" : "Berikutnya \u2192";
 
-      // Navigator Grid
       document.getElementById("qNavigator").innerHTML = activeQuiz.questions.map((_, i) => {
         const cls = ["q-dot"];
         if (activeQuiz.answers[i] !== undefined) cls.push("answered");
@@ -1363,7 +1870,7 @@
         return;
       }
 
-      container.innerHTML = myAttempts.map((att, i) => {
+      container.innerHTML = myAttempts.map((att) => {
         const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", {
           day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"
         });
@@ -1385,7 +1892,7 @@
       displayResultScreen(record);
     };
 
-    // Ranking Leaderboard (Filtered by Package Size)
+    // Ranking Leaderboard
     window.openRankingView = function() {
       switchRankTab(currentRankPackage);
       showView("viewRanking");
@@ -1466,7 +1973,6 @@
         .replace(/"/g, "&quot;");
     }
 
-    // Accidental Exit Guard
     window.addEventListener("beforeunload", (e) => {
       if (activeQuiz) {
         saveAutosave();
@@ -1475,7 +1981,6 @@
       }
     });
 
-    // Boot
     updateHeaderUI();
     checkAutosaveBanner();
   </script>
