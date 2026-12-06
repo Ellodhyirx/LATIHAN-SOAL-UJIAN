@@ -300,7 +300,7 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.8.0</span>
+          <span>&#x21bb; v1.8.2</span>
         </button>
       </div>
 
@@ -388,7 +388,7 @@
       </div>
     </section>
 
-    <!-- CLEAN SUBJECT SELECTION VIEW (TANPA SUBTEKS) -->
+    <!-- CLEAN SUBJECT SELECTION VIEW (LENGKAP: BIND, BING, PAIBP, PPKN) -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -415,6 +415,14 @@
           <div class="menu-icon green">&#128214;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('ppkn')">
+          <div class="menu-icon amber">&#128211;</div>
+          <div class="menu-info">
+            <h2>PENDIDIKAN PANCASILA (PPKN)</h2>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -459,7 +467,7 @@
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
 
-    <!-- CLEAN PACKAGE SELECTION VIEW (HEADLINE ONLY) -->
+    <!-- CLEAN PACKAGE SELECTION VIEW -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -527,7 +535,7 @@
       <div id="reviewContainer"></div>
     </section>
 
-    <!-- HISTORY VIEW WITH DELETE PER-PROFILE FEATURE -->
+    <!-- HISTORY VIEW -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
@@ -587,6 +595,7 @@
       if (titleEl) {
         if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
         else if (subjectKey === "paibp") titleEl.textContent = "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI";
+        else if (subjectKey === "ppkn") titleEl.textContent = "PENDIDIKAN PANCASILA (PPKN)";
         else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
       }
       showView("viewSubjectHub");
@@ -602,16 +611,17 @@
       if (pkgTitle) {
         if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
         else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
+        else if (currentSubject === "ppkn") pkgTitle.textContent = "PAKET SOAL • PENDIDIKAN PANCASILA";
         else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
       }
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.8.0";
-    const LS_USER_KEY = "sas_bing_active_user_v163";
-    const LS_SESSION_KEY = "sas_bing_autosave_v163";
-    const LS_USERS_CACHE = "sas_bing_users_cache_v163";
-    const LS_SCORES_CACHE = "sas_bing_scores_cache_v163";
+    const APP_VERSION = "1.8.2";
+    const LS_USER_KEY = "sas_v182_active_user";
+    const LS_SESSION_KEY = "sas_v182_autosave";
+    const LS_USERS_CACHE = "sas_v182_users_cache";
+    const LS_SCORES_CACHE = "sas_v182_scores_cache";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -656,7 +666,7 @@
     });
 
     // =========================================================================
-    // KISI-KISI TERSTRUKTUR & RINGKAS (BAB -> SUB-POIN & PENGARAHAN SINGKAT)
+    // KISI-KISI DATA (LENGKAP SEMUA MAPEL)
     // =========================================================================
     const KISI_BINDO_GROUPED = [
       {
@@ -664,72 +674,58 @@
         badge: "No. 1 – 10",
         overview: "Fokus pada pemahaman isi tajuk rencana media massa, pemilahan fakta-opini, serta kaidah kebahasaan persuasif-argumentatif.",
         subpoints: [
-          "<strong>Gagasan Utama & Struktur (No. 1, 5):</strong> Menentukan ide pokok paragraf serta bagian struktur teks (pengenalan isu, penyampaian argumen, dan penegasan ulang).",
-          "<strong>Fakta vs Opini (No. 2):</strong> Membedakan pernyataan faktual berbasis data/peristiwa nyata dengan penilaian, saran, atau prediksi redaksi.",
-          "<strong>Sasaran & Keberpihakan Penulis (No. 3, 4):</strong> Mengidentifikasi pihak yang dituju kritik redaksi serta menyimpulkan posisi keberpihakan penulis.",
-          "<strong>Kaidah Kebahasaan (No. 6 – 10):</strong> Mengenali kosakata populer yang komunikatif, rujukan kata ganti penunjuk (<em>ini, itu, tersebut</em>), konjungsi kausalitas (<em>sebab, akibat, sehingga</em>), pembedaan verba mental/relasional/material, serta kalimat retoris penggugah kesadaran."
+          "<strong>Gagasan Utama & Struktur:</strong> Menentukan ide pokok paragraf serta bagian struktur teks editorial.",
+          "<strong>Fakta vs Opini:</strong> Membedakan pernyataan faktual dengan penilaian atau prediksi redaksi.",
+          "<strong>Kaidah Kebahasaan:</strong> Mengenali rujukan kata ganti, konjungsi kausalitas, dan verba mental."
         ]
       },
       {
         title: "2. Novel & Karya Sastra",
         badge: "No. 11 – 20",
-        overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel, gaya bahasa puitis, serta relevansinya dengan kehidupan pembaca.",
+        overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel, gaya bahasa puitis, serta relevansinya.",
         subpoints: [
-          "<strong>Nilai Kehidupan & Amanat (No. 11, 12, 17):</strong> Mengidentifikasi nilai moral, sosial, budaya, maupun religius, merumuskan pesan moral, serta mengaitkan peristiwa cerita dengan fenomena masa kini.",
-          "<strong>Penokohan, Latar & Sudut Pandang (No. 13 – 15):</strong> Menentukan watak tokoh beserta teknik penggambarannya (analitik/dramatik), bukti latar tempat/waktu/suasana, dan sudut pandang penceritaan (orang pertama/ketiga).",
-          "<strong>Majas & Ungkapan Idiomatik (No. 16, 18):</strong> Menentukan jenis majas (personifikasi, metafora, hiperbola, litotes, ironi) dan memaknai ungkapan sastra sesuai konteks kalimat.",
-          "<strong>Konflik & Pandangan Pengarang (No. 19, 20):</strong> Menemukan inti konflik batin/fisik beserta penyebabnya dan menafsirkan sikap pengarang terhadap persoalan sosial."
+          "<strong>Nilai Kehidupan & Amanat:</strong> Mengidentifikasi nilai moral, sosial, dan merumuskan pesan pengarang.",
+          "<strong>Penokohan & Latar:</strong> Menentukan watak tokoh, bukti latar, dan sudut pandang penceritaan."
         ]
       },
       {
         title: "3. Teks Cerita Sejarah & Novel Sejarah",
         badge: "No. 21 – 25",
-        overview: "Memahami alur kronologis peristiwa sejarah, perpaduan fakta dengan imajinasi pengarang, serta penanda waktu lampau.",
+        overview: "Memahami alur kronologis peristiwa sejarah serta perpaduan fakta dengan imajinasi.",
         subpoints: [
-          "<strong>Struktur Cerita Sejarah (No. 21):</strong> Mengidentifikasi tahapan orientasi, pengungkapan peristiwa, menuju konflik, puncak konflik (klimaks), resolusi, dan koda.",
-          "<strong>Fakta Sejarah vs Fiksi (No. 22):</strong> Memilah peristiwa/tokoh historis yang nyata dengan unsur rekaan atau dialog imajinatif pengarang.",
-          "<strong>Kebahasaan Lampau & Konjungsi Temporal (No. 23, 24):</strong> Mengenali keterangan waktu lampau serta melengkapi paragraf dengan konjungsi kronologis (<em>setelah, kemudian, sejak, tatkala</em>).",
-          "<strong>Peribahasa & Simbol Budaya (No. 25):</strong> Menafsirkan makna peribahasa atau ungkapan tradisional yang muncul dalam latar sejarah."
+          "<strong>Struktur & Kebahasaan:</strong> Mengidentifikasi orientasi, konflik, konjungsi temporal, dan kalimat bermakna lampau."
         ]
       },
       {
         title: "4. Surat Lamaran Pekerjaan",
         badge: "No. 26 – 30",
-        overview: "Menguasai sistematika surat resmi pelamar kerja serta ketepatan ejaan (EYD V) dan keefektifan kalimat formal.",
+        overview: "Menguasai sistematika surat resmi pelamar kerja serta ketepatan ejaan EYD V.",
         subpoints: [
-          "<strong>Sistematika & Unsur Surat (No. 26):</strong> Mengurutkan bagian surat dari tempat/tanggal, lampiran-hal, alamat surat, salam pembuka, isi, hingga salam penutup & tanda tangan.",
-          "<strong>Penulisan Tanggal, Alamat & Identitas (No. 27, 29):</strong> Memperbaiki penulisan alamat tanpa <em>Kepada</em> jika sudah memakai <em>Yth.</em>, tanpa titik setelah <em>PT</em>, serta penulisan pemerian identitas berhuruf awal kecil setelah titik dua.",
-          "<strong>Kalimat Pembuka & Penutup Efektif (No. 28, 30):</strong> Menyusun pembuka sesuai sumber lowongan (iklan/pengumuman/inisiatif) dan penutup santun tanpa pleonasme (misal: <em>Atas perhatian Bapak/Ibu, saya mengucapkan terima kasih</em>)."
+          "<strong>Sistematika & Penulisan:</strong> Penulisan alamat surat, pemerian identitas, dan kalimat pembuka/penutup yang efektif."
         ]
       },
       {
         title: "5. Teks Artikel Opini & Informasi",
-        badge: "No. 31 – 35, 48",
-        overview: "Menelaah gagasan kritis penulis dalam artikel populer, kehematan kalimat, istilah bidang ilmu, serta pembacaan data.",
+        badge: "No. 31 – 35",
+        overview: "Menelaah gagasan kritis penulis dalam artikel populer dan interpretasi data tabel.",
         subpoints: [
-          "<strong>Karakteristik & Masalah-Solusi (No. 31, 32):</strong> Membedakan artikel opini dengan editorial serta merumuskan pokok masalah dan solusi penulis.",
-          "<strong>Kalimat Efektif & Istilah Teknis (No. 33, 34):</strong> Menyunting kalimat boros/tidak efektif dan memaknai istilah teknis sesuai konteks keilmuan.",
-          "<strong>Simpulan & Interpretasi Data (No. 35, 48):</strong> Merangkum isi paragraf serta menarik simpulan akurat dari tabel atau persentase dalam teks informasi."
+          "<strong>Masalah, Solusi & Kalimat Efektif:</strong> Menyunting kalimat tidak efektif dan menyimpulkan isi artikel."
         ]
       },
       {
         title: "6. Kritik Sastra dan Esai",
         badge: "No. 36 – 40",
-        overview: "Membedakan ulasan objektif terhadap karya sastra (kritik) dengan tulisan reflektif-personal mengenai fenomena umum (esai).",
+        overview: "Membedakan ulasan objektif karya sastra dengan tulisan reflektif-personal.",
         subpoints: [
-          "<strong>Perbedaan Fokus & Ciri Esai (No. 36, 38, 40):</strong> Membedakan objek kajian kritik (karya sastra) dengan esai (fenomena sosial/budaya), mengidentifikasi kalimat tesis, dan mengenali gaya reflektif esai.",
-          "<strong>Penilaian Karya & Kritik Santun (No. 37, 39):</strong> Menentukan keunggulan/kelemahan karya sastra dalam kutipan kritik dan menyusun kalimat kritik yang objektif serta membangun."
+          "<strong>Objek Kajian:</strong> Membedakan fokus kritik sastra dan esai budaya."
         ]
       },
       {
-        title: "7. Menyunting Kebahasaan, Paragraf & Daftar Pustaka",
-        badge: "No. 41 – 47, 49 – 50",
-        overview: "Penerapan kaidah EYD Edisi V, KBBI, morfologi imbuhan, kepaduan paragraf, serta tata tulis referensi ilmiah.",
+        title: "7. Menyunting Kebahasaan & Daftar Pustaka",
+        badge: "No. 41 – 50",
+        overview: "Penerapan kaidah EYD V, kata baku, dan tata tulis referensi ilmiah.",
         subpoints: [
-          "<strong>Ejaan EYD V & Tanda Baca (No. 41, 42, 50):</strong> Penggunaan huruf kapital (nama geografi, jabatan berikuti nama/wilayah, judul karangan), huruf miring, serta tanda koma, titik dua, dan tanda hubung.",
-          "<strong>Kata Baku, Imbuhan & Kalimat Rancu (No. 43 – 45):</strong> Mengubah kata tidak baku ke bentuk baku KBBI, peluluhan fonem <em>k, t, s, p</em> pada imbuhan <em>meN-</em>, dan meluruskan struktur kalimat kontaminasi.",
-          "<strong>Kepaduan Paragraf (No. 46, 47):</strong> Menemukan kalimat sumbang (tidak koheren) dan memilih konjungsi antarkalimat yang tepat.",
-          "<strong>Penulisan Daftar Pustaka (No. 49):</strong> Menyusun urutan baku: <em>Nama Belakang, Nama Depan. Tahun. Judul Buku. Kota: Penerbit.</em> tanpa gelar akademik."
+          "<strong>Ejaan & Daftar Pustaka:</strong> Penggunaan huruf kapital, tanda baca, penulisan kata baku, dan format pustaka."
         ]
       }
     ];
@@ -740,9 +736,8 @@
         badge: "Reading & Analysis",
         overview: "Menganalisis struktur cerita rakyat/naratif, detail penginderaan, majas, serta nilai moral.",
         subpoints: [
-          "<strong>Struktur & Konflik:</strong> Mengidentifikasi <em>Orientation, Complication</em> (klimaks masalah), dan <em>Resolution</em>.",
-          "<strong>Sensory Detail & Majas:</strong> Mengenali deskripsi pancaindra serta majas personifikasi pada benda mati/alam.",
-          "<strong>Tone, Mood & Moral Value:</strong> Menilai suasana hati tokoh dan amanat tersirat."
+          "<strong>Struktur & Konflik:</strong> Mengidentifikasi Orientation, Complication, dan Resolution.",
+          "<strong>Sensory Detail & Majas:</strong> Mengenali deskripsi pancaindra serta majas personifikasi."
         ]
       },
       {
@@ -750,18 +745,17 @@
         badge: "Language Focus",
         overview: "Penguasaan struktur kalimat pengandaian dan perubahan kalimat langsung menjadi tidak langsung.",
         subpoints: [
-          "<strong>Conditional If Type 1 & Type 3:</strong> Type 1 (<em>If + Simple Present, will + V1</em>) untuk peluang nyata; Type 3 (<em>If + Past Perfect, would have + V3</em>) untuk penyesalan masa lampau.",
-          "<strong>Reported Speech:</strong> Perubahan tenses mundur (<em>backshift</em>) saat <em>reporting verb</em> berbentuk lampau."
+          "<strong>Conditional If Type 1 & Type 3:</strong> Pola tenses pengandaian nyata dan pengandaian lampau.",
+          "<strong>Reported Speech:</strong> Perubahan tenses mundur (backshift) secara akurat."
         ]
       },
       {
         title: "3. Exposition, Discussion & Review Text",
         badge: "Argumentative Texts",
-        overview: "Membedakan teks persuasi (Analytical & Hortatory), diskusi dua sisi (pro-kontra), dan ulasan karya.",
+        overview: "Membedakan teks persuasi (Analytical/Hortatory), diskusi dua sisi, dan ulasan karya.",
         subpoints: [
-          "<strong>Analytical vs Hortatory Exposition:</strong> Analytical ditutup dengan <em>Reiteration</em>; Hortatory ditutup dengan <em>Recommendation</em> (<em>should/must</em>).",
-          "<strong>Discussion Text & Contrast Conjunction:</strong> Perpindahan argumen pro ke kontra memakai <em>however, nevertheless, although</em>.",
-          "<strong>Review Text & Vocabulary:</strong> Fungsi evaluasi karya serta penentuan sinonim dan antonim dalam konteks bacaan."
+          "<strong>Analytical vs Hortatory:</strong> Perbedaan penutup reiteration dan recommendation.",
+          "<strong>Discussion & Review:</strong> Konjungsi kontras dan kosa kata evaluatif."
         ]
       },
       {
@@ -769,8 +763,7 @@
         badge: "Transactional & Functional",
         overview: "Pemahaman teks fungsional dunia kerja, berita, takarir gambar, dan ungkapan menawarkan bantuan.",
         subpoints: [
-          "<strong>Job Application Letter:</strong> Struktur surat lamaran kerja, paragraf pembuka sumber lowongan, dan penutup formal.",
-          "<strong>News Item, Caption & Offering Help:</strong> Inti berita utama, pesan caption, dan respons santun <em>offering help/services</em>."
+          "<strong>Job Application & News Item:</strong> Struktur surat lamaran, inti berita, dan caption."
         ]
       }
     ];
@@ -790,7 +783,7 @@
         badge: "Akidah & Akhlak",
         overview: "Pengendalian diri melalui pengenalan tingkatan nafsu dan kesadaran pertanggungjawaban akhirat.",
         subpoints: [
-          "<strong>Nafsu Manusia:</strong> Perbedaan <em>Ammarah</em> (dorongan buruk), <em>Lawwamah</em> (menyesali dosa), dan <em>Mutmainnah</em> (jiwa tenang).",
+          "<strong>Nafsu Manusia:</strong> Perbedaan Ammarah, Lawwamah, dan Mutmainnah.",
           "<strong>Tahapan Hari Akhir:</strong> Alam barzakh, yaumul ba'ats, hisab, mizan, hingga balasan amal."
         ]
       },
@@ -799,8 +792,8 @@
         badge: "Fikih Islam",
         overview: "Ketentuan pembagian harta waris (faraid) dan hukum pernikahan dalam Islam.",
         subpoints: [
-          "<strong>Ilmu Faraid:</strong> Bagian ahli waris <em>dzawil furudh</em> (seperti istri 1/8 jika ada anak, 1/4 jika tanpa anak) dan <em>asabah</em>.",
-          "<strong>Munakahat:</strong> Tujuan keluarga <em>sakinah, mawaddah, wa rahmah</em> serta 5 rukun nikah."
+          "<strong>Ilmu Faraid:</strong> Bagian ahli waris dzawil furudh dan asabah.",
+          "<strong>Munakahat:</strong> Tujuan keluarga sakinah, mawaddah, wa rahmah serta rukun nikah."
         ]
       },
       {
@@ -808,8 +801,77 @@
         badge: "Akhlak & Tarikh",
         overview: "Integritas profesional anti-gratifikasi dan strategi dakwah kultural Wali Songo.",
         subpoints: [
-          "<strong>Integritas & Anti-Gratifikasi:</strong> Prinsip <em>itqan</em> (profesional) dan larangan menerima hadiah terkait jabatan (<em>risywah</em>).",
-          "<strong>Dakwah Wali Songo:</strong> Pendekatan damai melalui akulturasi seni budaya dan kearifan lokal Nusantara."
+          "<strong>Integritas & Anti-Gratifikasi:</strong> Prinsip itqan dan larangan risywah.",
+          "<strong>Dakwah Wali Songo:</strong> Pendekatan damai melalui akulturasi seni budaya."
+        ]
+      }
+    ];
+
+    const KISI_PPKN_DATA = [
+      {
+        title: "1. Pancasila sebagai Ideologi Terbuka & Nilai Dasar",
+        badge: "Pancasila",
+        overview: "Menganalisis kedudukan Pancasila sebagai ideologi terbuka yang dinamis, nilai dasar, instrumental, dan praksis.",
+        subpoints: [
+          "<strong>Dimensi Ideologi Terbuka:</strong> Dimensi idealisme, normatif, dan fleksibilitas.",
+          "<strong>Penerapan Nilai Pancasila:</strong> Nilai dasar, instrumental, dan praksis dalam kehidupan."
+        ]
+      },
+      {
+        title: "2. Hak dan Kewajiban Warga Negara (UUD 1945)",
+        badge: "Konstitusi",
+        overview: "Mengkaji jaminan konstitusional hak dan kewajiban asasi warga negara dalam UUD NRI Tahun 1945.",
+        subpoints: [
+          "<strong>Pasal-Pasal Strategis:</strong> Analisis pasal hak dan kewajiban bela negara.",
+          "<strong>Kasus Pelanggaran:</strong> Upaya preventif dan represif penegakan hukum."
+        ]
+      },
+      {
+        title: "3. Demokrasi Pancasila & Dinamika Pelaksanaannya",
+        badge: "Demokrasi",
+        overview: "Mengevaluasi praktik kehidupan berdemokrasi di Indonesia dari masa ke masa.",
+        subpoints: [
+          "<strong>Prinsip Demokrasi Pancasila:</strong> Musyawarah mufakat dan pemilu Luber Jurdil."
+        ]
+      },
+      {
+        title: "4. Sistem Hukum dan Peradilan di Indonesia",
+        badge: "Hukum",
+        overview: "Memahami perlindungan dan penegakan hukum demi terciptanya keadilan sosial.",
+        subpoints: [
+          "<strong>Peran Lembaga Peradilan:</strong> MA, MK, dan KY."
+        ]
+      },
+      {
+        title: "5. Peran Indonesia dalam Perdamaian Dunia",
+        badge: "Hub. Internasional",
+        overview: "Menelaah politik luar negeri bebas aktif Indonesia.",
+        subpoints: [
+          "<strong>Kontribusi Nyata:</strong> Misi Pasukan Perdamaian PBB (Garuda) dan KAA."
+        ]
+      },
+      {
+        title: "6. Ancaman terhadap Integrasi Nasional",
+        badge: "Ketahanan",
+        overview: "Mengidentifikasi ATHG di bidang Ipoleksosbudhankam.",
+        subpoints: [
+          "<strong>Ancaman Militer & Nir-Militer:</strong> Radikalisme dan disinformasi digital."
+        ]
+      },
+      {
+        title: "7. Strategi Mengatasi Ancaman & Bela Negara",
+        badge: "Bela Negara",
+        overview: "Merumuskan strategi pertahanan negara melalui Sishankamrata.",
+        subpoints: [
+          "<strong>Partisipasi Warga Negara:</strong> Pengabdian sesuai profesi."
+        ]
+      },
+      {
+        title: "8. Persatuan dan Kesatuan Bangsa dalam NKRI",
+        badge: "Wasantara",
+        overview: "Memahami dinamika persatuan bangsa dan menangkal etnosentrisme.",
+        subpoints: [
+          "<strong>Semangat Kebangsaan:</strong> Bhinneka Tunggal Ika."
         ]
       }
     ];
@@ -840,6 +902,9 @@
       } else if (currentSubject === "paibp") {
         titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
         renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
+      } else if (currentSubject === "ppkn") {
+        titleEl.textContent = "KISI-KISI ASAS PENDIDIKAN PANCASILA KELAS XII";
+        renderGroupedKisi(listEl, KISI_PPKN_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -847,7 +912,7 @@
     };
 
     // =========================================================================
-    // QUESTION BANKS (3x LIPAT PER PAKET -> 150+ VARIAN ANTI-ULANG)
+    // QUESTION BANKS (LENGKAP SEMUA MAPEL)
     // =========================================================================
     const CORE_QUESTIONS_BINDO = [
       {
@@ -862,416 +927,7 @@
         ],
         ans: 0,
         whyRight: "Kalimat pertama menjadi kalimat utama yang menegaskan syarat pemerataan infrastruktur dalam transformasi digital pendidikan.",
-        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru, bukan sekadar gawai siswa.", 3: "Bertentangan dengan isi teks yang mendorong pemerataan hingga wilayah tertinggal." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "(1) Badan Pusat Statistik mencatat tingkat pengangguran terbuka lulusan perguruan tinggi mencapai 5,2 persen pada tahun lalu. (2) Kondisi ini seharusnya menjadi alarm keras bagi penyelenggara pendidikan tinggi. (3) Kurikulum kampus perlu segera diselaraskan dengan kebutuhan industri modern. (4) Tanpa pembaruan metode praktik, lulusan sarjana akan kesulitan bersaing di pasar kerja.",
-        q: "Kalimat yang berupa fakta dalam kutipan teks editorial di atas ditandai oleh nomor...",
-        opts: ["(1)", "(2)", "(3)", "(4)"],
-        ans: 0,
-        whyRight: "Kalimat (1) memuat data objektif dari Badan Pusat Statistik (5,2 persen) yang dapat dibuktikan kebenarannya.",
-        wrongDiag: { 1: "Menggunakan kata 'seharusnya' yang merupakan opini redaksi.", 2: "Berisi saran/rekomendasi subjektif.", 3: "Berupa prediksi atau pandangan penulis." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Kenaikan harga bahan pangan pokok menjelang hari besar keagamaan selalu berulang setiap tahun. Pemerintah daerah beserta tim pengendali inflasi semestinya tidak hanya bertindak sebagai pemadam kebakaran saat harga sudah melonjak, melainkan menjaga rantai pasok sejak masa tanam.",
-        q: "Pihak yang dituju oleh kritik redaksi dalam kutipan teks editorial tersebut adalah...",
-        opts: [
-          "Pemerintah daerah dan tim pengendali inflasi",
-          "Para petani dan distributor pupuk subsidi",
-          "Pedagang pasar tradisional dan konsumen rumah tangga",
-          "Pelaku impor bahan pangan antarnegara"
-        ],
-        ans: 0,
-        whyRight: "Teks secara eksplisit menyebut 'Pemerintah daerah beserta tim pengendali inflasi' sebagai pihak yang diharapkan menjaga rantai pasok.",
-        wrongDiag: { 1: "Petani bukan subjek yang dikritik.", 2: "Pedagang dan konsumen tidak disasar sebagai pengambil kebijakan.", 3: "Importir tidak dibahas dalam teks." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Kebijakan pembatasan kendaraan bermotor pribadi di pusat kota memang menuai keluhan dari sebagian pengguna jalan. Namun, langkah tegas tersebut mutlak diperlukan demi menekan polusi udara yang kian mengancam kesehatan warga serta mendorong peralihan ke transportasi publik.",
-        q: "Keberpihakan penulis dalam kutipan teks editorial di atas ditujukan kepada...",
-        opts: [
-          "Kebijakan pembatasan kendaraan pribadi demi kesehatan publik dan transportasi massal",
-          "Pengguna kendaraan pribadi yang merasa terganggu mobilitasnya",
-          "Produsen otomotif yang terdampak penurunan penjualan kendaraan",
-          "Pengelola jalan tol di kawasan penyangga ibu kota"
-        ],
-        ans: 0,
-        whyRight: "Penulis menggunakan frasa 'langkah tegas tersebut mutlak diperlukan' yang menunjukkan dukungan penuh pada kebijakan pembatasan kendaraan demi kesehatan warga.",
-        wrongDiag: { 1: "Keluhan pengguna jalan hanya dijadikan latar kontras sebelum penulis menyatakan dukungannya.", 2: "Tidak dibahas dalam paragraf.", 3: "Tidak relevan dengan isi kutipan." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Dengan demikian, sinergi antara pemerintah, pelaku usaha, dan masyarakat menjadi kunci utama pengelolaan sampah perkotaan. Pengurangan sampah dari sumbernya harus dimulai hari ini agar bencana lingkungan tidak diwariskan kepada generasi mendatang.",
-        q: "Berdasarkan struktur teks editorial, paragraf tersebut termasuk bagian...",
-        opts: [
-          "Penegasan ulang (reiteration)",
-          "Pengenalan isu (tesis)",
-          "Penyampaian argumen pendukung",
-          "Orientasi latar belakang peristiwa"
-        ],
-        ans: 0,
-        whyRight: "Konjungsi penyimpul 'Dengan demikian' serta ajakan akhir menegaskan kembali simpulan dan rekomendasi redaksi.",
-        wrongDiag: { 1: "Pengenalan isu berada di awal teks.", 2: "Argumen berisi paparan data/analisis sebelum simpulan.", 3: "Orientasi adalah struktur teks narasi/cerita sejarah, bukan editorial." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Maraknya pinjaman daring ilegal telah menjerat ribuan warga ke dalam lingkaran utang berbunga mencekik. Otoritas terkait harus bertindak cepat memberantas aplikasi bodong tersebut hingga ke akar-akarnya.",
-        q: "Kata 'bodong' dalam kutipan teks editorial tersebut merupakan contoh kaidah kebahasaan berupa...",
-        opts: [
-          "Kosakata populer yang komunikatif",
-          "Istilah teknis bidang perbankan syariah",
-          "Verba mental berimbuhan",
-          "Konjungsi kausalitas antarkalimat"
-        ],
-        ans: 0,
-        whyRight: "Teks editorial menggunakan kosakata populer (seperti 'bodong' yang bermakna ilegal/tidak resmi) agar mudah dipahami masyarakat luas.",
-        wrongDiag: { 1: "Bukan istilah teknis resmi perbankan.", 2: "'Bodong' adalah adjektiva (kata sifat), bukan verba.", 3: "Bukan kata penghubung." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Minimnya ruang terbuka hijau di kawasan industri berdampak langsung pada meningkatnya suhu udara perkotaan. Kondisi tersebut memicu tingginya konsumsi energi pendingin ruangan di perkantoran.",
-        q: "Frasa 'Kondisi tersebut' pada kalimat kedua merujuk pada...",
-        opts: [
-          "Minimnya ruang terbuka hijau yang berdampak pada meningkatnya suhu udara",
-          "Tingginya konsumsi energi pendingin ruangan",
-          "Pembangunan gedung perkantoran bertingkat",
-          "Penurunan kualitas udara di pedesaan"
-        ],
-        ans: 0,
-        whyRight: "Kata ganti penunjuk 'tersebut' merujuk pada peristiwa yang telah dijelaskan pada kalimat pertama.",
-        wrongDiag: { 1: "Ini adalah akibat dari 'kondisi tersebut', bukan rujukannya.", 2: "Tidak disebutkan secara spesifik.", 3: "Teks membahas kawasan industri/perkotaan, bukan pedesaan." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Banyak pelaku usaha mikro belum memanfaatkan pencatatan keuangan digital _____ kurangnya pendampingan literasi teknologi di tingkat kelurahan.",
-        q: "Konjungsi kausalitas yang paling tepat untuk melengkapi kalimat teks editorial di atas adalah...",
-        opts: ["akibat", "sehingga", "meskipun", "melainkan"],
-        ans: 0,
-        whyRight: "Klausa kedua menyatakan penyebab ('kurangnya pendampingan'), sehingga konjungsi kausalitas sebab yang tepat adalah 'akibat'.",
-        wrongDiag: { 1: "'Sehingga' digunakan untuk menyatakan akibat, bukan sebab.", 2: "'Meskipun' adalah konjungsi konsesif/pertentangan.", 3: "'Melainkan' adalah konjungsi korelatif pertentangan." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "Masyarakat sangat menyayangkan lambannya perbaikan tanggul sungai yang jebol sejak bulan lalu.",
-        q: "Kata 'menyayangkan' dalam kalimat di atas termasuk jenis...",
-        opts: [
-          "Verba mental (kata kerja yang menyatakan persepsi/afeksi)",
-          "Verba material (kata kerja tindakan fisik)",
-          "Verba relasional (kata kerja penghubung)",
-          "Adverbia frekuentatif"
-        ],
-        ans: 0,
-        whyRight: "'Menyayangkan' menggambarkan respons batin/perasaan subjek sehingga dikategorikan sebagai verba mental.",
-        wrongDiag: { 1: "Verba material berupa tindakan fisik yang tampak, seperti 'memperbaiki' atau 'menggali'.", 2: "Verba relasional seperti 'adalah', 'merupakan', 'memiliki'.", 3: "Bukan kata keterangan frekuensi." }
-      },
-      {
-        topic: "TEKS EDITORIAL",
-        passage: "(1) Banjir bandang kembali merendam ratusan rumah warga di bantaran sungai. (2) Sudah berapa kali peringatan dini disampaikan kepada pengembang kawasan hulu? (3) Alih fungsi lahan resapan air terus berlangsung tanpa pengawasan ketat. (4) Kini warga harus menanggung kerugian material yang tidak sedikit.",
-        q: "Kalimat retoris dalam kutipan teks editorial di atas ditunjukkan oleh nomor...",
-        opts: ["(2)", "(1)", "(3)", "(4)"],
-        ans: 0,
-        whyRight: "Kalimat (2) berbentuk pertanyaan yang tidak memerlukan jawaban langsung, melainkan menggugah kesadaran pembaca.",
-        wrongDiag: { 1: "Kalimat berita/deklaratif biasa.", 2: "Pernyataan fakta/kritik langsung.", 3: "Kalimat berita tentang dampak banjir." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
-        q: "Nilai kehidupan yang paling menonjol dalam kutipan novel tersebut adalah...",
-        opts: [
-          "Nilai sosial (kepedulian dan kedermawanan terhadap sesama)",
-          "Nilai budaya (pelestarian adat panen raya)",
-          "Nilai estetika (keindahan alam pedesaan)",
-          "Nilai politik (kepemimpinan kepala kampung)"
-        ],
-        ans: 0,
-        whyRight: "Tindakan Pak Harun berbagi hasil panen kepada warga kurang mampu mencerminkan kepedulian sosial.",
-        wrongDiag: { 1: "Bukan ritual adat tertentu.", 2: "Tidak menonjolkan deskripsi keindahan alam.", 3: "Tidak berkaitan dengan kekuasaan politik." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Raka menatap piala perak di atas mejanya dengan perasaan hampa. Kemenangan yang diraihnya lewat jalan pintas menyontek justru merampas ketenangan tidurnya setiap malam.",
-        q: "Amanat yang dapat dipetik dari kutipan novel tersebut adalah...",
-        opts: [
-          "Kejujuran jauh lebih berharga daripada kemenangan yang diperoleh dengan kecurangan.",
-          "Piala kejuaraan merupakan satu-satunya tolok ukur keberhasilan siswa.",
-          "Setiap kompetisi menuntut peserta melakukan segala cara demi juara.",
-          "Rasa bersalah akan hilang seiring bertambahnya koleksi penghargaan."
-        ],
-        ans: 0,
-        whyRight: "Kutipan menunjukkan bahwa keberhasilan tanpa kejujuran tidak mendatangkan kebahagiaan maupun ketenangan batin.",
-        wrongDiag: { 1: "Bertentangan dengan isi cerita.", 2: "Justru dikritik dalam kutipan.", 3: "Dalam teks rasa bersalah justru terus menghantui tokoh." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Setiap kali rapat warga berlangsung, suara Bang Joni selalu menggelegar memotong pembicaraan orang lain. Tangannya tak segan menggebrak meja apabila usulnya tidak langsung disetujui.",
-        q: "Watak tokoh Bang Joni beserta teknik penggambarannya dalam kutipan tersebut adalah...",
-        opts: [
-          "Emosional dan otoriter — digambarkan secara dramatik melalui perilaku dan tindakan tokoh",
-          "Penyabar dan bijaksana — digambarkan secara analitik langsung oleh pengarang",
-          "Pemalu dan ragu-ragu — digambarkan melalui dialog antartokoh",
-          "Rendah hati dan pemaaf — digambarkan melalui lingkungan tempat tinggal"
-        ],
-        ans: 0,
-        whyRight: "Tindakan memotong pembicaraan dan menggebrak meja menunjukkan sifat emosional/otoriter melalui teknik dramatik (perilaku tokoh).",
-        wrongDiag: { 1: "Bertentangan dengan tindakan menggebrak meja.", 2: "Bukan sifat pemalu.", 3: "Tidak menggambarkan kerendahan hati." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Lampu-lampu peron stasiun mulai temaram ketika kereta terakhir menuju Yogyakarta perlahan meninggalkan jalur tiga. Hawa dingin selepas hujan membuat beberapa penumpang merapatkan jaketnya di bangku tunggu yang lengang.",
-        q: "Latar tempat dan suasana yang tergambar dalam kutipan novel tersebut adalah...",
-        opts: [
-          "Peron stasiun kereta api dengan suasana sunyi dan dingin",
-          "Terminal bus antarkota dengan suasana riuh rendah",
-          "Pelabuhan penyeberangan pada siang hari yang terik",
-          "Ruang tunggu bandara yang padat oleh wisatawan"
-        ],
-        ans: 0,
-        whyRight: "Frasa 'peron stasiun', 'kereta terakhir', 'bangku tunggu yang lengang', dan 'hawa dingin' menegaskan latar stasiun dengan suasana sepi/dingin.",
-        wrongDiag: { 1: "Bukan terminal bus maupun suasana riuh.", 2: "Bukan pelabuhan dan bukan siang terik.", 3: "Bukan bandara yang padat." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Aku melangkah pelan menyusuri lorong sekolah yang sepi, menggenggam amplop pengumuman beasiswa dengan jantung berdebar kencang. Aku tak tahu bahwa di balik pintu ruang guru, Pak Darma telah tersenyum bangga menanti kedatanganku.",
-        q: "Sudut pandang yang digunakan pengarang dalam kutipan novel tersebut adalah...",
-        opts: [
-          "Orang pertama pelaku utama",
-          "Orang ketiga serba tahu",
-          "Orang ketiga pengamat terbatas",
-          "Orang kedua campuran"
-        ],
-        ans: 0,
-        whyRight: "Penggunaan kata ganti 'Aku' sebagai pusat cerita yang mengalami peristiwa secara langsung menandakan sudut pandang orang pertama pelaku utama.",
-        wrongDiag: { 1: "Orang ketiga menggunakan nama tokoh atau 'ia/dia'.", 2: "Tidak menggunakan kata ganti orang ketiga.", 3: "Bukan sudut pandang orang kedua." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Angin malam berbisik lirih di sela-sela daun bambu, seolah ikut menghibur hati Laras yang sedang dirundung duka.",
-        q: "Majas yang dominan digunakan dalam kutipan novel di atas adalah...",
-        opts: ["Personifikasi", "Hiperbola", "Litotes", "Ironi"],
-        ans: 0,
-        whyRight: "Majas personifikasi melekatkan sifat atau tindakan manusia ('berbisik lirih', 'menghibur') pada benda mati ('angin malam').",
-        wrongDiag: { 1: "Hiperbola melebih-lebihkan kenyataan.", 2: "Litotes merendahkan diri.", 3: "Ironi berupa sindiran halus berkebalikan." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Di era ketika orang-orang lebih sibuk memotret makanan daripada menyapa teman semeja, Nirmala memilih menyimpan ponselnya di dalam tas setiap kali berkumpul bersama keluarga.",
-        q: "Keterkaitan isi kutipan novel tersebut dengan kehidupan masyarakat saat ini adalah...",
-        opts: [
-          "Fenomena phubbing (mengabaikan lawan bicara demi gawai) saat berkumpul bersama",
-          "Larangan penggunaan kamera digital di restoran modern",
-          "Menurunnya minat masyarakat terhadap kuliner tradisional",
-          "Kewajiban membawa tas berukuran besar saat bepergian"
-        ],
-        ans: 0,
-        whyRight: "Kutipan menyoroti kebiasaan modern orang yang lebih fokus pada ponsel/media sosial dibanding interaksi tatap muka.",
-        wrongDiag: { 1: "Bukan aturan larangan restoran.", 2: "Tidak membahas jenis kuliner.", 3: "Bukan inti persoalan cerita." }
-      },
-      {
-        topic: "NOVEL & SASTRA",
-        passage: "Sejak dipercaya mengelola koperasi desa, namanya menjadi buah bibir warga karena kejujuran dan transparansi laporan keuangannya.",
-        q: "Makna ungkapan 'buah bibir' dalam kalimat tersebut adalah...",
-        opts: [
-          "Bahan pembicaraan orang banyak",
-          "Pemicu perselisihan antarwarga",
-          "Sasaran fitnah yang merugikan",
-          "Pemimpin yang ditakuti masyarakat"
-        ],
-        ans: 0,
-        whyRight: "Ungkapan 'buah bibir' bermakna topik atau bahan pembicaraan masyarakat luas.",
-        wrongDiag: { 1: "Bukan pemicu konflik.", 2: "Tidak bermakna fitnah.", 3: "Bukan bermakna ditakuti." }
-      },
-      {
-        topic: "TEKS CERITA SEJARAH",
-        passage: "Kala itu, tahun 1945, berita kekalahan Jepang atas Sekutu mulai tersebar secara sembunyi-sembunyi di kalangan pemuda Menteng 31. Ketegangan menyelimuti ruang diskusi ketika golongan muda mendesak agar proklamasi kemerdekaan segera dikumandangkan tanpa menunggu janji Panitia Persiapan Kemerdekaan Indonesia.",
-        q: "Berdasarkan struktur teks cerita sejarah, kutipan tersebut merupakan bagian...",
-        opts: [
-          "Pengungkapan peristiwa (sequence of events)",
-          "Resolusi penyelesaian konflik",
-          "Koda penutup amanat sejarah",
-          "Abstraksi ringkasan akhir"
-        ],
-        ans: 0,
-        whyRight: "Paragraf memaparkan peristiwa awal yang memicu rangkaian ketegangan menjelang peristiwa Rengasdengklok dan Proklamasi.",
-        wrongDiag: { 1: "Konflik baru dimulai, belum selesai.", 2: "Koda berada di akhir cerita.", 3: "Abstraksi bukan struktur utama teks cerita sejarah." }
-      },
-      {
-        topic: "TEKS CERITA SEJARAH",
-        passage: "_____ pasukan Diponegoro berhasil memukul mundur barisan lawan di Selarong, strategi perang gerilya pun segera disusun untuk memperluas wilayah pertahanan.",
-        q: "Konjungsi temporal yang paling tepat untuk melengkapi bagian rumpang teks cerita sejarah di atas adalah...",
-        opts: ["Setelah", "Sebab", "Padahal", "Kecuali"],
-        ans: 0,
-        whyRight: "Konjungsi temporal 'Setelah' menunjukkan urutan waktu antara keberhasilan di Selarong dan penyusunan strategi berikutnya.",
-        wrongDiag: { 1: "Konjungsi kausalitas.", 2: "Konjungsi pertentangan.", 3: "Konjungsi pengecualian." }
-      },
-      {
-        topic: "TEKS CERITA SEJARAH",
-        passage: "Pada masa silam, pelabuhan Sunda Kelapa telah ramai disinggahi kapal-kapal dagang dari Gujarat dan Tiongkok yang membawa rempah-rempah serta porselen.",
-        q: "Frasa yang menunjukkan ciri kebahasaan makna lampau dalam kutipan tersebut adalah...",
-        opts: [
-          "Pada masa silam ... telah",
-          "kapal-kapal dagang",
-          "dari Gujarat dan Tiongkok",
-          "rempah-rempah serta porselen"
-        ],
-        ans: 0,
-        whyRight: "Keterangan waktu 'Pada masa silam' dan kata 'telah' secara jelas menandai peristiwa yang terjadi di masa lampau.",
-        wrongDiag: { 1: "Frasa nomina biasa.", 2: "Keterangan asal tempat.", 3: "Objek komoditas perdagangan." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Perhatikan bagian-bagian surat lamaran pekerjaan berikut:\n(1) Salam pembuka\n(2) Lampiran dan hal\n(3) Alamat surat\n(4) Tempat dan tanggal pembuatan surat\n(5) Isi surat\n(6) Salam penutup, tanda tangan, dan nama terang",
-        q: "Urutan sistematika surat lamaran pekerjaan yang tepat adalah...",
-        opts: [
-          "(4) - (2) - (3) - (1) - (5) - (6)",
-          "(2) - (4) - (3) - (1) - (5) - (6)",
-          "(4) - (3) - (2) - (1) - (5) - (6)",
-          "(3) - (4) - (2) - (1) - (5) - (6)"
-        ],
-        ans: 0,
-        whyRight: "Sistematika baku diawali tempat & tanggal surat (4), lampiran & hal (2), alamat surat (3), salam pembuka (1), isi (5), lalu penutup (6).",
-        wrongDiag: { 1: "Tempat dan tanggal surat mendahului lampiran & hal.", 2: "Lampiran dan hal ditulis sebelum alamat surat.", 3: "Alamat surat tidak diletakkan paling atas." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Cermati penulisan alamat surat berikut:\nKepada Yth. Bapak Kepala Bagian Personalia\nPT. Nusantara Jaya Abadi\nJl. Diponegoro No. 45\nYogyakarta.",
-        q: "Perbaikan penulisan alamat surat lamaran pekerjaan tersebut agar sesuai kaidah bahasa Indonesia baku adalah...",
-        opts: [
-          "Yth. Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJalan Diponegoro 45\nYogyakarta",
-          "Kepada Yth. Kepala Bagian Personalia\nPT. Nusantara Jaya Abadi\nJln. Diponegoro No. 45\nYogyakarta.",
-          "Yth. Bapak Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJl. Diponegoro No. 45\nYogyakarta.",
-          "Kepada Kepala Bagian Personalia\nPT Nusantara Jaya Abadi\nJalan Diponegoro No. 45\nYogyakarta"
-        ],
-        ans: 0,
-        whyRight: "Kata 'Kepada' dihilangkan jika sudah memakai 'Yth.', sapaan 'Bapak' tidak diikuti jabatan, 'PT' tanpa tanda titik, 'Jalan' tidak disingkat, dan tidak diakhiri tanda titik.",
-        wrongDiag: { 1: "Masih memakai 'Kepada' bersama 'Yth.', 'PT.' bertitik, dan 'Jln.' disingkat.", 2: "Sapaan 'Bapak' sebelum jabatan tidak baku dan 'Jl.' disingkat.", 3: "Penulisan 'No.' dalam alamat surat sebaiknya dihilangkan." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Berdasarkan iklan lowongan pekerjaan yang dimuat di harian Kompas pada 10 November 2026, PT Cakrawala Media membutuhkan tenaga analis data lulusan S-1 Statistika.",
-        q: "Kalimat pembuka surat lamaran pekerjaan yang paling tepat berdasarkan ilustrasi tersebut adalah...",
-        opts: [
-          "Sehubungan dengan iklan lowongan pekerjaan yang dimuat di harian Kompas, 10 November 2026, saya mengajukan lamaran pekerjaan sebagai analis data di perusahaan yang Bapak/Ibu pimpin.",
-          "Dengan ini saya melamar kerja di perusahaan Bapak karena saya melihat iklan di koran Kompas kemarin.",
-          "Melalui surat ini saya bermaksud ingin melamar pekerjaan sebagai analis data sesuai iklan Kompas.",
-          "Berdasarkan iklan Kompas, maka dengan ini perkenankanlah saya untuk mengajukan lamaran kerja."
-        ],
-        ans: 0,
-        whyRight: "Kalimat mencantumkan sumber informasi secara spesifik (harian Kompas, tanggal), posisi yang dilamar, serta menggunakan diksi baku dan santun.",
-        wrongDiag: { 1: "Kurang formal dan tidak menyebut tanggal iklan secara jelas.", 2: "Terdapat pleonasme 'bermaksud ingin'.", 3: "Penggunaan kata 'maka' setelah 'berdasarkan' membuat kalimat tidak baku." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Cermati penulisan pemerian identitas pelamar berikut:\nAdapun identitas diri saya adalah sebagai berikut:\nNama : Dimas Pratama\nTempat, tanggal lahir : Sleman, 14 Agustus 2004\nPendidikan terakhir : S-1 Teknik Informatika\nAlamat : Jalan Kaliurang Km 10, Sleman",
-        q: "Perbaikan penulisan pemerian identitas diri di atas sesuai EYD V adalah...",
-        opts: [
-          "Mengubah huruf awal 'Nama, Tempat, Pendidikan, Alamat' menjadi huruf kecil semua (nama, tempat, pendidikan, alamat).",
-          "Mengganti tanda koma setelah kata 'Sleman' menjadi tanda garis miring (/).",
-          "Menulis kata 'S-1 Teknik Informatika' seluruhnya dengan huruf kapital.",
-          "Menambahkan tanda titik di setiap akhir baris pemerian."
-        ],
-        ans: 0,
-        whyRight: "Karena pemerian merupakan kelanjutan kalimat sebelumnya yang diakhiri tanda titik dua (:), awal tiap rincian ditulis dengan huruf kecil.",
-        wrongDiag: { 1: "Pemisah tempat dan tanggal lahir yang baku adalah tanda koma (,).", 2: "Nama program studi ditulis kapital di awal kata saja.", 3: "Pemerian rincian sebelum baris terakhir tidak diakhiri titik." }
-      },
-      {
-        topic: "SURAT LAMARAN KERJA",
-        passage: "Cermati kalimat penutup surat lamaran berikut:\n'Atas perhatiannya, saya ucapkan banyak-banyak terima kasih.'",
-        q: "Perbaikan kalimat penutup surat lamaran pekerjaan tersebut agar baku dan efektif adalah...",
-        opts: [
-          "Atas perhatian Bapak/Ibu, saya mengucapkan terima kasih.",
-          "Atas perhatiannya, saya haturkan beribu-ribu terima kasih.",
-          "Atas perhatian daripada Bapak/Ibu, saya ucapkan terima kasih.",
-          "Atas perhatian Bapak/Ibu sekalian, kami ucapkan terima kasih banyak."
-        ],
-        ans: 0,
-        whyRight: "Kata ganti '-nya' diganti sapaan hormat 'Bapak/Ibu', bentuk pasif 'saya ucapkan' diperbaiki menjadi aktif 'saya mengucapkan', dan menghilangkan bentuk berlebihan 'banyak-banyak'.",
-        wrongDiag: { 1: "Masih memakai '-nya' dan hiperbola 'beribu-ribu'.", 2: "Kata 'daripada' tidak tepat untuk menyatakan kepemilikan/tujuan.", 3: "Pelamar individu memakai kata ganti 'saya', bukan 'kami'." }
-      },
-      {
-        topic: "KRITIK & ESAI",
-        passage: "Teks 1: Novel 'Laskar Pelangi' karya Andrea Hirata berhasil memadukan kekayaan lokalitas Belitung dengan narasi perjuangan pendidikan yang menyentuh. Namun, pada beberapa bagian pertengahan, alur terasa melambat karena deskripsi tokoh yang terlalu berulang.\nTeks 2: Pendidikan sejatinya bukan sekadar perlombaan menghafal rumus di ruang kelas. Di tengah derasnya arus otomatisasi, sekolah perlu kembali menjadi ruang menumbuhkan empati dan nalar kritis anak bangsa.",
-        q: "Perbedaan mendasar antara Teks 1 dan Teks 2 adalah...",
-        opts: [
-          "Teks 1 merupakan kritik sastra karena menilai keunggulan dan kelemahan karya sastra secara objektif, sedangkan Teks 2 merupakan esai karena membahas fenomena umum dari sudut pandang pribadi penulis.",
-          "Teks 1 adalah esai ilmiah, sedangkan Teks 2 adalah resensi buku pelajaran.",
-          "Teks 1 bersifat subjektif tanpa objek kajian, sedangkan Teks 2 mengulas struktur intrinsik novel.",
-          "Teks 1 dan Teks 2 sama-sama merupakan teks berita faktual."
-        ],
-        ans: 0,
-        whyRight: "Kritik sastra berfokus pada penilaian karya sastra tertentu beserta kelebihan/kekurangannya, sementara esai mengulas persoalan umum secara reflektif.",
-        wrongDiag: { 1: "Terbalik antara kritik sastra dan esai.", 2: "Justru Teks 1 yang memiliki objek karya sastra spesifik.", 3: "Keduanya bukan teks berita." }
-      },
-      {
-        topic: "KRITIK & ESAI",
-        passage: "Dalam kumpulan puisi tersebut, penyair menunjukkan kepekaan tinggi menangkap kegelisahan masyarakat urban. Pilihan diksinya terasa segar dan tidak klise, meskipun beberapa bait penutup terkesan terburu-buru mengakhiri ketegangan imaji.",
-        q: "Pernyataan yang tepat mengenai kutipan kritik sastra di atas adalah...",
-        opts: [
-          "Kritikus memberikan penilaian berimbang berupa apresiasi diksi sekaligus catatan perbaikan pada bagian penutup puisi.",
-          "Kritikus menolak seluruh isi kumpulan puisi karena dianggap tidak bermutu.",
-          "Penulis hanya meringkas biografi penyair tanpa menilai isi karya.",
-          "Kutipan tersebut berisi promosi penjualan buku di toko daring."
-        ],
-        ans: 0,
-        whyRight: "Kutipan memuat apresiasi ('kepekaan tinggi', 'diksi segar') sekaligus kritik konstruktif ('bait penutup terkesan terburu-buru').",
-        wrongDiag: { 1: "Tidak menolak seluruh isi karya.", 2: "Tidak membahas biografi penyair.", 3: "Bukan iklan promosi." }
-      },
-      {
-        topic: "MENYUNTING KEBAHASAAN",
-        passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
-        q: "Penulisan huruf kapital dan gabungan kata yang tepat sesuai EYD Edisi V untuk kalimat tersebut adalah...",
-        opts: [
-          "Pada bulan November lalu, Gubernur Jawa Tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan November lalu, gubernur Jawa Tengah meresmikan jembatan penghubung antar-kabupaten yang melintasi sungai Serayu.",
-          "Pada Bulan November lalu, Gubernur Jawa Tengah meresmikan Jembatan penghubung antar kabupaten yang melintasi Sungai Serayu.",
-          "Pada bulan november lalu, Gubernur Jawa tengah meresmikan jembatan penghubung antarkabupaten yang melintasi Sungai serayu."
-        ],
-        ans: 0,
-        whyRight: "Nama bulan (November), jabatan yang diikuti nama wilayah (Gubernur Jawa Tengah), dan nama geografi (Sungai Serayu) diawali huruf kapital; bentuk terikat 'antar-' ditulis serangkai (antarkabupaten).",
-        wrongDiag: { 1: "'Gubernur' dan 'Sungai' harus kapital karena diikuti nama diri, dan 'antarkabupaten' tanpa tanda hubung.", 2: "Kata 'bulan' dan 'jembatan' tidak diikuti nama diri sehingga ditulis huruf kecil.", 3: "'November', 'Tengah', dan 'Serayu' wajib diawali huruf kapital." }
-      },
-      {
-        topic: "MENYUNTING KEBAHASAAN",
-        passage: "Cermati kalimat berikut:\n'Meskipun sudah dilakukan sosialisasi secara intensif, namun masih banyak warga yang belum memahami sistem pemilahan sampah organik dan anorganik.'",
-        q: "Perbaikan kalimat di atas agar menjadi kalimat efektif adalah...",
-        opts: [
-          "Menghilangkan kata 'namun' karena sudah menggunakan konjungsi intrakalimat 'Meskipun'.",
-          "Mengganti kata 'intensif' menjadi 'insentif'.",
-          "Menambahkan kata 'tetapi' setelah tanda koma.",
-          "Mengubah kata 'memahami' menjadi 'memahamkan'."
-        ],
-        ans: 0,
-        whyRight: "Penggunaan dua konjungsi pertentangan ('Meskipun' dan 'namun') dalam satu kalimat majemuk bertingkat menyebabkan kerancuan struktur.",
-        wrongDiag: { 1: "'Intensif' (sungguh-sungguh) sudah tepat, sedangkan 'insentif' berarti bonus/perangsang.", 2: "Menambah 'tetapi' justru membuat kalimat tetap tidak efektif.", 3: "'Memahami' sudah tepat secara morfologis." }
-      },
-      {
-        topic: "MENYUNTING KEBAHASAAN",
-        passage: "Dalam kegiatan praktik lapangan tersebut, para mahasiswa diwajibkan _____ hasil observasi mereka secara _____ sebelum dipresentasikan.",
-        q: "Kata berimbuhan dan kata baku yang tepat untuk melengkapi kalimat di atas adalah...",
-        opts: [
-          "mengonsolidasikan — sistematis",
-          "mengkonsolidasikan — sistimatis",
-          "mengonsolidasi — sistematik",
-          "mengkonsolidasi — sistematis"
-        ],
-        ans: 0,
-        whyRight: "Kata dasar 'konsolidasi' berawal fonem /k/ yang diikuti vokal, sehingga luluh menjadi 'mengonsolidasikan'; kata baku yang sesuai KBBI adalah 'sistematis'.",
-        wrongDiag: { 1: "Fonem /k/ pada 'konsolidasi' harus luluh dan 'sistimatis' tidak baku.", 2: "Imbuhan '-kan' diperlukan untuk makna kausatif.", 3: "Fonem /k/ tidak diluluhkan." }
-      },
-      {
-        topic: "DAFTAR PUSTAKA & JUDUL",
-        passage: "Data buku:\nJudul buku: Pengantar Ilmu Sastra Modern\nPengarang: Prof. Dr. Hendra Wijaya\nTahun terbit: 2024\nKota terbit: Bandung\nPenerbit: Pustaka Cendekia",
-        q: "Penulisan daftar pustaka yang paling tepat berdasarkan data buku tersebut adalah...",
-        opts: [
-          "Wijaya, Hendra. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia.",
-          "Hendra Wijaya. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia.",
-          "Wijaya, Hendra. (2024). Pengantar Ilmu Sastra Modern. Pustaka Cendekia: Bandung.",
-          "Prof. Dr. Wijaya, Hendra. 2024. Pengantar Ilmu Sastra Modern. Bandung: Pustaka Cendekia."
-        ],
-        ans: 0,
-        whyRight: "Nama pengarang dibalik tanpa gelar akademik, diikuti tahun terbit, judul buku (dimiringkan dalam cetakan), kota terbit, tanda titik dua, dan nama penerbit.",
-        wrongDiag: { 1: "Nama pengarang belum dibalik.", 2: "Urutan penerbit dan kota terbit terbalik.", 3: "Gelar akademik (Prof. Dr.) tidak dicantumkan dalam daftar pustaka." }
+        wrongDiag: { 1: "Tidak membahas perbandingan guru kota besar.", 2: "Faktor yang disebut adalah jaringan internet dan pelatihan guru.", 3: "Bertentangan dengan isi teks." }
       }
     ];
 
@@ -1288,109 +944,7 @@
         ],
         ans: 0,
         whyRight: "Konflik utama muncul dari keserakahan dan rasa iri Bujang Beji yang meracuni sungai menggunakan akar tuba.",
-        wrongDiag: { 1: "Marubai tidak melarang temannya memancing.", 2: "Tidak ada larangan dari warga desa dalam teks.", 3: "Bukan disebabkan oleh bencana kekeringan." }
-      },
-      {
-        topic: "SENSORY DETAIL & FIGURATIVE",
-        passage: "The ancient banyan tree groaned beneath the howling midnight gale, its gnarled branches clawing desperately at the silver-streaked clouds.",
-        q: "Which literary device is predominantly used in the sentence above?",
-        opts: [
-          "Personification, by attributing human actions ('groaned', 'clawing') to a tree.",
-          "Hyperbole, by exaggerating the height of the clouds.",
-          "Simile, by comparing the wind to a wild animal using 'like'.",
-          "Irony, by describing a peaceful summer morning."
-        ],
-        ans: 0,
-        whyRight: "Majas personifikasi memberikan perilaku manusia ('groaned', 'clawing desperately') kepada pohon beringin.",
-        wrongDiag: { 1: "Tidak melebih-lebihkan tinggi awan.", 2: "Tidak menggunakan kata pembanding 'like' atau 'as'.", 3: "Suasana yang digambarkan adalah badai tengah malam, bukan pagi yang damai." }
-      },
-      {
-        topic: "CONDITIONAL SENTENCE (TYPE 3)",
-        passage: "",
-        q: "If Bujang Beji _____ offerings to the forest creatures earlier, they would not have gnawed down his giant Kumpang tree.",
-        opts: ["had given", "gives", "gave", "would give"],
-        ans: 0,
-        whyRight: "Conditional Sentence Type 3 menggunakan pola 'If + Past Perfect (had + V3), would have + V3'.",
-        wrongDiag: { 1: "Simple present digunakan untuk Type 1.", 2: "Simple past digunakan untuk Type 2.", 3: "'Would' tidak diletakkan di dalam klausa 'if'." }
-      },
-      {
-        topic: "EXPOSITION TEXT",
-        passage: "Social media platforms allow instant global connection. Moreover, small local businesses rely heavily on digital algorithms to reach international customers.",
-        q: "What is the grammatical function of 'Moreover' in the passage?",
-        opts: [
-          "An additive connective used to introduce a reinforcing argument.",
-          "A contrastive connective showing an opposite viewpoint.",
-          "A temporal connective indicating chronological order.",
-          "A conditional conjunction expressing requirement."
-        ],
-        ans: 0,
-        whyRight: "'Moreover' berfungsi sebagai konjungsi penambah (additive connective) untuk memperkuat argumen sebelumnya.",
-        wrongDiag: { 1: "Bukan konjungsi pertentangan seperti 'however'.", 2: "Bukan penanda urutan waktu.", 3: "Bukan kata hubung syarat." }
-      },
-      {
-        topic: "HORTATORY EXPOSITION",
-        passage: "Single-use plastic waste continues to choke marine ecosystems worldwide. Therefore, municipal governments must enforce strict bans on disposable plastic bags and incentivize reusable alternatives.",
-        q: "What distinguishes this excerpt as a Hortatory Exposition rather than an Analytical Exposition?",
-        opts: [
-          "It concludes with a strong recommendation ('must enforce') urging concrete action.",
-          "It narrates a chronological legend about ocean creatures.",
-          "It presents balanced pros and cons without taking any stance.",
-          "It describes the physical appearance of a specific beach resort."
-        ],
-        ans: 0,
-        whyRight: "Ciri khas Hortatory Exposition adalah bagian Recommendation yang mengajak/mendesak pembaca atau pemerintah melakukan tindakan ('must enforce').",
-        wrongDiag: { 1: "Bukan teks naratif legenda.", 2: "Menampilkan pro-kontra adalah ciri Discussion Text.", 3: "Bukan Descriptive Text." }
-      },
-      {
-        topic: "DISCUSSION TEXT",
-        passage: "Nihiwatu Resort offers pristine beaches and vital tourism revenue for local communities. Nevertheless, exorbitant room rates make it inaccessible for ordinary domestic travelers.",
-        q: "Why does the author use the transition word 'Nevertheless'?",
-        opts: [
-          "To shift smoothly from supporting arguments (pros) to opposing points (cons).",
-          "To prove that high room prices cause pristine beaches.",
-          "To add another economic benefit of luxury resorts.",
-          "To conclude the essay with a final neutral summary."
-        ],
-        ans: 0,
-        whyRight: "'Nevertheless' adalah contrast conjunction yang menghubungkan argumen pendukung (pro) dengan argumen penentang (kontra) dalam Discussion Text.",
-        wrongDiag: { 1: "Bukan hubungan sebab-akibat.", 2: "Kalimat kedua berisi kelemahan/kontra, bukan keuntungan tambahan.", 3: "Bukan kesimpulan akhir." }
-      },
-      {
-        topic: "REPORTED SPEECH",
-        passage: "Direct speech: The marine biologist warned, 'Coral bleaching will accelerate if ocean temperatures keep rising.'",
-        q: "Which sentence correctly transforms the statement into Reported Speech?",
-        opts: [
-          "The marine biologist warned that coral bleaching would accelerate if ocean temperatures kept rising.",
-          "The marine biologist warned that coral bleaching will accelerate if ocean temperatures keep rising.",
-          "The marine biologist warned that coral bleaching would accelerated if ocean temperatures kept rising.",
-          "The marine biologist warned that coral bleaching accelerates if ocean temperatures had kept rising."
-        ],
-        ans: 0,
-        whyRight: "Dalam Reported Speech dengan reporting verb lampau ('warned'), 'will' berubah menjadi 'would' dan 'keep' mundur menjadi 'kept'.",
-        wrongDiag: { 1: "Tenses belum mengalami backshift.", 2: "Setelah modal 'would' harus diikuti bare infinitive ('accelerate'), bukan V2/V3.", 3: "Perubahan tenses tidak konsisten." }
-      },
-      {
-        topic: "REVIEW TEXT & ANTONYM",
-        passage: "While the cinematography of the historical drama is breathtaking, the storyline feels overly convoluted during the second act, leaving viewers confused about the protagonist's true motives.",
-        q: "Which word is the closest antonym to the underlined concept 'convoluted' (extremely complex and confusing) in this context?",
-        opts: ["Straightforward", "Intricate", "Ambiguous", "Elaborate"],
-        ans: 0,
-        whyRight: "'Convoluted' berarti berbelit-belit/rumit, sehingga antonimnya adalah 'straightforward' (lugas, jelas, mudah diikuti).",
-        wrongDiag: { 1: "'Intricate' adalah sinonim (rumit).", 2: "'Ambiguous' bermakna multitafsir/membingungkan.", 3: "'Elaborate' bermakna terperinci/rumit." }
-      },
-      {
-        topic: "JOB APPLICATION & OFFERING HELP",
-        passage: "I am writing to express my keen interest in the Junior Software Engineer position advertised on your official career portal. Enclosed is my curriculum vitae detailing my experience in full-stack web development.",
-        q: "Which part of a Job Application Letter does this excerpt represent?",
-        opts: [
-          "Opening paragraph stating the position applied for and source of information",
-          "Closing paragraph requesting an interview schedule",
-          "Salutation and recipient's company address",
-          "List of professional references"
-        ],
-        ans: 0,
-        whyRight: "Paragraf ini menyatakan tujuan melamar posisi tertentu serta sumber informasi lowongan kerja.",
-        wrongDiag: { 1: "Permohonan wawancara biasanya berada di paragraf penutup.", 2: "Bukan salam pembuka maupun alamat tujuan.", 3: "Tidak mencantumkan daftar referensi." }
+        wrongDiag: { 1: "Marubai tidak melarang temannya.", 2: "Tidak ada larangan warga.", 3: "Bukan kekeringan." }
       }
     ];
 
@@ -1406,92 +960,25 @@
           "Kelompok masyarakat yang mengasingkan diri dari kehidupan sosial."
         ],
         ans: 0,
-        whyRight: "Ulul Albab adalah orang berakal sehat yang memadukan zikir (mengingat Allah) dan tafakur (berpikir kritis atas fenomena alam).",
-        wrongDiag: { 1: "Tidak hanya ibadah ritual tanpa berpikir.", 2: "Tidak terbatas pada astronom modern tanpa zikir.", 3: "Islam tidak mengajarkan pengasingan diri." }
-      },
+        whyRight: "Ulul Albab adalah orang berakal sehat yang memadukan zikir dan tafakur atas ciptaan Allah.",
+        wrongDiag: { 1: "Tidak hanya ritual.", 2: "Tidak terbatas astronom.", 3: "Islam tidak mengajarkan pengasingan." }
+      }
+    ];
+
+    const CORE_QUESTIONS_PPKN = [
       {
-        topic: "MUSYAWARAH & DEMOKRASI",
-        passage: "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ وَلَوْ كُنتَ فَظًّا غَلِيظَ الْقَلْبِ لَانفَضُّوا مِنْ حَوْلِكَ",
-        q: "Sikap utama yang diajarkan dalam Q.S. Ali-Imran ayat 159 saat menghadapi perbedaan pendapat adalah...",
+        topic: "PANCASILA IDEOLOGI TERBUKA",
+        passage: "Pancasila sebagai ideologi terbuka mampu menyesuaikan diri dengan perkembangan zaman tanpa harus kehilangan nilai dasar yang dianutnya.",
+        q: "Makna dari dimensi fleksibilitas dalam kedudukan Pancasila sebagai ideologi terbuka adalah...",
         opts: [
-          "Bersikap lemah lembut, pemaaf, memohonkan ampun, dan bermusyawarah.",
-          "Menolak dialog dan menjatuhkan sanksi berat bagi pihak yang berbeda.",
-          "Menyerahkan keputusan sepenuhnya pada kehendak pemimpin tunggal.",
-          "Menghindari pertemuan agar tidak terjadi perdebatan."
+          "Memiliki kemampuan untuk merangsang pengembangan pemikiran baru yang relevan tanpa mengubah nilai dasarnya.",
+          "Dapat diubah total susunan silanya sesuai dengan sistem pemerintahan.",
+          "Menolak segala bentuk pengaruh budaya asing secara mutlak.",
+          "Bersifat kaku dan mutlak dalam menjabarkan seluruh aturan."
         ],
         ans: 0,
-        whyRight: "Ayat memerintahkan kelembutan hati, saling memaafkan, istighfar, serta mengedepankan musyawarah mufakat.",
-        wrongDiag: { 1: "Nabi justru dilarang bersikap kasar dan keras hati.", 2: "Musyawarah mengutamakan kesepakatan bersama.", 3: "Bukan menghindari dialog." }
-      },
-      {
-        topic: "NAFSU & HARI AKHIR",
-        passage: "Dalam kajian tasawuf dan akhlak Islam, jiwa manusia memiliki tingkatan nafsu yang memengaruhi perilakunya dalam mempersiapkan kehidupan akhirat.",
-        q: "Tingkatan jiwa yang telah mencapai ketenangan sejati karena tunduk pada perintah Allah dan ridha atas ketetapan-Nya disebut...",
-        opts: [
-          "Nafsu Mutmainnah",
-          "Nafsu Ammarah",
-          "Nafsu Lawwamah",
-          "Nafsu Mulhimah"
-        ],
-        ans: 0,
-        whyRight: "Nafsu Mutmainnah (Q.S. Al-Fajr: 27) adalah jiwa yang tenang dan mantap dalam keimanan.",
-        wrongDiag: { 1: "Nafsu Ammarah mendorong pada keburukan.", 2: "Nafsu Lawwamah adalah jiwa yang sering menyesali kesalahannya.", 3: "Nafsu Mulhimah masih berada pada tahap menerima ilham kebaikan/keburukan." }
-      },
-      {
-        topic: "HUKUM WARIS ISLAM",
-        passage: "Seorang suami wafat meninggalkan harta warisan bersih sebesar Rp 24.000.000. Ahli waris yang ada terdiri atas seorang Istri dan seorang Anak Laki-laki.",
-        q: "Berapa bagian harta warisan yang diterima oleh sang Istri menurut ilmu faraid?",
-        opts: [
-          "Rp 3.000.000 (1/8 bagian karena pewaris memiliki anak)",
-          "Rp 6.000.000 (1/4 bagian)",
-          "Rp 12.000.000 (1/2 bagian)",
-          "Rp 4.000.000 (1/6 bagian)"
-        ],
-        ans: 0,
-        whyRight: "Karena pewaris meninggalkan keturunan (anak), bagian istri adalah 1/8 dari harta bersih (1/8 x Rp 24.000.000 = Rp 3.000.000), sedangkan sisanya menjadi hak anak laki-laki sebagai asabah.",
-        wrongDiag: { 1: "1/4 bagian hanya berlaku jika pewaris tidak memiliki anak/cucu.", 2: "1/2 bukan ketentuan bagian istri.", 3: "1/6 adalah bagian ayah/ibu." }
-      },
-      {
-        topic: "ETIKA KERJA & INTEGRITAS",
-        passage: "Sebagai pejabat pengadaan barang, Pak Rendra menolak pemberian parsel mewah dan sejumlah uang dari salah satu peserta tender agar keputusan pemenang tetap objektif.",
-        q: "Sikap Pak Rendra dalam perspektif etika kerja Islam mencerminkan...",
-        opts: [
-          "Menolak gratifikasi/risywah serta menjunjung tinggi amanah dan integritas",
-          "Sikap kaku yang menghambat hubungan kemitraan usaha",
-          "Penyalahgunaan wewenang dalam jabatan publik",
-          "Ketidakpedulian terhadap budaya saling memberi hadiah"
-        ],
-        ans: 0,
-        whyRight: "Hadiah yang diberikan kepada pejabat terkait wewenang jabatannya termasuk risywah/gratifikasi yang diharamkan dalam Islam.",
-        wrongDiag: { 1: "Justru menjaga keadilan kompetisi tender.", 2: "Bukan penyalahgunaan wewenang.", 3: "Hadiah yang memengaruhi keputusan jabatan dilarang syariat." }
-      },
-      {
-        topic: "MUNAKAHAT (PERNIKAHAN)",
-        passage: "Dalam pernikahan Islam, keberadaan calon suami, calon istri, wali nikah, dua orang saksi yang adil, serta ijab dan kabul harus terpenuhi secara sah.",
-        q: "Kelima unsur pokok tersebut dalam hukum fikih munakahat dinamakan...",
-        opts: [
-          "Rukun nikah",
-          "Sunah walimah",
-          "Syarat mahar",
-          "Khutbah nikah"
-        ],
-        ans: 0,
-        whyRight: "Rukun nikah terdiri dari lima unsur mutlak yang menentukan sah tidaknya akad pernikahan.",
-        wrongDiag: { 1: "Walimah adalah resepsi pernikahan setelah akad.", 2: "Mahar adalah pemberian wajib calon suami kepada istri.", 3: "Khutbah nikah bersifat sunah sebelum akad." }
-      },
-      {
-        topic: "SEJARAH ISLAM NUSANTARA",
-        passage: "Wali Songo menggunakan pendekatan seni budaya seperti wayang kulit, tembang macapat, serta akulturasi arsitektur masjid dalam menyebarkan ajaran tauhid di Pulau Jawa.",
-        q: "Faktor utama yang menyebabkan strategi dakwah Wali Songo mudah diterima masyarakat Nusantara adalah...",
-        opts: [
-          "Pendekatan dakwah damai, persuasif, dan menghargai kearifan lokal tanpa kekerasan",
-          "Penerapan kewajiban pajak tinggi bagi penduduk non-muslim",
-          "Penghapusan seluruh tradisi lokal secara paksa dalam waktu singkat",
-          "Monopoli jalur perdagangan rempah-rempah oleh para ulama"
-        ],
-        ans: 0,
-        whyRight: "Strategi kultural yang santun dan adaptif membuat Islam berkembang pesat secara damai di Nusantara.",
-        wrongDiag: { 1: "Tidak ada pemaksaan pajak.", 2: "Tradisi lokal diselaraskan dengan nilai tauhid, bukan dihapus paksa.", 3: "Bukan monopoli perdagangan." }
+        whyRight: "Dimensi fleksibilitas memberikan ruang bagi ideologi untuk senantiasa relevan menghadapi dinamika zaman.",
+        wrongDiag: { 1: "Nilai dasar tidak diubah.", 2: "Tidak menutup diri mutlak.", 3: "Ideologi terbuka bersifat dinamis." }
       }
     ];
 
@@ -1532,8 +1019,9 @@
     }
 
     const FULL_BANK_BINDO = buildExpandedBank(CORE_QUESTIONS_BINDO, "QBIND");
-    const FULL_BANK = buildExpandedBank(CORE_QUESTIONS_BING, "QBING");
+    const FULL_BANK_BING = buildExpandedBank(CORE_QUESTIONS_BING, "QBING");
     const FULL_BANK_PAIBP = buildExpandedBank(CORE_QUESTIONS_PAIBP, "QPAI");
+    const FULL_BANK_PPKN = buildExpandedBank(CORE_QUESTIONS_PPKN, "QPPKN");
 
     // =========================================================================
     // NAVIGATION & UI CONTROLLERS
@@ -1565,7 +1053,6 @@
       alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ").");
     };
 
-    // Auth & Profile
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
@@ -1655,15 +1142,13 @@
       else goHome();
     }
 
-    // =========================================================================
-    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER
-    // =========================================================================
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
 
-      let activeSourceBank = FULL_BANK;
+      let activeSourceBank = FULL_BANK_BING;
       if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
+      else if (currentSubject === "ppkn") activeSourceBank = FULL_BANK_PPKN;
 
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
@@ -1948,12 +1433,10 @@
     function getSubjectBadgeName(subj) {
       if (subj === "bindo") return "B. Indonesia";
       if (subj === "paibp") return "PAIBP";
+      if (subj === "ppkn") return "Pendidikan Pancasila";
       return "B. Inggris Lanjut";
     }
 
-    // =========================================================================
-    // HISTORY VIEW & PER-PROFILE DELETE / REMOVE FEATURE
-    // =========================================================================
     window.openHistoryView = function() {
       if (!activeUser) { openAuthModal("history"); return; }
       renderHistory();
@@ -2113,4 +1596,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-  </html>
+</html>
