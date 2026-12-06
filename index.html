@@ -22,8 +22,6 @@
       --warning-soft: #fffbeb;
       --danger: #dc2626;
       --danger-soft: #fef2f2;
-      --purple: #7c3aed;
-      --purple-soft: #f5f3ff;
       --text: #0f172a;
       --muted: #64748b;
       --border: #e2e8f0;
@@ -81,27 +79,29 @@
     .hero h1 { font-size: 28px; font-weight: 900; color: var(--primary); margin-bottom: 8px; }
     .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
 
-    .menu-stack { display: flex; flex-direction: column; gap: 14px; }
+    .menu-stack { display: flex; flex-direction: column; gap: 12px; }
     .menu-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
+      padding: 18px 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow);
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      transition: transform 0.15s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease;
     }
+    .menu-card:hover { border-color: var(--accent); }
     .menu-card:active { transform: scale(0.985); }
     .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
     .menu-card.primary-card p { color: #cbd5e1; }
     .menu-icon {
-      width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
-      font-size: 22px; flex-shrink: 0; background: rgba(255,255,255,0.14);
+      width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+      font-size: 20px; flex-shrink: 0; background: rgba(255,255,255,0.14);
     }
     .menu-card:not(.primary-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
     .menu-card:not(.primary-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
     .menu-card:not(.primary-card) .menu-icon.red { background: var(--danger-soft); color: var(--danger); }
+    .menu-card:not(.primary-card) .menu-icon.green { background: var(--success-soft); color: var(--success); }
     .menu-info { flex: 1; }
-    .menu-info h2 { font-size: 18px; font-weight: 800; margin-bottom: 3px; }
-    .menu-info p { font-size: 13px; color: var(--muted); }
-    .chevron { font-size: 20px; opacity: 0.7; font-weight: 700; }
+    .menu-info h2 { font-size: 16.5px; font-weight: 800; line-height: 1.3; }
+    .menu-info p { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .chevron { font-size: 20px; opacity: 0.65; font-weight: 700; }
 
     .resume-card {
       background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: var(--radius);
@@ -123,14 +123,14 @@
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
     }
-    .panel-title { font-size: 17.5px; font-weight: 800; }
+    .panel-title { font-size: 17px; font-weight: 800; }
     .btn-back {
       background: #f1f5f9; border: 1px solid var(--border); color: var(--text);
       padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
 
     /* Subject Hub */
-    .subject-hub { display: flex; flex-direction: column; gap: 14px; }
+    .subject-hub { display: flex; flex-direction: column; gap: 12px; }
     .hub-card {
       background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px;
       padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
@@ -138,18 +138,30 @@
     }
     .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
 
-    /* Detailed Kisi-Kisi Styles */
-    .kisi-container { display: flex; flex-direction: column; gap: 12px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
-    .kisi-item-card {
-      background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 15px;
+    /* Grouped & Sub-point Kisi-Kisi Styles */
+    .kisi-container { display: flex; flex-direction: column; gap: 14px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
+    .kisi-group-card {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 15px; padding: 16px;
     }
-    .kisi-item-card h4 { font-size: 14.5px; font-weight: 800; color: var(--primary); margin-bottom: 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-    .kisi-item-card p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+    .kisi-group-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dashed #cbd5e1;
+    }
+    .kisi-group-header h4 { font-size: 15px; font-weight: 800; color: var(--primary); }
     .kisi-tag {
       display: inline-block; background: var(--accent-soft); color: var(--accent);
-      font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 6px; text-transform: uppercase;
+      font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
     }
     .kisi-tag.red { background: var(--danger-soft); color: var(--danger); }
+    .kisi-overview { font-size: 13px; color: #334155; font-weight: 600; margin-bottom: 10px; }
+    .kisi-sublist { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+    .kisi-sublist li {
+      position: relative; padding-left: 16px; font-size: 13px; color: var(--muted); line-height: 1.5;
+    }
+    .kisi-sublist li::before {
+      content: "•"; position: absolute; left: 2px; top: 0; color: var(--accent); font-weight: 900;
+    }
+    .kisi-sublist li strong { color: var(--text); }
 
     /* Forms & Inputs */
     .form-group { margin-bottom: 14px; }
@@ -177,14 +189,15 @@
       display: grid; place-items: center; font-weight: 800; font-size: 14px;
     }
 
-    /* Package Grid */
-    .pkg-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    /* Clean Package Grid */
+    .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
     .pkg-card {
-      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; background: #fff;
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff;
       cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+      transition: all 0.15s ease;
     }
     .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
-    .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 16px; padding: 10px 16px; border-radius: 12px; }
+    .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
 
     /* Quiz UI */
     .quiz-meta {
@@ -247,6 +260,12 @@
     .rank-row:nth-child(2) .rank-num { background: #e2e8f0; color: #334155; }
     .rank-row:nth-child(3) .rank-num { background: #ffedd5; color: #c2410c; }
 
+    .btn-del-item {
+      border: 1px solid #fecaca; background: var(--danger-soft); color: var(--danger);
+      padding: 6px 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; cursor: pointer;
+    }
+    .btn-del-item:hover { background: var(--danger); color: #fff; }
+
     /* Review & Diagnosis */
     .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
     .review-card.correct { border-left: 5px solid var(--success); }
@@ -281,7 +300,7 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.7.3</span>
+          <span>&#x21bb; v1.8.0</span>
         </button>
       </div>
 
@@ -303,7 +322,7 @@
           <div class="menu-icon">&#9654;</div>
           <div class="menu-info">
             <h2>Mulai (Pilih Mata Pelajaran)</h2>
-            <p>Akses kisi-kisi terperinci &amp; latihan soal tryout</p>
+            <p>Akses kisi-kisi ringkas &amp; latihan soal tryout</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -369,7 +388,7 @@
       </div>
     </section>
 
-    <!-- SUBJECT SELECTION VIEW -->
+    <!-- CLEAN SUBJECT SELECTION VIEW (TANPA SUBTEKS) -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
@@ -380,7 +399,6 @@
           <div class="menu-icon red">&#128213;</div>
           <div class="menu-info">
             <h2>BAHASA INDONESIA</h2>
-            <p>Kelas XII &bull; Kisi-Kisi SAS 2026 (50 Indikator Resmi)</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -389,16 +407,14 @@
           <div class="menu-icon blue">&#128218;</div>
           <div class="menu-info">
             <h2>B INGGRIS TINGKAT LANJUT</h2>
-            <p>Kelas XII &bull; Kisi-Kisi PSAS B. Inggris Tingkat Lanjut 2026</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
 
         <button class="menu-card" onclick="selectSubject('paibp')">
-          <div class="menu-icon" style="background:var(--success-soft); color:var(--success);">&#128214;</div>
+          <div class="menu-icon green">&#128214;</div>
           <div class="menu-info">
             <h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2>
-            <p>Kelas XII &bull; Kisi-Kisi ASAS Semester 1 2026</p>
           </div>
           <span class="chevron">&rsaquo;</span>
         </button>
@@ -416,8 +432,7 @@
           <div style="display:flex; align-items:center; gap:14px;">
             <div class="menu-icon blue">&#128221;</div>
             <div>
-              <h3 style="font-size:16px; font-weight:800; margin-bottom:2px;">1. KISI-KISI RESMI UJIAN</h3>
-              <p style="font-size:13px; color:var(--muted);">Panduan materi terperinci, indikator, &amp; cakupan ujian</p>
+              <h3 style="font-size:16px; font-weight:800;">1. KISI-KISI RESMI UJIAN</h3>
             </div>
           </div>
           <span class="chevron">&rsaquo;</span>
@@ -427,8 +442,7 @@
           <div style="display:flex; align-items:center; gap:14px;">
             <div class="menu-icon amber">&#128337;</div>
             <div>
-              <h3 style="font-size:16px; font-weight:800; margin-bottom:2px;">2. LATIHAN SOAL TRYOUT</h3>
-              <p style="font-size:13px; color:var(--muted);">Kerjakan paket tryout (30, 40, 50 soal) dari bank soal 3x lipat anti-ulang</p>
+              <h3 style="font-size:16px; font-weight:800;">2. LATIHAN SOAL TRYOUT</h3>
             </div>
           </div>
           <span class="chevron">&rsaquo;</span>
@@ -445,7 +459,7 @@
       <div class="kisi-container" id="kisiContentList"></div>
     </section>
 
-    <!-- PACKAGE SELECTION VIEW -->
+    <!-- CLEAN PACKAGE SELECTION VIEW (HEADLINE ONLY) -->
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
@@ -453,24 +467,15 @@
       </div>
       <div class="pkg-grid">
         <div class="pkg-card" onclick="startQuiz(30)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Dasar</h3>
-            <p style="font-size:13px; color:var(--muted);">Cakupan seluruh kisi-kisi ujian (30 Soal Acak dari 90+ Bank Soal)</p>
-          </div>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(40)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Evaluasi Menengah</h3>
-            <p style="font-size:13px; color:var(--muted);">Pendalaman teks &amp; materi komprehensif (40 Soal Acak dari 120+ Bank Soal)</p>
-          </div>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
         <div class="pkg-card" onclick="startQuiz(50)">
-          <div>
-            <h3 style="font-size:17px; font-weight:800;">Paket Simulasi Penuh</h3>
-            <p style="font-size:13px; color:var(--muted);">Simulasi lengkap standar ujian akhir (50 Soal Acak dari 150+ Bank Soal)</p>
-          </div>
+          <h3 style="font-size:16.5px; font-weight:800;">Paket Simulasi Penuh</h3>
           <div class="pkg-badge">50 SOAL</div>
         </div>
       </div>
@@ -522,11 +527,14 @@
       <div id="reviewContainer"></div>
     </section>
 
-    <!-- HISTORY VIEW -->
+    <!-- HISTORY VIEW WITH DELETE PER-PROFILE FEATURE -->
     <section id="viewHistory" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button id="btnClearAllHistory" class="btn-del-item hidden" onclick="clearAllMyHistory()">Hapus Semua</button>
+          <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        </div>
       </div>
       <div id="historyList"></div>
     </section>
@@ -550,7 +558,7 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -566,8 +574,7 @@
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
 
-    // State & Mapel
-    let currentSubject = "bindo"; // 'bindo', 'bing', atau 'paibp'
+    let currentSubject = "bindo";
 
     window.openSubjectSelection = function() {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
@@ -578,9 +585,9 @@
       currentSubject = subjectKey;
       const titleEl = document.getElementById("hubTitle");
       if (titleEl) {
-        if (subjectKey === "bindo") titleEl.textContent = "Bahasa Indonesia Kelas XII";
-        else if (subjectKey === "paibp") titleEl.textContent = "PAI & Budi Pekerti XII";
-        else titleEl.textContent = "B Inggris Tingkat Lanjut XII";
+        if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
+        else if (subjectKey === "paibp") titleEl.textContent = "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI";
+        else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
       }
       showView("viewSubjectHub");
     };
@@ -593,15 +600,14 @@
     window.openCurrentPackages = function() {
       const pkgTitle = document.getElementById("pkgSubjectTitle");
       if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • B. INDONESIA XII";
-        else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP XII";
-        else pkgTitle.textContent = "PAKET SOAL • B. INGGRIS LANJUT XII";
+        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
+        else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
+        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
       }
       showView("viewPackages");
     };
 
-    // State Management
-    const APP_VERSION = "1.7.3";
+    const APP_VERSION = "1.8.0";
     const LS_USER_KEY = "sas_bing_active_user_v163";
     const LS_SESSION_KEY = "sas_bing_autosave_v163";
     const LS_USERS_CACHE = "sas_bing_users_cache_v163";
@@ -618,7 +624,6 @@
     let activeQuiz = null;
     let timerInterval = null;
 
-    // Monitor Realtime Database Connection
     onValue(ref(db, ".info/connected"), (snap) => {
       const isOnline = snap.val() === true;
       const badge = document.getElementById("connBadge");
@@ -644,98 +649,185 @@
     });
 
     onValue(ref(db, "attempts"), (snapshot) => {
-      if (snapshot.exists()) {
-        allScores = snapshot.val();
-        localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-        if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
-        if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
-      }
+      allScores = snapshot.exists() ? snapshot.val() : {};
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
+      if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
     });
 
     // =========================================================================
-    // KISI-KISI DATA TERPERINCI (Bahasa Indonesia, B. Inggris Lanjut, PAIBP)
+    // KISI-KISI TERSTRUKTUR & RINGKAS (BAB -> SUB-POIN & PENGARAHAN SINGKAT)
     // =========================================================================
-    const KISI_BINDO_DATA = [
-      { no: "No. 1", materi: "Teks Editorial — Gagasan Utama", desc: "Disajikan kutipan teks editorial, peserta didik dapat menentukan gagasan utama paragraf dengan tepat." },
-      { no: "No. 2", materi: "Teks Editorial — Fakta dan Opini", desc: "Disajikan beberapa kalimat dalam paragraf teks editorial, peserta didik dapat mengidentifikasi kalimat yang berupa fakta atau opini." },
-      { no: "No. 3", materi: "Teks Editorial — Pihak yang Dituju", desc: "Disajikan kutipan teks editorial, peserta didik dapat menentukan pihak yang dituju atau sasaran kritik redaksi dalam teks." },
-      { no: "No. 4", materi: "Teks Editorial — Keberpihakan Penulis", desc: "Disajikan kutipan teks editorial tentang isu aktual, peserta didik dapat menyimpulkan keberpihakan penulis terhadap pihak tertentu." },
-      { no: "No. 5", materi: "Teks Editorial — Struktur Teks", desc: "Disajikan potongan paragraf teks editorial, peserta didik dapat menentukan bagian struktur teks (pengenalan isu, penyampaian pendapat/argumen, atau penegasan ulang)." },
-      { no: "No. 6", materi: "Teks Editorial — Kaidah Kebahasaan (Kata Populer)", desc: "Disajikan kutipan teks editorial, peserta didik dapat mengidentifikasi penggunaan kosakata populer yang komunikatif bagi pembaca." },
-      { no: "No. 7", materi: "Teks Editorial — Kaidah Kebahasaan (Kata Ganti Penunjuk)", desc: "Disajikan kutipan teks editorial, peserta didik dapat menentukan rujukan kata ganti penunjuk (ini, itu, tersebut) secara tepat." },
-      { no: "No. 8", materi: "Teks Editorial — Konjungsi Kausalitas", desc: "Disajikan kutipan teks editorial, peserta didik dapat mengidentifikasi atau melengkapi kalimat dengan konjungsi kausalitas (sebab-akibat)." },
-      { no: "No. 9", materi: "Teks Editorial — Verba Mental, Relasional, Material", desc: "Disajikan kalimat dari teks editorial, peserta didik dapat membedakan penggunaan verba mental, verba relasional, dan verba material." },
-      { no: "No. 10", materi: "Teks Editorial — Kalimat Retoris", desc: "Disajikan beberapa kalimat, peserta didik dapat menentukan kalimat retoris yang lazim digunakan untuk menggugah kesadaran pembaca." },
-      { no: "No. 11", materi: "Novel — Nilai-Nilai Kehidupan", desc: "Disajikan kutipan novel, peserta didik dapat mengidentifikasi nilai kehidupan (moral, sosial, budaya, religius, atau pendidikan) yang terkandung di dalamnya." },
-      { no: "No. 12", materi: "Novel — Amanat / Pesan Moral", desc: "Disajikan kutipan novel, peserta didik dapat menyimpulkan amanat atau pesan moral yang ingin disampaikan pengarang." },
-      { no: "No. 13", materi: "Novel — Watak Tokoh & Teknik Penggambaran", desc: "Disajikan kutipan novel, peserta didik dapat menentukan watak tokoh dan cara pengarang menggambarkan watak tersebut (analitik atau dramatik)." },
-      { no: "No. 14", materi: "Novel — Latar (Tempat, Waktu, Suasana)", desc: "Disajikan kutipan novel, peserta didik dapat menentukan bukti kalimat yang menunjukkan latar tempat, waktu, atau suasana." },
-      { no: "No. 15", materi: "Novel — Sudut Pandang (Point of View)", desc: "Disajikan kutipan novel, peserta didik dapat mengidentifikasi sudut pandang penceritaan (orang pertama pelaku utama/sampingan atau orang ketiga serba tahu/pengamat)." },
-      { no: "No. 16", materi: "Novel — Majas / Gaya Bahasa", desc: "Disajikan kutipan novel yang bermajas, peserta didik dapat menentukan jenis majas (personifikasi, metafora, hiperbola, simile, litotes, dll.) yang digunakan." },
-      { no: "No. 17", materi: "Novel — Keterkaitan Isi dengan Kehidupan Saat Ini", desc: "Disajikan kutipan novel, peserta didik dapat mengaitkan peristiwa dalam cerita dengan fenomena kehidupan masa kini." },
-      { no: "No. 18", materi: "Novel — Ungkapan / Idiom dalam Sastra", desc: "Disajikan kutipan novel mengandung ungkapan, peserta didik dapat menentukan makna ungkapan tersebut sesuai konteks." },
-      { no: "No. 19", materi: "Novel — Konflik dan Penyebab Konflik", desc: "Disajikan kutipan novel, peserta didik dapat menentukan inti konflik batin atau konflik fisik beserta penyebabnya." },
-      { no: "No. 20", materi: "Novel — Pandangan Pengarang", desc: "Disajikan kutipan novel, peserta didik dapat menafsirkan pandangan atau sikap pengarang terhadap kehidupan sosial dalam cerita." },
-      { no: "No. 21", materi: "Teks Cerita Sejarah — Orientasi & Urutan Peristiwa", desc: "Disajikan kutipan teks cerita sejarah, peserta didik dapat mengidentifikasi bagian struktur (orientasi, pengungkapan peristiwa, menuju konflik, puncak konflik, resolusi, koda)." },
-      { no: "No. 22", materi: "Teks Cerita Sejarah — Fakta Sejarah vs Fiksi", desc: "Disajikan kutipan novel sejarah, peserta didik dapat membedakan unsur fakta sejarah dan unsur imajinasi/rekaan pengarang." },
-      { no: "No. 23", materi: "Teks Cerita Sejarah — Kalimat Bermakna Lampau", desc: "Disajikan kutipan teks cerita sejarah, peserta didik dapat mengidentifikasi penggunaan kalimat atau penanda waktu bermakna lampau." },
-      { no: "No. 24", materi: "Teks Cerita Sejarah — Konjungsi Temporal", desc: "Disajikan paragraf cerita sejarah rumpang, peserta didik dapat melengkapinya dengan konjungsi kronologis/temporal yang tepat." },
-      { no: "No. 25", materi: "Teks Cerita Sejarah — Peribahasa & Makna Kias", desc: "Disajikan kutipan teks cerita sejarah, peserta didik dapat menentukan makna peribahasa atau simbol budaya yang terdapat dalam kutipan." },
-      { no: "No. 26", materi: "Surat Lamaran Pekerjaan — Sistematika & Unsur Surat", desc: "Disajikan kerangka surat lamaran pekerjaan, peserta didik dapat mengurutkan sistematika bagian-bagian surat lamaran pekerjaan secara tepat." },
-      { no: "No. 27", materi: "Surat Lamaran Pekerjaan — Penulisan Tanggal & Alamat Surat", desc: "Disajikan contoh penulisan tempat/tanggal surat atau alamat tujuan surat, peserta didik dapat memperbaiki kesalahan sesuai kaidah PUEBI/EYD V." },
-      { no: "No. 28", materi: "Surat Lamaran Pekerjaan — Kalimat Pembuka Berdasarkan Sumber", desc: "Disajikan ilustrasi lowongan kerja (iklan koran, pengumuman resmi, atau inisiatif sendiri), peserta didik dapat menyusun kalimat pembuka surat lamaran yang baku dan santun." },
-      { no: "No. 29", materi: "Surat Lamaran Pekerjaan — Penulisan Identitas Pelamar", desc: "Disajikan pemerian identitas diri (nama, tempat/tanggal lahir, pendidikan, alamat), peserta didik dapat menentukan penulisan huruf kapital dan tanda baca yang benar." },
-      { no: "No. 30", materi: "Surat Lamaran Pekerjaan — Kalimat Penutup yang Efektif", desc: "Disajikan beberapa pilihan kalimat penutup surat lamaran kerja, peserta didik dapat memilih kalimat penutup yang efektif tanpa pleonasme." },
-      { no: "No. 31", materi: "Teks Artikel Ilmiah & Opini — Perbedaan Artikel & Editorial", desc: "Disajikan kutipan teks artikel, peserta didik dapat membedakan karakteristik artikel opini dengan teks editorial atau karya ilmiah." },
-      { no: "No. 32", materi: "Teks Artikel — Menentukan Masalah & Solusi", desc: "Disajikan kutipan teks artikel opini, peserta didik dapat merumuskan pokok permasalahan dan solusi yang ditawarkan penulis." },
-      { no: "No. 33", materi: "Teks Artikel — Kalimat Efektif & Kehematan Kata", desc: "Disajikan kalimat tidak efektif dalam artikel, peserta didik dapat memperbaikinya menjadi kalimat efektif sesuai kaidah kebahasaan." },
-      { no: "No. 34", materi: "Teks Artikel — Istilah Teknis / Bidang Keilmuan", desc: "Disajikan kutipan artikel bertema teknologi/ekonomi/lingkungan, peserta didik dapat menentukan makna istilah teknis secara tepat." },
-      { no: "No. 35", materi: "Teks Artikel — Rangkuman / Simpulan Isi Teks", desc: "Disajikan dua paragraf artikel opini, peserta didik dapat menentukan simpulan yang mencakup keseluruhan isi bacaan." },
-      { no: "No. 36", materi: "Kritik Sastra dan Esai — Perbedaan Fokus Kajian", desc: "Disajikan dua kutipan teks (kritik sastra dan esai), peserta didik dapat membedakan keduanya berdasarkan objek kajian dan sudut pandang penulis." },
-      { no: "No. 37", materi: "Kritik Sastra — Keunggulan dan Kelemahan Karya", desc: "Disajikan kutipan kritik sastra terhadap puisi/cerpen/novel, peserta didik dapat menentukan pernyataan yang berisi penilaian keunggulan atau kelemahan karya." },
-      { no: "No. 38", materi: "Esai — Kalimat Tesis & Argumen Pendukung", desc: "Disajikan kutipan esai budaya/sosial, peserta didik dapat mengidentifikasi kalimat tesis atau argumen logis penulis." },
-      { no: "No. 39", materi: "Kritik dan Esai — Menyusun Kalimat Kritik yang Santun", desc: "Disajikan ilustrasi sebuah karya sastra beserta kekurangannya, peserta didik dapat memilih kalimat kritik yang objektif dan membangun." },
-      { no: "No. 40", materi: "Kritik dan Esai — Mengidentifikasi Teks Esai Reflektif", desc: "Disajikan kutipan paragraf esai, peserta didik dapat menyimpulkan ciri khas esai sebagai tulisan yang bersifat subjektif-personal namun logis." },
-      { no: "No. 41", materi: "Menyunting Kebahasaan — Ejaan (Huruf Kapital & Miring)", desc: "Disajikan paragraf yang mengandung kesalahan penulisan huruf kapital dan huruf miring, peserta didik dapat menyuntingnya sesuai EYD Edisi V." },
-      { no: "No. 42", materi: "Menyunting Kebahasaan — Tanda Baca (Koma, Titik Dua, Hubung)", desc: "Disajikan beberapa kalimat dengan penggunaan tanda baca yang beragam, peserta didik dapat menentukan kalimat dengan tanda baca paling tepat." },
-      { no: "No. 43", materi: "Menyunting Kebahasaan — Kata Baku dan Tidak Baku", desc: "Disajikan paragraf rumpang atau kalimat berkesalahan ejaan, peserta didik dapat memperbaiki kata tidak baku menjadi kata baku sesuai KBBI." },
-      { no: "No. 44", materi: "Menyunting Kebahasaan — Kata Berimbuhan (Morfologi)", desc: "Disajikan kalimat dengan kesalahan pengimbuhan (peluluhan fonem k, t, s, p atau gabungan imbuhan), peserta didik dapat memperbaikinya." },
-      { no: "No. 45", materi: "Menyunting Kebahasaan — Kalimat Rancu & Ambigu", desc: "Disajikan kalimat rancu akibat kontaminasi struktur, peserta didik dapat memperbaiki struktur subjek-predikatnya secara tepat." },
-      { no: "No. 46", materi: "Menyunting Paragraf — Kepaduan (Kohesi & Koherensi)", desc: "Disajikan paragraf yang memiliki satu kalimat sumbang, peserta didik dapat mengidentifikasi kalimat yang tidak padu." },
-      { no: "No. 47", materi: "Menyunting Paragraf — Konjungsi Antarkalimat", desc: "Disajikan dua kalimat yang berhubungan pertentangan atau penambahan, peserta didik dapat memilih konjungsi antarkalimat yang tepat." },
-      { no: "No. 48", materi: "Literasi Teks Informasi — Menginterpretasi Grafik/Tabel", desc: "Disajikan teks informasi disertai data persentase atau perbandingan, peserta didik dapat menarik simpulan yang sesuai dengan data." },
-      { no: "No. 49", materi: "Penulisan Daftar Pustaka", desc: "Disajikan data identitas buku (pengarang, tahun terbit, judul buku, kota terbit, penerbit), peserta didik dapat menyusun penulisan daftar pustaka yang benar." },
-      { no: "No. 50", materi: "Penulisan Judul Karangan", desc: "Disajikan beberapa alternatif penulisan judul karya ilmiah/artikel, peserta didik dapat menentukan penulisan huruf kapital pada judul yang sesuai aturan EYD V." }
+    const KISI_BINDO_GROUPED = [
+      {
+        title: "1. Teks Editorial (Isu Aktual & Sikap Redaksi)",
+        badge: "No. 1 – 10",
+        overview: "Fokus pada pemahaman isi tajuk rencana media massa, pemilahan fakta-opini, serta kaidah kebahasaan persuasif-argumentatif.",
+        subpoints: [
+          "<strong>Gagasan Utama & Struktur (No. 1, 5):</strong> Menentukan ide pokok paragraf serta bagian struktur teks (pengenalan isu, penyampaian argumen, dan penegasan ulang).",
+          "<strong>Fakta vs Opini (No. 2):</strong> Membedakan pernyataan faktual berbasis data/peristiwa nyata dengan penilaian, saran, atau prediksi redaksi.",
+          "<strong>Sasaran & Keberpihakan Penulis (No. 3, 4):</strong> Mengidentifikasi pihak yang dituju kritik redaksi serta menyimpulkan posisi keberpihakan penulis.",
+          "<strong>Kaidah Kebahasaan (No. 6 – 10):</strong> Mengenali kosakata populer yang komunikatif, rujukan kata ganti penunjuk (<em>ini, itu, tersebut</em>), konjungsi kausalitas (<em>sebab, akibat, sehingga</em>), pembedaan verba mental/relasional/material, serta kalimat retoris penggugah kesadaran."
+        ]
+      },
+      {
+        title: "2. Novel & Karya Sastra",
+        badge: "No. 11 – 20",
+        overview: "Menganalisis unsur intrinsik dan ekstrinsik kutipan novel, gaya bahasa puitis, serta relevansinya dengan kehidupan pembaca.",
+        subpoints: [
+          "<strong>Nilai Kehidupan & Amanat (No. 11, 12, 17):</strong> Mengidentifikasi nilai moral, sosial, budaya, maupun religius, merumuskan pesan moral, serta mengaitkan peristiwa cerita dengan fenomena masa kini.",
+          "<strong>Penokohan, Latar & Sudut Pandang (No. 13 – 15):</strong> Menentukan watak tokoh beserta teknik penggambarannya (analitik/dramatik), bukti latar tempat/waktu/suasana, dan sudut pandang penceritaan (orang pertama/ketiga).",
+          "<strong>Majas & Ungkapan Idiomatik (No. 16, 18):</strong> Menentukan jenis majas (personifikasi, metafora, hiperbola, litotes, ironi) dan memaknai ungkapan sastra sesuai konteks kalimat.",
+          "<strong>Konflik & Pandangan Pengarang (No. 19, 20):</strong> Menemukan inti konflik batin/fisik beserta penyebabnya dan menafsirkan sikap pengarang terhadap persoalan sosial."
+        ]
+      },
+      {
+        title: "3. Teks Cerita Sejarah & Novel Sejarah",
+        badge: "No. 21 – 25",
+        overview: "Memahami alur kronologis peristiwa sejarah, perpaduan fakta dengan imajinasi pengarang, serta penanda waktu lampau.",
+        subpoints: [
+          "<strong>Struktur Cerita Sejarah (No. 21):</strong> Mengidentifikasi tahapan orientasi, pengungkapan peristiwa, menuju konflik, puncak konflik (klimaks), resolusi, dan koda.",
+          "<strong>Fakta Sejarah vs Fiksi (No. 22):</strong> Memilah peristiwa/tokoh historis yang nyata dengan unsur rekaan atau dialog imajinatif pengarang.",
+          "<strong>Kebahasaan Lampau & Konjungsi Temporal (No. 23, 24):</strong> Mengenali keterangan waktu lampau serta melengkapi paragraf dengan konjungsi kronologis (<em>setelah, kemudian, sejak, tatkala</em>).",
+          "<strong>Peribahasa & Simbol Budaya (No. 25):</strong> Menafsirkan makna peribahasa atau ungkapan tradisional yang muncul dalam latar sejarah."
+        ]
+      },
+      {
+        title: "4. Surat Lamaran Pekerjaan",
+        badge: "No. 26 – 30",
+        overview: "Menguasai sistematika surat resmi pelamar kerja serta ketepatan ejaan (EYD V) dan keefektifan kalimat formal.",
+        subpoints: [
+          "<strong>Sistematika & Unsur Surat (No. 26):</strong> Mengurutkan bagian surat dari tempat/tanggal, lampiran-hal, alamat surat, salam pembuka, isi, hingga salam penutup & tanda tangan.",
+          "<strong>Penulisan Tanggal, Alamat & Identitas (No. 27, 29):</strong> Memperbaiki penulisan alamat tanpa <em>Kepada</em> jika sudah memakai <em>Yth.</em>, tanpa titik setelah <em>PT</em>, serta penulisan pemerian identitas berhuruf awal kecil setelah titik dua.",
+          "<strong>Kalimat Pembuka & Penutup Efektif (No. 28, 30):</strong> Menyusun pembuka sesuai sumber lowongan (iklan/pengumuman/inisiatif) dan penutup santun tanpa pleonasme (misal: <em>Atas perhatian Bapak/Ibu, saya mengucapkan terima kasih</em>)."
+        ]
+      },
+      {
+        title: "5. Teks Artikel Opini & Informasi",
+        badge: "No. 31 – 35, 48",
+        overview: "Menelaah gagasan kritis penulis dalam artikel populer, kehematan kalimat, istilah bidang ilmu, serta pembacaan data.",
+        subpoints: [
+          "<strong>Karakteristik & Masalah-Solusi (No. 31, 32):</strong> Membedakan artikel opini dengan editorial serta merumuskan pokok masalah dan solusi penulis.",
+          "<strong>Kalimat Efektif & Istilah Teknis (No. 33, 34):</strong> Menyunting kalimat boros/tidak efektif dan memaknai istilah teknis sesuai konteks keilmuan.",
+          "<strong>Simpulan & Interpretasi Data (No. 35, 48):</strong> Merangkum isi paragraf serta menarik simpulan akurat dari tabel atau persentase dalam teks informasi."
+        ]
+      },
+      {
+        title: "6. Kritik Sastra dan Esai",
+        badge: "No. 36 – 40",
+        overview: "Membedakan ulasan objektif terhadap karya sastra (kritik) dengan tulisan reflektif-personal mengenai fenomena umum (esai).",
+        subpoints: [
+          "<strong>Perbedaan Fokus & Ciri Esai (No. 36, 38, 40):</strong> Membedakan objek kajian kritik (karya sastra) dengan esai (fenomena sosial/budaya), mengidentifikasi kalimat tesis, dan mengenali gaya reflektif esai.",
+          "<strong>Penilaian Karya & Kritik Santun (No. 37, 39):</strong> Menentukan keunggulan/kelemahan karya sastra dalam kutipan kritik dan menyusun kalimat kritik yang objektif serta membangun."
+        ]
+      },
+      {
+        title: "7. Menyunting Kebahasaan, Paragraf & Daftar Pustaka",
+        badge: "No. 41 – 47, 49 – 50",
+        overview: "Penerapan kaidah EYD Edisi V, KBBI, morfologi imbuhan, kepaduan paragraf, serta tata tulis referensi ilmiah.",
+        subpoints: [
+          "<strong>Ejaan EYD V & Tanda Baca (No. 41, 42, 50):</strong> Penggunaan huruf kapital (nama geografi, jabatan berikuti nama/wilayah, judul karangan), huruf miring, serta tanda koma, titik dua, dan tanda hubung.",
+          "<strong>Kata Baku, Imbuhan & Kalimat Rancu (No. 43 – 45):</strong> Mengubah kata tidak baku ke bentuk baku KBBI, peluluhan fonem <em>k, t, s, p</em> pada imbuhan <em>meN-</em>, dan meluruskan struktur kalimat kontaminasi.",
+          "<strong>Kepaduan Paragraf (No. 46, 47):</strong> Menemukan kalimat sumbang (tidak koheren) dan memilih konjungsi antarkalimat yang tepat.",
+          "<strong>Penulisan Daftar Pustaka (No. 49):</strong> Menyusun urutan baku: <em>Nama Belakang, Nama Depan. Tahun. Judul Buku. Kota: Penerbit.</em> tanpa gelar akademik."
+        ]
+      }
     ];
 
     const KISI_BING_DATA = [
-      { title: "1. Narrative Text (Analisis Tempat & Waktu)", desc: "Menganalisis latar tempat, waktu, dan struktur alur (Orientation, Complication, Resolution) pada teks naratif cerita rakyat." },
-      { title: "2. Spesifikasi Teks Narrative", desc: "Mengidentifikasi keuntungan, kelebihan, watak tokoh, serta pesan moral yang tersirat dalam cerita." },
-      { title: "3. Sensory Detail", desc: "Mengenali detail penginderaan (pemandangan, suara, sentuhan) yang membangun suasana cerita." },
-      { title: "4. Grammar & Kata Keterangan", desc: "Penggunaan tata bahasa dan adverbia yang tepat dalam kalimat lampau." },
-      { title: "5 & 6. Narrative Structure & Complication", desc: "Pengecekan struktur generik serta penjelasan bagian konflik klimaks dalam cerita." },
-      { title: "7. Conditional If (Type 1 & Type 3)", desc: "Type 1: Pengandaian kondisi yang masih bisa tercapai (Real present/future). Type 3: Pengandaian angan-angan masa lampau (Unreal past dengan 'had + V3')." },
-      { title: "8 & 15. Pengembangan Kosakata (Vocabulary & Synonym)", desc: "Tes penguasaan sinonim dan perluasan kosa kata konteks bacaan." },
-      { title: "9. Majas Personifikasi", desc: "Mengidentifikasi gaya bahasa yang memberikan sifat manusia kepada benda mati." },
-      { title: "10. Mengidentifikasi Perasaan (Tone & Mood)", desc: "Menilai emosi atau suasana hati pengarang dan tokoh dalam teks." },
-      { title: "11. Report Text & Reported Speech", desc: "Menganalisis kalimat langsung (direct speech) dan tidak langsung (reported speech) pada teks report." },
-      { title: "12, 13, 14, 16. Discussion Text & Contrast Conjunction", desc: "Analisis pro & kontra, kata yang menunjukkan pertentangan (*however, nevertheless, although*), struktur teks diskusi, hingga kesimpulan diskusi." },
-      { title: "17 & 18. Kata Penghubung & Reposisi", desc: "Penggunaan konjungsi pertentangan serta reposisi penempatan kata yang tepat." },
-      { title: "19 & 20. Critical Thinking & Open-Mindedness", desc: "Analisis pola pikir terbuka, menentukan judul teks, serta membedakan informasi eksplisit dan implisit." },
-      { title: "21 & 22. Exposition (Hortatory & Analytical)", desc: "Hortatory (rekomendasi kuat *should/must*, kalimat persuasif, target audiens) dan Analytical Exposition." },
-      { title: "Review Text & Antonym", desc: "Mencari fungsi utama review text, struktur ulasan, serta mencari antonim dari kata yang digarisbawahi (*underscore*)." },
-      { title: "Job Application, News Text, Caption & Offering Help", desc: "Surat lamaran pekerjaan (*job application text*), struktur surat, *news text*, *caption*, *contrast conjunction*, dan *offering help/services*." }
+      {
+        title: "1. Narrative Text & Figurative Language",
+        badge: "Reading & Analysis",
+        overview: "Menganalisis struktur cerita rakyat/naratif, detail penginderaan, majas, serta nilai moral.",
+        subpoints: [
+          "<strong>Struktur & Konflik:</strong> Mengidentifikasi <em>Orientation, Complication</em> (klimaks masalah), dan <em>Resolution</em>.",
+          "<strong>Sensory Detail & Majas:</strong> Mengenali deskripsi pancaindra serta majas personifikasi pada benda mati/alam.",
+          "<strong>Tone, Mood & Moral Value:</strong> Menilai suasana hati tokoh dan amanat tersirat."
+        ]
+      },
+      {
+        title: "2. Grammar: Conditional Sentences & Reported Speech",
+        badge: "Language Focus",
+        overview: "Penguasaan struktur kalimat pengandaian dan perubahan kalimat langsung menjadi tidak langsung.",
+        subpoints: [
+          "<strong>Conditional If Type 1 & Type 3:</strong> Type 1 (<em>If + Simple Present, will + V1</em>) untuk peluang nyata; Type 3 (<em>If + Past Perfect, would have + V3</em>) untuk penyesalan masa lampau.",
+          "<strong>Reported Speech:</strong> Perubahan tenses mundur (<em>backshift</em>) saat <em>reporting verb</em> berbentuk lampau."
+        ]
+      },
+      {
+        title: "3. Exposition, Discussion & Review Text",
+        badge: "Argumentative Texts",
+        overview: "Membedakan teks persuasi (Analytical & Hortatory), diskusi dua sisi (pro-kontra), dan ulasan karya.",
+        subpoints: [
+          "<strong>Analytical vs Hortatory Exposition:</strong> Analytical ditutup dengan <em>Reiteration</em>; Hortatory ditutup dengan <em>Recommendation</em> (<em>should/must</em>).",
+          "<strong>Discussion Text & Contrast Conjunction:</strong> Perpindahan argumen pro ke kontra memakai <em>however, nevertheless, although</em>.",
+          "<strong>Review Text & Vocabulary:</strong> Fungsi evaluasi karya serta penentuan sinonim dan antonim dalam konteks bacaan."
+        ]
+      },
+      {
+        title: "4. Functional Texts (Job Application, News, Caption & Offering)",
+        badge: "Transactional & Functional",
+        overview: "Pemahaman teks fungsional dunia kerja, berita, takarir gambar, dan ungkapan menawarkan bantuan.",
+        subpoints: [
+          "<strong>Job Application Letter:</strong> Struktur surat lamaran kerja, paragraf pembuka sumber lowongan, dan penutup formal.",
+          "<strong>News Item, Caption & Offering Help:</strong> Inti berita utama, pesan caption, dan respons santun <em>offering help/services</em>."
+        ]
+      }
     ];
 
     const KISI_PAIBP_DATA = [
-      { title: "1. Q.S. Ali-Imran Ayat 190–191 (Ulul Albab)", desc: "Murid dapat menjelaskan tanda kekuasaan Allah dalam penciptaan langit-bumi serta karakter Ulul Albab (berfikir kritis & zikir)." },
-      { title: "2. Musyawarah & Demokrasi (Q.S. Ali-Imran: 159)", desc: "Penerapan musyawarah, sikap lemah lembut, pemaaf, memohonkan ampun, dan tawakal dalam kehidupan demokratis." },
-      { title: "3. Nafsu, Hari Akhir & Muhasabah", desc: "Memahami macam-macam nafsu (ammarah, lawwamah, mutmainnah), tahapan hari akhir (barzakh, kiamat), dan tanggung jawab." },
-      { title: "4. Hukum Waris Islam (Ilmu Faraid)", desc: "Ketentuan pembagian harta warisan, bagian ahli waris (dzawil furudh), asabah, serta penyelesaian hitungan waris sederhana." },
-      { title: "5. Integritas & Etika Kerja (Anti Gratifikasi)", desc: "Menentukan sikap profesional (*itqan*), menolak gratifikasi/suap, serta menjunjung tinggi integritas kerja." },
-      { title: "6. Pernikahan dalam Islam (Munakahat)", desc: "Tujuan pernikahan mewujudkan keluarga sakinah, mawaddah, wa rahmah (Q.S. Ar-Rum: 21), rukun, dan syarat sah nikah." },
-      { title: "7. Sejarah Islam di Nusantara & Wali Songo", desc: "Jalur dan strategi dakwah damai masuknya Islam di Indonesia serta peran strategis Wali Songo di Jawa." }
+      {
+        title: "1. Berpikir Kritis & Demokratis (Q.S. Ali-Imran: 190–191 & 159)",
+        badge: "Al-Qur'an & Hadis",
+        overview: "Memahami karakter Ulul Albab serta prinsip musyawarah yang lemah lembut dalam Islam.",
+        subpoints: [
+          "<strong>Q.S. Ali-Imran: 190–191:</strong> Memadukan zikir dan tafakur kritis atas penciptaan langit dan bumi.",
+          "<strong>Q.S. Ali-Imran: 159:</strong> Sikap lemah lembut, pemaaf, istighfar, musyawarah mufakat, dan tawakal."
+        ]
+      },
+      {
+        title: "2. Tingkatan Nafsu, Hari Akhir & Muhasabah",
+        badge: "Akidah & Akhlak",
+        overview: "Pengendalian diri melalui pengenalan tingkatan nafsu dan kesadaran pertanggungjawaban akhirat.",
+        subpoints: [
+          "<strong>Nafsu Manusia:</strong> Perbedaan <em>Ammarah</em> (dorongan buruk), <em>Lawwamah</em> (menyesali dosa), dan <em>Mutmainnah</em> (jiwa tenang).",
+          "<strong>Tahapan Hari Akhir:</strong> Alam barzakh, yaumul ba'ats, hisab, mizan, hingga balasan amal."
+        ]
+      },
+      {
+        title: "3. Fikih Muamalah: Mawaris & Munakahat",
+        badge: "Fikih Islam",
+        overview: "Ketentuan pembagian harta waris (faraid) dan hukum pernikahan dalam Islam.",
+        subpoints: [
+          "<strong>Ilmu Faraid:</strong> Bagian ahli waris <em>dzawil furudh</em> (seperti istri 1/8 jika ada anak, 1/4 jika tanpa anak) dan <em>asabah</em>.",
+          "<strong>Munakahat:</strong> Tujuan keluarga <em>sakinah, mawaddah, wa rahmah</em> serta 5 rukun nikah."
+        ]
+      },
+      {
+        title: "4. Etika Kerja Islami & Sejarah Islam Nusantara",
+        badge: "Akhlak & Tarikh",
+        overview: "Integritas profesional anti-gratifikasi dan strategi dakwah kultural Wali Songo.",
+        subpoints: [
+          "<strong>Integritas & Anti-Gratifikasi:</strong> Prinsip <em>itqan</em> (profesional) dan larangan menerima hadiah terkait jabatan (<em>risywah</em>).",
+          "<strong>Dakwah Wali Songo:</strong> Pendekatan damai melalui akulturasi seni budaya dan kearifan lokal Nusantara."
+        ]
+      }
     ];
+
+    function renderGroupedKisi(listEl, groups, isRedTag) {
+      listEl.innerHTML = groups.map((g) => `
+        <div class="kisi-group-card">
+          <div class="kisi-group-header">
+            <h4>${escapeHtml(g.title)}</h4>
+            <span class="kisi-tag ${isRedTag ? "red" : ""}">${escapeHtml(g.badge)}</span>
+          </div>
+          <p class="kisi-overview">${escapeHtml(g.overview)}</p>
+          <ul class="kisi-sublist">
+            ${g.subpoints.map(sp => `<li>${sp}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+    }
 
     window.renderKisiKisiContent = function() {
       const titleEl = document.getElementById("kisiHeaderTitle");
@@ -744,36 +836,20 @@
 
       if (currentSubject === "bindo") {
         titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
-        listEl.innerHTML = KISI_BINDO_DATA.map((item) => `
-          <div class="kisi-item-card">
-            <h4><span class="kisi-tag red">${escapeHtml(item.no)}</span> ${escapeHtml(item.materi)}</h4>
-            <p>${escapeHtml(item.desc)}</p>
-          </div>
-        `).join("");
+        renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
       } else if (currentSubject === "paibp") {
         titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
-        listEl.innerHTML = KISI_PAIBP_DATA.map((item, idx) => `
-          <div class="kisi-item-card">
-            <h4><span class="kisi-tag">Poin ${idx + 1}</span> ${escapeHtml(item.title)}</h4>
-            <p>${escapeHtml(item.desc)}</p>
-          </div>
-        `).join("");
+        renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
-        listEl.innerHTML = KISI_BING_DATA.map((item, idx) => `
-          <div class="kisi-item-card">
-            <h4><span class="kisi-tag">Poin ${idx + 1}</span> ${escapeHtml(item.title)}</h4>
-            <p>${escapeHtml(item.desc)}</p>
-          </div>
-        `).join("");
+        renderGroupedKisi(listEl, KISI_BING_DATA, false);
       }
     };
 
     // =========================================================================
-    // QUESTION BANKS (3x LIPAT PER PAKET -> 90, 120, 150+ VARIAN ANTI-ULANG)
+    // QUESTION BANKS (3x LIPAT PER PAKET -> 150+ VARIAN ANTI-ULANG)
     // =========================================================================
     const CORE_QUESTIONS_BINDO = [
-      // 1. TEKS EDITORIAL
       {
         topic: "TEKS EDITORIAL",
         passage: "Transformasi digital di sektor pendidikan nasional menuntut kesiapan infrastruktur yang merata hingga ke wilayah tertinggal. Tanpa pemerataan jaringan internet dan pelatihan guru yang berkelanjutan, kesenjangan mutu pembelajaran antarwilayah justru berpotensi semakin melebar.",
@@ -873,7 +949,7 @@
         q: "Konjungsi kausalitas yang paling tepat untuk melengkapi kalimat teks editorial di atas adalah...",
         opts: ["akibat", "sehingga", "meskipun", "melainkan"],
         ans: 0,
-        whyRight: "Klausa kedua menyatakan penyebab ('kurangnya pendampingan'), sehingga konjungsi kausalitas sebab yang tepat adalah 'akibat' (atau 'karena').",
+        whyRight: "Klausa kedua menyatakan penyebab ('kurangnya pendampingan'), sehingga konjungsi kausalitas sebab yang tepat adalah 'akibat'.",
         wrongDiag: { 1: "'Sehingga' digunakan untuk menyatakan akibat, bukan sebab.", 2: "'Meskipun' adalah konjungsi konsesif/pertentangan.", 3: "'Melainkan' adalah konjungsi korelatif pertentangan." }
       },
       {
@@ -896,11 +972,9 @@
         q: "Kalimat retoris dalam kutipan teks editorial di atas ditunjukkan oleh nomor...",
         opts: ["(2)", "(1)", "(3)", "(4)"],
         ans: 0,
-        whyRight: "Kalimat (2) berbentuk pertanyaan yang tidak memerlukan jawaban langsung, melainkan menggugah kesadaran pembaca dan pemangku kebijakan.",
+        whyRight: "Kalimat (2) berbentuk pertanyaan yang tidak memerlukan jawaban langsung, melainkan menggugah kesadaran pembaca.",
         wrongDiag: { 1: "Kalimat berita/deklaratif biasa.", 2: "Pernyataan fakta/kritik langsung.", 3: "Kalimat berita tentang dampak banjir." }
       },
-
-      // 2. NOVEL & KARYA SASTRA
       {
         topic: "NOVEL & SASTRA",
         passage: "Meski hasil panen cengkih tahun ini merosot tajam akibat kemarau panjang, Pak Harun tetap menyisihkan sebagian karung terbaiknya untuk dibagikan kepada para janda tua di ujung kampung. Baginya, rezeki tidak pernah berkurang karena dibagi.",
@@ -1005,11 +1079,9 @@
           "Pemimpin yang ditakuti masyarakat"
         ],
         ans: 0,
-        whyRight: "Ungkapan 'buah bibir' bermakna topik atau bahan pembicaraan masyarakat luas (dalam konteks ini karena prestasi kejujurannya).",
+        whyRight: "Ungkapan 'buah bibir' bermakna topik atau bahan pembicaraan masyarakat luas.",
         wrongDiag: { 1: "Bukan pemicu konflik.", 2: "Tidak bermakna fitnah.", 3: "Bukan bermakna ditakuti." }
       },
-
-      // 3. TEKS CERITA SEJARAH
       {
         topic: "TEKS CERITA SEJARAH",
         passage: "Kala itu, tahun 1945, berita kekalahan Jepang atas Sekutu mulai tersebar secara sembunyi-sembunyi di kalangan pemuda Menteng 31. Ketegangan menyelimuti ruang diskusi ketika golongan muda mendesak agar proklamasi kemerdekaan segera dikumandangkan tanpa menunggu janji Panitia Persiapan Kemerdekaan Indonesia.",
@@ -1047,8 +1119,6 @@
         whyRight: "Keterangan waktu 'Pada masa silam' dan kata 'telah' secara jelas menandai peristiwa yang terjadi di masa lampau.",
         wrongDiag: { 1: "Frasa nomina biasa.", 2: "Keterangan asal tempat.", 3: "Objek komoditas perdagangan." }
       },
-
-      // 4. SURAT LAMARAN PEKERJAAN
       {
         topic: "SURAT LAMARAN KERJA",
         passage: "Perhatikan bagian-bagian surat lamaran pekerjaan berikut:\n(1) Salam pembuka\n(2) Lampiran dan hal\n(3) Alamat surat\n(4) Tempat dan tanggal pembuatan surat\n(5) Isi surat\n(6) Salam penutup, tanda tangan, dan nama terang",
@@ -1075,7 +1145,7 @@
         ],
         ans: 0,
         whyRight: "Kata 'Kepada' dihilangkan jika sudah memakai 'Yth.', sapaan 'Bapak' tidak diikuti jabatan, 'PT' tanpa tanda titik, 'Jalan' tidak disingkat, dan tidak diakhiri tanda titik.",
-        wrongDiag: { 1: "Masih memakai 'Kepada' bersama 'Yth.', 'PT.' bertitik, dan 'Jln.' disingkat.", 2: "Sapaan 'Bapak' sebelum jabatan tidak baku dan 'Jl.' disingkat.", 3: "Penulisan 'No.' dalam alamat surat sebaiknya dihilangkan dan lazim memakai 'Yth.'." }
+        wrongDiag: { 1: "Masih memakai 'Kepada' bersama 'Yth.', 'PT.' bertitik, dan 'Jln.' disingkat.", 2: "Sapaan 'Bapak' sebelum jabatan tidak baku dan 'Jl.' disingkat.", 3: "Penulisan 'No.' dalam alamat surat sebaiknya dihilangkan." }
       },
       {
         topic: "SURAT LAMARAN KERJA",
@@ -1103,7 +1173,7 @@
         ],
         ans: 0,
         whyRight: "Karena pemerian merupakan kelanjutan kalimat sebelumnya yang diakhiri tanda titik dua (:), awal tiap rincian ditulis dengan huruf kecil.",
-        wrongDiag: { 1: "Pemisah tempat dan tanggal lahir yang baku adalah tanda koma (,).", 2: "Nama program studi ditulis kapital di awal kata saja.", 3: "Pemerian rincian sebelum baris terakhir tidak diakhiri titik (atau memakai titik koma)." }
+        wrongDiag: { 1: "Pemisah tempat dan tanggal lahir yang baku adalah tanda koma (,).", 2: "Nama program studi ditulis kapital di awal kata saja.", 3: "Pemerian rincian sebelum baris terakhir tidak diakhiri titik." }
       },
       {
         topic: "SURAT LAMARAN KERJA",
@@ -1119,8 +1189,6 @@
         whyRight: "Kata ganti '-nya' diganti sapaan hormat 'Bapak/Ibu', bentuk pasif 'saya ucapkan' diperbaiki menjadi aktif 'saya mengucapkan', dan menghilangkan bentuk berlebihan 'banyak-banyak'.",
         wrongDiag: { 1: "Masih memakai '-nya' dan hiperbola 'beribu-ribu'.", 2: "Kata 'daripada' tidak tepat untuk menyatakan kepemilikan/tujuan.", 3: "Pelamar individu memakai kata ganti 'saya', bukan 'kami'." }
       },
-
-      // 5. TEKS ARTIKEL, KRITIK SASTRA, & ESAI
       {
         topic: "KRITIK & ESAI",
         passage: "Teks 1: Novel 'Laskar Pelangi' karya Andrea Hirata berhasil memadukan kekayaan lokalitas Belitung dengan narasi perjuangan pendidikan yang menyentuh. Namun, pada beberapa bagian pertengahan, alur terasa melambat karena deskripsi tokoh yang terlalu berulang.\nTeks 2: Pendidikan sejatinya bukan sekadar perlombaan menghafal rumus di ruang kelas. Di tengah derasnya arus otomatisasi, sekolah perlu kembali menjadi ruang menumbuhkan empati dan nalar kritis anak bangsa.",
@@ -1149,8 +1217,6 @@
         whyRight: "Kutipan memuat apresiasi ('kepekaan tinggi', 'diksi segar') sekaligus kritik konstruktif ('bait penutup terkesan terburu-buru').",
         wrongDiag: { 1: "Tidak menolak seluruh isi karya.", 2: "Tidak membahas biografi penyair.", 3: "Bukan iklan promosi." }
       },
-
-      // 6. MENYUNTING KEBAHASAAN (EYD V, KATA BAKU, KALIMAT EFEKTIF, DAFTAR PUSTAKA)
       {
         topic: "MENYUNTING KEBAHASAAN",
         passage: "Perhatikan kalimat berikut:\n'Pada bulan november lalu, gubernur Jawa tengah meresmikan jembatan penghubung antar kabupaten yang melintasi sungai Serayu.'",
@@ -1244,7 +1310,7 @@
         q: "If Bujang Beji _____ offerings to the forest creatures earlier, they would not have gnawed down his giant Kumpang tree.",
         opts: ["had given", "gives", "gave", "would give"],
         ans: 0,
-        whyRight: "Conditional Sentence Type 3 (pengandaian masa lampau yang tidak terjadi) menggunakan pola 'If + Past Perfect (had + V3), would have + V3'.",
+        whyRight: "Conditional Sentence Type 3 menggunakan pola 'If + Past Perfect (had + V3), would have + V3'.",
         wrongDiag: { 1: "Simple present digunakan untuk Type 1.", 2: "Simple past digunakan untuk Type 2.", 3: "'Would' tidak diletakkan di dalam klausa 'if'." }
       },
       {
@@ -1429,7 +1495,6 @@
       }
     ];
 
-    // Generator Bank Soal 3x Lipat (Menghasilkan 150+ varian unik per mapel sehingga paket 30, 40, 50 selalu punya cadangan 3x lipat)
     function buildExpandedBank(coreList, prefixId) {
       const bank = [];
       const contexts = [
@@ -1497,7 +1562,7 @@
     }
 
     window.checkUpdate = function() {
-      alert("Aplikasi menggunakan versi terbaru (v" + APP_VERSION + ") — Mapel Bahasa Indonesia, B. Inggris Tingkat Lanjut, & PAIBP aktif.");
+      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ").");
     };
 
     // Auth & Profile
@@ -1591,7 +1656,7 @@
     }
 
     // =========================================================================
-    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER (3x BANK POOL)
+    // QUIZ ENGINE & STRATIFIED ANTI-REPEAT RANDOMIZER
     // =========================================================================
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
@@ -1600,7 +1665,6 @@
       if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
 
-      // Kumpulkan ID soal yang sudah pernah dikerjakan user pada mapel ini agar tiap sesi baru selalu berbeda
       const seenIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
@@ -1608,7 +1672,6 @@
         }
       });
 
-      // Jika seluruh bank soal 3x lipat sudah habis terpakai, reset siklus riwayat unseen
       const unseenGlobal = activeSourceBank.filter(q => !seenIds.has(q.id));
       const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
 
@@ -1630,7 +1693,6 @@
         });
       });
 
-      // Lengkapi sisa kuota soal dari pool yang belum dikerjakan
       if (selected.length < count) {
         const remainingUnseen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && !effectiveSeen.has(q.id)));
         const remainingSeen = shuffle(activeSourceBank.filter(q => !usedIds.has(q.id) && effectiveSeen.has(q.id)));
@@ -1674,7 +1736,7 @@
       try {
         const parsed = JSON.parse(savedRaw);
         const answeredCount = Object.keys(parsed.answers || {}).length;
-        const subjLabel = parsed.subject === "bindo" ? "B. Indonesia" : (parsed.subject === "paibp" ? "PAIBP" : "B. Inggris Lanjut");
+        const subjLabel = getSubjectBadgeName(parsed.subject);
         document.getElementById("resumeInfo").textContent = `${parsed.userName} • [${subjLabel}] Paket ${parsed.packageSize} Soal (Terjawab ${answeredCount}/${parsed.packageSize})`;
         banner.classList.remove("hidden");
       } catch (e) { banner.classList.add("hidden"); }
@@ -1889,6 +1951,9 @@
       return "B. Inggris Lanjut";
     }
 
+    // =========================================================================
+    // HISTORY VIEW & PER-PROFILE DELETE / REMOVE FEATURE
+    // =========================================================================
     window.openHistoryView = function() {
       if (!activeUser) { openAuthModal("history"); return; }
       renderHistory();
@@ -1898,9 +1963,14 @@
     function renderHistory() {
       if (!activeUser) return;
       document.getElementById("historyOwnerTitle").textContent = "History: " + activeUser.name;
-      const myAttempts = Object.values(allScores || {}).filter(a => a.userId === activeUser.id).sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
-      const container = document.getElementById("historyList");
+      const myAttempts = Object.values(allScores || {})
+        .filter(a => a.userId === activeUser.id)
+        .sort((a, b) => (b.finishedAt || 0) - (a.finishedAt || 0));
 
+      const clearAllBtn = document.getElementById("btnClearAllHistory");
+      if (clearAllBtn) clearAllBtn.classList.toggle("hidden", myAttempts.length === 0);
+
+      const container = document.getElementById("historyList");
       if (myAttempts.length === 0) {
         container.innerHTML = '<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada riwayat pengerjaan untuk profil ini.</div>';
         return;
@@ -1910,16 +1980,58 @@
         const subjBadge = getSubjectBadgeName(att.subject);
         const dateStr = new Date(att.finishedAt).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
         return `
-          <div class="rank-row" style="cursor:pointer;" onclick="openPastAttempt('${att.id}')">
-            <div>
+          <div class="rank-row">
+            <div style="flex:1; cursor:pointer;" onclick="openPastAttempt('${att.id}')">
               <div style="font-weight:800; font-size:14.5px;">[${subjBadge}] Paket ${att.packageSize} Soal &bull; Skor ${att.score}</div>
               <div style="font-size:12px; color:var(--muted);">${dateStr} &bull; Waktu ${formatDuration(att.durationSeconds)}</div>
             </div>
-            <span style="font-size:12px; font-weight:800; color:var(--accent);">Review &rsaquo;</span>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="btn-mini" style="background:var(--accent-soft); color:var(--accent); padding:6px 10px;" onclick="openPastAttempt('${att.id}')">Review</button>
+              <button class="btn-del-item" title="Hapus riwayat ini" onclick="deleteHistoryItem('${att.id}')">Hapus</button>
+            </div>
           </div>
         `;
       }).join("");
     }
+
+    window.deleteHistoryItem = async function(attemptId) {
+      if (!activeUser) return;
+      const target = allScores[attemptId];
+      if (!target || target.userId !== activeUser.id) return;
+      if (!confirm("Hapus riwayat pengerjaan ini dari profil " + activeUser.name + "?")) return;
+
+      delete allScores[attemptId];
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      renderHistory();
+
+      try {
+        await remove(ref(db, "attempts/" + attemptId));
+      } catch (e) {
+        console.warn("Firebase delete pending:", e);
+      }
+    };
+
+    window.clearAllMyHistory = async function() {
+      if (!activeUser) return;
+      const myIds = Object.values(allScores || {})
+        .filter(a => a.userId === activeUser.id)
+        .map(a => a.id);
+
+      if (myIds.length === 0) return;
+      if (!confirm(`Hapus semua (${myIds.length}) riwayat pengerjaan milik ${activeUser.name}? Tindakan ini tidak dapat dibatalkan.`)) return;
+
+      myIds.forEach(id => { delete allScores[id]; });
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      renderHistory();
+
+      for (const id of myIds) {
+        try {
+          await remove(ref(db, "attempts/" + id));
+        } catch (e) {
+          console.warn("Firebase bulk delete pending:", e);
+        }
+      }
+    };
 
     window.openPastAttempt = function(attemptId) {
       const record = allScores[attemptId];
