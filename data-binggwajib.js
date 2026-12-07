@@ -3217,5 +3217,12 @@ const bankSoalBahasaInggrisXII = [
 
 // Export support for both CommonJS (Node.js) and ES Modules / Browser
 if (typeof module !== "undefined" && module.exports) {
+  // Ekspor standar ES Module untuk browser (dipanggil oleh index.html)
+export const FULL_BANK_BINGWAJIB = bankSoalBahasaInggrisXII;
+export default bankSoalBahasaInggrisXII;
+
+// Tetap pertahankan kompatibilitas CommonJS (Node.js) tanpa memicu ReferenceError di browser
+if (typeof module !== "undefined" && module.exports) {
   module.exports = bankSoalBahasaInggrisXII;
+}
       }
