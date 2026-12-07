@@ -1,6 +1,6 @@
 /**
  * Bank Soal Bahasa Inggris Wajib Kelas XII (Kurikulum 2013 - Edisi Revisi 2018)
- * Total: 200 Soal Pilihan Ganda
+ * Total: 200 Soal Pilihan Ganda (Lengkap dengan Teks Bacaan / Passage Mandiri per Soal)
  * Format Standar ES Module untuk index.html (v2.1.1 alpha)
  */
 
@@ -19,7 +19,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "May I help you?"
     },
     "answer": "E",
-    "explanation": "'May I help you?' is the standard polite expression used by service staff to offer assistance."
+    "explanation": "'May I help you?' is the standard polite expression used by service staff to offer assistance.",
+    "passage": ""
   },
   {
     "id": 2,
@@ -35,7 +36,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "I am sorry to hear that."
     },
     "answer": "C",
-    "explanation": "'Let me carry some of them for you' is a direct and polite offer of help matching Rani's grateful response."
+    "explanation": "'Let me carry some of them for you' is a direct and polite offer of help matching Rani's grateful response.",
+    "passage": ""
   },
   {
     "id": 3,
@@ -51,7 +53,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "When will you go home?"
     },
     "answer": "D",
-    "explanation": "Based on Dialog 1 in Chapter 1, 'What can I do for you?' is used to offer medical help or service."
+    "explanation": "Based on Dialog 1 in Chapter 1, 'What can I do for you?' is used to offer medical help or service.",
+    "passage": "Dialog (Chapter 1 - Offering Help and Services):\nDr. Nahda: 'Hello, Fafa. You look pale and exhausted. What can I do for you?'\nFafa: 'Good morning, Doctor. My stomach hurts terribly and I think I have a fever. I also have a terrible headache and a sore throat.'\nDr. Nahda: 'Let me examine you first. Alright then, I'll give you a prescription. You have to take the pills three times a day after meals and get plenty of rest.'\nFafa: 'Thank you very much, Doctor.'"
   },
   {
     "id": 4,
@@ -67,7 +70,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "How may I assist you?"
     },
     "answer": "E",
-    "explanation": "'How may I assist you?' is a formal expression to offer service on the telephone."
+    "explanation": "'How may I assist you?' is a formal expression to offer service on the telephone.",
+    "passage": ""
   },
   {
     "id": 5,
@@ -83,7 +87,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "No, thanks. I already ate."
     },
     "answer": "D",
-    "explanation": "Accepting an offer politely when feeling cold is best expressed with 'Yes, please. That would be lovely.'"
+    "explanation": "Accepting an offer politely when feeling cold is best expressed with 'Yes, please. That would be lovely.'",
+    "passage": ""
   },
   {
     "id": 6,
@@ -99,7 +104,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "You are very welcome."
     },
     "answer": "C",
-    "explanation": "'No, thank you.' is the standard polite way to decline an offer of help in a store."
+    "explanation": "'No, thank you.' is the standard polite way to decline an offer of help in a store.",
+    "passage": ""
   },
   {
     "id": 7,
@@ -115,7 +121,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "I'm afraid you don't know how to type."
     },
     "answer": "C",
-    "explanation": "Andi's follow-up ('That will save a lot of time!') indicates acceptance of Tono's offer."
+    "explanation": "Andi's follow-up ('That will save a lot of time!') indicates acceptance of Tono's offer.",
+    "passage": ""
   },
   {
     "id": 8,
@@ -131,7 +138,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To refuse the traveler's ticket request."
     },
     "answer": "B",
-    "explanation": "Asking 'May I help you? Where's your destination?' serves the social function of offering service."
+    "explanation": "Asking 'May I help you? Where's your destination?' serves the social function of offering service.",
+    "passage": "Dialog (Chapter 1 - Offering Help and Services):\nBus Agent: 'Hello, Sir. May I help you? Where's your destination?'\nTraveler: 'Yes. I need to go to Surabaya. How long will it take from this terminal?'\nBus Agent: 'It takes around ten hours via the toll road. Would you like me to book an executive seat for the 7 PM departure?'\nTraveler: 'Yes, please. That would be great.'"
   },
   {
     "id": 9,
@@ -147,7 +155,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "and I really need your artistic skills."
     },
     "answer": "C",
-    "explanation": "The phrase 'Thanks for the offer' after 'it's very nice of you, but...' signals a polite refusal."
+    "explanation": "The phrase 'Thanks for the offer' after 'it's very nice of you, but...' signals a polite refusal.",
+    "passage": "Dialog (Chapter 1 - Offering Help and Services):\nDiana: 'Hi, Hamada! What are you busy preparing for?'\nHamada: 'My extended family is throwing a surprise party for my grandmother next week.'\nDiana: 'What if I help you with the decorations?'\nHamada: 'Oh, it's very nice of you, but I'm going to do it with my sister. Thanks for the offer.'"
   },
   {
     "id": 10,
@@ -163,7 +172,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "She has already presented the slides to the boss."
     },
     "answer": "D",
-    "explanation": "'I'd love to, if it's not too much trouble' is a polite acceptance showing consideration for the helper's time."
+    "explanation": "'I'd love to, if it's not too much trouble' is a polite acceptance showing consideration for the helper's time.",
+    "passage": ""
   },
   {
     "id": 11,
@@ -179,7 +189,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Let me fix your account quick."
     },
     "answer": "C",
-    "explanation": "Using 'Would you like me to assist you...' with an honorific ('Ma'am') fits a formal banking context."
+    "explanation": "Using 'Would you like me to assist you...' with an honorific ('Ma'am') fits a formal banking context.",
+    "passage": ""
   },
   {
     "id": 12,
@@ -195,7 +206,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Advising Fafa to undergo immediate surgery."
     },
     "answer": "D",
-    "explanation": "Dr. Nahda offers medical service by prescribing pills to be taken three times a day."
+    "explanation": "Dr. Nahda offers medical service by prescribing pills to be taken three times a day.",
+    "passage": "Dialog (Chapter 1 - Offering Help and Services):\nDr. Nahda: 'Hello, Fafa. You look pale and exhausted. What can I do for you?'\nFafa: 'Good morning, Doctor. My stomach hurts terribly and I think I have a fever. I also have a terrible headache and a sore throat.'\nDr. Nahda: 'Let me examine you first. Alright then, I'll give you a prescription. You have to take the pills three times a day after meals and get plenty of rest.'\nFafa: 'Thank you very much, Doctor.'"
   },
   {
     "id": 13,
@@ -211,7 +223,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Agrees to let the intern audit the invoices after the board meeting."
     },
     "answer": "A",
-    "explanation": "The manager appreciates the initiative ('That's quite proactive'), declines the audit offer since someone else is doing it, and suggests preparing slides."
+    "explanation": "The manager appreciates the initiative ('That's quite proactive'), declines the audit offer since someone else is doing it, and suggests preparing slides.",
+    "passage": ""
   },
   {
     "id": 14,
@@ -227,7 +240,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "You should let me do that because I know how projectors work."
     },
     "answer": "B",
-    "explanation": "'Would you allow me to...' combined with 'Excuse me' and title/surname shows appropriate workplace deference."
+    "explanation": "'Would you allow me to...' combined with 'Excuse me' and title/surname shows appropriate workplace deference.",
+    "passage": ""
   },
   {
     "id": 15,
@@ -243,7 +257,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Rejecting the initial alternatives and negotiating for a more urgent solution."
     },
     "answer": "E",
-    "explanation": "The passenger states 'Neither works for me' (declining both offers) and proposes a counter-request (partner airline)."
+    "explanation": "The passenger states 'Neither works for me' (declining both offers) and proposes a counter-request (partner airline).",
+    "passage": ""
   },
   {
     "id": 16,
@@ -259,7 +274,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To express annoyance that the listener has not planned ahead."
     },
     "answer": "D",
-    "explanation": "'What if I...' frames the offer as a tentative suggestion, making it easier for the recipient to decline without awkwardness."
+    "explanation": "'What if I...' frames the offer as a tentative suggestion, making it easier for the recipient to decline without awkwardness.",
+    "passage": ""
   },
   {
     "id": 17,
@@ -275,7 +291,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Sari hesitates to accept Rizky's help because the layout is unfinished."
     },
     "answer": "C",
-    "explanation": "Rizky offers free printing via his uncle, and Sari accepts enthusiastically ('massive weight off our shoulders')."
+    "explanation": "Rizky offers free printing via his uncle, and Sari accepts enthusiastically ('massive weight off our shoulders').",
+    "passage": ""
   },
   {
     "id": 18,
@@ -291,7 +308,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "'from' should be replaced with 'at'"
     },
     "answer": "A",
-    "explanation": "The verb pattern for offering help with 'would like' requires an object + to-infinitive ('Would you like me to arrange...')."
+    "explanation": "The verb pattern for offering help with 'would like' requires an object + to-infinitive ('Would you like me to arrange...').",
+    "passage": ""
   },
   {
     "id": 19,
@@ -307,7 +325,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "feel"
     },
     "answer": "E",
-    "explanation": "An 'if-clause' followed by an imperative uses the base form of the verb (V1): 'feel'."
+    "explanation": "An 'if-clause' followed by an imperative uses the base form of the verb (V1): 'feel'.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 20,
@@ -323,7 +342,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "would"
     },
     "answer": "A",
-    "explanation": "To give strong advice or a reminder following an if-clause, the modal 'should' + V1 is used."
+    "explanation": "To give strong advice or a reminder following an if-clause, the modal 'should' + V1 is used.",
+    "passage": ""
   },
   {
     "id": 21,
@@ -339,7 +359,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "to look"
     },
     "answer": "A",
-    "explanation": "Imperative sentences start with the bare infinitive ('look')."
+    "explanation": "Imperative sentences start with the bare infinitive ('look').",
+    "passage": ""
   },
   {
     "id": 22,
@@ -355,7 +376,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "tour"
     },
     "answer": "E",
-    "explanation": "The suggestion pattern 'Why don't you + V1' takes the base verb 'tour'."
+    "explanation": "The suggestion pattern 'Why don't you + V1' takes the base verb 'tour'.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 23,
@@ -371,7 +393,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "avoids"
     },
     "answer": "C",
-    "explanation": "An imperative instruction after a conditional clause uses the base verb 'avoid'."
+    "explanation": "An imperative instruction after a conditional clause uses the base verb 'avoid'.",
+    "passage": ""
   },
   {
     "id": 24,
@@ -387,7 +410,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "were"
     },
     "answer": "C",
-    "explanation": "Based on the Seattle reading text, 'If you have enough time, you can...' expresses an optional suggestion."
+    "explanation": "Based on the Seattle reading text, 'If you have enough time, you can...' expresses an optional suggestion.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 25,
@@ -403,7 +427,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If-clause (Past Perfect) + Modal Perfect"
     },
     "answer": "C",
-    "explanation": "The condition uses Simple Present ('want') and the main clause gives a command/instruction ('stroll')."
+    "explanation": "The condition uses Simple Present ('want') and the main clause gives a command/instruction ('stroll').",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 26,
@@ -419,7 +444,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "you went to the shopping mall yesterday."
     },
     "answer": "A",
-    "explanation": "'Why don't you + V1' is a standard polite suggestion structure paired with an if-clause."
+    "explanation": "'Why don't you + V1' is a standard polite suggestion structure paired with an if-clause.",
+    "passage": ""
   },
   {
     "id": 27,
@@ -435,7 +461,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because it trains thousands of farmers from the Democratic Republic of Congo."
     },
     "answer": "A",
-    "explanation": "Paragraph 2 explicitly states that its festival of sounds, tastes, and smells makes it the 'soul of Seattle'."
+    "explanation": "Paragraph 2 explicitly states that its festival of sounds, tastes, and smells makes it the 'soul of Seattle'.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 28,
@@ -451,7 +478,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Providing free bed-and-breakfast accommodations on San Juan Island."
     },
     "answer": "C",
-    "explanation": "Paragraph 6 notes that Theo Chocolate trains 2,000 Congolese farmers in the DRC to grow high-quality cocoa."
+    "explanation": "Paragraph 6 notes that Theo Chocolate trains 2,000 Congolese farmers in the DRC to grow high-quality cocoa.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 29,
@@ -467,7 +495,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Stating a probable future consequence/warning."
     },
     "answer": "E",
-    "explanation": "'If + Simple Present, S + will + V1' expresses a real, probable future consequence or warning."
+    "explanation": "'If + Simple Present, S + will + V1' expresses a real, probable future consequence or warning.",
+    "passage": ""
   },
   {
     "id": 30,
@@ -483,7 +512,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If the fire alarm rang, leave the building immediately via the emergency stairs."
     },
     "answer": "B",
-    "explanation": "Zero/First conditional with imperative requires Simple Present in the if-clause ('rings') and base verb ('leave') in the main clause."
+    "explanation": "Zero/First conditional with imperative requires Simple Present in the if-clause ('rings') and base verb ('leave') in the main clause.",
+    "passage": ""
   },
   {
     "id": 31,
@@ -499,7 +529,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Sentences 3 and 4"
     },
     "answer": "A",
-    "explanation": "Sentence 2 uses If + Imperative ('watch'), and Sentence 3 uses If + Suggestion ('should propose'). Sentence 1 is general truth; 4 is Type 2."
+    "explanation": "Sentence 2 uses If + Imperative ('watch'), and Sentence 3 uses If + Suggestion ('should propose'). Sentence 1 is general truth; 4 is Type 2.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 32,
@@ -515,7 +546,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If visitors are entering the laboratory, they might register at the desk."
     },
     "answer": "B",
-    "explanation": "'If you wish to enter..., register...' accurately transforms the obligation into a conditional + imperative."
+    "explanation": "'If you wish to enter..., register...' accurately transforms the obligation into a conditional + imperative.",
+    "passage": ""
   },
   {
     "id": 33,
@@ -531,7 +563,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If you do not have an allergy to noise, be sure to visit these beloved icons."
     },
     "answer": "E",
-    "explanation": "'Unless' means 'if ... not'. Thus, 'Unless you have...' equals 'If you do not have...'."
+    "explanation": "'Unless' means 'if ... not'. Thus, 'Unless you have...' equals 'If you do not have...'.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 34,
@@ -547,7 +580,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "'will want' should be 'want', and 'climbing' should be 'climb'"
     },
     "answer": "E",
-    "explanation": "An if-clause does not take 'will' for future condition (use Simple Present 'want'), and modal 'should' must be followed by bare infinitive 'climb'."
+    "explanation": "An if-clause does not take 'will' for future condition (use Simple Present 'want'), and modal 'should' must be followed by bare infinitive 'climb'.",
+    "passage": ""
   },
   {
     "id": 35,
@@ -563,7 +597,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If companies reject your application, they will never appreciate your true potential."
     },
     "answer": "D",
-    "explanation": "This option pairs a real present condition ('isn't getting') with a constructive suggestion ('why don't you tailor...')."
+    "explanation": "This option pairs a real present condition ('isn't getting') with a constructive suggestion ('why don't you tailor...').",
+    "passage": ""
   },
   {
     "id": 36,
@@ -579,7 +614,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The second sentence implies that sitting down will make the dizziness worse."
     },
     "answer": "B",
-    "explanation": "Bare imperatives ('sit down') convey direct urgency, whereas 'you might want to...' softens the advice into a gentle suggestion."
+    "explanation": "Bare imperatives ('sit down') convey direct urgency, whereas 'you might want to...' softens the advice into a gentle suggestion.",
+    "passage": ""
   },
   {
     "id": 37,
@@ -595,7 +631,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To list the biography and contact details of the camera manufacturer."
     },
     "answer": "C",
-    "explanation": "As stated in Chapter 3, a caption provides succinct, informative context to explain the subject and relevance of an image."
+    "explanation": "As stated in Chapter 3, a caption provides succinct, informative context to explain the subject and relevance of an image.",
+    "passage": ""
   },
   {
     "id": 38,
@@ -611,7 +648,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Teachers should never enter the classroom or speak to students."
     },
     "answer": "D",
-    "explanation": "Einstein's quote emphasizes the teacher's role as a facilitator who creates supportive learning conditions."
+    "explanation": "Einstein's quote emphasizes the teacher's role as a facilitator who creates supportive learning conditions.",
+    "passage": "Quote Caption (Chapter 3):\n\"I never teach my pupils, I only provide the conditions in which they can learn.\" – Albert Einstein"
   },
   {
     "id": 39,
@@ -627,7 +665,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "In the middle of a dialogue between two characters."
     },
     "answer": "D",
-    "explanation": "Captions (cutlines) appear below/above images, charts, figures, and tables."
+    "explanation": "Captions (cutlines) appear below/above images, charts, figures, and tables.",
+    "passage": ""
   },
   {
     "id": 40,
@@ -643,7 +682,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "What action are they performing?"
     },
     "answer": "C",
-    "explanation": "The caption mentions Who (students), What (plant 500 mangroves), Where (Demak coastline), When (Sunday morning), and Why (prevent tidal flooding), but not the cost."
+    "explanation": "The caption mentions Who (students), What (plant 500 mangroves), Where (Demak coastline), When (Sunday morning), and Why (prevent tidal flooding), but not the cost.",
+    "passage": "Photo Caption (Chapter 3):\n\"Local high school students plant 500 mangrove seedlings along the eroded coastline of Demak on Sunday morning to prevent tidal flooding.\""
   },
   {
     "id": 41,
@@ -659,7 +699,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Technical manual caption"
     },
     "answer": "D",
-    "explanation": "A single word summarizing the theme or mood of an image is a concise identification/symbolic caption."
+    "explanation": "A single word summarizing the theme or mood of an image is a concise identification/symbolic caption.",
+    "passage": "Symbolic Photo Caption (Chapter 3):\n[Image: Two cats yawning widely next to each other]\nCaption: \"FRIENDSHIP\""
   },
   {
     "id": 42,
@@ -675,7 +716,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "It should be succinct and draw attention to something not immediately obvious."
     },
     "answer": "E",
-    "explanation": "Chapter 3 states: 'A good caption clearly identifies the subject without detailing the obvious. It is succinct.'"
+    "explanation": "Chapter 3 states: 'A good caption clearly identifies the subject without detailing the obvious. It is succinct.'",
+    "passage": ""
   },
   {
     "id": 43,
@@ -691,7 +733,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Persuasive and commercial, selling a new edition of Monopoly."
     },
     "answer": "A",
-    "explanation": "Expectation vs. Reality captions use humor to highlight relatable contrasts."
+    "explanation": "Expectation vs. Reality captions use humor to highlight relatable contrasts.",
+    "passage": "Humorous Caption (Chapter 3):\n\"EXPECTATION: Fun board game night with friends. REALITY: Arguing over who cheated on the rules.\""
   },
   {
     "id": 44,
@@ -707,7 +750,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because the writer forgot the past tense form of the verb 'look'."
     },
     "answer": "A",
-    "explanation": "Journalistic photo captions conventionally use Simple Present tense to describe the visible action in the frame."
+    "explanation": "Journalistic photo captions conventionally use Simple Present tense to describe the visible action in the frame.",
+    "passage": "News Photo Cutline (Chapter 3):\n\"Attendees at the Fifth Regional 3R Forum look at toy motorcycles made from recycled parts in Surabaya, Indonesia, on Tuesday.\""
   },
   {
     "id": 45,
@@ -723,7 +767,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To narrate a chronological story about how the chart was drawn."
     },
     "answer": "A",
-    "explanation": "Captions for charts and tables explain what data and variables are represented."
+    "explanation": "Captions for charts and tables explain what data and variables are represented.",
+    "passage": "Chart Caption (Chapter 3):\n\"Figure 1: Self-Labeling vs. External Labeling Among Study Participants (N=68)\""
   },
   {
     "id": 46,
@@ -739,7 +784,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "It humorously exaggerates the situation since a child on a bicycle does not need a driver's license."
     },
     "answer": "E",
-    "explanation": "Satire uses irony/exaggeration—asking a bicycle-riding child for a driving license highlights the absurdity of the scene."
+    "explanation": "Satire uses irony/exaggeration—asking a bicycle-riding child for a driving license highlights the absurdity of the scene.",
+    "passage": "Satirical Caption (Chapter 3):\n[Image: A traffic police officer checking a small boy riding a bicycle while wearing an oversized motorcycle helmet]\nSpeech Caption: \"Show me your driving license.\""
   },
   {
     "id": 47,
@@ -755,7 +801,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Three people in formal attire are smiling in front of a blue backdrop."
     },
     "answer": "D",
-    "explanation": "Group identification captions name the specific individuals pictured, typically from left to right."
+    "explanation": "Group identification captions name the specific individuals pictured, typically from left to right.",
+    "passage": ""
   },
   {
     "id": 48,
@@ -771,7 +818,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "On a warning label for hazardous industrial chemicals."
     },
     "answer": "C",
-    "explanation": "Witty quote graphics are characteristic of social media posts and lifestyle imagery."
+    "explanation": "Witty quote graphics are characteristic of social media posts and lifestyle imagery.",
+    "passage": "Graphic Quote Caption (Chapter 3):\n\"I don't have an attitude problem; I just have a personality you can't handle!\""
   },
   {
     "id": 49,
@@ -787,7 +835,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Caption B avoids stating the obvious and provides specific context (location, cause, time, and impact)."
     },
     "answer": "E",
-    "explanation": "Caption A states the obvious ('water covers the road'), while Caption B adds non-obvious journalistic context (where, when, why, impact)."
+    "explanation": "Caption A states the obvious ('water covers the road'), while Caption B adds non-obvious journalistic context (where, when, why, impact).",
+    "passage": ""
   },
   {
     "id": 50,
@@ -803,7 +852,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "A textile warehouse is burning in Bandung. Firefighters will arrive soon to put out the massive flames."
     },
     "answer": "D",
-    "explanation": "Sentence 1 uses present tense ('battle') for the immediate image; Sentence 2 uses past tense ('broke out', 'destroyed') for background."
+    "explanation": "Sentence 1 uses present tense ('battle') for the immediate image; Sentence 2 uses past tense ('broke out', 'destroyed') for background.",
+    "passage": ""
   },
   {
     "id": 51,
@@ -819,7 +869,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "This is a photograph of a traditional mask maker sitting in a dark room."
     },
     "answer": "C",
-    "explanation": "This caption gives unseen context (three weeks of work, generational decline) that hooks the reader into reading the full story."
+    "explanation": "This caption gives unseen context (three weeks of work, generational decline) that hooks the reader into reading the full story.",
+    "passage": ""
   },
   {
     "id": 52,
@@ -835,7 +886,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "It indicates that the data collected between 1880 and 2025 is unreliable."
     },
     "answer": "C",
-    "explanation": "Academic figure captions use concise noun phrases (nominalizations) to objectively state variables and timeframes."
+    "explanation": "Academic figure captions use concise noun phrases (nominalizations) to objectively state variables and timeframes.",
+    "passage": ""
   },
   {
     "id": 53,
@@ -851,7 +903,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because copyright laws prohibit referring to the photograph itself."
     },
     "answer": "C",
-    "explanation": "Phrases like 'In this photo...' add unnecessary wordiness without adding informative context."
+    "explanation": "Phrases like 'In this photo...' add unnecessary wordiness without adding informative context.",
+    "passage": ""
   },
   {
     "id": 54,
@@ -867,7 +920,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The caption provides statistical data on global fishing quotas."
     },
     "answer": "A",
-    "explanation": "Calling a plastic bottle an 'apex predator' uses metaphor to reinforce the visual warning about ocean plastic."
+    "explanation": "Calling a plastic bottle an 'apex predator' uses metaphor to reinforce the visual warning about ocean plastic.",
+    "passage": ""
   },
   {
     "id": 55,
@@ -883,7 +937,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To invite colleagues to an informal birthday celebration."
     },
     "answer": "D",
-    "explanation": "An application letter introduces the applicant and highlights qualifications matching an advertised job."
+    "explanation": "An application letter introduces the applicant and highlights qualifications matching an advertised job.",
+    "passage": ""
   },
   {
     "id": 56,
@@ -899,7 +954,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Dear Mr. Peterson,"
     },
     "answer": "E",
-    "explanation": "Formal business letters use 'Dear + Title + Last Name' ('Dear Mr. Peterson,')."
+    "explanation": "Formal business letters use 'Dear + Title + Last Name' ('Dear Mr. Peterson,').",
+    "passage": ""
   },
   {
     "id": 57,
@@ -915,7 +971,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The applicant has attached their curriculum vitae along with the letter."
     },
     "answer": "E",
-    "explanation": "'Enclosed' means included inside the same envelope or email package."
+    "explanation": "'Enclosed' means included inside the same envelope or email package.",
+    "passage": ""
   },
   {
     "id": 58,
@@ -931,7 +988,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Cheers,"
     },
     "answer": "C",
-    "explanation": "'Sincerely,' (or 'Yours sincerely,') is the standard formal complimentary close."
+    "explanation": "'Sincerely,' (or 'Yours sincerely,') is the standard formal complimentary close.",
+    "passage": ""
   },
   {
     "id": 59,
@@ -947,7 +1005,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The programmer position was advertised in the newspaper by the company."
     },
     "answer": "B",
-    "explanation": "Simple present active ('advertises') becomes 'is/are + V3' ('is advertised')."
+    "explanation": "Simple present active ('advertises') becomes 'is/are + V3' ('is advertised').",
+    "passage": ""
   },
   {
     "id": 60,
@@ -963,7 +1022,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The application letter was sent three days ago by Lilis."
     },
     "answer": "E",
-    "explanation": "Simple past active ('sent') with time marker 'three days ago' becomes 'was + V3' ('was sent')."
+    "explanation": "Simple past active ('sent') with time marker 'three days ago' becomes 'was + V3' ('was sent').",
+    "passage": "Application Letter 1 — Lilis Handayani (Chapter 4)\nLilis Handayani\nJl. A. Yani 389, Surabaya, 65151 | 031-858564 | lilis.handayani@gmail.com\nJune 18, 2018\n\nMr. Frank Peterson, Personnel Manager\nJeans and Co.\nJl. Raya Pandaan 186, Pandaan, Jawa Timur, 98502\n\nDear Mr. Peterson:\nI am writing to you in response to your advertisement for a local branch manager position that appeared in the Jawa Pos on Sunday, June 15. As you can see from my enclosed resume, my experience and qualifications match this position's requirements.\n\nMy current position, managing the local branch of a national shoe retailer, has provided the opportunity to work under a high-pressure, team environment, where it is essential to be able to work closely with my colleagues in order to meet sales deadlines. In addition to my responsibilities as manager, I also developed time management tools for staff using Access and Excel from Microsoft's Office Suite.\n\nThank you for your time and consideration. I look forward to the opportunity to personally discuss why I am particularly suited for this position. Please call me after 4.00 p.m. to suggest a time we may meet. I can be reached via telephone number 031-858564 or by email at lilis.handayani@gmail.com.\n\nSincerely,\nLilis Handayani"
   },
   {
     "id": 61,
@@ -979,7 +1039,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Closing paragraph"
     },
     "answer": "E",
-    "explanation": "As outlined in Chapter 4's text structure table, the closing paragraph asks for an interview and gives contact details."
+    "explanation": "As outlined in Chapter 4's text structure table, the closing paragraph asks for an interview and gives contact details.",
+    "passage": ""
   },
   {
     "id": 62,
@@ -995,7 +1056,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Explaining why she dislikes her current colleagues and manager."
     },
     "answer": "A",
-    "explanation": "This is the middle/body paragraph demonstrating relevant management and teamwork experience."
+    "explanation": "This is the middle/body paragraph demonstrating relevant management and teamwork experience.",
+    "passage": "Application Letter 1 — Lilis Handayani (Chapter 4)\nLilis Handayani\nJl. A. Yani 389, Surabaya, 65151 | 031-858564 | lilis.handayani@gmail.com\nJune 18, 2018\n\nMr. Frank Peterson, Personnel Manager\nJeans and Co.\nJl. Raya Pandaan 186, Pandaan, Jawa Timur, 98502\n\nDear Mr. Peterson:\nI am writing to you in response to your advertisement for a local branch manager position that appeared in the Jawa Pos on Sunday, June 15. As you can see from my enclosed resume, my experience and qualifications match this position's requirements.\n\nMy current position, managing the local branch of a national shoe retailer, has provided the opportunity to work under a high-pressure, team environment, where it is essential to be able to work closely with my colleagues in order to meet sales deadlines. In addition to my responsibilities as manager, I also developed time management tools for staff using Access and Excel from Microsoft's Office Suite.\n\nThank you for your time and consideration. I look forward to the opportunity to personally discuss why I am particularly suited for this position. Please call me after 4.00 p.m. to suggest a time we may meet. I can be reached via telephone number 031-858564 or by email at lilis.handayani@gmail.com.\n\nSincerely,\nLilis Handayani"
   },
   {
     "id": 63,
@@ -1011,7 +1073,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To show that he wants to switch careers away from technology."
     },
     "answer": "C",
-    "explanation": "Mentioning his Bachelor of Science degree validates his academic qualification for the technical position."
+    "explanation": "Mentioning his Bachelor of Science degree validates his academic qualification for the technical position.",
+    "passage": "Application Letter 2 — John Donaldson (Chapter 4)\nJohn Donaldson\n8 Sue Circle, Smithtown, CA 08067 | 909-555-5555 | john.donaldson@emailexample.com\nGeorge Gilhooley, XYZ Company\n87 Delaware Road, Hatfield, CA 08065\n\nDear Mr. Gilhooley,\nI am writing to express my interest in the Programmer position advertised in the Times Union. As requested, I am enclosing a completed job application, my certification, my resume, and three references.\n\nThe opportunity presented in this listing is very interesting, and I believe that my strong technical experience and education will make me a very competitive candidate for this position. The key strengths that I possess for success in this position include:\n- I have successfully designed, developed, and supported live use applications.\n- I strive for continued excellence.\n- I provide exceptional contributions to customer service for all customers.\n\nWith a BS degree in Computer Programming, I have a full understanding of the full life cycle of a software development project. I also have experience in learning and excelling at new technologies as needed.\nPlease see my resume for additional information on my experience. I can be reached anytime via email at john.donaldson@emailexample.com or my cell phone, 909-555-5555. Thank you for your time and consideration.\n\nSincerely,\nJohn Donaldson"
   },
   {
     "id": 64,
@@ -1027,7 +1090,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "signatures"
     },
     "answer": "D",
-    "explanation": "'Requirements' refers to the necessary skills, qualifications, or conditions needed for a job."
+    "explanation": "'Requirements' refers to the necessary skills, qualifications, or conditions needed for a job.",
+    "passage": ""
   },
   {
     "id": 65,
@@ -1043,7 +1107,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "An application letter for the secretary position has been written by Linda right now."
     },
     "answer": "A",
-    "explanation": "Present Continuous active ('is writing') transforms into 'is/are + being + V3' ('is being written')."
+    "explanation": "Present Continuous active ('is writing') transforms into 'is/are + being + V3' ('is being written').",
+    "passage": ""
   },
   {
     "id": 66,
@@ -1059,7 +1124,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "More than two hundred resumes has been reviewed by the HR department this week."
     },
     "answer": "B",
-    "explanation": "Present Perfect active ('has reviewed') with plural object ('resumes') becomes 'have been + V3' ('have been reviewed')."
+    "explanation": "Present Perfect active ('has reviewed') with plural object ('resumes') becomes 'have been + V3' ('have been reviewed').",
+    "passage": ""
   },
   {
     "id": 67,
@@ -1075,7 +1141,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Dealing and negotiating with customers"
     },
     "answer": "E",
-    "explanation": "On page 59, 'Deal and negotiate with customers' is listed under Roles and Responsibilities."
+    "explanation": "On page 59, 'Deal and negotiate with customers' is listed under Roles and Responsibilities.",
+    "passage": "Job Vacancy Advertisement — Apika Plaza (Chapter 4)\nAPIKA PLAZA — WE ARE HIRING: SALES EXECUTIVE\nRoles and Responsibilities:\n- Deal and negotiate with customers\n- Maintain good relationships with existing clients and expand customer base\n- Achieve monthly and quarterly sales targets\n\nQualifications and Requirements:\n- Bachelor's degree in any discipline\n- Minimum 2 years of experience in a similar position\n- Proficiency in both English and Indonesian\n- Charming personality and good interpersonal skills"
   },
   {
     "id": 68,
@@ -1091,7 +1158,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Sender's Address -> Date -> Recipient's Name/Title & Company Address -> Salutation"
     },
     "answer": "E",
-    "explanation": "Standard business letter format places Sender's Address, Date, Inside (Recipient's) Address, and Salutation in that order."
+    "explanation": "Standard business letter format places Sender's Address, Date, Inside (Recipient's) Address, and Salutation in that order.",
+    "passage": ""
   },
   {
     "id": 69,
@@ -1107,7 +1175,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To indicate that the events described happened in the distant past."
     },
     "answer": "C",
-    "explanation": "Passive voice emphasizes the object/process and avoids repetitive first-person ('I') sentence openings in formal letters."
+    "explanation": "Passive voice emphasizes the object/process and avoids repetitive first-person ('I') sentence openings in formal letters.",
+    "passage": "Application Letter 1 — Lilis Handayani (Chapter 4)\nLilis Handayani\nJl. A. Yani 389, Surabaya, 65151 | 031-858564 | lilis.handayani@gmail.com\nJune 18, 2018\n\nMr. Frank Peterson, Personnel Manager\nJeans and Co.\nJl. Raya Pandaan 186, Pandaan, Jawa Timur, 98502\n\nDear Mr. Peterson:\nI am writing to you in response to your advertisement for a local branch manager position that appeared in the Jawa Pos on Sunday, June 15. As you can see from my enclosed resume, my experience and qualifications match this position's requirements.\n\nMy current position, managing the local branch of a national shoe retailer, has provided the opportunity to work under a high-pressure, team environment, where it is essential to be able to work closely with my colleagues in order to meet sales deadlines. In addition to my responsibilities as manager, I also developed time management tools for staff using Access and Excel from Microsoft's Office Suite.\n\nThank you for your time and consideration. I look forward to the opportunity to personally discuss why I am particularly suited for this position. Please call me after 4.00 p.m. to suggest a time we may meet. I can be reached via telephone number 031-858564 or by email at lilis.handayani@gmail.com.\n\nSincerely,\nLilis Handayani"
   },
   {
     "id": 70,
@@ -1123,7 +1192,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "I am writing to apply for the accountant job I saw in the newspaper yesterday because I really need to start earning money soon."
     },
     "answer": "D",
-    "explanation": "The effective revision specifies the exact role, source/date of the ad, and aligns qualifications professionally without sounding desperate."
+    "explanation": "The effective revision specifies the exact role, source/date of the ad, and aligns qualifications professionally without sounding desperate.",
+    "passage": ""
   },
   {
     "id": 71,
@@ -1139,7 +1209,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "All shortlisted candidates will be evaluated by the selection committee before the final interview was conducted by the CEO."
     },
     "answer": "C",
-    "explanation": "Future Perfect ('will have evaluated') becomes 'will have been evaluated', and Simple Present ('conducts') becomes 'is conducted'."
+    "explanation": "Future Perfect ('will have evaluated') becomes 'will have been evaluated', and Simple Present ('conducts') becomes 'is conducted'.",
+    "passage": ""
   },
   {
     "id": 72,
@@ -1155,7 +1226,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "'...for a local branch manager advertised appeared in the Jawa Pos...'"
     },
     "answer": "D",
-    "explanation": "The original textbook text has a missing noun/relative pronoun ('position that appeared' or 'which appeared')."
+    "explanation": "The original textbook text has a missing noun/relative pronoun ('position that appeared' or 'which appeared').",
+    "passage": "Application Letter 1 — Lilis Handayani (Chapter 4)\nLilis Handayani\nJl. A. Yani 389, Surabaya, 65151 | 031-858564 | lilis.handayani@gmail.com\nJune 18, 2018\n\nMr. Frank Peterson, Personnel Manager\nJeans and Co.\nJl. Raya Pandaan 186, Pandaan, Jawa Timur, 98502\n\nDear Mr. Peterson:\nI am writing to you in response to your advertisement for a local branch manager position that appeared in the Jawa Pos on Sunday, June 15. As you can see from my enclosed resume, my experience and qualifications match this position's requirements.\n\nMy current position, managing the local branch of a national shoe retailer, has provided the opportunity to work under a high-pressure, team environment, where it is essential to be able to work closely with my colleagues in order to meet sales deadlines. In addition to my responsibilities as manager, I also developed time management tools for staff using Access and Excel from Microsoft's Office Suite.\n\nThank you for your time and consideration. I look forward to the opportunity to personally discuss why I am particularly suited for this position. Please call me after 4.00 p.m. to suggest a time we may meet. I can be reached via telephone number 031-858564 or by email at lilis.handayani@gmail.com.\n\nSincerely,\nLilis Handayani"
   },
   {
     "id": 73,
@@ -1171,7 +1243,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Using the word 'colleagues' is too informal for a cover letter."
     },
     "answer": "B",
-    "explanation": "Disparaging former colleagues reflects negatively on the applicant's interpersonal skills and professionalism."
+    "explanation": "Disparaging former colleagues reflects negatively on the applicant's interpersonal skills and professionalism.",
+    "passage": ""
   },
   {
     "id": 74,
@@ -1187,7 +1260,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Detailed portfolio samples can be providing upon request during the interview."
     },
     "answer": "A",
-    "explanation": "Modal + passive infinitive follows the structure: modal ('can') + 'be' + past participle ('provided')."
+    "explanation": "Modal + passive infinitive follows the structure: modal ('can') + 'be' + past participle ('provided').",
+    "passage": ""
   },
   {
     "id": 75,
@@ -1203,7 +1277,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To entertain readers with imaginary fairy tales and legends."
     },
     "answer": "A",
-    "explanation": "News item texts inform the public about important or newsworthy events."
+    "explanation": "News item texts inform the public about important or newsworthy events.",
+    "passage": ""
   },
   {
     "id": 76,
@@ -1219,7 +1294,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Headline"
     },
     "answer": "E",
-    "explanation": "The short, attention-grabbing title of a news article is called the headline."
+    "explanation": "The short, attention-grabbing title of a news article is called the headline.",
+    "passage": ""
   },
   {
     "id": 77,
@@ -1235,7 +1311,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Newsworthy Event (Lead Paragraph)"
     },
     "answer": "E",
-    "explanation": "The lead paragraph presents the Newsworthy Event summarizing Who, What, Where, and When."
+    "explanation": "The lead paragraph presents the Newsworthy Event summarizing Who, What, Where, and When.",
+    "passage": ""
   },
   {
     "id": 78,
@@ -1251,7 +1328,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because journalists are not allowed to use present or future tenses."
     },
     "answer": "C",
-    "explanation": "As noted in Chapter 5, past verbs are used because the reported events actually happened prior to publication."
+    "explanation": "As noted in Chapter 5, past verbs are used because the reported events actually happened prior to publication.",
+    "passage": ""
   },
   {
     "id": 79,
@@ -1267,7 +1345,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "He said that tenants will have to obey apartment regulations."
     },
     "answer": "C",
-    "explanation": "In reported speech with a past reporting verb ('said'), 'have to' backshifts to 'had to'."
+    "explanation": "In reported speech with a past reporting verb ('said'), 'have to' backshifts to 'had to'.",
+    "passage": "News Item: Tenant Regulations in High-Rise Apartments (Chapter 5)\nJakarta – Architect Fendhi Ibuhindar advised families planning to live in an apartment to study all relevant building regulations prior to moving in to avoid disputes and ensure safety.\n\nHe said that tenants have to obey apartment regulations, including restrictions on keeping pets, modifying structural walls, and storing hazardous materials. \"Children's safety should be the main concern with regards to the building materials that are used,\" Fendhi said. \"The quality of building materials should be prioritized,\" he added, noting that living in vertical housing requires strict adherence to shared safety standards."
   },
   {
     "id": 80,
@@ -1283,7 +1362,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Ignore the building rules if they have young children."
     },
     "answer": "B",
-    "explanation": "The lead paragraph states he advised families to study all relevant regulations prior to moving in."
+    "explanation": "The lead paragraph states he advised families to study all relevant regulations prior to moving in.",
+    "passage": "News Item: Tenant Regulations in High-Rise Apartments (Chapter 5)\nJakarta – Architect Fendhi Ibuhindar advised families planning to live in an apartment to study all relevant building regulations prior to moving in to avoid disputes and ensure safety.\n\nHe said that tenants have to obey apartment regulations, including restrictions on keeping pets, modifying structural walls, and storing hazardous materials. \"Children's safety should be the main concern with regards to the building materials that are used,\" Fendhi said. \"The quality of building materials should be prioritized,\" he added, noting that living in vertical housing requires strict adherence to shared safety standards."
   },
   {
     "id": 81,
@@ -1299,7 +1379,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To donate used computers to the Jakarta Education Agency."
     },
     "answer": "B",
-    "explanation": "Parents gathered at the agency's office to report problems with the online registration system."
+    "explanation": "Parents gathered at the agency's office to report problems with the online registration system.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 82,
@@ -1315,7 +1396,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Remove, Repair, and Replace"
     },
     "answer": "C",
-    "explanation": "Chapter 7 explicitly defines 3R as Reduce, Reuse, and Recycle."
+    "explanation": "Chapter 7 explicitly defines 3R as Reduce, Reuse, and Recycle.",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 83,
@@ -1331,7 +1413,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "By importing waste-burning machines from neighboring countries."
     },
     "answer": "A",
-    "explanation": "Mayor Rismaharini stated the best way is at its sources, with every household involved."
+    "explanation": "Mayor Rismaharini stated the best way is at its sources, with every household involved.",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 84,
@@ -1347,7 +1430,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "painted / sculpted / drew"
     },
     "answer": "A",
-    "explanation": "Verbs of saying ('said', 'stated', 'explained', 'added') introduce quotes and reported speech."
+    "explanation": "Verbs of saying ('said', 'stated', 'explained', 'added') introduce quotes and reported speech.",
+    "passage": ""
   },
   {
     "id": 85,
@@ -1363,7 +1447,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The governor told reporters that there is no reason to panic."
     },
     "answer": "A",
-    "explanation": "Simple present 'is' backshifts to simple past 'was' when introduced by 'told'."
+    "explanation": "Simple present 'is' backshifts to simple past 'was' when introduced by 'told'.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 86,
@@ -1379,7 +1464,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Rusted bicycle chains"
     },
     "answer": "D",
-    "explanation": "The listening report in Chapter 7 is titled 'Artist Turns Plastic Bags into Art' (specifically newspaper plastic bags)."
+    "explanation": "The listening report in Chapter 7 is titled 'Artist Turns Plastic Bags into Art' (specifically newspaper plastic bags).",
+    "passage": "Listening News Report: Artist Turns Plastic Bags into Art (Chapter 7)\nArtist Allita Irby collects discarded plastic newspaper bags from her neighbors and transforms them into intricate braided baskets, wall hangings, and sculptures. By replicating traditional weaving patterns with colorful plastic strips, Irby keeps thousands of single-use bags out of local landfills while raising environmental awareness through art."
   },
   {
     "id": 87,
@@ -1395,7 +1481,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To connect Soekarno-Hatta Airport directly to Bandung."
     },
     "answer": "D",
-    "explanation": "Paragraph 2 states it will give alternative access to ease congestion on Jl. Sawangan and Jl. Margonda."
+    "explanation": "Paragraph 2 states it will give alternative access to ease congestion on Jl. Sawangan and Jl. Margonda.",
+    "passage": "News Item: Antasari-Depok-Bogor Toll Road Construction Kicks Off (Chapter 5, The Jakarta Post)\nThe construction of the Jakarta metropolitan area's new 21-kilometer-long Antasari-Depok-Bogor toll road kicked off on Thursday as the government boosted efforts to support the capital city's expansion.\n\nThe toll road will provide alternative access and ease severe traffic congestion on Jl. Sawangan and Jl. Margonda in Depok, connecting South Jakarta directly to Bogor. Public Works officials stated that the project is expected to accelerate economic growth across the satellite cities while reducing daily commuting times."
   },
   {
     "id": 88,
@@ -1411,7 +1498,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "She missed the registration deadline for both public and private schools."
     },
     "answer": "C",
-    "explanation": "She was rejected at SMKN 47 due to minimum height policy, then turned down elsewhere because her name remained listed at SMKN 47."
+    "explanation": "She was rejected at SMKN 47 due to minimum height policy, then turned down elsewhere because her name remained listed at SMKN 47.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 89,
@@ -1427,7 +1515,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because the second semester had already started in July."
     },
     "answer": "B",
-    "explanation": "Rida Afrida stated she could not pay for a private school and chose public schools for financial reasons."
+    "explanation": "Rida Afrida stated she could not pay for a private school and chose public schools for financial reasons.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 90,
@@ -1443,7 +1532,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Omission of auxiliary verbs ('are') and articles to save space and create impact."
     },
     "answer": "E",
-    "explanation": "Headlinese omits 'to be' verbs ('Parents [are] upset...') for brevity and punchiness."
+    "explanation": "Headlinese omits 'to be' verbs ('Parents [are] upset...') for brevity and punchiness.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 91,
@@ -1459,7 +1549,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Nuraisyah Paransa said, 'You are unable to register your son at any state-run high school.'"
     },
     "answer": "D",
-    "explanation": "Pronoun 'she' reverts to 'I', and past 'was' reverts to present 'am' in direct speech."
+    "explanation": "Pronoun 'she' reverts to 'I', and past 'was' reverts to present 'am' in direct speech.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 92,
@@ -1475,7 +1566,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "By 1,200 cubic meters per day (from 3,500 to 2,300 cubic meters)."
     },
     "answer": "C",
-    "explanation": "The text states: 'When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.' (2,300 - 1,200 = 1,100)."
+    "explanation": "The text states: 'When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.' (2,300 - 1,200 = 1,100).",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 93,
@@ -1491,7 +1583,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Schools replace all paper textbooks with solar-powered tablets."
     },
     "answer": "D",
-    "explanation": "The quote specifies students 'bring their own plates and cups to reduce plastic waste. They even don't use drinking straws.'"
+    "explanation": "The quote specifies students 'bring their own plates and cups to reduce plastic waste. They even don't use drinking straws.'",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 94,
@@ -1507,7 +1600,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "tenant"
     },
     "answer": "D",
-    "explanation": "Harold Pinter won the Nobel Prize in Literature, making him the 'winner'."
+    "explanation": "Harold Pinter won the Nobel Prize in Literature, making him the 'winner'.",
+    "passage": "News Item: Harold Pinter Wins Nobel Literature Prize (Chapter 5)\nSTOCKHOLM – British playwright Harold Pinter, a master of sparse dialog and menacing silences, was the surprise winner of the Nobel literature prize on Thursday.\n\nAn intimidating presence with bushy eyebrows and a rich voice, he was described by Swedish Academy head Horace Engdahl, who announced the prize, as \"the towering figure\" in English drama in the second half of the 20th century. Pinter, 75, gained international acclaim for works such as 'The Birthday Party' and 'The Caretaker'."
   },
   {
     "id": 95,
@@ -1523,7 +1617,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Forecasting extreme weather events for commercial airlines."
     },
     "answer": "C",
-    "explanation": "The URL and questions in Chapter 5 Task 2 explicitly reference tackling cyberbullying via the Rethink app."
+    "explanation": "The URL and questions in Chapter 5 Task 2 explicitly reference tackling cyberbullying via the Rethink app.",
+    "passage": "News Note: Teen Innovator Creates 'Rethink' Anti-Cyberbullying App (Chapter 5, Task 2)\nFifteen-year-old innovator Trisha Prabhu developed a software application called 'Rethink' designed to prevent teen suicide and cyberbullying. When an adolescent attempts to post an offensive or hurtful message on social media, the app alerts the user and prompts them to reconsider before hitting send. Trials showed that over 93% of teens decided not to post the hurtful message after receiving the prompt."
   },
   {
     "id": 96,
@@ -1539,7 +1634,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Headline"
     },
     "answer": "C",
-    "explanation": "Direct statements from experts, witnesses, or authorities belong to the 'Sources' (Quotes) element of a news item."
+    "explanation": "Direct statements from experts, witnesses, or authorities belong to the 'Sources' (Quotes) element of a news item.",
+    "passage": "News Item: Tenant Regulations in High-Rise Apartments (Chapter 5)\nJakarta – Architect Fendhi Ibuhindar advised families planning to live in an apartment to study all relevant building regulations prior to moving in to avoid disputes and ensure safety.\n\nHe said that tenants have to obey apartment regulations, including restrictions on keeping pets, modifying structural walls, and storing hazardous materials. \"Children's safety should be the main concern with regards to the building materials that are used,\" Fendhi said. \"The quality of building materials should be prioritized,\" he added, noting that living in vertical housing requires strict adherence to shared safety standards."
   },
   {
     "id": 97,
@@ -1555,7 +1651,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Lasro Marbun said on Thursday that they will transfer their children to a public school in the second semester."
     },
     "answer": "B",
-    "explanation": "Modal 'can' backshifts to 'could' in reported speech."
+    "explanation": "Modal 'can' backshifts to 'could' in reported speech.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 98,
@@ -1571,7 +1668,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "telephoned / emailed"
     },
     "answer": "B",
-    "explanation": "'Throng' (verb) means to flock to or gather in very large numbers."
+    "explanation": "'Throng' (verb) means to flock to or gather in very large numbers.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 99,
@@ -1587,7 +1685,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Text 2 contains no factual data, whereas Text 1 includes interviews with engineers."
     },
     "answer": "D",
-    "explanation": "News items focus on recent events ('kicked off on Thursday') with attributed quotes, while encyclopedia entries describe enduring general facts."
+    "explanation": "News items focus on recent events ('kicked off on Thursday') with attributed quotes, while encyclopedia entries describe enduring general facts.",
+    "passage": "News Item: Antasari-Depok-Bogor Toll Road Construction Kicks Off (Chapter 5, The Jakarta Post)\nThe construction of the Jakarta metropolitan area's new 21-kilometer-long Antasari-Depok-Bogor toll road kicked off on Thursday as the government boosted efforts to support the capital city's expansion.\n\nThe toll road will provide alternative access and ease severe traffic congestion on Jl. Sawangan and Jl. Margonda in Depok, connecting South Jakarta directly to Bogor. Public Works officials stated that the project is expected to accelerate economic growth across the satellite cities while reducing daily commuting times."
   },
   {
     "id": 100,
@@ -1603,7 +1702,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The acting governor told reporters that they had no problems last year, so there is no reason to panic today."
     },
     "answer": "A",
-    "explanation": "'We' -> 'they'; Simple Past 'had' -> Past Perfect 'had had'; 'last year' -> 'the previous year'; 'is' -> 'was'; 'today' -> 'that day'."
+    "explanation": "'We' -> 'they'; Simple Past 'had' -> Past Perfect 'had had'; 'last year' -> 'the previous year'; 'is' -> 'was'; 'today' -> 'that day'.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 101,
@@ -1619,7 +1719,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Failure of the server to calculate students' national examination averages accurately."
     },
     "answer": "C",
-    "explanation": "Because the system did not clear his unconfirmed acceptance from Phase 1, Phase 2 blocked him, leaving him unregistered anywhere."
+    "explanation": "Because the system did not clear his unconfirmed acceptance from Phase 1, Phase 2 blocked him, leaving him unregistered anywhere.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 102,
@@ -1635,7 +1736,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "City planners aim to incorporated green roofs into new buildings, and this incorporation will reduce urban heat."
     },
     "answer": "B",
-    "explanation": "'to + V1' requires the verb 'incorporate', while 'this + Noun' requires 'incorporation'."
+    "explanation": "'to + V1' requires the verb 'incorporate', while 'this + Noun' requires 'incorporation'.",
+    "passage": ""
   },
   {
     "id": 103,
@@ -1651,7 +1753,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Fearing a global pandemic, Vietnam, Indonesia, and Laos asked international donors on Thursday for $17 million after 60 people caught the bird flu."
     },
     "answer": "A",
-    "explanation": "This lead accurately summarizes Who (donors), What (pledged >$17M), When (Thursday), Where (Vietnam, Indonesia, Laos), and Why (combat H5N1 after >60 deaths)."
+    "explanation": "This lead accurately summarizes Who (donors), What (pledged >$17M), When (Thursday), Where (Vietnam, Indonesia, Laos), and Why (combat H5N1 after >60 deaths).",
+    "passage": "Journalistic Notes: Global Donors Pledge Funds to Combat H5N1 (Chapter 5, Task 3)\n- International donors pledged over $17 million on Thursday.\n- Funds aim to combat the H5N1 bird flu virus in Vietnam, Indonesia, and Laos.\n- The virus has killed over 60 people in Asia, sparking fears of a global pandemic."
   },
   {
     "id": 104,
@@ -1667,7 +1770,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because direct quotes can only contain present tense verbs while indirect speech uses future tense."
     },
     "answer": "C",
-    "explanation": "Direct quotes convey authentic voice and emotion (e.g., Rida's frustration), while indirect speech condenses factual context."
+    "explanation": "Direct quotes convey authentic voice and emotion (e.g., Rida's frustration), while indirect speech condenses factual context.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 105,
@@ -1683,7 +1787,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The architect emphasized that the quality of building materials is prioritizing."
     },
     "answer": "A",
-    "explanation": "The modal 'should' remains unchanged in indirect speech, and the passive construction 'should be prioritized' is preserved."
+    "explanation": "The modal 'should' remains unchanged in indirect speech, and the passive construction 'should be prioritized' is preserved.",
+    "passage": "News Item: Tenant Regulations in High-Rise Apartments (Chapter 5)\nJakarta – Architect Fendhi Ibuhindar advised families planning to live in an apartment to study all relevant building regulations prior to moving in to avoid disputes and ensure safety.\n\nHe said that tenants have to obey apartment regulations, including restrictions on keeping pets, modifying structural walls, and storing hazardous materials. \"Children's safety should be the main concern with regards to the building materials that are used,\" Fendhi said. \"The quality of building materials should be prioritized,\" he added, noting that living in vertical housing requires strict adherence to shared safety standards."
   },
   {
     "id": 106,
@@ -1699,7 +1804,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Establishing neighborhood composting centers and household waste-sorting incentives."
     },
     "answer": "E",
-    "explanation": "Source-level management focuses on household sorting and local community composting rather than centralized hauling."
+    "explanation": "Source-level management focuses on household sorting and local community composting rather than centralized hauling.",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 107,
@@ -1715,7 +1821,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The parents are lying and the journalist has evidence against them."
     },
     "answer": "B",
-    "explanation": "Reporting verbs like 'claimed' or 'alleged' distance the writer from unverified assertions, whereas 'said' is neutral."
+    "explanation": "Reporting verbs like 'claimed' or 'alleged' distance the writer from unverified assertions, whereas 'said' is neutral.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   },
   {
     "id": 108,
@@ -1731,7 +1838,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "A conditional clause explaining why Pinter won the Nobel Prize."
     },
     "answer": "B",
-    "explanation": "Set off by commas after a proper noun ('Horace Engdahl'), 'who announced the prize' is a non-restrictive relative clause."
+    "explanation": "Set off by commas after a proper noun ('Horace Engdahl'), 'who announced the prize' is a non-restrictive relative clause.",
+    "passage": "News Item: Harold Pinter Wins Nobel Literature Prize (Chapter 5)\nSTOCKHOLM – British playwright Harold Pinter, a master of sparse dialog and menacing silences, was the surprise winner of the Nobel literature prize on Thursday.\n\nAn intimidating presence with bushy eyebrows and a rich voice, he was described by Swedish Academy head Horace Engdahl, who announced the prize, as \"the towering figure\" in English drama in the second half of the 20th century. Pinter, 75, gained international acclaim for works such as 'The Birthday Party' and 'The Caretaker'."
   },
   {
     "id": 109,
@@ -1747,7 +1855,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Radio scripts place the headline at the very end of the broadcast after the closing."
     },
     "answer": "D",
-    "explanation": "Broadcast journalism prioritizes ear-friendly, concise sentences and clear opening/closing cues."
+    "explanation": "Broadcast journalism prioritizes ear-friendly, concise sentences and clear opening/closing cues.",
+    "passage": ""
   },
   {
     "id": 110,
@@ -1763,7 +1872,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "whether would the Education Agency revise the online admission system before the following year's enrollment."
     },
     "answer": "C",
-    "explanation": "Yes/No reported questions use 'whether/if' + affirmative word order (Subject + 'would' + V1), and 'next year' shifts to 'the following year'."
+    "explanation": "Yes/No reported questions use 'whether/if' + affirmative word order (Subject + 'would' + V1), and 'next year' shifts to 'the following year'.",
+    "passage": ""
   },
   {
     "id": 111,
@@ -1779,7 +1889,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To describe the physical appearance of an endangered animal."
     },
     "answer": "B",
-    "explanation": "Procedure texts describe how something is done or made through sequential steps."
+    "explanation": "Procedure texts describe how something is done or made through sequential steps.",
+    "passage": ""
   },
   {
     "id": 112,
@@ -1795,7 +1906,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Headline, Newsworthy Event, and Sources"
     },
     "answer": "A",
-    "explanation": "As explained in Chapters 8, 9, and 10, procedure texts consist of Goal (Title), Materials/Tools, and Steps."
+    "explanation": "As explained in Chapters 8, 9, and 10, procedure texts consist of Goal (Title), Materials/Tools, and Steps.",
+    "passage": ""
   },
   {
     "id": 113,
@@ -1811,7 +1923,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Exclamatory sentences"
     },
     "answer": "A",
-    "explanation": "Procedure texts rely heavily on imperative verbs (e.g., 'Combine', 'Dip', 'Open', 'Click')."
+    "explanation": "Procedure texts rely heavily on imperative verbs (e.g., 'Combine', 'Dip', 'Open', 'Click').",
+    "passage": ""
   },
   {
     "id": 114,
@@ -1827,7 +1940,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Yesterday, Ago, Previously"
     },
     "answer": "C",
-    "explanation": "Time sequencers ('First', 'Second', 'Next', 'Then', 'Finally') organize the chronological order of steps."
+    "explanation": "Time sequencers ('First', 'Second', 'Next', 'Then', 'Finally') organize the chronological order of steps.",
+    "passage": ""
   },
   {
     "id": 115,
@@ -1843,7 +1957,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Mix the strawberries with crab claws and beef broth."
     },
     "answer": "A",
-    "explanation": "The recipe instructs letting excess drip off before placing on a lined baking sheet to cool/set."
+    "explanation": "The recipe instructs letting excess drip off before placing on a lined baking sheet to cool/set.",
+    "passage": "Procedure Text: Chocolate Dipped Strawberries (Chapter 8)\nIngredients:\n- 16 ounces semisweet chocolate chips\n- 2 tablespoons shortening\n- 1 pound fresh strawberries with stems, washed and thoroughly dried\n\nSteps:\n1. Line a baking sheet with waxed paper.\n2. In a double boiler or microwave-safe bowl, melt the chocolate chips and shortening, stirring with a wooden spoon until smooth.\n3. Holding each strawberry by the stem, dip it into the melted chocolate until about three-quarters coated.\n4. Allow the excess chocolate to drip off, then set the strawberry on the waxed-paper-lined baking sheet.\n5. Refrigerate for about 15 to 20 minutes until the chocolate sets."
   },
   {
     "id": 116,
@@ -1859,7 +1974,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Shredded paper"
     },
     "answer": "D",
-    "explanation": "The materials list specifies: 'Laying box (A plastic container filled with damp moss for the female to lay in.)'"
+    "explanation": "The materials list specifies: 'Laying box (A plastic container filled with damp moss for the female to lay in.)'",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 117,
@@ -1875,7 +1991,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "It will make the dog's fur change color permanently."
     },
     "answer": "A",
-    "explanation": "The text states: 'Not only is it uncomfortable for them, it's something that can actually cause health problems.'"
+    "explanation": "The text states: 'Not only is it uncomfortable for them, it's something that can actually cause health problems.'",
+    "passage": "Tips / Procedure Text: How to Wash a Dog (Chapter 9)\n- Power of positive association: Reward your dog with praise and treats so bath time feels safe and enjoyable.\n- Start young: Introduce puppies to gentle baths early so they grow comfortable with water.\n- Protect the ears: Be careful not to get water into your dog's ears during a bath. Not only is it uncomfortable for them, it's something that can actually cause health problems.\n- Work from the neck down: Use lukewarm water and dog-specific shampoo from the neck down. To clean the pup's face safely, use a damp washcloth instead of spraying water.\n- Dry thoroughly: If you are going to towel her off, use one of the more absorbent dog towels. And, of course, be prepared for the inevitable \"shake\" as your dog dries herself off."
   },
   {
     "id": 118,
@@ -1891,7 +2008,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The Clone Stamp Tool"
     },
     "answer": "B",
-    "explanation": "Paragraph 2 of the reading text explicitly states: 'Layers are by far the most important element of Photoshop.'"
+    "explanation": "Paragraph 2 of the reading text explicitly states: 'Layers are by far the most important element of Photoshop.'",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 119,
@@ -1907,7 +2025,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Gradient Tool"
     },
     "answer": "B",
-    "explanation": "Chapter 10 Task 2 defines Spot Brush as a great tool for covering out skin blemishes or small spots."
+    "explanation": "Chapter 10 Task 2 defines Spot Brush as a great tool for covering out skin blemishes or small spots.",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 120,
@@ -1923,7 +2042,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Mop"
     },
     "answer": "E",
-    "explanation": "Imperatives begin with the base verb 'Mop'."
+    "explanation": "Imperatives begin with the base verb 'Mop'.",
+    "passage": ""
   },
   {
     "id": 121,
@@ -1939,7 +2059,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "methodically"
     },
     "answer": "E",
-    "explanation": "'Methodically' is an adverb of manner describing how to perform the action."
+    "explanation": "'Methodically' is an adverb of manner describing how to perform the action.",
+    "passage": "Procedure Text: Wet Combing for Head Lice (Chapter 9)\n1. Before using a wide-toothed comb to straighten the hair, wash the hair using ordinary shampoo.\n2. Apply a generous amount of conditioner to keep the hair wet and slippery.\n3. Work methodically through the hair, section by section, using a fine-toothed louse detection comb.\n4. Clean the comb thoroughly after every stroke to prevent re-infestation.\n5. Repeat this wet-combing process on days 5, 9, and 13 so that you clear young lice as they hatch, before they have time to reach maturity and lay new eggs."
   },
   {
     "id": 122,
@@ -1955,7 +2076,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because Photoshop will crash if any layer is left unnamed."
     },
     "answer": "C",
-    "explanation": "The text notes: 'Keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.'"
+    "explanation": "The text notes: 'Keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.'",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 123,
@@ -1971,7 +2093,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Text 2 gives general instructions in present imperatives for anyone to follow, while Text 1 narrates past events experienced by a specific group."
     },
     "answer": "E",
-    "explanation": "Time sequencers appear in both genres, but procedure texts use present imperatives to instruct, whereas recounts use past tense to narrate."
+    "explanation": "Time sequencers appear in both genres, but procedure texts use present imperatives to instruct, whereas recounts use past tense to narrate.",
+    "passage": "Procedure Text: Wet Combing for Head Lice (Chapter 9)\n1. Before using a wide-toothed comb to straighten the hair, wash the hair using ordinary shampoo.\n2. Apply a generous amount of conditioner to keep the hair wet and slippery.\n3. Work methodically through the hair, section by section, using a fine-toothed louse detection comb.\n4. Clean the comb thoroughly after every stroke to prevent re-infestation.\n5. Repeat this wet-combing process on days 5, 9, and 13 so that you clear young lice as they hatch, before they have time to reach maturity and lay new eggs."
   },
   {
     "id": 124,
@@ -1987,7 +2110,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Moving the eggs changes the incubation temperature to freezing levels."
     },
     "answer": "B",
-    "explanation": "Step 5 explains that after 24 hours the embryo attaches to the wall; rotating it causes it to come loose and drown inside."
+    "explanation": "Step 5 explains that after 24 hours the embryo attaches to the wall; rotating it causes it to come loose and drown inside.",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 125,
@@ -2003,7 +2127,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The color of the plastic sandwich container used as a laying box."
     },
     "answer": "B",
-    "explanation": "Step 5 specifies temperature-dependent sex determination: 80–85 degrees for girls, 90–95 for males."
+    "explanation": "Step 5 specifies temperature-dependent sex determination: 80–85 degrees for girls, 90–95 for males.",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 126,
@@ -2019,7 +2144,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "By spraying warm water directly onto the dog's nose and eyes."
     },
     "answer": "D",
-    "explanation": "Under 'Work from the neck down', the text advises: 'Use a damp washcloth' to wash the pup's face."
+    "explanation": "Under 'Work from the neck down', the text advises: 'Use a damp washcloth' to wash the pup's face.",
+    "passage": "Tips / Procedure Text: How to Wash a Dog (Chapter 9)\n- Power of positive association: Reward your dog with praise and treats so bath time feels safe and enjoyable.\n- Start young: Introduce puppies to gentle baths early so they grow comfortable with water.\n- Protect the ears: Be careful not to get water into your dog's ears during a bath. Not only is it uncomfortable for them, it's something that can actually cause health problems.\n- Work from the neck down: Use lukewarm water and dog-specific shampoo from the neck down. To clean the pup's face safely, use a damp washcloth instead of spraying water.\n- Dry thoroughly: If you are going to towel her off, use one of the more absorbent dog towels. And, of course, be prepared for the inevitable \"shake\" as your dog dries herself off."
   },
   {
     "id": 127,
@@ -2035,7 +2161,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To crop out the outer edges of a photograph to change its aspect ratio."
     },
     "answer": "A",
-    "explanation": "Chapter 10 Task 2 explains that the Clone Tool duplicates a crisp area to layer over and repair a cluttered/blurred area."
+    "explanation": "Chapter 10 Task 2 explains that the Clone Tool duplicates a crisp area to layer over and repair a cluttered/blurred area.",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 128,
@@ -2051,7 +2178,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "in a 4-quart pot"
     },
     "answer": "E",
-    "explanation": "'in a 4-quart pot' indicates where the ingredients are placed (adverbial of place)."
+    "explanation": "'in a 4-quart pot' indicates where the ingredients are placed (adverbial of place).",
+    "passage": "Procedure Text: Quick Maryland Crab Soup (Chapter 8, Task 3)\nIngredients: 1 quart water, 1 lb crab claws, 1 can whole tomatoes, 1 cup lima beans, 1 cup corn, 1 chopped onion, 2 cups beef broth, 1/2 tablespoon Old Bay seasoning.\nSteps:\n1. Bring water to a boil. Add crab claws and boil 6 minutes. Drain well and set aside.\n2. Place whole tomatoes, water, lima beans, corn, and chopped onion in a 4-quart pot. Bring to a boil, then reduce heat and simmer gently for 10 minutes.\n3. Stir in the crab claws, beef broth, and seasoning. Simmer for another 5 minutes before serving hot."
   },
   {
     "id": 129,
@@ -2067,7 +2195,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "4 - 3 - 1 - 2"
     },
     "answer": "A",
-    "explanation": "First verify a live louse is present (2), consult a pharmacist (1), follow package instructions (3), and leave on for the required duration (4)."
+    "explanation": "First verify a live louse is present (2), consult a pharmacist (1), follow package instructions (3), and leave on for the required duration (4).",
+    "passage": ""
   },
   {
     "id": 130,
@@ -2083,7 +2212,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The Zoom Tool"
     },
     "answer": "A",
-    "explanation": "Chapter 10 Task 2 describes Selection Tools as letting you outline objects in rectangular or elliptical areas to apply isolated effects."
+    "explanation": "Chapter 10 Task 2 describes Selection Tools as letting you outline objects in rectangular or elliptical areas to apply isolated effects.",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 131,
@@ -2099,7 +2229,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "freeze / Stir"
     },
     "answer": "A",
-    "explanation": "Standard cooking collocations: 'Bring water to a boil' and 'Drain well'."
+    "explanation": "Standard cooking collocations: 'Bring water to a boil' and 'Drain well'.",
+    "passage": "Procedure Text: Quick Maryland Crab Soup (Chapter 8, Task 3)\nIngredients: 1 quart water, 1 lb crab claws, 1 can whole tomatoes, 1 cup lima beans, 1 cup corn, 1 chopped onion, 2 cups beef broth, 1/2 tablespoon Old Bay seasoning.\nSteps:\n1. Bring water to a boil. Add crab claws and boil 6 minutes. Drain well and set aside.\n2. Place whole tomatoes, water, lima beans, corn, and chopped onion in a 4-quart pot. Bring to a boil, then reduce heat and simmer gently for 10 minutes.\n3. Stir in the crab claws, beef broth, and seasoning. Simmer for another 5 minutes before serving hot."
   },
   {
     "id": 132,
@@ -2115,7 +2246,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because hair conditioner only works if applied four times in two weeks."
     },
     "answer": "A",
-    "explanation": "The text states: 'so that you clear young lice as they hatch, before they have time to reach maturity.'"
+    "explanation": "The text states: 'so that you clear young lice as they hatch, before they have time to reach maturity.'",
+    "passage": "Procedure Text: Wet Combing for Head Lice (Chapter 9)\n1. Before using a wide-toothed comb to straighten the hair, wash the hair using ordinary shampoo.\n2. Apply a generous amount of conditioner to keep the hair wet and slippery.\n3. Work methodically through the hair, section by section, using a fine-toothed louse detection comb.\n4. Clean the comb thoroughly after every stroke to prevent re-infestation.\n5. Repeat this wet-combing process on days 5, 9, and 13 so that you clear young lice as they hatch, before they have time to reach maturity and lay new eggs."
   },
   {
     "id": 133,
@@ -2131,7 +2263,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "effortless / simple"
     },
     "answer": "B",
-    "explanation": "'Daunting' means seeming difficult to deal with in anticipation; intimidating."
+    "explanation": "'Daunting' means seeming difficult to deal with in anticipation; intimidating.",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 134,
@@ -2147,7 +2280,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Rinsing out the conditioner"
     },
     "answer": "A",
-    "explanation": "The subordinate clause 'Before using...' indicates that washing with shampoo happens first."
+    "explanation": "The subordinate clause 'Before using...' indicates that washing with shampoo happens first.",
+    "passage": "Procedure Text: Wet Combing for Head Lice (Chapter 9)\n1. Before using a wide-toothed comb to straighten the hair, wash the hair using ordinary shampoo.\n2. Apply a generous amount of conditioner to keep the hair wet and slippery.\n3. Work methodically through the hair, section by section, using a fine-toothed louse detection comb.\n4. Clean the comb thoroughly after every stroke to prevent re-infestation.\n5. Repeat this wet-combing process on days 5, 9, and 13 so that you clear young lice as they hatch, before they have time to reach maturity and lay new eggs."
   },
   {
     "id": 135,
@@ -2163,7 +2297,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Two (in a dark room; after a few weeks)"
     },
     "answer": "D",
-    "explanation": "Manner: 'Carefully'; Place/Degree: 'as close to the shell as you can'; Place: 'in a dark room'; Time: 'after a few weeks'."
+    "explanation": "Manner: 'Carefully'; Place/Degree: 'as close to the shell as you can'; Place: 'in a dark room'; Time: 'after a few weeks'.",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 136,
@@ -2179,7 +2314,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because the author forgot to number the paragraphs before publishing the article."
     },
     "answer": "B",
-    "explanation": "Tips-style procedure texts organize best practices thematically when holistic habits and safety precautions matter as much as order."
+    "explanation": "Tips-style procedure texts organize best practices thematically when holistic habits and safety precautions matter as much as order.",
+    "passage": "Tips / Procedure Text: How to Wash a Dog (Chapter 9)\n- Power of positive association: Reward your dog with praise and treats so bath time feels safe and enjoyable.\n- Start young: Introduce puppies to gentle baths early so they grow comfortable with water.\n- Protect the ears: Be careful not to get water into your dog's ears during a bath. Not only is it uncomfortable for them, it's something that can actually cause health problems.\n- Work from the neck down: Use lukewarm water and dog-specific shampoo from the neck down. To clean the pup's face safely, use a damp washcloth instead of spraying water.\n- Dry thoroughly: If you are going to towel her off, use one of the more absorbent dog towels. And, of course, be prepared for the inevitable \"shake\" as your dog dries herself off."
   },
   {
     "id": 137,
@@ -2195,7 +2331,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "You are required to double-click the Color Picker box if you ever want to see colors."
     },
     "answer": "D",
-    "explanation": "Technical manuals use concise, direct imperatives ('Double-click...') and purpose infinitives ('to open...') rather than wordy passive voice."
+    "explanation": "Technical manuals use concise, direct imperatives ('Double-click...') and purpose infinitives ('to open...') rather than wordy passive voice.",
+    "passage": ""
   },
   {
     "id": 138,
@@ -2211,7 +2348,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Converting a foreground layer into a text layer automatically."
     },
     "answer": "B",
-    "explanation": "If foreground and background have different saturations, saturating the whole image oversaturates the foreground, or vice-versa (oversaturates the background)."
+    "explanation": "If foreground and background have different saturations, saturating the whole image oversaturates the foreground, or vice-versa (oversaturates the background).",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 139,
@@ -2227,7 +2365,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To indicate that the word 'shake' is a direct quote from a veterinarian's speech."
     },
     "answer": "B",
-    "explanation": "Scare/emphasis quotes around 'shake' playfully refer to the universal post-bath vigorous body-shake dogs perform."
+    "explanation": "Scare/emphasis quotes around 'shake' playfully refer to the universal post-bath vigorous body-shake dogs perform.",
+    "passage": "Tips / Procedure Text: How to Wash a Dog (Chapter 9)\n- Power of positive association: Reward your dog with praise and treats so bath time feels safe and enjoyable.\n- Start young: Introduce puppies to gentle baths early so they grow comfortable with water.\n- Protect the ears: Be careful not to get water into your dog's ears during a bath. Not only is it uncomfortable for them, it's something that can actually cause health problems.\n- Work from the neck down: Use lukewarm water and dog-specific shampoo from the neck down. To clean the pup's face safely, use a damp washcloth instead of spraying water.\n- Dry thoroughly: If you are going to towel her off, use one of the more absorbent dog towels. And, of course, be prepared for the inevitable \"shake\" as your dog dries herself off."
   },
   {
     "id": 140,
@@ -2243,7 +2382,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "1. Place the laying box inside the tank.\n2. Fill the container with damp moss.\n3. Monitor the humidity daily.\n4. Transfer the eggs to the incubator."
     },
     "answer": "B",
-    "explanation": "Step 3 breaks the imperative parallelism ('Preheat', 'Line', 'Fold') by shifting to 'You should be whisking...'."
+    "explanation": "Step 3 breaks the imperative parallelism ('Preheat', 'Line', 'Fold') by shifting to 'You should be whisking...'.",
+    "passage": ""
   },
   {
     "id": 141,
@@ -2259,7 +2399,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Replacing specific measurements with vague words like 'some' and 'a bit'."
     },
     "answer": "A",
-    "explanation": "Explicit sequencers ('First', 'Next'), exact quantities ('1/2 tablespoon'), and clear prepositions ('in a 4-quart pot') eliminate ambiguity."
+    "explanation": "Explicit sequencers ('First', 'Next'), exact quantities ('1/2 tablespoon'), and clear prepositions ('in a 4-quart pot') eliminate ambiguity.",
+    "passage": ""
   },
   {
     "id": 142,
@@ -2275,7 +2416,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "An imperative command ordering the geckos to fight."
     },
     "answer": "B",
-    "explanation": "Subject-auxiliary inversion with 'Should + S + V1' is a formal conditional structure paired with an imperative main clause ('separate')."
+    "explanation": "Subject-auxiliary inversion with 'Should + S + V1' is a formal conditional structure paired with an imperative main clause ('separate').",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 143,
@@ -2291,7 +2433,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The Crop Tool is a very famous tool that many photographers like to use every day."
     },
     "answer": "B",
-    "explanation": "It combines a clear imperative action ('Drag the corner handles...') with the exact functional outcome (eliminating distractions, improving composition)."
+    "explanation": "It combines a clear imperative action ('Drag the corner handles...') with the exact functional outcome (eliminating distractions, improving composition).",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 144,
@@ -2307,7 +2450,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "An adverbial phrase indicating when the eggs hatch."
     },
     "answer": "A",
-    "explanation": "'Candling the eggs' acts as a singular noun subject triggering the singular verb 'allows'."
+    "explanation": "'Candling the eggs' acts as a singular noun subject triggering the singular verb 'allows'.",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 145,
@@ -2323,7 +2467,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because 'simmer' means freezing liquids while 'boil' means heating them."
     },
     "answer": "C",
-    "explanation": "Precision in action verbs is vital in procedures because distinct culinary verbs dictate exact temperature/technique."
+    "explanation": "Precision in action verbs is vital in procedures because distinct culinary verbs dictate exact temperature/technique.",
+    "passage": "Procedure Text: Quick Maryland Crab Soup (Chapter 8, Task 3)\nIngredients: 1 quart water, 1 lb crab claws, 1 can whole tomatoes, 1 cup lima beans, 1 cup corn, 1 chopped onion, 2 cups beef broth, 1/2 tablespoon Old Bay seasoning.\nSteps:\n1. Bring water to a boil. Add crab claws and boil 6 minutes. Drain well and set aside.\n2. Place whole tomatoes, water, lima beans, corn, and chopped onion in a 4-quart pot. Bring to a boil, then reduce heat and simmer gently for 10 minutes.\n3. Stir in the crab claws, beef broth, and seasoning. Simmer for another 5 minutes before serving hot."
   },
   {
     "id": 146,
@@ -2339,7 +2484,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Place the dipped strawberries carefully onto the waxed paper."
     },
     "answer": "D",
-    "explanation": "Placing 'wearing plastic gloves' at the end makes it sound as if the melted chocolate is wearing gloves."
+    "explanation": "Placing 'wearing plastic gloves' at the end makes it sound as if the melted chocolate is wearing gloves.",
+    "passage": "Procedure Text: Chocolate Dipped Strawberries (Chapter 8)\nIngredients:\n- 16 ounces semisweet chocolate chips\n- 2 tablespoons shortening\n- 1 pound fresh strawberries with stems, washed and thoroughly dried\n\nSteps:\n1. Line a baking sheet with waxed paper.\n2. In a double boiler or microwave-safe bowl, melt the chocolate chips and shortening, stirring with a wooden spoon until smooth.\n3. Holding each strawberry by the stem, dip it into the melted chocolate until about three-quarters coated.\n4. Allow the excess chocolate to drip off, then set the strawberry on the waxed-paper-lined baking sheet.\n5. Refrigerate for about 15 to 20 minutes until the chocolate sets."
   },
   {
     "id": 147,
@@ -2355,7 +2501,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To give step-by-step instructions on how to repair broken machinery."
     },
     "answer": "C",
-    "explanation": "As stated in the Chapter Map, songs serve to entertain, introduce moral values, and appreciate cultural values."
+    "explanation": "As stated in the Chapter Map, songs serve to entertain, introduce moral values, and appreciate cultural values.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 148,
@@ -2371,7 +2518,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "People should leave Earth and search for another planet."
     },
     "answer": "B",
-    "explanation": "The chorus calls on 'you and me' to make the world better for 'the entire human race'."
+    "explanation": "The chorus calls on 'you and me' to make the world better for 'the entire human race'.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 149,
@@ -2387,7 +2535,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Polite and pleasant behavior"
     },
     "answer": "A",
-    "explanation": "The glossary defines 'sorrow' as 'a feeling of great sadness'."
+    "explanation": "The glossary defines 'sorrow' as 'a feeling of great sadness'.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 150,
@@ -2403,7 +2552,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "fear"
     },
     "answer": "B",
-    "explanation": "'Bliss' means perfect happiness or enjoyment."
+    "explanation": "'Bliss' means perfect happiness or enjoyment.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 151,
@@ -2419,7 +2569,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Waiting passively for miracles without taking action"
     },
     "answer": "D",
-    "explanation": "The lyrics emphasize: 'There's a place in your heart, and I know that it is love... If you care enough for the living.'"
+    "explanation": "The lyrics emphasize: 'There's a place in your heart, and I know that it is love... If you care enough for the living.'",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 152,
@@ -2435,7 +2586,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Only wealthy citizens"
     },
     "answer": "B",
-    "explanation": "'Entire' means whole or all of a group."
+    "explanation": "'Entire' means whole or all of a group.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 153,
@@ -2451,7 +2603,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Personification"
     },
     "answer": "E",
-    "explanation": "Giving the Earth human attributes—being 'wounded' and having a 'soul'—is personification."
+    "explanation": "Giving the Earth human attributes—being 'wounded' and having a 'soul'—is personification.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 154,
@@ -2467,7 +2620,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Destroying, suffocating, or limiting the growth and survival of living beings through war and pollution."
     },
     "answer": "E",
-    "explanation": "'Strangle' figuratively means to choke or stifle the life and development of nature and humanity."
+    "explanation": "'Strangle' figuratively means to choke or stifle the life and development of nature and humanity.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 155,
@@ -2483,7 +2637,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The difference between living in a rural village and a modern city."
     },
     "answer": "D",
-    "explanation": "Mere 'existence' implies passive survival, while 'living' implies active joy, connection, and compassion."
+    "explanation": "Mere 'existence' implies passive survival, while 'living' implies active joy, connection, and compassion.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 156,
@@ -2499,7 +2654,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Hidden beneath the ocean floor"
     },
     "answer": "B",
-    "explanation": "In the glossary, 'conceive' means 'to imagine something' (or bring an idea/dream into existence)."
+    "explanation": "In the glossary, 'conceive' means 'to imagine something' (or bring an idea/dream into existence).",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 157,
@@ -2515,7 +2671,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "glow — shine"
     },
     "answer": "D",
-    "explanation": "'Sorrow' (great sadness) and 'bliss' (perfect happiness) are direct antonyms."
+    "explanation": "'Sorrow' (great sadness) and 'bliss' (perfect happiness) are direct antonyms.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 158,
@@ -2531,7 +2688,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "As a direct call to action urging listeners to create room in their hearts for compassion."
     },
     "answer": "E",
-    "explanation": "Imperatives in inspirational songs serve as calls to action for the audience."
+    "explanation": "Imperatives in inspirational songs serve as calls to action for the audience.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 159,
@@ -2547,7 +2705,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To blame listeners personally for causing natural earthquakes."
     },
     "answer": "C",
-    "explanation": "Juxtaposing gentle hope with stark imagery of planetary destruction creates emotional tension that motivates change."
+    "explanation": "Juxtaposing gentle hope with stark imagery of planetary destruction creates emotional tension that motivates change.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 160,
@@ -2563,7 +2722,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To radiate goodness, warmth, and moral light into a dark and troubled world."
     },
     "answer": "E",
-    "explanation": "'Glow' symbolizes soft, steady warmth and light; 'Be God's glow' urges people to reflect divine love and kindness."
+    "explanation": "'Glow' symbolizes soft, steady warmth and light; 'Be God's glow' urges people to reflect divine love and kindness.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 161,
@@ -2579,7 +2739,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "blisses"
     },
     "answer": "D",
-    "explanation": "Figuratively, 'strangles' means stifles or limits the healthy growth of something."
+    "explanation": "Figuratively, 'strangles' means stifles or limits the healthy growth of something.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 162,
@@ -2595,7 +2756,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "To express uncertainty and doubt about whether love actually works."
     },
     "answer": "D",
-    "explanation": "'We shall see' evokes elevated, anthem-like certainty and rhythm."
+    "explanation": "'We shall see' evokes elevated, anthem-like certainty and rhythm.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 163,
@@ -2611,7 +2773,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Songs rely heavily on idioms, metaphors, symbolism, and cultural connotations that lose their emotional resonance if translated literally."
     },
     "answer": "E",
-    "explanation": "Poetic devices like metaphor ('strangling life') and symbolism ('God's glow') require contextual and figurative interpretation."
+    "explanation": "Poetic devices like metaphor ('strangling life') and symbolism ('God's glow') require contextual and figurative interpretation.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 164,
@@ -2627,7 +2790,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Follow every traffic rule when driving in the street; / Look both ways before you cross to keep your journey neat."
     },
     "answer": "A",
-    "explanation": "It combines an imperative call to compassion ('Plant a seed of kindness') with a Type 1 conditional promise of collective peace."
+    "explanation": "It combines an imperative call to compassion ('Plant a seed of kindness') with a Type 1 conditional promise of collective peace.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 165,
@@ -2643,7 +2807,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Inside an operating room at a hospital"
     },
     "answer": "C",
-    "explanation": "Asking for directions with a map and looking for a subway station happens on a street/public area."
+    "explanation": "Asking for directions with a map and looking for a subway station happens on a street/public area.",
+    "passage": ""
   },
   {
     "id": 166,
@@ -2659,7 +2824,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "will not open"
     },
     "answer": "A",
-    "explanation": "Negative imperative after an if-clause uses 'do not (don't) + base verb'."
+    "explanation": "Negative imperative after an if-clause uses 'do not (don't) + base verb'.",
+    "passage": ""
   },
   {
     "id": 167,
@@ -2675,7 +2841,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Bali will visited by millions of tourists every year."
     },
     "answer": "B",
-    "explanation": "Habitual present ('every year') uses Simple Present passive: 'is visited'."
+    "explanation": "Habitual present ('every year') uses Simple Present passive: 'is visited'.",
+    "passage": ""
   },
   {
     "id": 168,
@@ -2691,7 +2858,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "News item"
     },
     "answer": "E",
-    "explanation": "News items inform readers about newsworthy daily events."
+    "explanation": "News items inform readers about newsworthy daily events.",
+    "passage": ""
   },
   {
     "id": 169,
@@ -2707,7 +2875,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "are studying"
     },
     "answer": "B",
-    "explanation": "The time marker 'yesterday' requires the Simple Past verb 'studied'."
+    "explanation": "The time marker 'yesterday' requires the Simple Past verb 'studied'.",
+    "passage": ""
   },
   {
     "id": 170,
@@ -2723,7 +2892,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The certificate attached to the resume"
     },
     "answer": "C",
-    "explanation": "An applicant is the candidate submitting an application for a position."
+    "explanation": "An applicant is the candidate submitting an application for a position.",
+    "passage": ""
   },
   {
     "id": 171,
@@ -2739,7 +2909,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Stirs"
     },
     "answer": "A",
-    "explanation": "Recipes use bare infinitives like 'Stir' to give instructions."
+    "explanation": "Recipes use bare infinitives like 'Stir' to give instructions.",
+    "passage": ""
   },
   {
     "id": 172,
@@ -2755,7 +2926,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Siti said that I was happy to join the English debate competition."
     },
     "answer": "B",
-    "explanation": "'I' shifts to 'she' and 'am' shifts to 'was'."
+    "explanation": "'I' shifts to 'she' and 'am' shifts to 'was'.",
+    "passage": ""
   },
   {
     "id": 173,
@@ -2771,7 +2943,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Broken and dirty"
     },
     "answer": "C",
-    "explanation": "The glossary defines 'cozy' as 'comfortable and pleasant, especially of a building because small and warm'."
+    "explanation": "The glossary defines 'cozy' as 'comfortable and pleasant, especially of a building because small and warm'.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 174,
@@ -2787,7 +2960,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Give it to me immediately."
     },
     "answer": "B",
-    "explanation": "Acknowledging kindness followed by 'but I can handle it' politely declines help."
+    "explanation": "Acknowledging kindness followed by 'but I can handle it' politely declines help.",
+    "passage": ""
   },
   {
     "id": 175,
@@ -2803,7 +2977,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Easily broken when used by beginners"
     },
     "answer": "B",
-    "explanation": "Glossary p. 162 defines 'foolproof' as 'so simple and easy to understand that it is unable to go wrong'."
+    "explanation": "Glossary p. 162 defines 'foolproof' as 'so simple and easy to understand that it is unable to go wrong'.",
+    "passage": ""
   },
   {
     "id": 176,
@@ -2819,7 +2994,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Dina Putri, the event coordinator"
     },
     "answer": "E",
-    "explanation": "The quote is attributed directly to 'event coordinator Dina Putri'."
+    "explanation": "The quote is attributed directly to 'event coordinator Dina Putri'.",
+    "passage": ""
   },
   {
     "id": 177,
@@ -2835,7 +3011,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "taking"
     },
     "answer": "A",
-    "explanation": "An imperative instruction following an if-clause uses the bare infinitive 'take'."
+    "explanation": "An imperative instruction following an if-clause uses the bare infinitive 'take'.",
+    "passage": ""
   },
   {
     "id": 178,
@@ -2851,7 +3028,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Materials section of a procedure text"
     },
     "answer": "A",
-    "explanation": "Stating the desired position and where the vacancy was seen belongs to the opening paragraph of a cover letter."
+    "explanation": "Stating the desired position and where the vacancy was seen belongs to the opening paragraph of a cover letter.",
+    "passage": ""
   },
   {
     "id": 179,
@@ -2867,7 +3045,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The winners of the essay contest are announced by the committee tomorrow morning."
     },
     "answer": "A",
-    "explanation": "Simple Future active ('will announce') becomes 'will be + V3' ('will be announced')."
+    "explanation": "Simple Future active ('will announce') becomes 'will be + V3' ('will be announced').",
+    "passage": ""
   },
   {
     "id": 180,
@@ -2883,7 +3062,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "A recipe card for chocolate cake"
     },
     "answer": "C",
-    "explanation": "Percentage growth over a 10-year period corresponds to a statistical graph or chart."
+    "explanation": "Percentage growth over a 10-year period corresponds to a statistical graph or chart.",
+    "passage": ""
   },
   {
     "id": 181,
@@ -2899,7 +3079,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Sold at an international auction"
     },
     "answer": "D",
-    "explanation": "The glossary defines 'replicate' as 'doing something again to get the same result again'."
+    "explanation": "The glossary defines 'replicate' as 'doing something again to get the same result again'.",
+    "passage": "Listening News Report: Artist Turns Plastic Bags into Art (Chapter 7)\nArtist Allita Irby collects discarded plastic newspaper bags from her neighbors and transforms them into intricate braided baskets, wall hangings, and sculptures. By replicating traditional weaving patterns with colorful plastic strips, Irby keeps thousands of single-use bags out of local landfills while raising environmental awareness through art."
   },
   {
     "id": 182,
@@ -2915,7 +3096,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The teacher asked the students whether they have submitted their application letters."
     },
     "answer": "A",
-    "explanation": "Present Perfect ('Have you submitted') backshifts to Past Perfect ('had submitted') with 'whether'."
+    "explanation": "Present Perfect ('Have you submitted') backshifts to Past Perfect ('had submitted') with 'whether'.",
+    "passage": ""
   },
   {
     "id": 183,
@@ -2931,7 +3113,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "After every stroke clean the comb to prevent thoroughly."
     },
     "answer": "C",
-    "explanation": "Adverb of manner ('thoroughly') followed by adverbial phrase of frequency/time ('after every stroke') is natural English syntax."
+    "explanation": "Adverb of manner ('thoroughly') followed by adverbial phrase of frequency/time ('after every stroke') is natural English syntax.",
+    "passage": "Procedure Text: Wet Combing for Head Lice (Chapter 9)\n1. Before using a wide-toothed comb to straighten the hair, wash the hair using ordinary shampoo.\n2. Apply a generous amount of conditioner to keep the hair wet and slippery.\n3. Work methodically through the hair, section by section, using a fine-toothed louse detection comb.\n4. Clean the comb thoroughly after every stroke to prevent re-infestation.\n5. Repeat this wet-combing process on days 5, 9, and 13 so that you clear young lice as they hatch, before they have time to reach maturity and lay new eggs."
   },
   {
     "id": 184,
@@ -2947,7 +3130,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "'Should' is more forceful and binding than 'must'."
     },
     "answer": "B",
-    "explanation": "'Should' conveys advisory recommendation; 'must' conveys strict necessity or obligation."
+    "explanation": "'Should' conveys advisory recommendation; 'must' conveys strict necessity or obligation.",
+    "passage": "Six Things to Do if You Visit Seattle (Chapter 2)\nThere are 6 must-have experiences that you should do if you visit Seattle where city and nature come together. If you make it to Seattle, do not miss these exciting activities:\n1. Feel the fresh air on your face as you sail to Bainbridge Island on a Washington State Ferry. From the ferry you can enjoy the view of the Seattle skyline. If you want to enjoy Bainbridge Island, stroll around downtown's galleries, boutiques, coffee houses and cafes. Seasonal gardens and natural woodlands at the Bloedel Reserve are other options.\n2. Why don't you tour Pike Place Market's produce stands and buy something you've never tasted? The Pike Place Market is much more than a farmers' market. Its entire district is full of shopping, attractions and favorite sights. The festival of sounds, tastes and smells is part of the reason it's called the 'soul of Seattle'. Amid all the joyful hubbub, make sure you take time to spot these beloved icons.\n3. Book a night at one of the many cozy B&Bs or resorts available throughout the Sun Juan Islands. Cozy bed and breakfasts are the perfect way to enjoy the friendly island culture. Here, you can tour the numerous art galleries in Friday Harbor. You can also enjoy naturalist-guided tours, wildlife spotting, whale watching and storm watching.\n4. See exciting and experimental works at Chihuly Garden and Glass. A visit to this site is an opportunity to take advantage of the location at the Seattle Center, a premier destination for arts, entertainment and leisure activities. Explore the Space Needle and Pacific Science Center. Experience music at the EMP Museum or theatrical performances at a variety of intimate playhouses.\n5. Watch the world's most sophisticated aircraft be built before your eyes at the Boeing factory in Mukilteo. Explore the dynamics of flight and experience new aviation innovations. Go behind the scenes at Boeing to watch the very same jets you may one day be a passenger on being assembled.\n6. Tour the Theo Chocolate Factory in Fremont and learn how their delicious confections are made. This factory has a mission to create change in the Democratic Republic of Congo (DRC) where it has 300,000 square miles of farmable land but only 2% is being farmed due to conflict. There, the factory trains 2,000 Congolese farmers to grow high quality cocoa."
   },
   {
     "id": 185,
@@ -2963,7 +3147,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because 'Dear Sir/Madam' can only be used when applying for government jobs."
     },
     "answer": "D",
-    "explanation": "Chapter 4's text structure guide explicitly notes: 'Always make an effort to write directly to the person in charge of hiring.'"
+    "explanation": "Chapter 4's text structure guide explicitly notes: 'Always make an effort to write directly to the person in charge of hiring.'",
+    "passage": ""
   },
   {
     "id": 186,
@@ -2979,7 +3164,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "decorate"
     },
     "answer": "D",
-    "explanation": "'Abandon' means to leave a place or thing behind, especially due to danger."
+    "explanation": "'Abandon' means to leave a place or thing behind, especially due to danger.",
+    "passage": ""
   },
   {
     "id": 187,
@@ -2995,7 +3181,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Focus solely on high school grades while omitting any mention of extracurricular or community activities."
     },
     "answer": "C",
-    "explanation": "Integrating the specific scholarship criteria (technical proficiency + community leadership) with proper cover letter structure maximizes alignment."
+    "explanation": "Integrating the specific scholarship criteria (technical proficiency + community leadership) with proper cover letter structure maximizes alignment.",
+    "passage": ""
   },
   {
     "id": 188,
@@ -3011,7 +3198,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "II and IV only"
     },
     "answer": "A",
-    "explanation": "Sentence II has two errors: 'will need' in an if-clause (should be 'need') and 'hesitate contacting' (should be 'hesitate to contact'). I, III, and IV are fully accurate."
+    "explanation": "Sentence II has two errors: 'will need' in an if-clause (should be 'need') and 'hesitate contacting' (should be 'hesitate to contact'). I, III, and IV are fully accurate.",
+    "passage": ""
   },
   {
     "id": 189,
@@ -3027,7 +3215,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because 'sever' is an irregular verb that has no simple past form."
     },
     "answer": "C",
-    "explanation": "Past Perfect ('had + V3') marks the earlier of two past events ('had severed' happened before 'reached')."
+    "explanation": "Past Perfect ('had + V3') marks the earlier of two past events ('had severed' happened before 'reached').",
+    "passage": ""
   },
   {
     "id": 190,
@@ -3043,7 +3232,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "A uses passive voice, whereas B uses past perfect tense."
     },
     "answer": "C",
-    "explanation": "A offers the speaker's own help (Chapter 1); B gives conditional advice for the listener to execute (Chapter 2)."
+    "explanation": "A offers the speaker's own help (Chapter 1); B gives conditional advice for the listener to execute (Chapter 2).",
+    "passage": "Application Letter 1 — Lilis Handayani (Chapter 4)\nLilis Handayani\nJl. A. Yani 389, Surabaya, 65151 | 031-858564 | lilis.handayani@gmail.com\nJune 18, 2018\n\nMr. Frank Peterson, Personnel Manager\nJeans and Co.\nJl. Raya Pandaan 186, Pandaan, Jawa Timur, 98502\n\nDear Mr. Peterson:\nI am writing to you in response to your advertisement for a local branch manager position that appeared in the Jawa Pos on Sunday, June 15. As you can see from my enclosed resume, my experience and qualifications match this position's requirements.\n\nMy current position, managing the local branch of a national shoe retailer, has provided the opportunity to work under a high-pressure, team environment, where it is essential to be able to work closely with my colleagues in order to meet sales deadlines. In addition to my responsibilities as manager, I also developed time management tools for staff using Access and Excel from Microsoft's Office Suite.\n\nThank you for your time and consideration. I look forward to the opportunity to personally discuss why I am particularly suited for this position. Please call me after 4.00 p.m. to suggest a time we may meet. I can be reached via telephone number 031-858564 or by email at lilis.handayani@gmail.com.\n\nSincerely,\nLilis Handayani"
   },
   {
     "id": 191,
@@ -3059,7 +3249,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "It contradicts the first step by telling the user to delete the original image."
     },
     "answer": "C",
-    "explanation": "'These imperfections' refers back to 'blemishes', and 'Once' establishes sequential dependency before merging."
+    "explanation": "'These imperfections' refers back to 'blemishes', and 'Once' establishes sequential dependency before merging.",
+    "passage": "Manual / Procedure Text: How to Operate Adobe Photoshop for Beginners (Chapter 10)\nOpening Photoshop for the first time can seem like a daunting task for beginners, but mastering a few essential tools will help you get started:\n- Layers: Layers are by far the most important element of Photoshop for organizing images, text, and filters independently. Always name your layers; keeping them organized will help keep you sane, especially if you find yourself working on a project with a large number of layers.\n- Selection Tools: Selection tools let you outline objects in rectangular or elliptical areas so that effects apply only to that isolated section.\n- Brush Tool: Used for painting and localized adjustments. If you saturate the full image, the foreground may come out oversaturated or vice-versa, so you want to isolate one or the other.\n- Spot Brush (Spot Healing Brush): A great tool for removing small skin blemishes or spots by blending surrounding tones.\n- Clone Tool (Clone Stamp): Duplicates a crisp, clean area of an image and layers it over a cluttered or blurred area to repair it.\n- Crop Tool: Drag the corner handles of the crop border inward to eliminate distracting background elements and improve overall composition."
   },
   {
     "id": 192,
@@ -3075,7 +3266,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Grammatical tense error: 'dropped' should be written in future continuous tense."
     },
     "answer": "A",
-    "explanation": "Good data captions describe what the data actually shows without making unsupported global superlative claims."
+    "explanation": "Good data captions describe what the data actually shows without making unsupported global superlative claims.",
+    "passage": "News Item: Surabaya Leads Municipal Waste Reduction Through 3R Program (Chapter 7)\nSURABAYA – Surabaya Mayor Tri Rismaharini shared the city's success in cutting daily landfill waste at the Fifth Regional 3R (Reduce, Reuse, and Recycle) Forum in Surabaya.\n\n\"Waste transportation is expensive and the best way to address the problem is at its sources, with every household involved in recycling activities,\" Rismaharini said. She explained that daily trash sent to landfills had dropped dramatically: \"When I was the head of Sanitation and Parks, it was 2,300 cubic meters per day. Currently it's 1,200 cubic meters.\"\n\nIn addition to neighborhood composting centers, Surabaya runs an 'eco school' program where students bring their own reusable plates and cups to reduce plastic waste and do not use plastic drinking straws."
   },
   {
     "id": 193,
@@ -3091,7 +3283,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "The Fire Chief urgently warned residents not to re-enter the building until structural engineers declared it safe."
     },
     "answer": "E",
-    "explanation": "Negative imperatives ('Do not + V1') convert to 'warned/told + object + not to + V1', with 'declare' backshifting to 'declared'."
+    "explanation": "Negative imperatives ('Do not + V1') convert to 'warned/told + object + not to + V1', with 'declare' backshifting to 'declared'.",
+    "passage": ""
   },
   {
     "id": 194,
@@ -3107,7 +3300,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If you hire me, I promise to use my good interpersonal skills and English fluency every day."
     },
     "answer": "A",
-    "explanation": "Quantified achievements ('30 bilingual inquiries daily', '98% satisfaction rating') provide concrete evidence instead of generic self-praise."
+    "explanation": "Quantified achievements ('30 bilingual inquiries daily', '98% satisfaction rating') provide concrete evidence instead of generic self-praise.",
+    "passage": "Job Vacancy Advertisement — Apika Plaza (Chapter 4)\nAPIKA PLAZA — WE ARE HIRING: SALES EXECUTIVE\nRoles and Responsibilities:\n- Deal and negotiate with customers\n- Maintain good relationships with existing clients and expand customer base\n- Achieve monthly and quarterly sales targets\n\nQualifications and Requirements:\n- Bachelor's degree in any discipline\n- Minimum 2 years of experience in a similar position\n- Proficiency in both English and Indonesian\n- Charming personality and good interpersonal skills"
   },
   {
     "id": 195,
@@ -3123,7 +3317,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Imperative command instructing visitors to attend the exhibition"
     },
     "answer": "A",
-    "explanation": "'What the artist created out of discarded plastic bags' is a noun clause acting as the subject; 'amazed visitors...' is the main predicate."
+    "explanation": "'What the artist created out of discarded plastic bags' is a noun clause acting as the subject; 'amazed visitors...' is the main predicate.",
+    "passage": "Listening News Report: Artist Turns Plastic Bags into Art (Chapter 7)\nArtist Allita Irby collects discarded plastic newspaper bags from her neighbors and transforms them into intricate braided baskets, wall hangings, and sculptures. By replicating traditional weaving patterns with colorful plastic strips, Irby keeps thousands of single-use bags out of local landfills while raising environmental awareness through art."
   },
   {
     "id": 196,
@@ -3139,7 +3334,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Sentence 1 is written in passive voice, whereas Sentence 2 is written in reported speech."
     },
     "answer": "D",
-    "explanation": "Sentence 1 uses 'If + imperative' (constructive action); Sentence 2 uses 'Unless + will' (preventive warning)."
+    "explanation": "Sentence 1 uses 'If + imperative' (constructive action); Sentence 2 uses 'Unless + will' (preventive warning).",
+    "passage": ""
   },
   {
     "id": 197,
@@ -3155,7 +3351,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Because active voice is grammatically incorrect when numbers exceed one hundred."
     },
     "answer": "B",
-    "explanation": "Passive voice omits unimportant/generic agents ('people') to foreground the newsworthy subject ('Over 300 participants')."
+    "explanation": "Passive voice omits unimportant/generic agents ('people') to foreground the newsworthy subject ('Over 300 participants').",
+    "passage": ""
   },
   {
     "id": 198,
@@ -3171,7 +3368,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "If delicate gecko eggs rotate carelessly after 24 hours, the developing embryos may harm."
     },
     "answer": "C",
-    "explanation": "Type 1 conditional ('If + are rotated' [passive] + 'carelessly' [adverb of manner], 'may be harmed' [modal passive])."
+    "explanation": "Type 1 conditional ('If + are rotated' [passive] + 'carelessly' [adverb of manner], 'may be harmed' [modal passive]).",
+    "passage": "Procedure Text: How to Breed Leopard Geckos (Chapter 9)\nMaterials:\n- A 10 to 20 gallon glass tank\n- Calcium powder and gut-loaded crickets\n- Laying box (A plastic container filled with damp moss for the female to lay in)\n- Incubator and a small flashlight\n\nSteps:\n1. Introduce the male and female leopard geckos in a clean tank. Should the male and female leopard geckos exhibit severe aggression upon introduction, separate them immediately.\n2. Dust the female's crickets with calcium powder to support healthy egg production.\n3. Place the laying box filled with damp moss inside the tank so the female can dig and deposit her eggs.\n4. Transfer the eggs carefully into an incubator. After 24 hours of being laid, DO NOT rotate or jiggle the eggs; the embryo attaches to the side wall of the egg, and rotating it could cause the embryo to detach and drown.\n5. Set the incubation temperature according to desired gender: 80–85°F produces mostly females, while 90–95°F produces mostly males.\n6. Candling the eggs allows you to observe the developing embryo without touching the fragile shell: carefully shine a small flashlight as close to the shell as you can in a dark room after a few weeks."
   },
   {
     "id": 199,
@@ -3187,7 +3385,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "An independent main clause separated by a comma splice."
     },
     "answer": "D",
-    "explanation": "'The world [that/which] we once believed in' has a zero relative pronoun functioning as object of the preposition 'in'."
+    "explanation": "'The world [that/which] we once believed in' has a zero relative pronoun functioning as object of the preposition 'in'.",
+    "passage": "Song Lyrics: 'Heal the World' — Michael Jackson (Chapter 11)\nThere's a place in your heart / And I know that it is love\nAnd this place could be much brighter than tomorrow\nAnd if you really try / You'll find there's no need to cry\nIn this place you'll feel there's no hurt or sorrow\n\nThere are ways to get there / If you care enough for the living\nMake a little space / Make a better place\n\n[Chorus]\nHeal the world / Make it a better place\nFor you and for me / And the entire human race\nThere are people dying / If you care enough for the living\nMake a better place / For you and for me\n\nIf you want to know why / There's a love that cannot lie\nLove is strong / It only cares for joyful giving\nIf we try we shall see / In this bliss we cannot feel\nFear or dread / We stop existing and start living\n\nThen it feels that always / Love's enough for us growing\nMake a better world / Make a better world\n\n[Bridge]\nAnd the dream we were conceived in / Will reveal a joyful face\nAnd the world we once believed in / Will shine again in grace\nThen why do we keep strangling life / Wound this earth, crucify its soul?\nThough it's plain to see, this world is heavenly / Be God's glow."
   },
   {
     "id": 200,
@@ -3203,7 +3402,8 @@ const RAW_BANK_BINGWAJIB = [
       "E": "Who was the acting governor of Jakarta quoted at the end of the newspaper article?"
     },
     "answer": "B",
-    "explanation": "Evaluating policy effectiveness by synthesizing two conflicting perspectives requires HOTS analysis, whereas dates/names/numbers are literal recall."
+    "explanation": "Evaluating policy effectiveness by synthesizing two conflicting perspectives requires HOTS analysis, whereas dates/names/numbers are literal recall.",
+    "passage": "News Item: Parents Upset, Disappointed with Online School Registration (Chapter 6, The Jakarta Post)\nJAKARTA – Hundreds of parents thronged the Jakarta Education Agency's office in Kuningan, South Jakarta, on Thursday to report technical and administrative problems with the online school registration system.\n\nRiki Setyanto said his daughter had been rejected from vocational high school SMKN 47 Jakarta because she did not meet the minimum height requirement. When he tried to register her at a second public school, she was turned down because her name was still listed as accepted in the system at SMKN 47.\n\nAnother parent, Nuraisyah Paransa, said that she was unable to register her son at any state-run high school. Her son had been accepted at an East Jakarta public school during the first phase, did not re-register because he wanted to apply to a better school in the second phase, and was subsequently rejected because the system still flagged him as registered in the first phase.\n\nJakarta Education Agency head Lasro Marbun suggested that rejected students temporarily enroll in private schools. \"They can transfer their children to a public school in the second semester,\" Lasro said on Thursday. However, parent Rida Afrida disagreed, saying she could not afford private school tuition and had chosen public schools for financial reasons. Meanwhile, the acting governor told reporters, \"We had no problems last year, so there is no reason to panic today.\""
   }
 ];
 
