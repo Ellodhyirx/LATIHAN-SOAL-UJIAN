@@ -624,7 +624,7 @@
       );
     }
 
-    loadBankModulesSafely();
+
 
     let currentSubject = "bindo";
     let selectedDifficultyMode = "all";
@@ -686,7 +686,10 @@
       showView("viewKisiKisi");
     };
 
-    window.openCurrentPackages = function() {
+    const bankModulesReadyPromise = loadBankModulesSafely();
+
+    window.openCurrentPackages = async function() {
+      await bankModulesReadyPromise;
       const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
@@ -1301,9 +1304,9 @@
     // Normalisasi label tingkat kesulitan (mendukung Indonesia & Inggris)
     function normalizeDifficulty(rawDiff) {
       const d = String(rawDiff || "").trim().toLowerCase();
-      if (d === "easy" || d === "mudah") return "mudah";
-      if (d === "medium" || d === "menengah" || d === "sedang") return "menengah";
-      if (d === "hard" || d === "sulit" || d === "hots") return "sulit";
+      if (d === "easy" || d === "mudah" || d === "c1") return "mudah";
+      if (d === "medium" || d === "menengah" || d === "sedang" || d === "c2") return "menengah";
+      if (d === "hard" || d === "sulit" || d === "hots" || d === "c3") return "sulit";
       return "";
     }
 
@@ -1315,7 +1318,7 @@
       const letters = ["A", "B", "C", "D", "E"];
 
       return rawBank.map(item => {
-        const rawOpts = item.opts || item.options || [];
+        const rawOpts = item.opts || item.options || item.opsi || [];
         let normalizedOpts = [];
         let optionKeys = letters;
 
@@ -1326,7 +1329,11 @@
           normalizedOpts = optionKeys.map(k => rawOpts[k]);
         }
 
-        const rawAns = item.ans !== undefined ? item.ans : (item.answerIndex !== undefined ? item.answerIndex : item.answer);
+        const rawAns = item.ans !== undefined
+          ? item.ans
+          : (item.answerIndex !== undefined
+            ? item.answerIndex
+            : (item.answer !== undefined ? item.answer : item.jawaban));
         let normalizedAns = 0;
         if (typeof rawAns === "number") {
           normalizedAns = rawAns;
@@ -1343,12 +1350,12 @@
 
         return {
           ...item,
-          topic: item.topic || item.chapter || "MATERI UJIAN",
-          difficulty: normalizeDifficulty(item.difficulty),
-          q: item.q || item.question || "",
+          topic: item.topic || item.topik || item.chapter || "MATERI UJIAN",
+          difficulty: normalizeDifficulty(item.difficulty || item.level),
+          q: item.q || item.question || item.soal || "",
           opts: normalizedOpts,
           ans: normalizedAns,
-          whyRight: item.whyRight || item.explanation || "Pembahasan belum tersedia.",
+          whyRight: item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia.",
           wrongDiag: item.wrongDiag || {}
         };
       });
@@ -1478,6 +1485,11 @@
         for (let i = 0; i < extras.length && selected.length < count; i++) {
           tryAddQuestion(extras[i]);
         }
+      }
+
+      if (selected.length === 0) {
+        alert("Soal tidak dapat dimuat karena format data bank soal tidak terbaca.");
+        return;
       }
 
       // Acak urutan soal final di dalam sesi
@@ -1903,4 +1915,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-</html>
+            </html>
