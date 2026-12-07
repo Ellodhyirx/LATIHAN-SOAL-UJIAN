@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.1.0 alpha)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.1.1 alpha)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -564,19 +564,12 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="checkUpdate()" title="Versi Aplikasi">
-    v2.1.0 alpha
+    v2.1.1 alpha
   </div>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
-    
-    import { FULL_BANK_BINDO } from "./data-bindo.js";
-    import { FULL_BANK_BING } from "./data-bing.js";
-    import { FULL_BANK_BINGWAJIB } from "./data-binggwajib.js";
-    import { FULL_BANK_PAIBP } from "./data-paibp.js";
-    import { FULL_BANK_MATEMATIKA } from "./data-matematika.js";
-    import { FULL_BANK_PANCASILA } from "./data-pancasila.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -591,6 +584,45 @@
 
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
+
+    // Bank soal dimuat secara dinamis & aman agar tidak memblokir Firebase jika ada file modul yang belum punya named export
+    const LOADED_BANKS = {
+      bindo: [],
+      bing: [],
+      bingwajib: [],
+      paibp: [],
+      matematika: [],
+      pancasila: []
+    };
+
+    const MODULE_SOURCES = [
+      { key: "bindo", path: "./data-bindo.js", exportKeys: ["FULL_BANK_BINDO", "default"] },
+      { key: "bing", path: "./data-bing.js", exportKeys: ["FULL_BANK_BING", "default"] },
+      { key: "bingwajib", path: "./data-bingwajib.js", exportKeys: ["FULL_BANK_BINGWAJIB", "bankSoalBahasaInggrisXII", "default"] },
+      { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"] },
+      { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"] },
+      { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"] }
+    ];
+
+    async function loadBankModulesSafely() {
+      await Promise.allSettled(
+        MODULE_SOURCES.map(async (src) => {
+          try {
+            const mod = await import(src.path);
+            for (const expKey of src.exportKeys) {
+              if (Array.isArray(mod[expKey])) {
+                LOADED_BANKS[src.key] = mod[expKey];
+                break;
+              }
+            }
+          } catch (err) {
+            console.warn(`Modul ${src.path} belum siap atau tidak memakai ES export:`, err.message);
+          }
+        })
+      );
+    }
+
+    loadBankModulesSafely();
 
     let currentSubject = "bindo";
     let selectedDifficultyMode = "all";
@@ -656,7 +688,7 @@
       const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
-        alert("Bank Soal belum tersedia");
+        alert("Bank Soal belum tersedia atau file JS mapel ini belum diekspor.");
         return;
       }
 
@@ -675,7 +707,7 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.1.0 alpha";
+    const APP_VERSION = "2.1.1 alpha";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -788,64 +820,53 @@
 
     const KISI_BINGWAJIB_DATA = [
       {
-        title: "1. Offering Help, Services & Refusing an Offer",
-        badge: "Chapter 1 • KD 3.1 / 4.1",
-        overview: "Menerapkan dan merespons ungkapan menawarkan bantuan/jasa serta penolakan secara sopan sesuai konteks situasi formal maupun informal.",
+        title: "1. Offering Help & Services (Chapter 1 • KD 3.1 / 4.1)",
+        badge: "Expressing & Responding",
+        overview: "Menerapkan dan merespons ungkapan menawarkan bantuan atau jasa dalam konteks formal maupun informal.",
         subpoints: [
-          "<strong>Offering Help / Services:</strong> Menggunakan ungkapan seperti <em>May I help you?, What can I do for you?, Would you like me to..., Shall I...</em> sesuai tingkat formalitas.",
-          "<strong>Accepting & Refusing Offers:</strong> Merespons penawaran bantuan dengan penerimaan yang santun atau penolakan halus beserta alasannya."
+          "<strong>Formal & Informal Offers:</strong> Penggunaan <em>May I help you</em>, <em>Would you like me to + V1</em>, <em>Shall I</em>, dan <em>What if I</em>.",
+          "<strong>Accepting & Declining Politely:</strong> Merespons penawaran dengan menerima maupun menolak secara santun."
         ]
       },
       {
-        title: "2. If Clause with Imperatives & Suggestions",
-        badge: "Chapter 2 • KD 3.5 / 4.5",
-        overview: "Memahami struktur kalimat pengandaian (If Clause) yang diikuti kalimat perintah (imperative), saran (suggestion), atau peringatan.",
+        title: "2. If Clause + Imperative / Suggestion (Chapter 2 • KD 3.5 / 4.5)",
+        badge: "Conditional Advice & Instructions",
+        overview: "Menggunakan kalimat pengandaian (If-Clause / Unless) yang diikuti perintah (imperative) maupun saran (should / why don't you).",
         subpoints: [
-          "<strong>If + Simple Present, Imperative:</strong> Menggunakan kata kerja dasar (V1) untuk memberikan instruksi bersyarat.",
-          "<strong>If + Simple Present, Suggestion:</strong> Menggunakan modal <em>should, can,</em> atau pola <em>why don't you</em> untuk memberi nasihat."
+          "<strong>If + Simple Present + Imperative:</strong> Memberi petunjuk atau peringatan langsung berdasarkan kondisi tertentu.",
+          "<strong>If + Simple Present + Suggestion:</strong> Memberikan rekomendasi menggunakan modal <em>should / can / might</em>."
         ]
       },
       {
-        title: "3. Caption Text & Visual Literacy",
-        badge: "Chapter 3 • KD 3.3 / 4.3",
-        overview: "Menganalisis fungsi sosial, struktur, dan kaidah kebahasaan teks penyerta gambar, foto jurnalistik, kutipan, maupun grafik.",
+        title: "3. Caption Text & Visual Literacy (Chapter 3 • KD 3.3 / 4.3)",
+        badge: "Photo, Chart & Quote Captions",
+        overview: "Menganalisis fungsi sosial, jenis-jenis caption (Identification, Expanded, Group, Quote, Chart), serta kaidah tata bahasanya.",
         subpoints: [
-          "<strong>Jenis & Fungsi Caption:</strong> Membedakan <em>identification bar, quote caption, expanded caption,</em> dan keterangan grafik statistik.",
-          "<strong>Kaidah Penulisan:</strong> Penggunaan Simple Present Tense untuk mendeskripsikan aksi pada foto tanpa mengulang hal yang sudah jelas terlihat."
+          "<strong>Journalistic Cutline Rules:</strong> Kalimat pertama menggunakan Simple Present untuk aksi dalam foto, kalimat kedua Simple Past untuk latar belakang."
         ]
       },
       {
-        title: "4. Job Application Letter & Passive Voice",
-        badge: "Chapter 4 • KD 3.2 / 4.2",
-        overview: "Menganalisis struktur surat lamaran kerja resmi, kualifikasi pelamar, serta penggunaan kalimat pasif (Passive Voice) dalam korespondensi profesional.",
+        title: "4. Job Application Letter & Passive Voice (Chapter 4 • KD 3.2 / 4.2)",
+        badge: "Formal Correspondence & Grammar",
+        overview: "Menguasai struktur surat lamaran kerja (Sender's Address, Date, Inside Address, Salutation, Opening, Body, Closing) dan kalimat pasif.",
         subpoints: [
-          "<strong>Struktur Surat Lamaran:</strong> Alamat pengirim, tanggal, alamat tujuan, salam pembuka formal, paragraf pembuka, kualifikasi, penutup, dan tanda tangan.",
-          "<strong>Passive Voice:</strong> Mengubah kalimat aktif menjadi pasif lintas tenses untuk menekankan objek atau tindakan dalam surat resmi."
+          "<strong>Passive Voice Across Tenses:</strong> Mengubah kalimat aktif menjadi pasif (Simple Present, Past, Continuous, Perfect, Future & Modals)."
         ]
       },
       {
-        title: "5. News Item Text & Direct/Indirect Speech",
-        badge: "Chapters 5–7 • KD 3.4 / 4.4",
-        overview: "Memahami struktur teks berita (Headline, Newsworthy Event, Background Events, Sources) serta perubahan kalimat langsung menjadi kalimat tidak langsung.",
+        title: "5. News Item Text & Direct/Indirect Speech (Chapters 5–7 • KD 3.4 / 4.4)",
+        badge: "Journalism & Reported Speech",
+        overview: "Memahami struktur berita (Headline, Newsworthy Event, Background Events, Sources) dan aturan perubahan kalimat langsung ke tidak langsung.",
         subpoints: [
-          "<strong>Struktur & Ciri Berita:</strong> Mengidentifikasi peristiwa utama (5W+1H), latar belakang kejadian, dan kutipan narasumber.",
-          "<strong>Reported Speech:</strong> Menerapkan aturan perubahan tenses (<em>backshift</em>), kata ganti, dan keterangan waktu/tempat."
+          "<strong>Tense Backshift & Deixis:</strong> Perubahan kala waktu, kata ganti, dan penanda waktu dalam kutipan berita."
         ]
       },
       {
-        title: "6. Procedure Text: Recipes, Manuals & Tips",
-        badge: "Chapters 8–10 • KD 3.6 / 4.6",
-        overview: "Menelaah teks prosedur berbentuk resep, manual penggunaan perangkat/aplikasi, serta kiat-kiat (tips) dengan struktur Goal, Materials, dan Steps.",
+        title: "6. Procedure Text, Manuals, Tips & Song Lyrics (Chapters 8–11)",
+        badge: "Imperatives, Adverbials & Figurative Language",
+        overview: "Memahami teks prosedur (Goal, Materials, Steps), penempatan adverbia cara/tempat/waktu, serta makna kiasan dalam lirik lagu.",
         subpoints: [
-          "<strong>Ciri Kebahasaan Prosedur:</strong> Penggunaan kalimat imperatif, <em>time sequencers</em> (First, Next, Then, Finally), serta frasa adverbial cara, tempat, dan waktu."
-        ]
-      },
-      {
-        title: "7. Song Lyrics & Figurative Meaning",
-        badge: "Chapter 11 • KD 3.7 / 4.7",
-        overview: "Menafsirkan pesan moral, nilai sosial, serta makna kiasan (majas seperti personifikasi dan metafora) dalam lirik lagu berbahasa Inggris.",
-        subpoints: [
-          "<strong>Makna Kontekstual & Kiasan:</strong> Memahami kosakata puitis dan pesan kemanusiaan di balik lirik lagu."
+          "<strong>Procedural Syntax & Poetic Devices:</strong> Paralelisme kalimat imperatif serta majas personifikasi dan metafora."
         ]
       }
     ];
@@ -1037,7 +1058,7 @@
         titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
         renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
       } else if (currentSubject === "bingwajib") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII (K13)";
+        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII";
         renderGroupedKisi(listEl, KISI_BINGWAJIB_DATA, false);
       } else if (currentSubject === "paibp") {
         titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
@@ -1170,60 +1191,53 @@
       else goHome();
     }
 
-    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema data lengkap)
+    // Normalisasi label tingkat kesulitan (mendukung Indonesia & Inggris)
+    function normalizeDifficulty(rawDiff) {
+      const d = String(rawDiff || "").trim().toLowerCase();
+      if (d === "easy" || d === "mudah") return "mudah";
+      if (d === "medium" || d === "menengah" || d === "sedang") return "menengah";
+      if (d === "hard" || d === "sulit" || d === "hots") return "sulit";
+      return "";
+    }
+
+    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema Array maupun Object A-E)
     function getBankBySubject(subjectKey) {
-      const bankRegistry = {
-        bindo: FULL_BANK_BINDO,
-        paibp: FULL_BANK_PAIBP,
-        bing: FULL_BANK_BING,
-        pancasila: FULL_BANK_PANCASILA,
-        matematika: FULL_BANK_MATEMATIKA,
-        bingwajib: FULL_BANK_BINGWAJIB
-      };
-      const rawBank = bankRegistry[subjectKey];
+      const rawBank = LOADED_BANKS[subjectKey];
       if (!Array.isArray(rawBank)) return null;
 
-      const letterToIndex = { A: 0, B: 1, C: 2, D: 3, E: 4 };
-      const diffMap = {
-        easy: "mudah",
-        mudah: "mudah",
-        medium: "menengah",
-        menengah: "menengah",
-        hard: "sulit",
-        sulit: "sulit"
-      };
+      const letters = ["A", "B", "C", "D", "E"];
 
       return rawBank.map(item => {
-        // Normalisasi opsi jawaban (mendukung Array maupun Object {A, B, C, D, E})
-        let normalizedOpts = [];
         const rawOpts = item.opts || item.options || [];
+        let normalizedOpts = [];
+        let optionKeys = letters;
+
         if (Array.isArray(rawOpts)) {
           normalizedOpts = rawOpts;
         } else if (rawOpts && typeof rawOpts === "object") {
-          normalizedOpts = ["A", "B", "C", "D", "E"]
-            .filter(key => rawOpts[key] !== undefined)
-            .map(key => rawOpts[key]);
+          optionKeys = Object.keys(rawOpts);
+          normalizedOpts = optionKeys.map(k => rawOpts[k]);
         }
 
-        // Normalisasi kunci jawaban (mendukung indeks angka maupun huruf "A".."E")
+        const rawAns = item.ans !== undefined ? item.ans : (item.answerIndex !== undefined ? item.answerIndex : item.answer);
         let normalizedAns = 0;
-        if (typeof item.ans === "number") {
-          normalizedAns = item.ans;
-        } else if (typeof item.answerIndex === "number") {
-          normalizedAns = item.answerIndex;
-        } else if (typeof item.answer === "string") {
-          const upperAns = item.answer.trim().toUpperCase();
-          normalizedAns = letterToIndex[upperAns] !== undefined ? letterToIndex[upperAns] : 0;
+        if (typeof rawAns === "number") {
+          normalizedAns = rawAns;
+        } else if (typeof rawAns === "string") {
+          const upper = rawAns.trim().toUpperCase();
+          const idxByKey = optionKeys.findIndex(k => k.toUpperCase() === upper);
+          if (idxByKey !== -1) {
+            normalizedAns = idxByKey;
+          } else {
+            const idxAlpha = letters.indexOf(upper);
+            normalizedAns = idxAlpha !== -1 ? idxAlpha : 0;
+          }
         }
-
-        // Normalisasi label tingkat kesulitan
-        const rawDiff = String(item.difficulty || "").trim().toLowerCase();
-        const normalizedDiff = diffMap[rawDiff] || item.difficulty || "";
 
         return {
           ...item,
           topic: item.topic || item.chapter || "MATERI UJIAN",
-          difficulty: normalizedDiff,
+          difficulty: normalizeDifficulty(item.difficulty),
           q: item.q || item.question || "",
           opts: normalizedOpts,
           ans: normalizedAns,
@@ -1265,7 +1279,7 @@
         const sig = normalizeQuestionSignature(item);
         const qOnly = normalizeQuestionOnly(item);
         if ((rawId && seenBankIds.has(rawId)) || seenBankSignatures.has(sig) || seenBankQuestions.has(qOnly)) {
-          return; // Lewati soal duplikat di bank soal
+          return;
         }
         if (rawId) seenBankIds.add(rawId);
         seenBankSignatures.add(sig);
@@ -1276,7 +1290,7 @@
       // Terapkan filter tingkat kesulitan jika user memilih mode khusus (mudah/menengah/sulit)
       let workingPool = uniqueBank;
       if (selectedDifficultyMode !== "all") {
-        const filteredByDiff = uniqueBank.filter(q => String(q.difficulty || "").toLowerCase() === selectedDifficultyMode);
+        const filteredByDiff = uniqueBank.filter(q => q.difficulty === selectedDifficultyMode);
         if (filteredByDiff.length > 0) {
           workingPool = filteredByDiff;
         }
@@ -1592,7 +1606,7 @@
               <span class="topic-tag" style="margin:0;">${it.topic}</span>
               <span style="font-size:12px; font-weight:800; color:${it.isCorrect ? "var(--success)" : "var(--danger)"};">${it.isCorrect ? "✓ BENAR" : "✗ SALAH"}</span>
             </div>
-            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px;">${idx + 1}. ${escapeHtml(it.q)}</div>
+            <div style="font-weight:700; font-size:14.5px; margin-bottom:8px; white-space:pre-line;">${idx + 1}. ${escapeHtml(it.q)}</div>
             <div style="font-size:13px; margin-bottom:4px;"><strong>Jawaban Kamu:</strong> ${userChoiceText}</div>
             <div style="font-size:13px; color:var(--success);"><strong>Kunci Jawaban:</strong> ${rightChoiceText}</div>
             ${wrongSpecific}
