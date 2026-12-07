@@ -101,7 +101,7 @@
     .progress-fill { height: 100%; background: var(--primary); width: 0%; transition: width 0.25s ease; }
     .topic-tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; margin-bottom: 10px; }
     .passage-box { background: #f8fafc; border-left: 3.5px solid var(--primary); padding: 13px 15px; border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line; }
-    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); margin-bottom: 14px; }
+    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); margin-bottom: 14px; white-space: pre-line; }
     .options-list { display: flex; flex-direction: column; gap: 10px; }
     .opt-btn { width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px; border: 1.5px solid var(--border); background: #fff; color: var(--text); font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: flex-start; gap: 11px; }
     .opt-btn.selected { border-color: var(--primary); background: #fff7ed; font-weight: 700; }
@@ -573,7 +573,7 @@
     
     import { FULL_BANK_BINDO } from "./data-bindo.js";
     import { FULL_BANK_BING } from "./data-bing.js";
-    import { FULL_BANK_BINGWAJIB } from "./data-bingwajib.js";
+    import { FULL_BANK_BINGWAJIB } from "./data-binggwajib.js";
     import { FULL_BANK_PAIBP } from "./data-paibp.js";
     import { FULL_BANK_MATEMATIKA } from "./data-matematika.js";
     import { FULL_BANK_PANCASILA } from "./data-pancasila.js";
@@ -789,94 +789,63 @@
     const KISI_BINGWAJIB_DATA = [
       {
         title: "1. Offering Help, Services & Refusing an Offer",
-        badge: "No. 1 – 3 & 10 • Menyimak - Berbicara",
-        overview: "Menerapkan dan merespons ungkapan menawarkan bantuan/jasa serta penolakan secara sopan sesuai konteks situasi dialog.",
+        badge: "Chapter 1 • KD 3.1 / 4.1",
+        overview: "Menerapkan dan merespons ungkapan menawarkan bantuan/jasa serta penolakan secara sopan sesuai konteks situasi formal maupun informal.",
         subpoints: [
-          "<strong>Offering Help / Services (No. 1 • L2):</strong> Menentukan ungkapan menawarkan bantuan yang tepat pada dialog situasi laporan keuangan belum selesai (<em>Would you like me to</em>).",
-          "<strong>Offering Services (No. 2 • L2):</strong> Menerapkan modalitas penawaran jasa pada dialog atasan dan sekretaris mengenai draf proposal (<em>Shall I</em>).",
-          "<strong>Offering Assistance (No. 3 • L2):</strong> Menentukan ungkapan menawarkan bantuan petunjuk arah pada dialog pelanggan dan petugas toko (<em>I can walk with you</em>).",
-          "<strong>Refusing an Offer (No. 10 • L2):</strong> Mengidentifikasi penolakan penawaran bantuan membawa kotak berat secara sopan (<em>I can handle them by myself</em>)."
+          "<strong>Offering Help / Services:</strong> Menggunakan ungkapan seperti <em>May I help you?, What can I do for you?, Would you like me to..., Shall I...</em> sesuai tingkat formalitas.",
+          "<strong>Accepting & Refusing Offers:</strong> Merespons penawaran bantuan dengan penerimaan yang santun atau penolakan halus beserta alasannya."
         ]
       },
       {
-        title: "2. Job Application Letter & Curriculum Vitae (CV)",
-        badge: "No. 4 – 9 & 50 • Membaca & Menulis",
-        overview: "Menganalisis struktur, tujuan kalimat, kosakata formal, tata letak surat lamaran kerja, komponen CV profesional, serta penyusunan kalimat padu.",
+        title: "2. If Clause with Imperatives & Suggestions",
+        badge: "Chapter 2 • KD 3.5 / 4.5",
+        overview: "Memahami struktur kalimat pengandaian (If Clause) yang diikuti kalimat perintah (imperative), saran (suggestion), atau peringatan.",
         subpoints: [
-          "<strong>Job Application Letter (No. 4 • L3):</strong> Menganalisis tujuan utama kalimat pembuka surat lamaran kerja dalam menyatakan posisi yang dilamar.",
-          "<strong>Application Vocabulary (No. 5 • L2):</strong> Menentukan sinonim kata <em>perusal</em> (<em>examination / review</em>) dalam kutipan kalimat lampiran surat lamaran kerja.",
-          "<strong>Application Letter Layout (No. 6 • L1):</strong> Mengidentifikasi salam penutup formal yang tepat pada surat resmi (<em>Sincerely yours</em>).",
-          "<strong>Applicant Qualifications (No. 7 • L2):</strong> Mengidentifikasi bagian penegasan keahlian pelamar berdasarkan klausa kualifikasi (<em>asset to your team</em>).",
-          "<strong>Application Conventions (No. 8 • L2):</strong> Melengkapi frasa ungkapan harapan wawancara pada kalimat penutup surat lamaran kerja (<em>hearing from you soon</em>).",
-          "<strong>Curriculum Vitae / CV (No. 9 • L2):</strong> Menentukan komponen yang tidak boleh dicantumkan dalam CV profesional (<em>private personal details</em>).",
-          "<strong>Sentence Structure (No. 50 • L3):</strong> Menyusun kata-kata acak berunsur surat lamaran kerja menjadi kalimat deklaratif yang padu."
+          "<strong>If + Simple Present, Imperative:</strong> Menggunakan kata kerja dasar (V1) untuk memberikan instruksi bersyarat.",
+          "<strong>If + Simple Present, Suggestion:</strong> Menggunakan modal <em>should, can,</em> atau pola <em>why don't you</em> untuk memberi nasihat."
         ]
       },
       {
-        title: "3. News Item Text & Reported Speech",
-        badge: "No. 11 – 20 • Membaca & Menulis",
-        overview: "Memahami peristiwa utama, rincian berita, struktur generik News Item, kosakata kontekstual, kalimat pasif berita, serta kalimat tidak langsung.",
+        title: "3. Caption Text & Visual Literacy",
+        badge: "Chapter 3 • KD 3.3 / 4.3",
+        overview: "Menganalisis fungsi sosial, struktur, dan kaidah kebahasaan teks penyerta gambar, foto jurnalistik, kutipan, maupun grafik.",
         subpoints: [
-          "<strong>News Item - Main Event (No. 11 • L2):</strong> Menentukan peristiwa utama yang dilaporkan pada teks berita peresmian fasilitas pompa air surya di Kebumen.",
-          "<strong>News Item - Detail (No. 12 • L2):</strong> Mengidentifikasi rincian jumlah petani penerima manfaat pada teks berita tersebut (<em>1,200 farmers</em>).",
-          "<strong>News Generic Structure (No. 13 • L1):</strong> Mengidentifikasi bagian latar belakang atau kejadian rinci dalam struktur teks berita (<em>Elaboration / Background Events</em>).",
-          "<strong>Reported Speech in News (No. 14 • L2):</strong> Mengubah kalimat langsung pejabat dalam berita menjadi kalimat tidak langsung (<em>would supply</em>).",
-          "<strong>News Vocabulary (No. 15 • L2):</strong> Menentukan sinonim kata <em>innovation</em> (<em>invention / breakthrough</em>) dalam kutipan teks berita.",
-          "<strong>News Headline Function (No. 16 • L2):</strong> Menganalisis fungsi utama judul berita / Headline (<em>attracting readers &amp; summarizing core news</em>).",
-          "<strong>Passive Voice in News (No. 17 • L2):</strong> Melengkapi struktur kata kerja pasif lampau jamak pada kalimat berita (<em>were planted</em>).",
-          "<strong>News Text Elements (No. 18 • L1):</strong> Mengidentifikasi istilah kutipan narasumber/saksi mata dalam unsur teks berita (<em>Source / Statement</em>).",
-          "<strong>Vocabulary in Context - Destroyed (No. 19 • L2):</strong> Menentukan sinonim kata <em>destroyed</em> (<em>ruined / demolished</em>) pada berita bencana banjir.",
-          "<strong>Contextual Vocabulary - Evacuated (No. 20 • L2):</strong> Mengidentifikasi makna kata <em>evacuated</em> dalam bahasa Indonesia pada berita evakuasi warga (<em>dipindahkan ke tempat aman</em>)."
+          "<strong>Jenis & Fungsi Caption:</strong> Membedakan <em>identification bar, quote caption, expanded caption,</em> dan keterangan grafik statistik.",
+          "<strong>Kaidah Penulisan:</strong> Penggunaan Simple Present Tense untuk mendeskripsikan aksi pada foto tanpa mengulang hal yang sudah jelas terlihat."
         ]
       },
       {
-        title: "4. Photo Caption & Visual Literacy",
-        badge: "No. 21 – 30 • Membaca & Menulis",
-        overview: "Menganalisis fungsi, jenis-jenis kapsi foto (Identification Bar, Quote, Expanded, Group Identification), rincian isi, serta aturan penulisan kapsi berita.",
+        title: "4. Job Application Letter & Passive Voice",
+        badge: "Chapter 4 • KD 3.2 / 4.2",
+        overview: "Menganalisis struktur surat lamaran kerja resmi, kualifikasi pelamar, serta penggunaan kalimat pasif (Passive Voice) dalam korespondensi profesional.",
         subpoints: [
-          "<strong>Photo Caption Function (No. 21 • L2):</strong> Menganalisis fungsi utama kapsi foto pada berita (<em>providing context &amp; explaining visual content</em>).",
-          "<strong>Caption Types - Identification Bar (No. 22 • L1):</strong> Mengidentifikasi jenis kapsi yang hanya menyebutkan subjek dan tindakan sederhana (<em>Identification Bar</em>).",
-          "<strong>Caption Detail Analysis (No. 23 • L2):</strong> Menemukan rincian tujuan utama penanaman pada kapsi foto penanaman pohon mangrove (<em>preventing coastal erosion</em>).",
-          "<strong>Caption Specific Detail (No. 24 • L2):</strong> Mengidentifikasi keterangan waktu pelaksanaan kegiatan pada kapsi foto penanaman pohon mangrove.",
-          "<strong>Caption Writing Rules (No. 25 • L2):</strong> Mengidentifikasi aturan tata bahasa penulisan kapsi yang benar (<em>present tense for action shown</em>).",
-          "<strong>Quote Caption Purpose (No. 26 • L2):</strong> Menganalisis tujuan pesan inspiratif kutipan pada kapsi foto berjenis kutipan (<em>inspiring readers</em>).",
-          "<strong>Expanded Caption (No. 27 • L2):</strong> Mengidentifikasi rincian informasi tambahan yang dimuat pada jenis Expanded Caption (<em>background story &amp; quote</em>).",
-          "<strong>Caption Format Rules (No. 28 • L2):</strong> Memilih format penulisan kapsi foto berita yang paling tepat dari beberapa pilihan format.",
-          "<strong>Caption Vocabulary (No. 29 • L2):</strong> Menentukan sinonim kata <em>gather</em> (<em>assemble / collect</em>) pada kapsi relawan pembagian makanan.",
-          "<strong>Group Identification Caption (No. 30 • L1):</strong> Mengidentifikasi penggunaan <em>Group Identification Caption</em> pada foto kelompok."
+          "<strong>Struktur Surat Lamaran:</strong> Alamat pengirim, tanggal, alamat tujuan, salam pembuka formal, paragraf pembuka, kualifikasi, penutup, dan tanda tangan.",
+          "<strong>Passive Voice:</strong> Mengubah kalimat aktif menjadi pasif lintas tenses untuk menekankan objek atau tindakan dalam surat resmi."
         ]
       },
       {
-        title: "5. Explanation Text (Natural & Social Phenomena)",
-        badge: "No. 31 – 40 • Membaca & Menulis",
-        overview: "Memahami penjelasan fenomena alam (PLTS/Solar Panels) dan fenomena sosial-ekonomi (Inflasi), struktur teks, konjungsi sebab-akibat, kata transisi, serta ciri kebahasaan.",
+        title: "5. News Item Text & Direct/Indirect Speech",
+        badge: "Chapters 5–7 • KD 3.4 / 4.4",
+        overview: "Memahami struktur teks berita (Headline, Newsworthy Event, Background Events, Sources) serta perubahan kalimat langsung menjadi kalimat tidak langsung.",
         subpoints: [
-          "<strong>Natural Explanation (No. 31 • L2):</strong> Mengidentifikasi proses alami yang dijelaskan pada Passage A: Solar Panels (<em>conversion of sunlight into electricity</em>).",
-          "<strong>Explanation Cause-Effect (No. 32 • L2):</strong> Menganalisis dampak tumbukan cahaya matahari pada sel silikon dalam teks Explanation PLTS (<em>releasing electrons to generate current</em>).",
-          "<strong>Explanation Structure (No. 33 • L1):</strong> Menentukan susunan struktur Explanation Text (<em>General Statement - Sequenced Explanation - Closing</em>).",
-          "<strong>Cause & Effect Conjunction (No. 34 • L2):</strong> Melengkapi konjungsi sebab yang tepat pada kalimat sebab-akibat fenomena tsunami (<em>because</em>).",
-          "<strong>Scientific Passive Voice (No. 35 • L2):</strong> Melengkapi kata kerja pasif Present Tense dalam teks penjelasan ilmiah (<em>is generated</em>).",
-          "<strong>Social Explanation (No. 36 • L2):</strong> Mengidentifikasi isu sosial yang dibahas pada Passage B: Inflation (<em>causes &amp; impacts of economic inflation</em>).",
-          "<strong>Explanation Detail - Inflation (No. 37 • L2):</strong> Menganalisis dampak utama kenaikan harga barang pada teks Explanation tentang Inflasi (<em>decrease in purchasing power</em>).",
-          "<strong>Transition Words (No. 38 • L2):</strong> Mengidentifikasi fungsi kata transisi <em>Consequently</em> pada teks inflasi (<em>signaling a result / effect</em>).",
-          "<strong>Technical Vocabulary (No. 39 • L2):</strong> Menentukan definisi istilah ekonomi <em>purchasing power</em> (<em>ability of money to buy goods</em>).",
-          "<strong>Explanation Language Features (No. 40 • L1):</strong> Mengidentifikasi ciri tata bahasa dominan Explanation Text (<em>Action Verbs, Passive Voice, Simple Present Tense</em>)."
+          "<strong>Struktur & Ciri Berita:</strong> Mengidentifikasi peristiwa utama (5W+1H), latar belakang kejadian, dan kutipan narasumber.",
+          "<strong>Reported Speech:</strong> Menerapkan aturan perubahan tenses (<em>backshift</em>), kata ganti, dan keterangan waktu/tempat."
         ]
       },
       {
-        title: "6. Advanced Grammar: Conditionals, Passive Voice, Contrast & Relative Clauses",
-        badge: "No. 41 – 49 • Menulis - Mempresentasikan",
-        overview: "Menerapkan kaidah tata bahasa tingkat lanjut meliputi Conditional Sentences, Subjunctive Wish, Continuous & Modal Passive, kata hubung pertentangan, dan Relative Pronouns.",
+        title: "6. Procedure Text: Recipes, Manuals & Tips",
+        badge: "Chapters 8–10 • KD 3.6 / 4.6",
+        overview: "Menelaah teks prosedur berbentuk resep, manual penggunaan perangkat/aplikasi, serta kiat-kiat (tips) dengan struktur Goal, Materials, dan Steps.",
         subpoints: [
-          "<strong>Conditional Type 2 (No. 41 • L2):</strong> Melengkapi Conditional Sentence Type 2 untuk pengandaian tidak nyata di masa sekarang (<em>were</em>).",
-          "<strong>Conditional Type 3 (No. 42 • L2):</strong> Melengkapi Conditional Sentence Type 3 untuk pengandaian penyesalan di masa lalu (<em>had arrived</em>).",
-          "<strong>Subjunctive Wish (No. 43 • L2):</strong> Melengkapi struktur <em>subjunctive wish</em> pada ungkapan pengandaian harapan (<em>were / acted</em>).",
-          "<strong>Continuous Passive (No. 44 • L2):</strong> Melengkapi kata kerja Present Continuous Passive pada konteks kejadian yang sedang berlangsung (<em>is being set up</em>).",
-          "<strong>Modal Passive Voice (No. 45 • L2):</strong> Melengkapi kata kerja Modal Passive pada aturan laboratorium dengan modalitas keharusan (<em>must be followed</em>).",
-          "<strong>Contrast Conjunctions (No. 46 • L2):</strong> Menentukan kata hubung pertentangan yang tepat di antara dua klausa bertentangan (<em>Although</em>).",
-          "<strong>Contrast Prepositions (No. 47 • L2):</strong> Melengkapi frasa pertentangan berpelengkap gerund (<em>In spite of practicing</em>).",
-          "<strong>Relative Clauses - Person (No. 48 • L2):</strong> Melengkapi Relative Pronoun acuan subjek orang pada klausa insinyur perancang sistem surya (<em>who</em>).",
-          "<strong>Relative Clauses - Possessive (No. 49 • L2):</strong> Melengkapi Relative Pronoun kepemilikan pada klausa perusahaan dan kepemilikan produknya (<em>whose</em>)."
+          "<strong>Ciri Kebahasaan Prosedur:</strong> Penggunaan kalimat imperatif, <em>time sequencers</em> (First, Next, Then, Finally), serta frasa adverbial cara, tempat, dan waktu."
+        ]
+      },
+      {
+        title: "7. Song Lyrics & Figurative Meaning",
+        badge: "Chapter 11 • KD 3.7 / 4.7",
+        overview: "Menafsirkan pesan moral, nilai sosial, serta makna kiasan (majas seperti personifikasi dan metafora) dalam lirik lagu berbahasa Inggris.",
+        subpoints: [
+          "<strong>Makna Kontekstual & Kiasan:</strong> Memahami kosakata puitis dan pesan kemanusiaan di balik lirik lagu."
         ]
       }
     ];
@@ -1068,7 +1037,7 @@
         titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
         renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
       } else if (currentSubject === "bingwajib") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII (FASE F)";
+        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII (K13)";
         renderGroupedKisi(listEl, KISI_BINGWAJIB_DATA, false);
       } else if (currentSubject === "paibp") {
         titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
@@ -1201,7 +1170,7 @@
       else goHome();
     }
 
-    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema data)
+    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema data lengkap)
     function getBankBySubject(subjectKey) {
       const bankRegistry = {
         bindo: FULL_BANK_BINDO,
@@ -1214,14 +1183,54 @@
       const rawBank = bankRegistry[subjectKey];
       if (!Array.isArray(rawBank)) return null;
 
-      return rawBank.map(item => ({
-        ...item,
-        q: item.q || item.question || "",
-        opts: item.opts || item.options || [],
-        ans: item.ans !== undefined ? item.ans : item.answerIndex,
-        whyRight: item.whyRight || item.explanation || "Pembahasan belum tersedia.",
-        wrongDiag: item.wrongDiag || {}
-      }));
+      const letterToIndex = { A: 0, B: 1, C: 2, D: 3, E: 4 };
+      const diffMap = {
+        easy: "mudah",
+        mudah: "mudah",
+        medium: "menengah",
+        menengah: "menengah",
+        hard: "sulit",
+        sulit: "sulit"
+      };
+
+      return rawBank.map(item => {
+        // Normalisasi opsi jawaban (mendukung Array maupun Object {A, B, C, D, E})
+        let normalizedOpts = [];
+        const rawOpts = item.opts || item.options || [];
+        if (Array.isArray(rawOpts)) {
+          normalizedOpts = rawOpts;
+        } else if (rawOpts && typeof rawOpts === "object") {
+          normalizedOpts = ["A", "B", "C", "D", "E"]
+            .filter(key => rawOpts[key] !== undefined)
+            .map(key => rawOpts[key]);
+        }
+
+        // Normalisasi kunci jawaban (mendukung indeks angka maupun huruf "A".."E")
+        let normalizedAns = 0;
+        if (typeof item.ans === "number") {
+          normalizedAns = item.ans;
+        } else if (typeof item.answerIndex === "number") {
+          normalizedAns = item.answerIndex;
+        } else if (typeof item.answer === "string") {
+          const upperAns = item.answer.trim().toUpperCase();
+          normalizedAns = letterToIndex[upperAns] !== undefined ? letterToIndex[upperAns] : 0;
+        }
+
+        // Normalisasi label tingkat kesulitan
+        const rawDiff = String(item.difficulty || "").trim().toLowerCase();
+        const normalizedDiff = diffMap[rawDiff] || item.difficulty || "";
+
+        return {
+          ...item,
+          topic: item.topic || item.chapter || "MATERI UJIAN",
+          difficulty: normalizedDiff,
+          q: item.q || item.question || "",
+          opts: normalizedOpts,
+          ans: normalizedAns,
+          whyRight: item.whyRight || item.explanation || "Pembahasan belum tersedia.",
+          wrongDiag: item.wrongDiag || {}
+        };
+      });
     }
 
     // Normalisasi teks untuk mendeteksi duplikasi pertanyaan/bacaan secara akurat lintas mapel
