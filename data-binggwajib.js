@@ -1,4 +1,10 @@
-const bankSoalBahasaInggrisXII = [
+/**
+ * Bank Soal Bahasa Inggris Wajib Kelas XII (Kurikulum 2013 - Edisi Revisi 2018)
+ * Total: 200 Soal Pilihan Ganda
+ * Format Standar ES Module untuk index.html (v2.1.1 alpha)
+ */
+
+const RAW_BANK_BINGWAJIB = [
   {
     "id": 1,
     "chapter": "Chapter 1",
@@ -2663,7 +2669,7 @@ const bankSoalBahasaInggrisXII = [
     "question": "Choose the correct passive form:\n'Millions of tourists _____ Bali every year.'",
     "options": {
       "A": "Bali has visited by millions of tourists every year.",
-      "B": "visit (Active) -> Bali is visited by millions of tourists every year.",
+      "B": "Bali is visited by millions of tourists every year.",
       "C": "Bali was visited by millions of tourists every year.",
       "D": "Bali is visiting by millions of tourists every year.",
       "E": "Bali will visited by millions of tourists every year."
@@ -3201,14 +3207,31 @@ const bankSoalBahasaInggrisXII = [
   }
 ];
 
-// Export support for both CommonJS (Node.js) and ES Modules / Browser
-if (typeof module !== "undefined" && module.exports) {
-  // Ekspor standar ES Module untuk browser (dipanggil oleh index.html)
-export const FULL_BANK_BINGWAJIB = bankSoalBahasaInggrisXII;
-export default bankSoalBahasaInggrisXII;
+const OPTION_KEYS = ["A", "B", "C", "D", "E"];
+const DIFF_MAP = {
+  easy: "mudah",
+  medium: "menengah",
+  hard: "sulit"
+};
 
-// Tetap pertahankan kompatibilitas CommonJS (Node.js) tanpa memicu ReferenceError di browser
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = bankSoalBahasaInggrisXII;
-}
-      }
+export const FULL_BANK_BINGWAJIB = RAW_BANK_BINGWAJIB.map((item) => {
+  const optsArray = OPTION_KEYS.map((k) => item.options[k]);
+  const ansIndex = OPTION_KEYS.indexOf(String(item.answer || "A").trim().toUpperCase());
+  const diffKey = String(item.difficulty || "").trim().toLowerCase();
+
+  return {
+    id: `bw_${item.id}`,
+    chapter: item.chapter,
+    topic: item.topic,
+    difficulty: DIFF_MAP[diffKey] || "menengah",
+    passage: item.passage || "",
+    q: item.question,
+    opts: optsArray,
+    ans: ansIndex >= 0 ? ansIndex : 0,
+    whyRight: item.explanation,
+    wrongDiag: item.wrongDiag || {}
+  };
+});
+
+export const bankSoalBahasaInggrisXII = FULL_BANK_BINGWAJIB;
+export default FULL_BANK_BINGWAJIB;
