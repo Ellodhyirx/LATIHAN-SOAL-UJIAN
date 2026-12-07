@@ -3,43 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.10.0)</title>
-  <meta name="theme-color" content="#1b2a4a" />
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.10.1)</title>
+  <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23F7F0E5%22%2C%22theme_color%22%3A%22%231b2a4a%22%7D" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22Latihan%20Soal%20Ujian%22%2C%22short_name%22%3A%22Latihan%20Ujian%22%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231B2A4A%22%2C%22theme_color%22%3A%22%231B2A4A%22%7D" />
   <style>
     :root {
-      --bg: #F7F0E5; --surface: #ffffff; --primary: #1b2a4a; --primary-hover: #26385f;
+      --bg: #1B2A4A; --surface: #F7F4EE; --primary: #C85A32; --primary-hover: #b04d28;
       --accent: #2563eb; --accent-soft: #eff6ff; --success: #059669; --success-soft: #ecfdf5;
       --warning: #d97706; --warning-soft: #fffbeb; --danger: #dc2626; --danger-soft: #fef2f2;
-      --text: #1b2a4a; --muted: #64748b; --border: #e2e8f0; --radius: 18px;
-      --shadow: 0 10px 25px -5px rgba(27, 42, 74, 0.06), 0 4px 10px -6px rgba(27, 42, 74, 0.04);
+      --text: #1B2A4A; --muted: #64748b; --border: #cbd5e1; --radius: 18px;
+      --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 4px 10px -6px rgba(0, 0, 0, 0.1);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.58; min-height: 100vh; display: flex; flex-direction: column; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: #fff; line-height: 1.58; min-height: 100vh; display: flex; flex-direction: column; }
     .app-shell { width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 16px 48px; flex: 1; display: flex; flex-direction: column; }
-    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; padding: 10px 14px; background: var(--surface); border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(27,42,74,0.03); }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; padding: 10px 14px; background: var(--surface); border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow); color: var(--text); }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 14px; cursor: pointer; }
-    .brand-badge { width: 38px; height: 38px; border-radius: 10px; background: #F7F0E5; border: 1px solid var(--border); display: grid; place-items: center; overflow: hidden; flex-shrink: 0; }
+    .brand-badge { width: 38px; height: 38px; border-radius: 10px; background: #1B2A4A; border: 1px solid var(--border); display: grid; place-items: center; overflow: hidden; flex-shrink: 0; }
     .brand-badge img { width: 100%; height: 100%; object-fit: contain; }
-    .profile-pill { display: flex; align-items: center; gap: 8px; background: #f8fafc; border: 1px solid var(--border); padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--text); }
+    .profile-pill { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--border); padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--text); }
     .dot-online { width: 8px; height: 8px; border-radius: 50%; background: var(--warning); }
-    .dot-online.connected { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
+    .dot-online.connected { background: #ffffff; box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3); }
     .btn-mini { border: none; background: var(--border); color: var(--text); padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer; }
     .status-strip { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 6px 0 20px; }
     .conn-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 11px; font-weight: 800; text-transform: uppercase; background: var(--warning-soft); color: var(--warning); border: 1px solid #fde68a; }
-    .conn-badge.online { background: var(--success-soft); color: var(--success); border-color: #a7f3d0; }
-    .ver-btn { background: var(--surface); border: 1px solid var(--border); color: var(--muted); font-size: 11.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+    .conn-badge.online { background: rgba(5, 150, 105, 0.2); color: #34d399; border-color: #059669; }
+    .ver-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #cbd5e1; font-size: 11.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
     .hero { text-align: center; margin-bottom: 24px; }
-    .hero h1 { font-size: 28px; font-weight: 900; color: var(--primary); margin-bottom: 8px; }
-    .hero p { font-size: 14px; color: var(--muted); max-width: 480px; margin: 0 auto; }
+    .hero h1 { font-size: 28px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+    .hero p { font-size: 14px; color: #cbd5e1; max-width: 480px; margin: 0 auto; }
     .menu-stack { display: flex; flex-direction: column; gap: 12px; }
     .menu-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; text-align: left; cursor: pointer; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: space-between; gap: 14px; transition: transform 0.15s ease, border-color 0.15s ease; color: var(--text); }
-    .menu-card:hover { border-color: var(--accent); }
+    .menu-card:hover { border-color: var(--primary); }
     .menu-card.primary-card { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .menu-card.primary-card p { color: #cbd5e1; }
-    .menu-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-size: 20px; flex-shrink: 0; background: rgba(255,255,255,0.14); }
+    .menu-card.primary-card p { color: #f1f5f9; }
+    .menu-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-size: 20px; flex-shrink: 0; background: rgba(27,42,74,0.1); }
+    .menu-card.primary-card .menu-icon { background: rgba(255,255,255,0.2); color: #fff; }
     .menu-card:not(.primary-card) .menu-icon.blue { background: var(--accent-soft); color: var(--accent); }
     .menu-card:not(.primary-card) .menu-icon.amber { background: var(--warning-soft); color: var(--warning); }
     .menu-card:not(.primary-card) .menu-icon.red { background: var(--danger-soft); color: var(--danger); }
@@ -47,55 +48,55 @@
     .menu-info { flex: 1; }
     .menu-info h2 { font-size: 16.5px; font-weight: 800; line-height: 1.3; }
     .menu-info p { font-size: 13px; color: var(--muted); margin-top: 3px; }
-    .menu-card.primary-card .menu-info p { color: #cbd5e1; }
+    .menu-card.primary-card .menu-info p { color: #f1f5f9; }
     .chevron { font-size: 20px; opacity: 0.65; font-weight: 700; }
-    .resume-card { background: linear-gradient(135deg, #1b2a4a, #2563eb); color: #fff; border-radius: var(--radius); padding: 16px 18px; margin-bottom: 16px; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .resume-card { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; border-radius: var(--radius); padding: 16px 18px; margin-bottom: 16px; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .resume-card h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 2px; }
-    .resume-card p { font-size: 12px; color: #dbeafe; }
-    .btn-resume { background: #fff; color: #1b2a4a; border: none; padding: 9px 14px; border-radius: 11px; font-weight: 800; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
-    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+    .resume-card p { font-size: 12px; color: #f1f5f9; }
+    .btn-resume { background: #fff; color: var(--primary); border: none; padding: 9px 14px; border-radius: 11px; font-weight: 800; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); color: var(--text); }
     .panel-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
-    .panel-title { font-size: 17px; font-weight: 800; color: var(--primary); }
-    .btn-back { background: #f1f5f9; border: 1px solid var(--border); color: var(--text); padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .panel-title { font-size: 17px; font-weight: 800; color: var(--text); }
+    .btn-back { background: #e2e8f0; border: 1px solid var(--border); color: var(--text); padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
     .subject-hub { display: flex; flex-direction: column; gap: 12px; }
-    .hub-card { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; }
-    .hub-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .hub-card { background: #fff; border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; color: var(--text); }
+    .hub-card:hover { border-color: var(--primary); background: #fffbeb; }
     .kisi-container { display: flex; flex-direction: column; gap: 14px; max-height: 72vh; overflow-y: auto; padding-right: 4px; }
-    .kisi-group-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 15px; padding: 16px; }
+    .kisi-group-card { background: #fff; border: 1px solid var(--border); border-radius: 15px; padding: 16px; }
     .kisi-group-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dashed #cbd5e1; }
-    .kisi-group-header h4 { font-size: 15px; font-weight: 800; color: var(--primary); }
+    .kisi-group-header h4 { font-size: 15px; font-weight: 800; color: var(--text); }
     .kisi-tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
     .kisi-tag.red { background: var(--danger-soft); color: var(--danger); }
     .kisi-overview { font-size: 13px; color: #334155; font-weight: 600; margin-bottom: 10px; }
     .kisi-sublist { list-style: none; display: flex; flex-direction: column; gap: 7px; }
     .kisi-sublist li { position: relative; padding-left: 16px; font-size: 13px; color: var(--muted); line-height: 1.5; }
-    .kisi-sublist li::before { content: "•"; position: absolute; left: 2px; top: 0; color: var(--accent); font-weight: 900; }
+    .kisi-sublist li::before { content: "•"; position: absolute; left: 2px; top: 0; color: var(--primary); font-weight: 900; }
     .kisi-sublist li strong { color: var(--text); }
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
-    .input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border); font-size: 14.5px; font-family: inherit; background: #f8fafc; color: var(--text); }
-    .input:focus { outline: none; border-color: var(--accent); background: #fff; }
+    .input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border); font-size: 14.5px; font-family: inherit; background: #fff; color: var(--text); }
+    .input:focus { outline: none; border-color: var(--primary); background: #fff; }
     .btn-full { width: 100%; padding: 13px; border-radius: 12px; border: none; background: var(--primary); color: #fff; font-size: 14.5px; font-weight: 800; cursor: pointer; margin-top: 4px; }
     .btn-full.accent { background: var(--accent); }
     .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
-    .profile-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: #f8fafc; cursor: pointer; }
-    .profile-item:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .profile-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: #fff; cursor: pointer; }
+    .profile-item:hover { border-color: var(--primary); background: #f1f5f9; }
     .avatar-circle { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
     .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; }
-    .pkg-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .pkg-card:hover { border-color: var(--primary); background: #fffbeb; }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
-    .quiz-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700; }
-    .progress-track { width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
-    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+    .quiz-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700; color: var(--text); }
+    .progress-track { width: 100%; height: 7px; background: #cbd5e1; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .progress-fill { height: 100%; background: var(--primary); width: 0%; transition: width 0.25s ease; }
     .topic-tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; margin-bottom: 10px; }
-    .passage-box { background: #f8fafc; border-left: 3.5px solid var(--accent); padding: 13px 15px; border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line; }
-    .q-text { font-size: 15.5px; font-weight: 700; color: var(--primary); margin-bottom: 14px; }
+    .passage-box { background: #f8fafc; border-left: 3.5px solid var(--primary); padding: 13px 15px; border-radius: 10px; font-size: 13.8px; color: #1e293b; margin-bottom: 14px; white-space: pre-line; }
+    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); margin-bottom: 14px; }
     .options-list { display: flex; flex-direction: column; gap: 10px; }
     .opt-btn { width: 100%; text-align: left; padding: 13px 15px; border-radius: 13px; border: 1.5px solid var(--border); background: #fff; color: var(--text); font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: flex-start; gap: 11px; }
-    .opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
-    .opt-letter { width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9; display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0; color: var(--primary); }
-    .opt-btn.selected .opt-letter { background: var(--accent); color: #fff; }
+    .opt-btn.selected { border-color: var(--primary); background: #fff7ed; font-weight: 700; }
+    .opt-letter { width: 26px; height: 26px; border-radius: 8px; background: #f1f5f9; display: grid; place-items: center; font-weight: 800; font-size: 12.5px; flex-shrink: 0; color: var(--text); }
+    .opt-btn.selected .opt-letter { background: var(--primary); color: #fff; }
     .quiz-nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; margin-top: 18px; }
     .btn-nav { padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 13.5px; cursor: pointer; color: var(--text); }
     .btn-nav.next { background: var(--primary); color: #fff; border-color: var(--primary); }
@@ -105,23 +106,31 @@
     .q-dot.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
     .q-dot.flagged { background: var(--warning-soft); border-color: var(--warning); color: var(--warning); }
     .q-dot.current { outline: 2.5px solid var(--accent); outline-offset: 1px; }
-    .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #f1f5f9; padding: 5px; border-radius: 12px; }
+    .tabs { display: flex; gap: 6px; margin-bottom: 14px; background: #e2e8f0; padding: 5px; border-radius: 12px; }
     .tab-btn { flex: 1; padding: 9px 6px; border: none; border-radius: 9px; background: transparent; font-size: 12px; font-weight: 800; color: var(--muted); cursor: pointer; }
-    .tab-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
-    .rank-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); margin-bottom: 9px; background: #fff; }
-    .rank-num { width: 30px; height: 30px; border-radius: 9px; background: #f1f5f9; display: grid; place-items: center; font-weight: 900; font-size: 13px; flex-shrink: 0; color: var(--primary); }
+    .tab-btn.active { background: #fff; color: var(--text); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .rank-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: 13px; border: 1px solid var(--border); margin-bottom: 9px; background: #fff; color: var(--text); }
+    .rank-num { width: 30px; height: 30px; border-radius: 9px; background: #f1f5f9; display: grid; place-items: center; font-weight: 900; font-size: 13px; flex-shrink: 0; color: var(--text); }
     .rank-row:nth-child(1) .rank-num { background: #fef3c7; color: #b45309; }
     .rank-row:nth-child(2) .rank-num { background: #e2e8f0; color: #334155; }
     .rank-row:nth-child(3) .rank-num { background: #ffedd5; color: #c2410c; }
     .btn-del-item { border: 1px solid #fecaca; background: var(--danger-soft); color: var(--danger); padding: 6px 10px; border-radius: 9px; font-size: 11.5px; font-weight: 800; cursor: pointer; }
     .btn-del-item:hover { background: var(--danger); color: #fff; }
-    .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; }
+    .review-card { border: 1.5px solid var(--border); border-radius: 15px; padding: 16px; margin-bottom: 14px; background: #fff; color: var(--text); }
     .review-card.correct { border-left: 5px solid var(--success); }
     .review-card.wrong { border-left: 5px solid var(--danger); }
     .diag-box { margin-top: 10px; padding: 12px 14px; border-radius: 11px; font-size: 13px; }
     .diag-box.right { background: var(--success-soft); color: #064e3b; border: 1px solid #a7f3d0; }
     .diag-box.wrong { background: var(--danger-soft); color: #7f1d1d; border: 1px solid #fecaca; }
-    .footer-credit { text-align: center; margin-top: auto; padding-top: 26px; font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    
+    /* Tabel Jadwal PSAS */
+    .schedule-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+    .schedule-table th { background: #1B2A4A; color: #fff; padding: 10px; text-align: left; font-size: 12.5px; }
+    .schedule-table td { padding: 10px; border-bottom: 1px solid var(--border); color: #1e293b; vertical-align: top; }
+    .schedule-table tr:last-child td { border-bottom: none; }
+    .schedule-table tr:nth-child(even) td { background: #f8fafc; }
+
+    .footer-credit { text-align: center; margin-top: auto; padding-top: 26px; font-size: 11.5px; color: #cbd5e1; font-weight: 600; }
     .hidden { display: none !important; }
   </style>
 </head>
@@ -147,7 +156,7 @@
           <span id="connText">MENGHUBUNGKAN REALTIME DB...</span>
         </div>
         <button class="ver-btn" onclick="checkUpdate()">
-          <span>&#x21bb; v1.10.0 (ES Modules)</span>
+          <span>&#x21bb; v1.10.1 (ES Modules)</span>
         </button>
       </div>
 
@@ -174,6 +183,15 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
+        <button class="menu-card" onclick="openScheduleView()">
+          <div class="menu-icon red">&#128197;</div>
+          <div class="menu-info">
+            <h2>JADWAL PSAS GANJIL PAKET C 2026</h2>
+            <p>Jadwal resmi Sumatif Akhir Semester SKB Kebumen</p>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
         <button class="menu-card" onclick="openHistoryView()">
           <div class="menu-icon blue">&#128221;</div>
           <div class="menu-info">
@@ -195,6 +213,58 @@
 
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
+
+    <!-- VIEW JADWAL PSAS -->
+    <section id="viewSchedule" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title">JADWAL PSAS GANJIL PAKET C 2026</h2>
+        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+      </div>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Program Pendidikan Kesetaraan Paket C • SKB Kabupaten Kebumen (Tahun Ajaran 2026/2027)</p>
+      <div style="overflow-x:auto;">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Hari, Tanggal</th>
+              <th>Waktu (WIB)</th>
+              <th>Mata Ujian</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Senin, 7 Des 2026</strong></td>
+              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
+              <td>Bahasa Indonesia<br>PAIBP<br><em>ISTIRAHAT</em><br>IPA (Kelas X) / Bahasa Indonesia Tingkat Lanjut (Kelas XI) / Bahasa Inggris Tingkat Lanjut (Kelas X)[span_12](start_span)[span_12](end_span)</td>
+            </tr>
+            <tr>
+              <td><strong>Selasa, 8 Des 2026</strong></td>
+              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
+              <td>Bahasa Inggris<br>Pendidikan Pancasila<br><em>ISTIRAHAT</em><br>TIK[span_13](start_span)[span_13](end_span)</td>
+            </tr>
+            <tr>
+              <td><strong>Rabu, 9 Des 2026</strong></td>
+              <td>10.00 – 11.30<br>11.30 – 13.00</td>
+              <td>Matematika<br>Sosiologi[span_14](start_span)[span_14](end_span)</td>
+            </tr>
+            <tr>
+              <td><strong>Kamis, 10 Des 2026</strong></td>
+              <td>10.00 – 11.30<br>11.30 – 13.00</td>
+              <td>Geografi<br>Kewirausahaan[span_15](start_span)[span_15](end_span)</td>
+            </tr>
+            <tr>
+              <td><strong>Jumat, 11 Des 2026</strong></td>
+              <td>08.30 – 09.45<br>09.45 – 11.00</td>
+              <td>Ekonomi<br>Bahasa Jawa[span_16](start_span)[span_16](end_span)</td>
+            </tr>
+            <tr>
+              <td><strong>Sabtu, 12 Des 2026</strong></td>
+              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
+              <td>Sejarah<br>PJOK<br><em>Istirahat</em><br>Seni Budaya[span_17](start_span)[span_17](end_span)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
@@ -258,7 +328,6 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <!-- Menu Baru Ditambahkan -->
         <button class="menu-card" onclick="selectSubject('pancasila')">
           <div class="menu-icon amber">&#128220;</div>
           <div class="menu-info"><h2>PENDIDIKAN PANCASILA</h2></div>
@@ -404,7 +473,6 @@
   </div>
 
   <script type="module">
-    // 1. Impor Modul Wajib di Bagian Paling Atas
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
     
@@ -412,12 +480,11 @@
     import { FULL_BANK_BING } from "./data-bing.js";
     import { FULL_BANK_PAIBP } from "./data-paibp.js";
     
-    // Catatan: Impor file JS external untuk mapel baru (bisa di-uncomment nanti saat file dibuat):
-    // import { FULL_BANK_PANCASILA } from "./data-pancasila.js";
-    // import { FULL_BANK_MATEMATIKA } from "./data-matematika.js";
-    // import { FULL_BANK_BINGWAJIB } from "./data-bingwajib.js";
+    // File eksternal opsional untuk mapel lain (jika belum ada, aman karena ditangani try-catch / pengecekan)
+    let FULL_BANK_PANCASILA = null;
+    let FULL_BANK_MATEMATIKA = null;
+    let FULL_BANK_BINGWAJIB = null;
 
-    // 2. Inisialisasi Firebase Database
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
       authDomain: "latihan-soal-ujian.firebaseapp.com",
@@ -434,6 +501,10 @@
 
     let currentSubject = "bindo";
 
+    window.openScheduleView = function() {
+      showView("viewSchedule");
+    };
+
     window.openSubjectSelection = function() {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
       showView("viewSubjects");
@@ -442,20 +513,13 @@
     window.selectSubject = function(subjectKey) {
       currentSubject = subjectKey;
 
-      // Handle Mapel Baru yang Bank Soalnya Belum Diisi
-      if (["pancasila", "matematika", "bingwajib"].includes(subjectKey)) {
-        let namaMapel = "Pendidikan Pancasila";
-        if (subjectKey === "matematika") namaMapel = "Matematika";
-        if (subjectKey === "bingwajib") namaMapel = "Bahasa Inggris Wajib";
-
-        alert(`Mata pelajaran ${namaMapel} saat ini bank soalnya belum tersedia.\n\nPemberitahuan: "Menunggu update selanjutnya".`);
-        return;
-      }
-
       const titleEl = document.getElementById("hubTitle");
       if (titleEl) {
         if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
         else if (subjectKey === "paibp") titleEl.textContent = "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI";
+        else if (subjectKey === "pancasila") titleEl.textContent = "PENDIDIKAN PANCASILA";
+        else if (subjectKey === "matematika") titleEl.textContent = "MATEMATIKA";
+        else if (subjectKey === "bingwajib") titleEl.textContent = "BAHASA INGGRIS WAJIB";
         else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
       }
       showView("viewSubjectHub");
@@ -467,20 +531,32 @@
     };
 
     window.openCurrentPackages = function() {
+      // Pengecekan file eksternal JS untuk latihan soal
+      let bank = null;
+      if (currentSubject === "bindo") bank = FULL_BANK_BINDO;
+      else if (currentSubject === "paibp") bank = FULL_BANK_PAIBP;
+      else if (currentSubject === "bing") bank = FULL_BANK_BING;
+      else if (currentSubject === "pancasila") bank = FULL_BANK_PANCASILA;
+      else if (currentSubject === "matematika") bank = FULL_BANK_MATEMATIKA;
+      else if (currentSubject === "bingwajib") bank = FULL_BANK_BINGWAJIB;
+
+      if (!bank || !Array.isArray(bank) || bank.length === 0) {
+        alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
+        return;
+      }
+
       const pkgTitle = document.getElementById("pkgSubjectTitle");
       if (pkgTitle) {
-        if (currentSubject === "bindo") pkgTitle.textContent = "PAKET SOAL • BAHASA INDONESIA";
-        else if (currentSubject === "paibp") pkgTitle.textContent = "PAKET SOAL • PAIBP";
-        else pkgTitle.textContent = "PAKET SOAL • B INGGRIS TINGKAT LANJUT";
+        pkgTitle.textContent = "PAKET SOAL • " + getSubjectBadgeName(currentSubject).toUpperCase();
       }
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.10.0";
-    const LS_USER_KEY = "sas_bing_active_user_v1100";
-    const LS_SESSION_KEY = "sas_bing_autosave_v1100";
-    const LS_USERS_CACHE = "sas_bing_users_cache_v1100";
-    const LS_SCORES_CACHE = "sas_bing_scores_cache_v1100";
+    const APP_VERSION = "1.10.1";
+    const LS_USER_KEY = "sas_bing_active_user_v1101";
+    const LS_SESSION_KEY = "sas_bing_autosave_v1101";
+    const LS_USERS_CACHE = "sas_bing_users_cache_v1101";
+    const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -661,6 +737,58 @@
       }
     ];
 
+    // Kisi-Kisi Baru Berdasarkan File PDF Matematika & DOCX Pancasila yang Diberikan
+    const KISI_MATEMATIKA_DATA = [
+      {
+        title: "1. Barisan dan Deret (Aritmetika & Geometri)",
+        badge: "Fase F / Paket C",
+        overview: "Memahami konsep suku ke-n, jumlah n suku pertama, deret tak hingga, serta pemodelan kontekstual UMKM & pertumbuhan.",
+        subpoints: [
+          "<strong>Barisan & Deret Aritmetika:</strong> Menentukan Un, Sn, dan aplikasi soal cerita bertambah konstan.",
+          "<strong>Barisan & Deret Geometri:</strong> Rasio, suku tengah, pertumbuhan/peluruhan, serta deret geometri tak hingga (lintasan bola)."
+        ]
+      },
+      {
+        title: "2. Fungsi Komposisi dan Fungsi Invers",
+        badge: "Aljabar Lanjut",
+        overview: "Menentukan rumus fungsi komposisi dan fungsi invers untuk memodelkan situasi nyata dua tahap (industri/konveksi/diskon).",
+        subpoints: [
+          "<strong>Fungsi Komposisi:</strong> Operasi komposisi dua fungsi linear/kuadrat dan evaluasi nilai.",
+          "<strong>Fungsi Invers:</strong> Menentukan invers fungsi linear, rasional, serta aplikasi konversi suhu."
+        ]
+      },
+      {
+        title: "3. Transformasi Geometri pada Bidang Kartesius",
+        badge: "Geometri",
+        overview: "Menentukan koordinat bayangan titik atau bangun datar melalui berbagai jenis transformasi.",
+        subpoints: [
+          "<strong>Translasi & Refleksi:</strong> Pergeseran vektor dan pencerminan terhadap sumbu koordinat atau garis tertentu.",
+          "<strong>Dilatasi & Rotasi:</strong> Perubahan ukuran dengan skala k dan perputaran sudut terhadap pusat O(0,0)."
+        ]
+      }
+    ];
+
+    const KISI_PANCASILA_DATA = [
+      {
+        title: "1. Pancasila di Era Globalisasi & Ideologi Terbuka",
+        badge: "Elemen Pancasila",
+        overview: "Memahami fungsi Pancasila sebagai filter budaya asing, identitas bangsa, serta sifat dinamis ideologi terbuka.",
+        subpoints: [
+          "<strong>Filter Globalisasi:</strong> Kedudukan Pancasila dalam menyaring pengaruh budaya asing.",
+          "<strong>Ideologi Terbuka & Dimensi:</strong> Dimensi ideal, normatif, dan realitas yang fleksibel menjawab tantangan zaman."
+        ]
+      },
+      {
+        title: "2. Pengamalan Nilai Pancasila dalam Kehidupan Kontemporer",
+        badge: "Praksis Pancasila",
+        overview: "Penerapan sila-sila Pancasila di media sosial, penanggulangan hedonisme, serta aksi nyata solidaritas sosial.",
+        subpoints: [
+          "<strong>Media Sosial & Solidaritas:</strong> Perwujudan Sila ke-2, ke-3, dan ke-5 dalam aksi pemuda digital.",
+          "<strong>Gaya Hidup Bersahaja:</strong> Menanggulangi konsumerisme dan hedonisme demi keadilan sosial."
+        ]
+      }
+    ];
+
     function renderGroupedKisi(listEl, groups, isRedTag) {
       listEl.innerHTML = groups.map((g) => `
         <div class="kisi-group-card">
@@ -687,6 +815,12 @@
       } else if (currentSubject === "paibp") {
         titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
         renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
+      } else if (currentSubject === "matematika") {
+        titleEl.textContent = "KISI-KISI SAS MATEMATIKA KELAS XI & XII (PAKET C)";
+        renderGroupedKisi(listEl, KISI_MATEMATIKA_DATA, false);
+      } else if (currentSubject === "pancasila") {
+        titleEl.textContent = "KISI-KISI ASAS PENDIDIKAN PANCASILA KELAS XII";
+        renderGroupedKisi(listEl, KISI_PANCASILA_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -694,7 +828,7 @@
     };
 
     window.showView = function(viewId) {
-      ["viewHome", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+      ["viewHome", "viewSchedule", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
           const el = document.getElementById(id);
           if (el) el.classList.add("hidden");
@@ -755,7 +889,7 @@
               <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
             </div>
           </div>
-          <span style="font-weight:800; color:var(--accent);">&rsaquo;</span>
+          <span style="font-weight:800; color:var(--primary);">&rsaquo;</span>
         </div>
       `).join("");
     }
@@ -815,6 +949,14 @@
       let activeSourceBank = FULL_BANK_BING;
       if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
       else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
+      else if (currentSubject === "pancasila") activeSourceBank = FULL_BANK_PANCASILA;
+      else if (currentSubject === "matematika") activeSourceBank = FULL_BANK_MATEMATIKA;
+      else if (currentSubject === "bingwajib") activeSourceBank = FULL_BANK_BINGWAJIB;
+
+      if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
+        alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
+        return;
+      }
 
       let sourcePool = [...activeSourceBank];
       while (sourcePool.length < count && sourcePool.length > 0) {
@@ -1233,7 +1375,7 @@
               </div>
             </div>
             <div style="text-align:right;">
-              <div style="font-size:18px; font-weight:900; color:var(--primary);">${r.score}</div>
+              <div style="font-size:18px; font-weight:900; color:var(--text);">${r.score}</div>
               <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
             </div>
           </div>
