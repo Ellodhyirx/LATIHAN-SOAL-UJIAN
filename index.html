@@ -334,21 +334,9 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('bing')">
-          <div class="menu-icon blue">&#128218;</div>
-          <div class="menu-info"><h2>B INGGRIS TINGKAT LANJUT</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('paibp')">
-          <div class="menu-icon green">&#128214;</div>
-          <div class="menu-info"><h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('pancasila')">
-          <div class="menu-icon amber">&#128220;</div>
-          <div class="menu-info"><h2>PENDIDIKAN PANCASILA</h2></div>
+        <button class="menu-card" onclick="selectSubject('bingwajib')">
+          <div class="menu-icon green">&#127760;</div>
+          <div class="menu-info"><h2>BAHASA INGGRIS WAJIB</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
 
@@ -358,9 +346,75 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('bingwajib')">
-          <div class="menu-icon green">&#127760;</div>
-          <div class="menu-info"><h2>BAHASA INGGRIS WAJIB</h2></div>
+        <button class="menu-card" onclick="selectSubject('paibp')">
+          <div class="menu-icon green">&#128214;</div>
+          <div class="menu-info"><h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('sosiologi')">
+          <div class="menu-icon amber">&#128101;</div>
+          <div class="menu-info"><h2>SOSIOLOGI</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('ekonomi')">
+          <div class="menu-icon green">&#128181;</div>
+          <div class="menu-info"><h2>EKONOMI</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('kewirausahaan')">
+          <div class="menu-icon amber">&#128188;</div>
+          <div class="menu-info"><h2>KEWIRAUSAHAAN</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('geografi')">
+          <div class="menu-icon blue">&#127757;</div>
+          <div class="menu-info"><h2>GEOGRAFI</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('sejarah')">
+          <div class="menu-icon red">&#127963;</div>
+          <div class="menu-info"><h2>SEJARAH</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('tik')">
+          <div class="menu-icon blue">&#128187;</div>
+          <div class="menu-info"><h2>TEKNOLOGI INFORMASI KOMUNIKASI</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('pancasila')">
+          <div class="menu-icon amber">&#128220;</div>
+          <div class="menu-info"><h2>PENDIDIKAN PANCASILA</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('pjok')">
+          <div class="menu-icon green">&#9917;</div>
+          <div class="menu-info"><h2>PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('senibudaya')">
+          <div class="menu-icon red">&#127912;</div>
+          <div class="menu-info"><h2>SENI BUDAYA</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('bahasajawa')">
+          <div class="menu-icon amber">&#128220;</div>
+          <div class="menu-info"><h2>BAHASA JAWA</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+
+        <button class="menu-card" onclick="selectSubject('bing')">
+          <div class="menu-icon blue">&#128218;</div>
+          <div class="menu-info"><h2>BAHASA INGGRIS TINGKAT LANJUT</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
       </div>
@@ -559,17 +613,37 @@
       showView("viewSubjects");
     };
 
+    const SUBJECT_LABELS = {
+      bindo: "BAHASA INDONESIA",
+      bingwajib: "BAHASA INGGRIS WAJIB",
+      matematika: "MATEMATIKA",
+      paibp: "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI",
+      sosiologi: "SOSIOLOGI",
+      ekonomi: "EKONOMI",
+      kewirausahaan: "KEWIRAUSAHAAN",
+      geografi: "GEOGRAFI",
+      sejarah: "SEJARAH",
+      tik: "TEKNOLOGI INFORMASI KOMUNIKASI",
+      pancasila: "PENDIDIKAN PANCASILA",
+      pjok: "PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN",
+      senibudaya: "SENI BUDAYA",
+      bahasajawa: "BAHASA JAWA",
+      bing: "BAHASA INGGRIS TINGKAT LANJUT"
+    };
+
+    const READY_SUBJECTS = new Set(["bindo", "matematika", "paibp", "pancasila", "bing"]);
+
     window.selectSubject = function(subjectKey) {
+      if (!READY_SUBJECTS.has(subjectKey)) {
+        alert("Kisi-kisi dan Bank Soal belum terdata tunggu update berikutnya");
+        return;
+      }
+
       currentSubject = subjectKey;
 
       const titleEl = document.getElementById("hubTitle");
       if (titleEl) {
-        if (subjectKey === "bindo") titleEl.textContent = "BAHASA INDONESIA";
-        else if (subjectKey === "paibp") titleEl.textContent = "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI";
-        else if (subjectKey === "pancasila") titleEl.textContent = "PENDIDIKAN PANCASILA";
-        else if (subjectKey === "matematika") titleEl.textContent = "MATEMATIKA";
-        else if (subjectKey === "bingwajib") titleEl.textContent = "BAHASA INGGRIS WAJIB";
-        else titleEl.textContent = "B INGGRIS TINGKAT LANJUT";
+        titleEl.textContent = SUBJECT_LABELS[subjectKey] || "MATA PELAJARAN";
       }
       showView("viewSubjectHub");
     };
@@ -583,7 +657,7 @@
       const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
-        alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
+        alert("Bank Soal belum tersedia");
         return;
       }
 
@@ -1054,7 +1128,7 @@
       const activeSourceBank = getBankBySubject(currentSubject);
 
       if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
-        alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
+        alert("Bank Soal belum tersedia");
         return;
       }
 
@@ -1408,12 +1482,24 @@
     };
 
     function getSubjectBadgeName(subj) {
-      if (subj === "bindo") return "B. Indonesia";
-      if (subj === "paibp") return "PAIBP";
-      if (subj === "pancasila") return "Pancasila";
-      if (subj === "matematika") return "Matematika";
-      if (subj === "bingwajib") return "B. Inggris Wajib";
-      return "B. Inggris Lanjut";
+      const badges = {
+        bindo: "B. Indonesia",
+        bingwajib: "B. Inggris Wajib",
+        matematika: "Matematika",
+        paibp: "PAIBP",
+        sosiologi: "Sosiologi",
+        ekonomi: "Ekonomi",
+        kewirausahaan: "Kewirausahaan",
+        geografi: "Geografi",
+        sejarah: "Sejarah",
+        tik: "TIK",
+        pancasila: "Pancasila",
+        pjok: "PJOK",
+        senibudaya: "Seni Budaya",
+        bahasajawa: "Bahasa Jawa",
+        bing: "B. Inggris Lanjut"
+      };
+      return badges[subj] || "B. Inggris Lanjut";
     }
 
     window.openHistoryView = function() {
