@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.10.1a)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v1.10.1b)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -492,7 +492,7 @@
 
   <!-- Versi di pojok kanan bawah -->
   <div class="ver-badge-corner" onclick="checkUpdate()" title="Versi Aplikasi">
-    v1.10.1a
+    v1.10.1b
   </div>
 
   <script type="module">
@@ -567,11 +567,11 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "1.10.1a";
-    const LS_USER_KEY = "sas_bing_active_user_v1101a";
-    const LS_SESSION_KEY = "sas_bing_autosave_v1101a";
-    const LS_USERS_CACHE = "sas_bing_users_cache_v1101a";
-    const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101a";
+    const APP_VERSION = "1.10.1b";
+    const LS_USER_KEY = "sas_bing_active_user_v1101b";
+    const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
+    const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
+    const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101b";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -976,6 +976,9 @@
       const pClean = String(item.passage || "").replace(/\s+/g, " ").trim().toLowerCase();
       return `${qClean}||${pClean}`;
     }
+    function normalizeQuestionOnly(item) {
+      return String(item.q || "").replace(/\s+/g, " ").trim().toLowerCase();
+    }
 
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
@@ -992,16 +995,19 @@
       const uniqueBank = [];
       const seenBankIds = new Set();
       const seenBankSignatures = new Set();
+      const seenBankQuestions = new Set();
 
       activeSourceBank.forEach(item => {
         if (!item || !item.q) return;
         const rawId = String(item.id || "").trim();
         const sig = normalizeQuestionSignature(item);
-        if ((rawId && seenBankIds.has(rawId)) || seenBankSignatures.has(sig)) {
+        const qOnly = normalizeQuestionOnly(item);
+        if ((rawId && seenBankIds.has(rawId)) || seenBankSignatures.has(sig) || seenBankQuestions.has(qOnly)) {
           return; // Lewati soal duplikat di bank soal
         }
         if (rawId) seenBankIds.add(rawId);
         seenBankSignatures.add(sig);
+        seenBankQuestions.add(qOnly);
         uniqueBank.push({ ...item, originalId: rawId || ("Q_" + uniqueBank.length) });
       });
 
@@ -1027,15 +1033,18 @@
       let selected = [];
       const sessionUsedIds = new Set();
       const sessionUsedSignatures = new Set();
+      const sessionUsedQuestions = new Set();
 
       const tryAddQuestion = (item) => {
         if (selected.length >= count) return false;
         const sig = normalizeQuestionSignature(item);
-        if (sessionUsedIds.has(item.originalId) || sessionUsedSignatures.has(sig)) {
-          return false; // Tolak jika sudah terpilih di sesi ini
+        const qOnly = normalizeQuestionOnly(item);
+        if (sessionUsedIds.has(item.originalId) || sessionUsedSignatures.has(sig) || sessionUsedQuestions.has(qOnly)) {
+          return false; // Tolak jika ID, bacaan+pertanyaan, atau isi pertanyaan sama sudah terpilih di sesi ini
         }
         sessionUsedIds.add(item.originalId);
         sessionUsedSignatures.add(sig);
+        sessionUsedQuestions.add(qOnly);
         selected.push({
           ...item,
           id: item.originalId, // Pertahankan ID murni agar pelacakan riwayat antar-sesi akurat
@@ -1481,4 +1490,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-  </html>
+              </html>
