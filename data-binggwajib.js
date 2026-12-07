@@ -1,17 +1,3 @@
-/**
- * Bank Soal Bahasa Inggris Wajib Kelas XII (Kurikulum 2013 - Edisi Revisi 2018)
- * Total: 200 Soal Pilihan Ganda (70 Easy, 70 Medium, 60 Hard)
- * Cakupan Materi:
- * - Chapter 1: Offering Help / Services (KD 3.1 / 4.1)
- * - Chapter 2: If Clause + Imperative / Suggestion (KD 3.5 / 4.5)
- * - Chapter 3: Caption Text (KD 3.3 / 4.3)
- * - Chapter 4: Job Application Letter & Passive Voice (KD 3.2 / 4.2)
- * - Chapter 5-7: News Item Text & Direct/Indirect Speech (KD 3.4 / 4.4)
- * - Chapter 8-10: Procedure Text, Manuals, Tips, Imperatives & Adverbials (KD 3.6 / 4.6)
- * - Chapter 11: Song Lyrics & Figurative Language (KD 3.7 / 4.7)
- * - Integrated Cross-Chapter Comprehension & Grammar Synthesis
- */
-
 const bankSoalBahasaInggrisXII = [
   {
     "id": 1,
