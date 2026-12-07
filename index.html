@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.1.1 alpha)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.2.0)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -255,7 +255,7 @@
             <tr>
               <td><strong>Selasa, 8 Des 2026</strong></td>
               <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
-              <td>Bahasa Inggris<br>Pendidikan Pancasila<br><em>ISTIRAHAT</em><br>TIK</td>
+              <td>Bahasa Inggris<br>Pendidikan Pancasila<br><em>ISTIRAHAT</em><br>Informatika</td>
             </tr>
             <tr>
               <td><strong>Rabu, 9 Des 2026</strong></td>
@@ -382,9 +382,9 @@
           <span class="chevron">&rsaquo;</span>
         </button>
 
-        <button class="menu-card" onclick="selectSubject('tik')">
+        <button class="menu-card" onclick="selectSubject('informatika')">
           <div class="menu-icon blue">&#128187;</div>
-          <div class="menu-info"><h2>TEKNOLOGI INFORMASI KOMUNIKASI</h2></div>
+          <div class="menu-info"><h2>INFORMATIKA</h2></div>
           <span class="chevron">&rsaquo;</span>
         </button>
 
@@ -564,7 +564,7 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="checkUpdate()" title="Versi Aplikasi">
-    v2.1.1 alpha
+    v2.2.0
   </div>
 
   <script type="module">
@@ -592,7 +592,8 @@
       bingwajib: [],
       paibp: [],
       matematika: [],
-      pancasila: []
+      pancasila: [],
+      informatika: []
     };
 
     const MODULE_SOURCES = [
@@ -601,7 +602,8 @@
       { key: "bingwajib", path: "./data-bingwajib.js", exportKeys: ["FULL_BANK_BINGWAJIB", "bankSoalBahasaInggrisXII", "default"] },
       { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"] },
       { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"] },
-      { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"] }
+      { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"] },
+      { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"] }
     ];
 
     async function loadBankModulesSafely() {
@@ -654,7 +656,7 @@
       kewirausahaan: "KEWIRAUSAHAAN",
       geografi: "GEOGRAFI",
       sejarah: "SEJARAH",
-      tik: "TEKNOLOGI INFORMASI KOMUNIKASI",
+      informatika: "INFORMATIKA",
       pancasila: "PENDIDIKAN PANCASILA",
       pjok: "PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN",
       senibudaya: "SENI BUDAYA",
@@ -662,7 +664,7 @@
       bing: "BAHASA INGGRIS TINGKAT LANJUT"
     };
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika"]);
 
     window.selectSubject = function(subjectKey) {
       if (!READY_SUBJECTS.has(subjectKey)) {
@@ -688,7 +690,11 @@
       const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
-        alert("Bank Soal belum tersedia atau file JS mapel ini belum diekspor.");
+        if (currentSubject === "informatika") {
+          alert("Slot impor Bank Soal Informatika (./data-informatika.js) sudah siap! Silakan tempatkan file data-informatika.js (export const FULL_BANK_INFORMATIKA = [...]) di folder yang sama.");
+        } else {
+          alert("Bank Soal belum tersedia atau file JS mapel ini belum diekspor.");
+        }
         return;
       }
 
@@ -707,7 +713,7 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.1.1 alpha";
+    const APP_VERSION = "2.2.0";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -1034,6 +1040,104 @@
       }
     ];
 
+    const KISI_INFORMATIKA_DATA = [
+      {
+        title: "1. Perancangan Bahan Presentasi Efektif & Prinsip Desain Slide",
+        badge: "PG No. 1 – 6",
+        overview: "Memahami prinsip dasar perancangan presentasi efektif, struktur alur penyampaian sistematis, tipografi, kontras warna, pengendalian kepadatan teks, serta perencanaan kerangka slide.",
+        subpoints: [
+          "<strong>Konsep Dasar Presentasi Efektif (No. 1 • C2 • PG):</strong> Disajikan pernyataan mengenai pembuatan presentasi, peserta didik dapat menentukan tujuan utama merancang presentasi yang efektif dalam konteks akademis maupun profesional.",
+          "<strong>Struktur Alur Presentasi (No. 2 • C1 • PG):</strong> Peserta didik dapat mengidentifikasi tiga bagian utama struktur alur penyampaian presentasi akademis yang sistematis.",
+          "<strong>Prinsip Tipografi Desain Slide (No. 3 • C2 • PG):</strong> Peserta didik dapat menentukan kategori jenis huruf (<em>font</em>) yang paling direkomendasikan agar mudah dibaca dari jarak jauh di layar proyektor.",
+          "<strong>Prinsip Warna dan Kontras (No. 4 • C3 • PG):</strong> Peserta didik dapat menentukan prinsip pemilihan kombinasi warna latar belakang dan teks yang tepat untuk menjaga keterbacaan di ruangan terang.",
+          "<strong>Efektivitas Penyajian Teks Slide (No. 5 • C3 • PG):</strong> Disajikan kasus fenomena <em>'Death by PowerPoint'</em>, peserta didik dapat menentukan prinsip penyajian teks yang efektif untuk menghindari slide yang terlalu padat.",
+          "<strong>Perencanaan Outline / Storyboard (No. 6 • C3 • PG):</strong> Disajikan studi kasus persiapan sidang karya ilmiah berdurasi 10 menit, peserta didik dapat menentukan langkah awal terbaik sebelum mendesain slide di komputer."
+        ]
+      },
+      {
+        title: "2. Pengenalan Microsoft PowerPoint & Elemen Antarmuka Kerja",
+        badge: "PG No. 7 – 12 • Uraian No. 1",
+        overview: "Mengenal perangkat lunak pengolah presentasi Microsoft PowerPoint, membuat file presentasi baru, serta mengidentifikasi dan mengoptimalkan elemen-elemen antarmuka kerjanya (Main Point No. 8, 9, 10, 12, dan Uraian 1 digabung sesuai elemen antarmuka).",
+        subpoints: [
+          "<strong>Pengenalan Microsoft PowerPoint (No. 7 • C1 • PG):</strong> Peserta didik dapat mengidentifikasi nama perangkat lunak aplikasi buatan Microsoft yang dirancang khusus untuk membuat bahan presentasi berbasis slide.",
+          "<strong>Antarmuka Kerja — Ribbon (No. 8 • C1 • PG &amp; Uraian Singkat No. 1 • C1):</strong> Peserta didik dapat menyebutkan/menuliskan istilah satu kata untuk area memanjang di bagian atas jendela antarmuka PowerPoint yang memuat berbagai tab menu utama beserta kelompok ikon perintahnya.",
+          "<strong>Quick Access Toolbar &amp; Kustomisasi Efisiensi Kerja (No. 9 • C1 &amp; No. 12 • C3 • PG):</strong> Peserta didik dapat menyebutkan nama kumpulan ikon perintah cepat di pojok kiri atas jendela PowerPoint yang dapat dikustomisasi pengguna, serta menentukan langkah tercepat menambahkan perintah <em>'Shapes'</em> dan <em>'Align'</em> ke bagian atas jendela PowerPoint.",
+          "<strong>Slide Navigation Pane (No. 10 • C1 • PG):</strong> Peserta didik dapat menyebutkan nama panel vertikal di sisi kiri layar kerja utama PowerPoint yang menampilkan urutan <em>thumbnail</em> seluruh slide.",
+          "<strong>Membuat Presentasi Baru (No. 11 • C1 • PG):</strong> Peserta didik dapat menentukan opsi yang dipilih untuk membuat lembar presentasi kosong dari awal tanpa desain bawaan."
+        ]
+      },
+      {
+        title: "3. Pengelolaan Slide, Pintasan Keyboard & Mode Tampilan Kerja",
+        badge: "PG No. 13 – 18",
+        overview: "Menggunakan shortcut keyboard, menggandakan, mengurutkan ulang, mengelompokkan struktur slide dengan Section, memahami mode tampilan kerja, serta mengelola slide cadangan.",
+        subpoints: [
+          "<strong>Shortcut Pengelolaan Slide (No. 13 • C1 • PG):</strong> Peserta didik dapat menentukan kombinasi tombol <em>shortcut</em> pada keyboard untuk menambahkan slide baru ke dalam file presentasi.",
+          "<strong>Duplikasi Slide (No. 14 • C2 • PG):</strong> Peserta didik dapat menjelaskan fungsi perintah <em>'Duplicate Selected Slides'</em> pada menu <em>New Slide</em>.",
+          "<strong>Pengurutan Ulang Slide (No. 15 • C3 • PG):</strong> Disajikan kasus perubahan posisi slide dari urutan ke-5 ke urutan ke-2, peserta didik dapat menentukan langkah paling praktis memindahkan posisi slide.",
+          "<strong>Pengelolaan Section (No. 16 • C1 • PG):</strong> Peserta didik dapat menyebutkan nama fitur PowerPoint yang berguna untuk mengelompokkan puluhan slide menjadi beberapa bagian bab atau topik terstruktur.",
+          "<strong>Mode Tampilan — Slide Sorter View (No. 17 • C2 • PG):</strong> Peserta didik dapat menentukan tampilan kerja yang menampilkan seluruh <em>thumbnail</em> slide dalam bentuk kisi-kisi (<em>grid</em>) pada satu layar.",
+          "<strong>Pengelolaan Slide Cadangan — Hide Slide (No. 18 • C3 • PG):</strong> Disajikan studi kasus slide lampiran cadangan pada sidang proposal, peserta didik dapat menentukan fitur yang tepat untuk menyembunyikan slide tanpa menghapusnya."
+        ]
+      },
+      {
+        title: "4. Tata Letak (Layout), Penyisipan & Pemformatan Objek Visual",
+        badge: "PG No. 19 – 24 • Uraian No. 2",
+        overview: "Memahami komponen tata letak dan wadah konten (Placeholder), menyisipkan objek visual, memvisualisasikan diagram SmartArt (Main Point PG No. 21 & Uraian No. 2 digabung), serta memformat Shapes, Picture, dan kesejajaran objek.",
+        subpoints: [
+          "<strong>Tata Letak dan Placeholder (No. 19 • C1 • PG):</strong> Peserta didik dapat menyebutkan istilah kotak berbatas garis putus-putus pada tata letak slide yang berfungsi sebagai wadah judul, teks, tabel, maupun gambar.",
+          "<strong>Tab Menu Insert (No. 20 • C1 • PG):</strong> Peserta didik dapat mengidentifikasi tab menu pada Ribbon yang digunakan untuk menyisipkan elemen visual pendukung seperti <em>Pictures</em>, <em>Shapes</em>, <em>Icons</em>, dan <em>SmartArt</em>.",
+          "<strong>Visualisasi Data dengan SmartArt (No. 21 • C2 • PG &amp; Uraian Singkat No. 2 • C1):</strong> Peserta didik dapat menentukan/menuliskan istilah satu kata untuk fitur visual pada tab <em>Insert</em> yang menyediakan beragam diagram grafis siap pakai untuk memvisualisasikan proses, siklus, maupun hierarki.",
+          "<strong>Pemformatan Shapes (No. 22 • C2 • PG):</strong> Peserta didik dapat menentukan perintah pada tab <em>Shape Format</em> yang digunakan untuk mengubah warna isian di dalam bentuk geometris.",
+          "<strong>Pemformatan Gambar — Crop (No. 23 • C2 • PG):</strong> Disajikan kasus foto yang memuat objek pinggir tidak diperlukan, peserta didik dapat menentukan alat pemotong gambar pada tab <em>Picture Format</em>.",
+          "<strong>Pengaturan Posisi Objek — Align (No. 24 • C3 • PG):</strong> Disajikan kasus tiga buah ikon <em>Shapes</em> yang letak dan jaraknya berantakan, peserta didik dapat menentukan fitur pada tab <em>Shape Format</em> untuk merapikannya secara presisi."
+        ]
+      },
+      {
+        title: "5. Tema Desain (Themes), Template (.potx) & Slide Master",
+        badge: "PG No. 25 – 30 • Uraian No. 3",
+        overview: "Memahami konsep tema desain bawaan (Main Point PG No. 25 & Uraian No. 3 digabung), variasi warna tema, ekstensi file template, serta fungsi dan penerapan induk desain Slide Master (Main Point No. 29 & 30 digabung).",
+        subpoints: [
+          "<strong>Konsep Themes Presentasi (No. 25 • C1 • PG &amp; Uraian Singkat No. 3 • C1):</strong> Peserta didik dapat menyebutkan/menuliskan istilah satu kata untuk paket desain bawaan PowerPoint pada tab <em>Design</em> yang mencakup kombinasi palet warna, jenis huruf, dan efek latar belakang.",
+          "<strong>Tab Menu Design (No. 26 • C1 • PG):</strong> Peserta didik dapat menentukan tab menu utama pada Ribbon yang berisi galeri pilihan <em>Themes</em> dan variasi warnanya (<em>Variants</em>).",
+          "<strong>Variasi Tema — Variants (No. 27 • C2 • PG):</strong> Peserta didik dapat menentukan kelompok pengaturan pada tab <em>Design</em> untuk mengganti nuansa skema warna tanpa mengubah tata letak dan jenis huruf tema.",
+          "<strong>Format File Template — .potx (No. 28 • C1 • PG):</strong> Peserta didik dapat menentukan ekstensi format file khusus yang dihasilkan ketika menyimpan rancangan desain presentasi sebagai Template baru.",
+          "<strong>Konsep, Fungsi &amp; Penerapan Slide Master (No. 29 • C1 &amp; No. 30 • C3 • PG):</strong> Peserta didik dapat menyebutkan fitur induk pada tab <em>View</em> yang memungkinkan pengaturan tata letak, font utama, logo, dan latar belakang secara serentak untuk seluruh slide, serta menentukan cara paling tepat membuat template presentasi OSIS dengan posisi logo tetap di pojok kanan atas setiap slide."
+        ]
+      },
+      {
+        title: "6. Efek Transisi Antarslide (Transitions) & Animasi Objek (Animations)",
+        badge: "PG No. 31 – 35 • Uraian No. 4 – 5",
+        overview: "Memahami konsep efek perpindahan antarslide (Main Point PG No. 31 & Uraian No. 4 digabung) serta efek pergerakan objek dalam slide, kategori animasi, etika penggunaan, dan pengaturan urutannya (Main Point PG No. 32–35 & Uraian No. 5 digabung).",
+        subpoints: [
+          "<strong>Konsep Transisi Slide — Transitions (No. 31 • C1 • PG &amp; Uraian Singkat No. 4 • C1):</strong> Peserta didik dapat menyebutkan/menuliskan istilah satu kata untuk efek visual pergerakan yang terjadi saat perpindahan dari satu halaman slide ke halaman slide berikutnya.",
+          "<strong>Konsep Animasi Objek — Animations (No. 32 • C1 • PG &amp; Uraian Singkat No. 5 • C1):</strong> Peserta didik dapat menyebutkan/menuliskan istilah satu kata untuk efek pergerakan khusus yang diterapkan pada masing-masing elemen/objek di dalam slide agar muncul maupun bergerak.",
+          "<strong>Kategori Efek Animasi — Entrance (No. 33 • C1 • PG):</strong> Peserta didik dapat menentukan nama kelompok efek animasi berwarna hijau yang mengatur cara suatu objek pertama kali muncul ke layar slide.",
+          "<strong>Etika &amp; Prinsip Penggunaan Animasi (No. 34 • C3 • PG):</strong> Peserta didik dapat menentukan prinsip pengaturan animasi yang tepat pada poin-poin materi agar tetap terlihat profesional dalam sidang akademis.",
+          "<strong>Pengaturan Urutan Animasi — Animation Pane (No. 35 • C2 • PG):</strong> Peserta didik dapat menyebutkan nama panel khusus pada tab <em>Animations</em> yang berfungsi melihat daftar urutan efek animasi, mengatur waktu mulai, dan mengubah urutan kemunculan."
+        ]
+      },
+      {
+        title: "7. Penyajian Tayangan Presentasi (Slide Show) & Manajemen Waktu",
+        badge: "PG No. 36 – 40",
+        overview: "Menggunakan pintasan keyboard untuk menjalankan tayangan presentasi (Main Point No. 36 & 40 digabung), memanfaatkan catatan pembicara (Speaker Notes), mode dua layar Presenter View, dan latihan durasi waktu bicara.",
+        subpoints: [
+          "<strong>Shortcut Tayangan Slide Show dari Awal &amp; Halaman Aktif (No. 36 • C1 &amp; No. 40 • C2 • PG):</strong> Peserta didik dapat menentukan tombol fungsi pada keyboard (<code>F5</code>) sebagai pintasan memulai tayangan presentasi layar penuh langsung dari slide pertama, serta menentukan hasil eksekusi ketika menekan kombinasi tombol <code>Shift + F5</code> saat menjalankan tayangan presentasi.",
+          "<strong>Fitur Speaker Notes (No. 37 • C1 • PG):</strong> Peserta didik dapat menyebutkan nama area di bagian bawah layar kerja <em>Normal View</em> yang digunakan penyaji untuk menuliskan ringkasan naskah yang tidak terlihat audiens.",
+          "<strong>Mode Tampilan Presenter View (No. 38 • C2 • PG):</strong> Peserta didik dapat menyebutkan mode tampilan khusus saat terhubung ke proyektor di mana layar laptop menampilkan slide aktif, pratinjau slide berikutnya, waktu, dan catatan pembicara.",
+          "<strong>Fitur Rehearse Timings (No. 39 • C2 • PG):</strong> Peserta didik dapat menentukan fitur latihan presentasi pada tab <em>Slide Show</em> yang berfungsi mencatat durasi waktu bicara yang dihabiskan pada setiap slide secara otomatis."
+        ]
+      },
+      {
+        title: "8. Identitas & Struktur Resmi Ujian ASAS Ganjil Informatika",
+        badge: "90 Menit • 45 Soal • Kelas XII Fase F",
+        overview: "Acuan resmi SKB Kabupaten Kebumen • Kurikulum Merdeka • Program Paket C Kelas XII Fase F • Semester Ganjil (Semester 5) • Selasa, 8 Desember 2026.",
+        subpoints: [
+          "<strong>Pilihan Ganda (40 Butir Soal • No. 1 – 40):</strong> Mencakup distribusi level kognitif C1 (Pengetahuan), C2 (Pemahaman), dan C3 (Penerapan) pada materi pengolah presentasi Microsoft PowerPoint.",
+          "<strong>Uraian Singkat (5 Butir Soal • No. 41 – 45 / Uraian 1 – 5):</strong> Penulisan istilah satu kata untuk antarmuka &amp; fitur utama PowerPoint (1. <em>Ribbon</em>, 2. <em>SmartArt</em>, 3. <em>Themes</em>, 4. <em>Transitions</em>, 5. <em>Animations</em>)."
+        ]
+      }
+    ];
+
     function renderGroupedKisi(listEl, groups, isRedTag) {
       listEl.innerHTML = groups.map((g) => `
         <div class="kisi-group-card">
@@ -1069,6 +1173,9 @@
       } else if (currentSubject === "pancasila") {
         titleEl.textContent = "KISI-KISI ASAS 1 PENDIDIKAN PANCASILA KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_PANCASILA_DATA, false);
+      } else if (currentSubject === "informatika") {
+        titleEl.textContent = "KISI-KISI ASAS GANJIL INFORMATIKA (POWERPOINT) KELAS XII";
+        renderGroupedKisi(listEl, KISI_INFORMATIKA_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -1627,7 +1734,7 @@
         kewirausahaan: "Kewirausahaan",
         geografi: "Geografi",
         sejarah: "Sejarah",
-        tik: "TIK",
+        informatika: "Informatika",
         pancasila: "Pancasila",
         pjok: "PJOK",
         senibudaya: "Seni Budaya",
@@ -1796,4 +1903,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-</html>
+      </html>
