@@ -553,13 +553,7 @@
     };
 
     window.openCurrentPackages = function() {
-      let bank = null;
-      if (currentSubject === "bindo") bank = FULL_BANK_BINDO;
-      else if (currentSubject === "paibp") bank = FULL_BANK_PAIBP;
-      else if (currentSubject === "bing") bank = FULL_BANK_BING;
-      else if (currentSubject === "pancasila") bank = FULL_BANK_PANCASILA;
-      else if (currentSubject === "matematika") bank = FULL_BANK_MATEMATIKA;
-      else if (currentSubject === "bingwajib") bank = FULL_BANK_BINGWAJIB;
+      const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
         alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
@@ -963,70 +957,127 @@
       else goHome();
     }
 
+    // Registry terpusat untuk semua mata pelajaran (baik yang sudah ada maupun yang akan ditambahkan)
+    function getBankBySubject(subjectKey) {
+      const bankRegistry = {
+        bindo: FULL_BANK_BINDO,
+        paibp: FULL_BANK_PAIBP,
+        bing: FULL_BANK_BING,
+        pancasila: FULL_BANK_PANCASILA,
+        matematika: FULL_BANK_MATEMATIKA,
+        bingwajib: FULL_BANK_BINGWAJIB
+      };
+      return bankRegistry[subjectKey] || null;
+    }
+
+    // Normalisasi teks untuk mendeteksi duplikasi pertanyaan/bacaan secara akurat lintas mapel
+    function normalizeQuestionSignature(item) {
+      const qClean = String(item.q || "").replace(/\s+/g, " ").trim().toLowerCase();
+      const pClean = String(item.passage || "").replace(/\s+/g, " ").trim().toLowerCase();
+      return `${qClean}||${pClean}`;
+    }
+
     window.startQuiz = function(count) {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
 
-      let activeSourceBank = FULL_BANK_BING;
-      if (currentSubject === "bindo") activeSourceBank = FULL_BANK_BINDO;
-      else if (currentSubject === "paibp") activeSourceBank = FULL_BANK_PAIBP;
-      else if (currentSubject === "pancasila") activeSourceBank = FULL_BANK_PANCASILA;
-      else if (currentSubject === "matematika") activeSourceBank = FULL_BANK_MATEMATIKA;
-      else if (currentSubject === "bingwajib") activeSourceBank = FULL_BANK_BINGWAJIB;
+      const activeSourceBank = getBankBySubject(currentSubject);
 
       if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
         alert("Bank Soal belum tersedia, mohon tunggu update berikut nya");
         return;
       }
 
-      let sourcePool = [...activeSourceBank];
-      while (sourcePool.length < count && sourcePool.length > 0) {
-        sourcePool = sourcePool.concat([...activeSourceBank]);
-      }
+      // 1. Deduplikasi bank soal sumber berdasarkan ID asli maupun kemiripan teks pertanyaan + bacaan
+      // Memastikan tidak ada soal kembar yang lolos ke dalam kolam seleksi
+      const uniqueBank = [];
+      const seenBankIds = new Set();
+      const seenBankSignatures = new Set();
 
-      const seenIds = new Set();
+      activeSourceBank.forEach(item => {
+        if (!item || !item.q) return;
+        const rawId = String(item.id || "").trim();
+        const sig = normalizeQuestionSignature(item);
+        if ((rawId && seenBankIds.has(rawId)) || seenBankSignatures.has(sig)) {
+          return; // Lewati soal duplikat di bank soal
+        }
+        if (rawId) seenBankIds.add(rawId);
+        seenBankSignatures.add(sig);
+        uniqueBank.push({ ...item, originalId: rawId || ("Q_" + uniqueBank.length) });
+      });
+
+      // 2. Kumpulkan riwayat ID asli (originalId) yang pernah dikerjakan siswa pada mapel ini
+      const seenHistoryIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => seenIds.add(qid));
+          att.questionIds.forEach(qid => {
+            // Bersihkan suffix acak legacy jika ada (misal QPAI_M_1_0.123 -> QPAI_M_1)
+            const cleanId = String(qid).replace(/_0\.\d+$/, "");
+            seenHistoryIds.add(cleanId);
+          });
         }
       });
 
-      const unseenGlobal = sourcePool.filter(q => !seenIds.has(q.id));
-      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenIds;
+      // Prioritaskan soal yang belum pernah dikerjakan pada sesi-sesi sebelumnya
+      const unseenGlobal = uniqueBank.filter(q => !seenHistoryIds.has(q.originalId));
+      const effectiveSeen = unseenGlobal.length < count ? new Set() : seenHistoryIds;
 
-      const topics = [...new Set(sourcePool.map(q => q.topic))];
-      const perTopic = Math.max(1, Math.floor(count / topics.length));
+      // 3. Seleksi proporsional per topik dengan jaminan ZERO DUPLICATE dalam satu sesi
+      const topics = [...new Set(uniqueBank.map(q => q.topic || "Umum"))];
+      const perTopic = Math.max(1, Math.floor(count / Math.max(1, topics.length)));
       let selected = [];
-      const usedIds = new Set();
+      const sessionUsedIds = new Set();
+      const sessionUsedSignatures = new Set();
 
-      topics.forEach(t => {
-        const pool = sourcePool.filter(q => q.topic === t);
-        const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.id)));
-        const seen = shuffle(pool.filter(q => effectiveSeen.has(q.id)));
-        const picked = [...unseen, ...seen].slice(0, perTopic);
-        picked.forEach(item => {
-          if (selected.length < count) {
-            selected.push({ ...item, id: item.id + "_" + Math.random() });
-            usedIds.add(item.id);
-          }
+      const tryAddQuestion = (item) => {
+        if (selected.length >= count) return false;
+        const sig = normalizeQuestionSignature(item);
+        if (sessionUsedIds.has(item.originalId) || sessionUsedSignatures.has(sig)) {
+          return false; // Tolak jika sudah terpilih di sesi ini
+        }
+        sessionUsedIds.add(item.originalId);
+        sessionUsedSignatures.add(sig);
+        selected.push({
+          ...item,
+          id: item.originalId, // Pertahankan ID murni agar pelacakan riwayat antar-sesi akurat
+          instanceId: item.originalId + "_" + Math.random().toString(36).slice(2, 9)
         });
+        return true;
+      };
+
+      // Tahap A: Ambil soal proporsional dari tiap topik
+      topics.forEach(t => {
+        const pool = uniqueBank.filter(q => (q.topic || "Umum") === t);
+        const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.originalId)));
+        const seen = shuffle(pool.filter(q => effectiveSeen.has(q.originalId)));
+        const candidates = [...unseen, ...seen];
+
+        let addedForTopic = 0;
+        for (let i = 0; i < candidates.length && addedForTopic < perTopic && selected.length < count; i++) {
+          if (tryAddQuestion(candidates[i])) {
+            addedForTopic++;
+          }
+        }
       });
 
+      // Tahap B: Lengkapi sisa kuota soal dari seluruh topik yang belum terpakai di sesi ini
       if (selected.length < count) {
-        const remainingUnseen = shuffle(sourcePool.filter(q => !effectiveSeen.has(q.id)));
-        const remainingSeen = shuffle(sourcePool.filter(q => effectiveSeen.has(q.id)));
+        const remainingUnseen = shuffle(uniqueBank.filter(q => !effectiveSeen.has(q.originalId)));
+        const remainingSeen = shuffle(uniqueBank.filter(q => effectiveSeen.has(q.originalId)));
         const fillers = [...remainingUnseen, ...remainingSeen];
+
         for (let i = 0; i < fillers.length && selected.length < count; i++) {
-          selected.push({ ...fillers[i], id: fillers[i].id + "_" + Math.random() });
+          tryAddQuestion(fillers[i]);
         }
       }
 
-      selected = shuffle(selected).slice(0, count);
+      // Acak urutan soal final di dalam sesi
+      selected = shuffle(selected);
 
       activeQuiz = {
         userId: activeUser.id,
         userName: activeUser.name,
         subject: currentSubject,
-        packageSize: count,
+        packageSize: selected.length,
         questions: selected,
         answers: {},
         flags: {},
@@ -1205,7 +1256,7 @@
         subject: activeQuiz.subject || "bing",
         packageSize: total, score, correctCount, totalQuestions: total,
         durationSeconds: activeQuiz.elapsedSeconds, finishedAt: Date.now(),
-        questionIds: activeQuiz.questions.map(q => q.id), items: itemsReview
+        questionIds: activeQuiz.questions.map(q => q.originalId || String(q.id).replace(/_0\.\d+$/, "")), items: itemsReview
       };
 
       allScores[attemptId] = attemptRecord;
@@ -1430,4 +1481,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-</html>
+  </html>
