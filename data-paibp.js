@@ -1,10 +1,10 @@
 export const FULL_BANK_PAIBP = [
   {
     "id": "QPAI_M_1",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 1]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 1)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -21,10 +21,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_2",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 2]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 2)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -41,10 +41,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_3",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 3]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 3)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -61,10 +61,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_4",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 4]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 4)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -81,10 +81,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_5",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 5]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 5)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -101,10 +101,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_6",
-    "topic": "TINGKATAN NAFSU [Bagian 6]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 6)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -121,10 +121,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_7",
-    "topic": "TINGKATAN NAFSU [Bagian 7]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 7)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -141,10 +141,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_8",
-    "topic": "FIKIH: MAWARIS [Bagian 8]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 8)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -161,10 +161,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_9",
-    "topic": "FIKIH: MAWARIS [Bagian 9]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 9)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -181,10 +181,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_10",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 10]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 10)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -201,10 +201,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_11",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 11]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 11)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -221,10 +221,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_12",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 12]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 12)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -241,10 +241,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_13",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 13]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 13)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -261,10 +261,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_14",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 14]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 14)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -281,10 +281,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_15",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 15]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 15)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -301,10 +301,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_16",
-    "topic": "TINGKATAN NAFSU [Bagian 16]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 16)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -321,10 +321,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_17",
-    "topic": "TINGKATAN NAFSU [Bagian 17]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 17)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -341,10 +341,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_18",
-    "topic": "FIKIH: MAWARIS [Bagian 18]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 18)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -361,10 +361,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_19",
-    "topic": "FIKIH: MAWARIS [Bagian 19]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 19)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -381,10 +381,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_20",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 20]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 20)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -401,10 +401,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_21",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 21]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 21)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -421,10 +421,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_22",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 22]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 22)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -441,10 +441,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_23",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 23]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 23)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -461,10 +461,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_24",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 24]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 24)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -481,10 +481,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_25",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 25]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 25)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -501,10 +501,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_26",
-    "topic": "TINGKATAN NAFSU [Bagian 26]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 26)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -521,10 +521,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_27",
-    "topic": "TINGKATAN NAFSU [Bagian 27]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 27)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -541,10 +541,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_28",
-    "topic": "FIKIH: MAWARIS [Bagian 28]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 28)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -561,10 +561,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_29",
-    "topic": "FIKIH: MAWARIS [Bagian 29]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 29)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -581,10 +581,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_30",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 30]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 30)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -601,10 +601,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_31",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 31]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 31)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -621,10 +621,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_32",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 32]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 32)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -641,10 +641,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_33",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 33]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 33)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -661,10 +661,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_34",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 34]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 34)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -681,10 +681,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_35",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 35]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 35)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -701,10 +701,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_36",
-    "topic": "TINGKATAN NAFSU [Bagian 36]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 36)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -721,10 +721,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_37",
-    "topic": "TINGKATAN NAFSU [Bagian 37]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 37)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -741,10 +741,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_38",
-    "topic": "FIKIH: MAWARIS [Bagian 38]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 38)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -761,10 +761,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_39",
-    "topic": "FIKIH: MAWARIS [Bagian 39]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 39)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -781,10 +781,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_40",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 40]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 40)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -801,10 +801,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_41",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 41]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 41)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -821,10 +821,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_42",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 42]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 42)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -841,10 +841,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_43",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 43]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 43)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -861,10 +861,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_44",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 44]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 44)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -881,10 +881,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_45",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 45]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 45)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -901,10 +901,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_46",
-    "topic": "TINGKATAN NAFSU [Bagian 46]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 46)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -921,10 +921,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_47",
-    "topic": "TINGKATAN NAFSU [Bagian 47]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 47)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -941,10 +941,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_48",
-    "topic": "FIKIH: MAWARIS [Bagian 48]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 48)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -961,10 +961,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_49",
-    "topic": "FIKIH: MAWARIS [Bagian 49]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 49)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -981,10 +981,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_50",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 50]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 50)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -1001,10 +1001,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_51",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 51]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 51)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -1021,10 +1021,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_52",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 52]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 52)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -1041,10 +1041,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_53",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 53]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 53)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -1061,10 +1061,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_54",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 54]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 54)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -1081,10 +1081,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_55",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 55]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 55)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -1101,10 +1101,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_56",
-    "topic": "TINGKATAN NAFSU [Bagian 56]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 56)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -1121,10 +1121,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_57",
-    "topic": "TINGKATAN NAFSU [Bagian 57]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 57)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -1141,10 +1141,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_58",
-    "topic": "FIKIH: MAWARIS [Bagian 58]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 58)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -1161,10 +1161,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_59",
-    "topic": "FIKIH: MAWARIS [Bagian 59]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 59)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -1181,10 +1181,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_60",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 60]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 60)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -1201,10 +1201,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_61",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 61]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Perhatikan penggalan ayat Q.S. Ali-Imran: 191:\n'الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ...'",
-    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah... (Soal Kategori Mudah No. 61)",
+    "q": "Berdasarkan ayat tersebut, karakteristik utama ulul albab adalah...",
     "opts": [
       "Menolak segala bentuk kemajuan zaman",
       "Mengutamakan sains tanpa mengingat Allah",
@@ -1221,10 +1221,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_62",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 62]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan lafaz 'لِأُولِي الْأَلْبَابِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Terjemahan yang tepat untuk frasa tersebut adalah... (Soal Kategori Mudah No. 62)",
+    "q": "Terjemahan yang tepat untuk frasa tersebut adalah...",
     "opts": [
       "Bagi para penguasa bumi",
       "Bagi orang-orang yang berpuasa",
@@ -1241,10 +1241,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_63",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Bagian 63]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Mudah",
     "passage": "Hukum tajwid yang terdapat pada bacaan 'السَّمَاوَاتِ' dalam Q.S. Ali-Imran ayat 190 adalah...",
-    "q": "Identifikasi hukum bacaan alif lam tersebut adalah... (Soal Kategori Mudah No. 63)",
+    "q": "Identifikasi hukum bacaan alif lam tersebut adalah...",
     "opts": [
       "Izhar Qamariyah",
       "Idgam Bighunnah",
@@ -1261,10 +1261,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_64",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 64]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Nabi Muhammad SAW selalu bermusyawarah dengan para sahabatnya dalam memutuskan strategi perang maupun urusan umat.",
-    "q": "Sikap tersebut merupakan pengamalan dari... (Soal Kategori Mudah No. 64)",
+    "q": "Sikap tersebut merupakan pengamalan dari...",
     "opts": [
       "Q.S. Ali-Imran ayat 159",
       "Q.S. Luqman ayat 14",
@@ -1281,10 +1281,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_65",
-    "topic": "Q.S. ALI-IMRAN: 159 [Bagian 65]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Mudah",
     "passage": "Arti dari potongan ayat 'وَشَاوِرْهُمْ فِي الْأَمْرِ' dalam Q.S. Ali-Imran ayat 159 adalah...",
-    "q": "Makna perintah dalam lafaz tersebut adalah... (Soal Kategori Mudah No. 65)",
+    "q": "Makna perintah dalam lafaz tersebut adalah...",
     "opts": [
       "Dan bermusyawarahlah dengan mereka dalam urusan itu",
       "Dan bersabarlah atas ujian mereka",
@@ -1301,10 +1301,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_66",
-    "topic": "TINGKATAN NAFSU [Bagian 66]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Seseorang yang jiwanya masih dikuasai oleh dorongan syahwat dan keburukan berada pada tingkatan...",
-    "q": "Tingkatan nafsu tersebut dinamakan... (Soal Kategori Mudah No. 66)",
+    "q": "Tingkatan nafsu tersebut dinamakan...",
     "opts": [
       "Ammarah",
       "Lawwamah",
@@ -1321,10 +1321,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_67",
-    "topic": "TINGKATAN NAFSU [Bagian 67]",
+    "topic": "TINGKATAN NAFSU",
     "difficulty": "Mudah",
     "passage": "Tingkatan jiwa manusia yang sudah merasa tenang, damai, dan dekat dengan Allah SWT disebut nafsu...",
-    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah... (Soal Kategori Mudah No. 67)",
+    "q": "Istilah untuk jiwa yang tenang dalam Al-Qur'an adalah...",
     "opts": [
       "Mutmainnah",
       "Ammarah",
@@ -1341,10 +1341,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_68",
-    "topic": "FIKIH: MAWARIS [Bagian 68]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ilmu yang mengatur tentang tata cara pembagian harta peninggalan orang yang meninggal disebut ilmu...",
-    "q": "Nama cabang ilmu fikih tersebut adalah... (Soal Kategori Mudah No. 68)",
+    "q": "Nama cabang ilmu fikih tersebut adalah...",
     "opts": [
       "Mantiq",
       "Tasawuf",
@@ -1361,10 +1361,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_69",
-    "topic": "FIKIH: MAWARIS [Bagian 69]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Mudah",
     "passage": "Ahli waris yang bagiannya telah ditentukan secara pasti dalam Al-Qur'an (seperti 1/2, 1/4, 1/8) disebut...",
-    "q": "Golongan ahli waris tersebut dinamakan... (Soal Kategori Mudah No. 69)",
+    "q": "Golongan ahli waris tersebut dinamakan...",
     "opts": [
       "Mahjub",
       "Ashabah",
@@ -1381,10 +1381,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_M_70",
-    "topic": "FIKIH: MUNAKAHAT [Bagian 70]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Mudah",
     "passage": "Akad yang menghalalkan hubungan antara laki-laki dan perempuan dalam ikatan lahir batin disebut...",
-    "q": "Istilah syariat untuk ikatan tersebut adalah... (Soal Kategori Mudah No. 70)",
+    "q": "Istilah syariat untuk ikatan tersebut adalah...",
     "opts": [
       "Jinayah",
       "Ubudiyah",
@@ -1401,10 +1401,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_71",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 71]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 71)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1421,10 +1421,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_72",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 72]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 72)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1441,10 +1441,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_73",
-    "topic": "FIKIH: MAWARIS [Level Sedang 73]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 73)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1461,10 +1461,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_74",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 74]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 74)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1481,10 +1481,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_75",
-    "topic": "QADA DAN QADAR [Level Sedang 75]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 75)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -1501,10 +1501,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_76",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 76]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 76)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1521,10 +1521,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_77",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 77]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 77)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1541,10 +1541,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_78",
-    "topic": "FIKIH: MAWARIS [Level Sedang 78]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 78)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1561,10 +1561,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_79",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 79]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 79)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1581,10 +1581,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_80",
-    "topic": "QADA DAN QADAR [Level Sedang 80]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 80)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -1601,10 +1601,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_81",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 81]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 81)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1621,10 +1621,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_82",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 82]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 82)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1641,10 +1641,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_83",
-    "topic": "FIKIH: MAWARIS [Level Sedang 83]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 83)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1661,10 +1661,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_84",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 84]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 84)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1681,10 +1681,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_85",
-    "topic": "QADA DAN QADAR [Level Sedang 85]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 85)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -1701,10 +1701,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_86",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 86]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 86)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1721,10 +1721,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_87",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 87]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 87)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1741,10 +1741,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_88",
-    "topic": "FIKIH: MAWARIS [Level Sedang 88]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 88)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1761,10 +1761,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_89",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 89]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 89)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1781,10 +1781,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_90",
-    "topic": "QADA DAN QADAR [Level Sedang 90]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 90)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -1801,10 +1801,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_91",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 91]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 91)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1821,10 +1821,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_92",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 92]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 92)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1841,10 +1841,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_93",
-    "topic": "FIKIH: MAWARIS [Level Sedang 93]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 93)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1861,10 +1861,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_94",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 94]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 94)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1881,10 +1881,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_95",
-    "topic": "QADA DAN QADAR [Level Sedang 95]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 95)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -1901,10 +1901,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_96",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 96]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 96)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -1921,10 +1921,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_97",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 97]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 97)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -1941,10 +1941,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_98",
-    "topic": "FIKIH: MAWARIS [Level Sedang 98]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 98)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -1961,10 +1961,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_99",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 99]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 99)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -1981,10 +1981,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_100",
-    "topic": "QADA DAN QADAR [Level Sedang 100]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 100)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2001,10 +2001,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_101",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 101]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 101)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2021,10 +2021,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_102",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 102]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 102)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2041,10 +2041,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_103",
-    "topic": "FIKIH: MAWARIS [Level Sedang 103]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 103)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2061,10 +2061,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_104",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 104]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 104)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2081,10 +2081,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_105",
-    "topic": "QADA DAN QADAR [Level Sedang 105]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 105)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2101,10 +2101,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_106",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 106]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 106)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2121,10 +2121,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_107",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 107]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 107)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2141,10 +2141,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_108",
-    "topic": "FIKIH: MAWARIS [Level Sedang 108]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 108)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2161,10 +2161,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_109",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 109]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 109)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2181,10 +2181,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_110",
-    "topic": "QADA DAN QADAR [Level Sedang 110]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 110)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2201,10 +2201,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_111",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 111]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 111)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2221,10 +2221,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_112",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 112]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 112)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2241,10 +2241,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_113",
-    "topic": "FIKIH: MAWARIS [Level Sedang 113]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 113)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2261,10 +2261,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_114",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 114]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 114)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2281,10 +2281,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_115",
-    "topic": "QADA DAN QADAR [Level Sedang 115]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 115)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2301,10 +2301,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_116",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 116]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 116)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2321,10 +2321,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_117",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 117]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 117)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2341,10 +2341,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_118",
-    "topic": "FIKIH: MAWARIS [Level Sedang 118]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 118)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2361,10 +2361,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_119",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 119]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 119)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2381,10 +2381,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_120",
-    "topic": "QADA DAN QADAR [Level Sedang 120]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 120)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2401,10 +2401,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_121",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 121]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 121)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2421,10 +2421,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_122",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 122]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 122)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2441,10 +2441,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_123",
-    "topic": "FIKIH: MAWARIS [Level Sedang 123]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 123)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2461,10 +2461,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_124",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 124]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 124)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2481,10 +2481,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_125",
-    "topic": "QADA DAN QADAR [Level Sedang 125]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 125)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2501,10 +2501,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_126",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 126]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 126)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2521,10 +2521,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_127",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 127]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 127)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2541,10 +2541,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_128",
-    "topic": "FIKIH: MAWARIS [Level Sedang 128]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 128)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2561,10 +2561,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_129",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 129]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 129)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2581,10 +2581,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_130",
-    "topic": "QADA DAN QADAR [Level Sedang 130]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 130)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2601,10 +2601,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_131",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 131]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 131)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2621,10 +2621,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_132",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 132]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 132)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2641,10 +2641,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_133",
-    "topic": "FIKIH: MAWARIS [Level Sedang 133]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 133)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2661,10 +2661,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_134",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 134]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 134)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2681,10 +2681,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_135",
-    "topic": "QADA DAN QADAR [Level Sedang 135]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 135)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2701,10 +2701,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_136",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Level Sedang 136]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sedang",
     "passage": "Perhatikan potongan ayat: وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...",
-    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk... (Analisis Kontekstual No. 136)",
+    "q": "Makna kata 'yatafakkaruuna' dalam ayat tersebut menuntut umat Islam untuk...",
     "opts": [
       "Menjauhi kehidupan dunia secara total",
       "Hanya merenung tanpa melakukan tindakan nyata",
@@ -2721,10 +2721,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_137",
-    "topic": "Q.S. ALI-IMRAN: 159 [Level Sedang 137]",
+    "topic": "Q.S. ALI-IMRAN: 159",
     "difficulty": "Sedang",
     "passage": "Dalam Q.S. Ali-Imran: 159, setelah melakukan musyawarah dan mencapai keputusan, langkah selanjutnya yang diperintahkan adalah...",
-    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah... (Analisis Kontekstual No. 137)",
+    "q": "Tindakan pasca-musyawarah sesuai ayat tersebut adalah...",
     "opts": [
       "Meminta pendapat ulang kepada pihak oposisi",
       "Membatalkan keputusan jika ada yang protes",
@@ -2741,10 +2741,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_138",
-    "topic": "FIKIH: MAWARIS [Level Sedang 138]",
+    "topic": "FIKIH: MAWARIS",
     "difficulty": "Sedang",
     "passage": "Seseorang wafat meninggalkan harta warisan Rp120.000.000. Ahli waris terdiri dari seorang istri dan seorang anak laki-laki.",
-    "q": "Berapa bagian harta waris yang diterima oleh sang istri? (Analisis Kontekstual No. 138)",
+    "q": "Berapa bagian harta waris yang diterima oleh sang istri?",
     "opts": [
       "1/8 bagian (Rp15.000.000)",
       "1/6 bagian (Rp20.000.000)",
@@ -2761,10 +2761,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_139",
-    "topic": "FIKIH: MUNAKAHAT [Level Sedang 139]",
+    "topic": "FIKIH: MUNAKAHAT",
     "difficulty": "Sedang",
     "passage": "Perhatikan rukun nikah: (1) Calon mempelai, (2) Wali nikah, (3) Dua orang saksi adil, (4) Ijab kabul.",
-    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah... (Analisis Kontekstual No. 139)",
+    "q": "Apabila salah satu dari unsur wali nikah tidak terpenuhi dalam akad, maka status hukum pernikahannya adalah...",
     "opts": [
       "Sah tetapi makruh",
       "Sah dengan syarat tambahan mahar",
@@ -2781,10 +2781,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_S_140",
-    "topic": "QADA DAN QADAR [Level Sedang 140]",
+    "topic": "QADA DAN QADAR",
     "difficulty": "Sedang",
     "passage": "Seseorang yang menderita suatu penyakit berat berikhtiar berobat ke dokter sambil berdoa memohon kesembuhan.",
-    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir... (Analisis Kontekstual No. 140)",
+    "q": "Bentuk keyakinan ini mencerminkan pemahaman terhadap takdir...",
     "opts": [
       "Mubram yang tidak dapat diubah",
       "Lazim yang mengikat mutlak",
@@ -2801,10 +2801,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_141",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 141]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 141)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -2821,10 +2821,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_142",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 142]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 142)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -2841,10 +2841,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_143",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 143]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 143)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -2861,10 +2861,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_144",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 144]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 144)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -2881,10 +2881,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_145",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 145]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 145)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -2901,10 +2901,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_146",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 146]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 146)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -2921,10 +2921,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_147",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 147]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 147)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -2941,10 +2941,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_148",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 148]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 148)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -2961,10 +2961,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_149",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 149]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 149)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -2981,10 +2981,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_150",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 150]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 150)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3001,10 +3001,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_151",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 151]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 151)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3021,10 +3021,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_152",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 152]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 152)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3041,10 +3041,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_153",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 153]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 153)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3061,10 +3061,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_154",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 154]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 154)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3081,10 +3081,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_155",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 155]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 155)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3101,10 +3101,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_156",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 156]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 156)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3121,10 +3121,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_157",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 157]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 157)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3141,10 +3141,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_158",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 158]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 158)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3161,10 +3161,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_159",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 159]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 159)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3181,10 +3181,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_160",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 160]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 160)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3201,10 +3201,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_161",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 161]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 161)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3221,10 +3221,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_162",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 162]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 162)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3241,10 +3241,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_163",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 163]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 163)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3261,10 +3261,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_164",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 164]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 164)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3281,10 +3281,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_165",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 165]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 165)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3301,10 +3301,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_166",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 166]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 166)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3321,10 +3321,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_167",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 167]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 167)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3341,10 +3341,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_168",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 168]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 168)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3361,10 +3361,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_169",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 169]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 169)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3381,10 +3381,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_170",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 170]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 170)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3401,10 +3401,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_171",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 171]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 171)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3421,10 +3421,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_172",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 172]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 172)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3441,10 +3441,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_173",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 173]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 173)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3461,10 +3461,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_174",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 174]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 174)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3481,10 +3481,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_175",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 175]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 175)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3501,10 +3501,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_176",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 176]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 176)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3521,10 +3521,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_177",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 177]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 177)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3541,10 +3541,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_178",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 178]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 178)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3561,10 +3561,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_179",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 179]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 179)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3581,10 +3581,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_180",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 180]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 180)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3601,10 +3601,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_181",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 181]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 181)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3621,10 +3621,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_182",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 182]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 182)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3641,10 +3641,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_183",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 183]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 183)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3661,10 +3661,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_184",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 184]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 184)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3681,10 +3681,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_185",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 185]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 185)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3701,10 +3701,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_186",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 186]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 186)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3721,10 +3721,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_187",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 187]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 187)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3741,10 +3741,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_188",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 188]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 188)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3761,10 +3761,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_189",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 189]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 189)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3781,10 +3781,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_190",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 190]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 190)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3801,10 +3801,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_191",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 191]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 191)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3821,10 +3821,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_192",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 192]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 192)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3841,10 +3841,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_193",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 193]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 193)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3861,10 +3861,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_194",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 194]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 194)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3881,10 +3881,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_195",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 195]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 195)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3901,10 +3901,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_196",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 196]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 196)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3921,10 +3921,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_197",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 197]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 197)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
@@ -3941,10 +3941,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_198",
-    "topic": "FIKIH: MAWARIS LANJUTAN [Analisis Tinggi 198]",
+    "topic": "FIKIH: MAWARIS LANJUTAN",
     "difficulty": "Sulit",
     "passage": "Seorang suami meninggal dunia meninggalkan harta warisan bersih Rp72.000.000. Ahli waris terdiri dari seorang Ibu dan seorang Anak Perempuan tanpa ahli waris lain.",
-    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan? (Studi Kasus Kompleks Analitis No. 198)",
+    "q": "Berapa pembagian porsi dasar furudul muqaddarah untuk Ibu dan Anak Perempuan?",
     "opts": [
       "Ibu 1/3 dan Anak Perempuan 2/3 penuh",
       "Ibu 1/8 dan Anak Perempuan ashabah mutlak",
@@ -3961,10 +3961,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_199",
-    "topic": "Q.S. ALI-IMRAN: 190-191 [Analisis Tinggi 199]",
+    "topic": "Q.S. ALI-IMRAN: 190-191",
     "difficulty": "Sulit",
     "passage": "Analisis makna spiritual ayat: رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
-    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah... (Studi Kasus Kompleks Analitis No. 199)",
+    "q": "Hubungan kausalitas antara tafakur alam semesta dan permohonan perlindungan dari api neraka dalam ayat tersebut adalah...",
     "opts": [
       "Penciptaan alam semesta membuktikan bahwa neraka adalah satu-satunya tujuan akhir sains",
       "Kecintaan terhadap sains secara otomatis menjamin seseorang masuk ke surga tanpa ibadah ritual",
@@ -3981,10 +3981,10 @@ export const FULL_BANK_PAIBP = [
   },
   {
     "id": "QPAI_H_200",
-    "topic": "SEJARAH & PEMBARUAN ISLAM [Analisis Tinggi 200]",
+    "topic": "SEJARAH & PEMBARUAN ISLAM",
     "difficulty": "Sulit",
     "passage": "Masuknya Islam ke Nusantara melalui berbagai jalur damai memicu transformasi sosial budaya yang mendalam dari sistem feodal Hindu-Buddha menuju egaliter Islam.",
-    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah... (Studi Kasus Kompleks Analitis No. 200)",
+    "q": "Manifestasi prinsip egaliter Islam yang paling menonjol dalam struktur sosial masyarakat pesisir Nusantara awal adalah...",
     "opts": [
       "Penerapan hukum militer ketat oleh kesultanan Islam",
       "Penghapusan sistem kasta kaku dan penekanan kesetaraan derajat di hadapan Allah SWT",
