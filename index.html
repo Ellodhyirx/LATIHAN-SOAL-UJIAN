@@ -1015,7 +1015,7 @@
       else goHome();
     }
 
-    // Registry terpusat untuk semua mata pelajaran
+    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema data)
     function getBankBySubject(subjectKey) {
       const bankRegistry = {
         bindo: FULL_BANK_BINDO,
@@ -1025,7 +1025,17 @@
         matematika: FULL_BANK_MATEMATIKA,
         bingwajib: FULL_BANK_BINGWAJIB
       };
-      return bankRegistry[subjectKey] || null;
+      const rawBank = bankRegistry[subjectKey];
+      if (!Array.isArray(rawBank)) return null;
+
+      return rawBank.map(item => ({
+        ...item,
+        q: item.q || item.question || "",
+        opts: item.opts || item.options || [],
+        ans: item.ans !== undefined ? item.ans : item.answerIndex,
+        whyRight: item.whyRight || item.explanation || "Pembahasan belum tersedia.",
+        wrongDiag: item.wrongDiag || {}
+      }));
     }
 
     // Normalisasi teks untuk mendeteksi duplikasi pertanyaan/bacaan secara akurat lintas mapel
@@ -1565,4 +1575,4 @@
     checkAutosaveBanner();
   </script>
 </body>
-  </html>
+          </html>
