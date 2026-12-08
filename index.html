@@ -138,12 +138,21 @@
     .diag-box.right { background: var(--success-soft); color: #064e3b; border: 1px solid #a7f3d0; }
     .diag-box.wrong { background: var(--danger-soft); color: #7f1d1d; border: 1px solid #fecaca; }
     
-    /* Tabel Jadwal PSAS */
-    .schedule-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
-    .schedule-table th { background: #1B2A4A; color: #fff; padding: 10px; text-align: left; font-size: 12.5px; }
-    .schedule-table td { padding: 10px; border-bottom: 1px solid var(--border); color: #1e293b; vertical-align: top; }
-    .schedule-table tr:last-child td { border-bottom: none; }
-    .schedule-table tr:nth-child(even) td { background: #f8fafc; }
+    /* Tabel Jadwal PSAS (Sejajar per sesi & mendukung geser kanan-kiri di layar kecil) */
+    .schedule-scroll-hint { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 5px 10px; border-radius: 8px; margin-bottom: 10px; }
+    .schedule-scroll-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; border: 1px solid var(--border); background: #fff; }
+    .schedule-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: 13px; background: #fff; }
+    .schedule-table th { background: #1B2A4A; color: #fff; padding: 11px 12px; text-align: left; font-size: 12.5px; white-space: nowrap; }
+    .schedule-table td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; color: #1e293b; vertical-align: middle; line-height: 1.45; }
+    .schedule-table td.col-day { vertical-align: top; white-space: nowrap; font-weight: 800; color: var(--text); border-right: 1px solid #e2e8f0; background: #fff; width: 135px; }
+    .schedule-table tr.day-alt td.col-day { background: #f8fafc; }
+    .schedule-table td.col-time { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--primary); border-right: 1px solid #f1f5f9; width: 118px; }
+    .schedule-table td.col-subj { font-weight: 600; color: #1e293b; }
+    .schedule-table tr.day-alt td { background: #f8fafc; }
+    .schedule-table tr.day-end td { border-bottom: 2px solid var(--border); }
+    .schedule-table tbody tr:last-child td { border-bottom: none; }
+    .schedule-table tr.row-break td.col-time { color: var(--muted); font-weight: 600; }
+    .schedule-table tr.row-break td.col-subj { color: var(--muted); font-style: italic; font-weight: 700; background: #f1f5f9; }
 
     /* Filter Mode Kesulitan pada Paket Soal */
     .diff-filter-box { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
@@ -524,8 +533,9 @@
         <h2 class="panel-title">JADWAL PSAS 2026</h2>
         <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
-      <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Program Pendidikan Kesetaraan Paket C • SKB Kabupaten Kebumen (Tahun Ajaran 2026/2027)</p>
-      <div style="overflow-x:auto;">
+      <p style="font-size:13px; color:var(--muted); margin-bottom:10px;">Program Pendidikan Kesetaraan Paket C &bull; SKB Kabupaten Kebumen (Tahun Ajaran 2026/2027)</p>
+      <div class="schedule-scroll-hint">&larr; Geser tabel ke kanan / kiri untuk melihat detail penuh &rarr;</div>
+      <div class="schedule-scroll-wrap">
         <table class="schedule-table">
           <thead>
             <tr>
@@ -535,35 +545,94 @@
             </tr>
           </thead>
           <tbody>
+            <!-- Senin, 7 Des 2026 -->
             <tr>
-              <td><strong>Senin, 7 Des 2026</strong></td>
-              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
-              <td>Bahasa Indonesia<br>PAIBP<br><em>ISTIRAHAT</em><br>IPA (Kelas X) / Bahasa Indonesia Tingkat Lanjut (Kelas XI) / Bahasa Inggris Tingkat Lanjut (Kelas X)</td>
+              <td class="col-day" rowspan="4">Senin,<br>7 Des 2026</td>
+              <td class="col-time">10.00 – 11.15</td>
+              <td class="col-subj">Bahasa Indonesia</td>
             </tr>
             <tr>
-              <td><strong>Selasa, 8 Des 2026</strong></td>
-              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
-              <td>Bahasa Inggris<br>Pendidikan Pancasila<br><em>ISTIRAHAT</em><br>Informatika</td>
+              <td class="col-time">11.15 – 12.30</td>
+              <td class="col-subj">PAIBP</td>
             </tr>
-            <tr>
-              <td><strong>Rabu, 9 Des 2026</strong></td>
-              <td>10.00 – 11.30<br>11.30 – 13.00</td>
-              <td>Matematika<br>Sosiologi</td>
+            <tr class="row-break">
+              <td class="col-time">12.30 – 12.45</td>
+              <td class="col-subj">ISTIRAHAT</td>
             </tr>
-            <tr>
-              <td><strong>Kamis, 10 Des 2026</strong></td>
-              <td>10.00 – 11.30<br>11.30 – 13.00</td>
-              <td>Geografi<br>Kewirausahaan</td>
+            <tr class="day-end">
+              <td class="col-time">12.45 – 14.00</td>
+              <td class="col-subj">IPA (Kelas X) / Bahasa Indonesia Tingkat Lanjut (Kelas XI) / Bahasa Inggris Tingkat Lanjut (Kelas X)</td>
             </tr>
-            <tr>
-              <td><strong>Jumat, 11 Des 2026</strong></td>
-              <td>08.30 – 09.45<br>09.45 – 11.00</td>
-              <td>Ekonomi<br>Bahasa Jawa</td>
+
+            <!-- Selasa, 8 Des 2026 -->
+            <tr class="day-alt">
+              <td class="col-day" rowspan="4">Selasa,<br>8 Des 2026</td>
+              <td class="col-time">10.00 – 11.15</td>
+              <td class="col-subj">Bahasa Inggris</td>
             </tr>
+            <tr class="day-alt">
+              <td class="col-time">11.15 – 12.30</td>
+              <td class="col-subj">Pendidikan Pancasila</td>
+            </tr>
+            <tr class="day-alt row-break">
+              <td class="col-time">12.30 – 12.45</td>
+              <td class="col-subj">ISTIRAHAT</td>
+            </tr>
+            <tr class="day-alt day-end">
+              <td class="col-time">12.45 – 14.00</td>
+              <td class="col-subj">Informatika</td>
+            </tr>
+
+            <!-- Rabu, 9 Des 2026 -->
             <tr>
-              <td><strong>Sabtu, 12 Des 2026</strong></td>
-              <td>10.00 – 11.15<br>11.15 – 12.30<br>12.30 – 12.45<br>12.45 – 14.00</td>
-              <td>Sejarah<br>PJOK<br><em>Istirahat</em><br>Seni Budaya</td>
+              <td class="col-day" rowspan="2">Rabu,<br>9 Des 2026</td>
+              <td class="col-time">10.00 – 11.30</td>
+              <td class="col-subj">Matematika</td>
+            </tr>
+            <tr class="day-end">
+              <td class="col-time">11.30 – 13.00</td>
+              <td class="col-subj">Sosiologi</td>
+            </tr>
+
+            <!-- Kamis, 10 Des 2026 -->
+            <tr class="day-alt">
+              <td class="col-day" rowspan="2">Kamis,<br>10 Des 2026</td>
+              <td class="col-time">10.00 – 11.30</td>
+              <td class="col-subj">Geografi</td>
+            </tr>
+            <tr class="day-alt day-end">
+              <td class="col-time">11.30 – 13.00</td>
+              <td class="col-subj">Kewirausahaan</td>
+            </tr>
+
+            <!-- Jumat, 11 Des 2026 -->
+            <tr>
+              <td class="col-day" rowspan="2">Jumat,<br>11 Des 2026</td>
+              <td class="col-time">08.30 – 09.45</td>
+              <td class="col-subj">Ekonomi</td>
+            </tr>
+            <tr class="day-end">
+              <td class="col-time">09.45 – 11.00</td>
+              <td class="col-subj">Bahasa Jawa</td>
+            </tr>
+
+            <!-- Sabtu, 12 Des 2026 -->
+            <tr class="day-alt">
+              <td class="col-day" rowspan="4">Sabtu,<br>12 Des 2026</td>
+              <td class="col-time">10.00 – 11.15</td>
+              <td class="col-subj">Sejarah</td>
+            </tr>
+            <tr class="day-alt">
+              <td class="col-time">11.15 – 12.30</td>
+              <td class="col-subj">PJOK</td>
+            </tr>
+            <tr class="day-alt row-break">
+              <td class="col-time">12.30 – 12.45</td>
+              <td class="col-subj">ISTIRAHAT</td>
+            </tr>
+            <tr class="day-alt">
+              <td class="col-time">12.45 – 14.00</td>
+              <td class="col-subj">Seni Budaya</td>
             </tr>
           </tbody>
         </table>
@@ -2644,4 +2713,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-  </html>
+</html>
