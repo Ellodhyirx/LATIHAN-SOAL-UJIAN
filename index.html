@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.1)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.2)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -864,22 +864,18 @@
   <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
     <div class="update-modal-card">
       <div class="update-modal-banner">
-        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.1</span>
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.2</span>
         <h3>Apa yang Baru di Versi Ini?</h3>
       </div>
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
             <strong>1. Aktivasi Menu Mata Pelajaran SOSIOLOGI</strong>
-            Menu <em>1. Kisi-Kisi Resmi Ujian</em> dan <em>2. Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) kini aktif sepenuhnya.
+            Menu <em>Kisi-Kisi Resmi Ujian</em> dan <em>Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) kini sudah aktif dan dapat digunakan.
           </li>
           <li>
-            <strong>2. Kisi-Kisi Lengkap Sosiologi (Perubahan Sosial, Interaksi &amp; Modernisasi)</strong>
-            Seluruh 10 poin kisi-kisi resmi SAS Sosiologi (No. 1–50) telah dikelompokkan berdasarkan tema besar yang sama lengkap dengan sub-materi dan penjelasan singkatnya.
-          </li>
-          <li>
-            <strong>3. Kesiapan Slot Impor Bank Soal Sosiologi (<code>data-sosiologi.js</code>)</strong>
-            Sistem telah disiapkan untuk memuat bank soal eksternal/internal dari file <code>./data-sosiologi.js</code> (mendukung export <code>FULL_BANK_SOSIOLOGI</code> maupun <code>bankSoalSosiologi</code>).
+            <strong>2. Kisi-Kisi &amp; Bank Soal Lengkap Sosiologi</strong>
+            Dilengkapi kisi-kisi resmi SAS Sosiologi (No. 1–50) serta paket latihan soal berjenjang (Mudah, Menengah, dan Sulit) beserta pembahasan lengkap.
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -889,7 +885,7 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
-    v2.3.1
+    v2.3.2
   </div>
 
   <script type="module">
@@ -923,14 +919,14 @@
     };
 
     const MODULE_SOURCES = [
-      { key: "bindo", path: "./data-bindo.js", exportKeys: ["FULL_BANK_BINDO", "default"] },
-      { key: "bing", path: "./data-bing.js", exportKeys: ["FULL_BANK_BING", "default"] },
-      { key: "bingwajib", path: "./data-bingwajib.js", exportKeys: ["FULL_BANK_BINGWAJIB", "bankSoalBahasaInggrisXII", "default"] },
-      { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"] },
-      { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"] },
-      { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"] },
-      { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"] },
-      { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologi", "default"] }
+      { key: "bindo", path: "./data-bindo.js", exportKeys: ["FULL_BANK_BINDO", "default"], windowKeys: ["FULL_BANK_BINDO"] },
+      { key: "bing", path: "./data-bing.js", exportKeys: ["FULL_BANK_BING", "default"], windowKeys: ["FULL_BANK_BING"] },
+      { key: "bingwajib", path: "./data-bingwajib.js", exportKeys: ["FULL_BANK_BINGWAJIB", "bankSoalBahasaInggrisXII", "default"], windowKeys: ["FULL_BANK_BINGWAJIB", "bankSoalBahasaInggrisXII"] },
+      { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"], windowKeys: ["FULL_BANK_PAIBP"] },
+      { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"], windowKeys: ["FULL_BANK_MATEMATIKA"] },
+      { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"], windowKeys: ["FULL_BANK_PANCASILA"] },
+      { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"], windowKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika"] },
+      { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] }
     ];
 
     async function loadBankModulesSafely() {
@@ -939,13 +935,22 @@
           try {
             const mod = await import(src.path);
             for (const expKey of src.exportKeys) {
-              if (Array.isArray(mod[expKey])) {
+              if (Array.isArray(mod[expKey]) && mod[expKey].length > 0) {
                 LOADED_BANKS[src.key] = mod[expKey];
-                break;
+                return;
               }
             }
           } catch (err) {
-            console.warn(`Modul ${src.path} belum siap atau tidak memakai ES export:`, err.message);
+            console.warn(`Modul ${src.path} dimuat via fallback global:`, err.message);
+          }
+
+          if (Array.isArray(src.windowKeys)) {
+            for (const winKey of src.windowKeys) {
+              if (Array.isArray(window[winKey]) && window[winKey].length > 0) {
+                LOADED_BANKS[src.key] = window[winKey];
+                return;
+              }
+            }
           }
         })
       );
@@ -1021,13 +1026,7 @@
       const bank = getBankBySubject(currentSubject);
 
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
-        if (currentSubject === "informatika") {
-          alert("Slot impor Bank Soal Informatika (./data-informatika.js) sudah siap! Silakan tempatkan file data-informatika.js (export const FULL_BANK_INFORMATIKA = [...]) di folder yang sama.");
-        } else if (currentSubject === "sosiologi") {
-          alert("Slot impor Bank Soal Sosiologi (./data-sosiologi.js) sudah siap! Silakan tempatkan file data-sosiologi.js (export const FULL_BANK_SOSIOLOGI = [...]) di folder yang sama.");
-        } else {
-          alert("Bank Soal belum tersedia atau file JS mapel ini belum diekspor.");
-        }
+        alert("Bank Soal belum tersedia untuk mata pelajaran ini.");
         return;
       }
 
@@ -1046,7 +1045,7 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.3.1";
+    const APP_VERSION = "2.3.2";
     const LS_SEEN_VERSION_KEY = "sas_bing_seen_version";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
@@ -1525,7 +1524,7 @@
         overview: "Acuan resmi SKB Kabupaten Kebumen untuk Asesmen Sumatif Akhir Semester (SAS) Mata Pelajaran Sosiologi Program Pendidikan Kesetaraan Paket C Kelas XII.",
         subpoints: [
           "<strong>Format &amp; Jumlah Soal:</strong> 50 butir soal Pilihan Ganda dengan 5 opsi jawaban (A–E) yang mencakup seluruh indikator kisi-kisi nomor 1 hingga 50.",
-          "<strong>Integrasi Modul Bank Soal:</strong> Terhubung dengan file eksternal/internal <code>./data-sosiologi.js</code> untuk paket evaluasi 30 soal, 40 soal, dan simulasi penuh 50 soal."
+          "<strong>Paket Evaluasi Berjenjang:</strong> Tersedia pilihan paket 30 soal, 40 soal, dan 50 soal dengan opsi filter tingkat kesulitan (Campuran, Mudah, Menengah, dan Sulit)."
         ]
       }
     ];
@@ -1719,13 +1718,17 @@
 
     // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema Array maupun Object A-E)
     function getBankBySubject(subjectKey) {
-      const rawBank = LOADED_BANKS[subjectKey];
+      let rawBank = LOADED_BANKS[subjectKey];
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi" && Array.isArray(window.bankSoalSosiologiXII)) {
+        rawBank = window.bankSoalSosiologiXII;
+        LOADED_BANKS[subjectKey] = rawBank;
+      }
       if (!Array.isArray(rawBank)) return null;
 
       const letters = ["A", "B", "C", "D", "E"];
 
       return rawBank.map(item => {
-        const rawOpts = item.opts || item.options || item.opsi || [];
+        const rawOpts = item.opts || item.options || item.opsi || item.pilihan || [];
         let normalizedOpts = [];
         let optionKeys = letters;
 
@@ -1740,7 +1743,9 @@
           ? item.ans
           : (item.answerIndex !== undefined
             ? item.answerIndex
-            : (item.answer !== undefined ? item.answer : item.jawaban));
+            : (item.answer !== undefined
+              ? item.answer
+              : (item.jawaban_benar !== undefined ? item.jawaban_benar : item.jawaban)));
         let normalizedAns = 0;
         if (typeof rawAns === "number") {
           normalizedAns = rawAns;
@@ -1755,11 +1760,15 @@
           }
         }
 
+        const combinedTopic = item.topic
+          || (item.bab && item.topik ? `${item.bab} • ${item.topik}` : (item.topik || item.bab || item.chapter || "MATERI UJIAN"));
+
         return {
           ...item,
-          topic: item.topic || item.topik || item.chapter || "MATERI UJIAN",
-          difficulty: normalizeDifficulty(item.difficulty || item.level),
-          q: item.q || item.question || item.soal || "",
+          topic: combinedTopic,
+          difficulty: normalizeDifficulty(item.difficulty || item.level || item.tingkat_kesulitan),
+          passage: item.passage || item.wacana || item.bacaan || "",
+          q: item.q || item.question || item.soal || item.pertanyaan || "",
           opts: normalizedOpts,
           ans: normalizedAns,
           whyRight: item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia.",
@@ -1857,6 +1866,26 @@
         });
         return true;
       };
+
+      // Jika mode campuran (all) dan soal memiliki tag tingkat kesulitan, seimbangkan porsi mudah/menengah/sulit
+      const hasDiffPool = selectedDifficultyMode === "all" && workingPool.some(q => q.difficulty);
+      if (hasDiffPool) {
+        const diffQuota = {
+          mudah: Math.round(count * 0.35),
+          menengah: Math.round(count * 0.35),
+          sulit: count - Math.round(count * 0.35) - Math.round(count * 0.35)
+        };
+        ["mudah", "menengah", "sulit"].forEach(diffLevel => {
+          const dPool = workingPool.filter(q => q.difficulty === diffLevel);
+          const unseenD = shuffle(dPool.filter(q => !effectiveSeen.has(q.originalId)));
+          const seenD = shuffle(dPool.filter(q => effectiveSeen.has(q.originalId)));
+          const candD = [...unseenD, ...seenD];
+          let addedD = 0;
+          for (let i = 0; i < candD.length && addedD < diffQuota[diffLevel] && selected.length < count; i++) {
+            if (tryAddQuestion(candD[i])) addedD++;
+          }
+        });
+      }
 
       // Tahap A: Ambil soal proporsional dari tiap topik
       topics.forEach(t => {
