@@ -3446,10 +3446,21 @@ function ambilPaketSoalSesi({ mudah = 10, menengah = 10, sulit = 10, bab = null 
   return shuffle([...soalMudah, ...soalMenengah, ...soalSulit]);
 }
 
-// Mendukung penggunaan di Browser (window) maupun Node.js (CommonJS)
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = { bankSoalSosiologiXII, ambilPaketSoalSesi };
-} else if (typeof window !== "undefined") {
+// Mendukung penggunaan di Browser (window), Node.js (CommonJS), maupun ES Module (import)
+if (typeof window !== "undefined") {
   window.bankSoalSosiologiXII = bankSoalSosiologiXII;
+  window.FULL_BANK_SOSIOLOGI = bankSoalSosiologiXII;
   window.ambilPaketSoalSesi = ambilPaketSoalSesi;
-      }
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    bankSoalSosiologiXII,
+    FULL_BANK_SOSIOLOGI: bankSoalSosiologiXII,
+    ambilPaketSoalSesi
+  };
+}
+
+export const FULL_BANK_SOSIOLOGI = bankSoalSosiologiXII;
+export { bankSoalSosiologiXII, ambilPaketSoalSesi };
+export default bankSoalSosiologiXII;
