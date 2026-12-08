@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3beta)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.1)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -864,26 +864,22 @@
   <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
     <div class="update-modal-card">
       <div class="update-modal-banner">
-        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3beta</span>
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.1</span>
         <h3>Apa yang Baru di Versi Ini?</h3>
       </div>
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>1. Podium 3 Besar &amp; Carousel 10 Besar</strong>
-            Peringkat 1 tampil lebih besar di posisi tengah pada bagian atas menu Data Murid &amp; Peringkat, serta dapat digeser kanan–kiri hingga 10 besar.
+            <strong>1. Aktivasi Menu Mata Pelajaran SOSIOLOGI</strong>
+            Menu <em>1. Kisi-Kisi Resmi Ujian</em> dan <em>2. Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) kini aktif sepenuhnya.
           </li>
           <li>
-            <strong>2. Perhitungan Akumulasi Rata-Rata Lintas Mapel</strong>
-            Nilai per paket &amp; mapel dihitung rata-ratanya terlebih dahulu agar tidak ganda, lalu dijumlahkan lintas seluruh mata pelajaran yang dikerjakan.
+            <strong>2. Kisi-Kisi Lengkap Sosiologi (Perubahan Sosial, Interaksi &amp; Modernisasi)</strong>
+            Seluruh 10 poin kisi-kisi resmi SAS Sosiologi (No. 1–50) telah dikelompokkan berdasarkan tema besar yang sama lengkap dengan sub-materi dan penjelasan singkatnya.
           </li>
           <li>
-            <strong>3. Tab Data Murid &amp; Filter Mata Pelajaran 2 Kolom</strong>
-            Tab baru <em>Data Murid</em> menampilkan seluruh siswa terdaftar, serta sub-menu 15 mata pelajaran tersusun 2 kolom pada kategori 30, 40, dan 50 soal.
-          </li>
-          <li>
-            <strong>4. Validasi Pengerjaan Full 30 / 40 / 50 Soal</strong>
-            Hanya sesi pengerjaan dengan jumlah soal penuh (tepat 30, 40, atau 50 soal) yang dihitung ke dalam papan peringkat resmi.
+            <strong>3. Kesiapan Slot Impor Bank Soal Sosiologi (<code>data-sosiologi.js</code>)</strong>
+            Sistem telah disiapkan untuk memuat bank soal eksternal/internal dari file <code>./data-sosiologi.js</code> (mendukung export <code>FULL_BANK_SOSIOLOGI</code> maupun <code>bankSoalSosiologi</code>).
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -893,7 +889,7 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
-    v2.3beta
+    v2.3.1
   </div>
 
   <script type="module">
@@ -922,7 +918,8 @@
       paibp: [],
       matematika: [],
       pancasila: [],
-      informatika: []
+      informatika: [],
+      sosiologi: []
     };
 
     const MODULE_SOURCES = [
@@ -932,7 +929,8 @@
       { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"] },
       { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"] },
       { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"] },
-      { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"] }
+      { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"] },
+      { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologi", "default"] }
     ];
 
     async function loadBankModulesSafely() {
@@ -994,7 +992,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi"]);
 
     window.selectSubject = function(subjectKey) {
       if (!READY_SUBJECTS.has(subjectKey)) {
@@ -1025,6 +1023,8 @@
       if (!bank || !Array.isArray(bank) || bank.length === 0) {
         if (currentSubject === "informatika") {
           alert("Slot impor Bank Soal Informatika (./data-informatika.js) sudah siap! Silakan tempatkan file data-informatika.js (export const FULL_BANK_INFORMATIKA = [...]) di folder yang sama.");
+        } else if (currentSubject === "sosiologi") {
+          alert("Slot impor Bank Soal Sosiologi (./data-sosiologi.js) sudah siap! Silakan tempatkan file data-sosiologi.js (export const FULL_BANK_SOSIOLOGI = [...]) di folder yang sama.");
         } else {
           alert("Bank Soal belum tersedia atau file JS mapel ini belum diekspor.");
         }
@@ -1046,7 +1046,7 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.3beta";
+    const APP_VERSION = "2.3.1";
     const LS_SEEN_VERSION_KEY = "sas_bing_seen_version";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
@@ -1480,6 +1480,56 @@
       }
     ];
 
+    const KISI_SOSIOLOGI_DATA = [
+      {
+        title: "1. Perubahan Sosial: Konsep, Bentuk, Faktor Penyebab, Agen, Dampak & Sikap Bijak",
+        badge: "No. 1 – 23",
+        overview: "Mengkaji hakikat perubahan sosial dalam struktur dan pola kehidupan masyarakat, mulai dari definisi, klasifikasi bentuk, faktor internal-eksternal, aktor penggerak, konsekuensi positif-negatif, hingga contoh nyata dan sikap selektif di era modern.",
+        subpoints: [
+          "<strong>Perubahan Sosial (No. 1 – 5):</strong> Memahami definisi perubahan sosial menurut para sosiolog, sifat alami masyarakat yang dinamis dan terus berubah, serta ciri-ciri dan dinamika perubahan nilai, norma, maupun lembaga sosial.",
+          "<strong>Bentuk Perubahan (No. 6 – 9):</strong> Membedakan perubahan yang direncanakan (<em>planned change</em>) dan tidak direncanakan (<em>unplanned change</em>), serta tempo perubahan secara lambat (evolusi) dan cepat/mendasar (revolusi).",
+          "<strong>Faktor Penyebab (No. 10 – 12):</strong> Mengidentifikasi faktor internal dari dalam masyarakat (perubahan jumlah penduduk, penemuan baru/inovasi, konflik sosial, pemberontakan) dan faktor eksternal dari luar masyarakat (perubahan lingkungan alam, peperangan, pengaruh kebudayaan masyarakat lain).",
+          "<strong>Agen Perubahan / Agent of Change (No. 13 – 16):</strong> Menganalisis peran strategis individu pelopor, keluarga sebagai agen sosialisasi utama, kelompok sosial/komunitas, serta lembaga pendidikan dan pemerintah dalam mengarahkan perubahan.",
+          "<strong>Dampak Perubahan (No. 17 – 19):</strong> Mengevaluasi dampak positif (kemajuan iptek, efisiensi kerja, peningkatan taraf hidup) dan dampak negatif (gegar budaya/<em>culture shock</em>, ketimpangan budaya/<em>cultural lag</em>, disorganisasi sosial, memudarnya solidaritas).",
+          "<strong>Contoh &amp; Sikap Bijak (No. 20 – 23):</strong> Menganalisis fenomena perubahan pada komunikasi dan pembelajaran daring, modernisasi sarana transportasi, pergeseran budaya populer, serta merumuskan sikap selektif dan bijak menghadapi perubahan."
+        ]
+      },
+      {
+        title: "2. Interaksi Sosial: Dasar, Syarat, Faktor Pendorong & Proses Asosiatif–Disosiatif",
+        badge: "No. 24 – 44",
+        overview: "Memahami fondasi hubungan timbal balik dalam kehidupan bermasyarakat, syarat terjadinya kontak dan komunikasi, faktor psikologis pendorong interaksi, bentuk proses sosial, dimensi waktu, serta studi kasus interaksi masyarakat Kebumen.",
+        subpoints: [
+          "<strong>Dasar Interaksi Sosial (No. 24 – 32):</strong> Definisi interaksi sosial sebagai hubungan timbal balik antarindividu, individu dengan kelompok, maupun antarkelompok; dua syarat mutlak interaksi (kontak sosial primer/sekunder dan komunikasi verbal/nonverbal); serta tujuan membangun hubungan sosial.",
+          "<strong>Proses Interaksi Sosial (No. 33 – 44):</strong> Faktor pendorong interaksi (imitasi, sugesti, identifikasi, simpati, empati, motivasi); proses sosial asosiatif (kerja sama/gotong royong, akomodasi, asimilasi, akulturasi) dan disosiatif (persaingan/kompetisi, kontravensi, pertentangan/konflik); dimensi waktu dalam interaksi; serta penerapannya dalam kehidupan sosial masyarakat Kebumen."
+        ]
+      },
+      {
+        title: "3. Masalah Sosial & Faktor Penyebabnya",
+        badge: "No. 45 – 49",
+        overview: "Mengidentifikasi gejala ketidaksesuaian antara unsur kebudayaan atau masyarakat yang membahayakan kehidupan kelompok sosial serta memetakan empat akar faktor penyebabnya.",
+        subpoints: [
+          "<strong>Pengertian &amp; Faktor Penyebab Masalah Sosial (No. 45 – 49):</strong> Definisi dan kriteria sosiologis masalah sosial, serta analisis faktor ekonomi (kemiskinan, pengangguran, kesenjangan), faktor budaya (kenakalan remaja, pergeseran nilai), faktor biologis (wabah penyakit, gangguan kesehatan), dan faktor teknologi (hoaks, kecanduan gawai, kejahatan siber)."
+        ]
+      },
+      {
+        title: "4. Modernisasi dan Westernisasi",
+        badge: "No. 50",
+        overview: "Membedakan secara kritis antara proses transformasi menuju masyarakat maju yang rasional dengan peniruan gaya hidup Barat tanpa filter nilai lokal.",
+        subpoints: [
+          "<strong>Modernisasi vs Westernisasi (No. 50):</strong> Perbedaan mendasar antara <em>modernisasi</em> (perubahan pola pikir ilmiah, rasional, efektif, dan efisien dengan tetap menjaga kepribadian bangsa) dengan <em>westernisasi</em> (peniruan gaya hidup, perilaku, dan budaya Barat secara mutlak tanpa seleksi)."
+        ]
+      },
+      {
+        title: "5. Identitas & Struktur Resmi Ujian SAS Sosiologi",
+        badge: "50 Soal PG (A–E) • Kelas XII Paket C",
+        overview: "Acuan resmi SKB Kabupaten Kebumen untuk Asesmen Sumatif Akhir Semester (SAS) Mata Pelajaran Sosiologi Program Pendidikan Kesetaraan Paket C Kelas XII.",
+        subpoints: [
+          "<strong>Format &amp; Jumlah Soal:</strong> 50 butir soal Pilihan Ganda dengan 5 opsi jawaban (A–E) yang mencakup seluruh indikator kisi-kisi nomor 1 hingga 50.",
+          "<strong>Integrasi Modul Bank Soal:</strong> Terhubung dengan file eksternal/internal <code>./data-sosiologi.js</code> untuk paket evaluasi 30 soal, 40 soal, dan simulasi penuh 50 soal."
+        ]
+      }
+    ];
+
     function renderGroupedKisi(listEl, groups, isRedTag) {
       listEl.innerHTML = groups.map((g) => `
         <div class="kisi-group-card">
@@ -1518,6 +1568,9 @@
       } else if (currentSubject === "informatika") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL INFORMATIKA (POWERPOINT) KELAS XII";
         renderGroupedKisi(listEl, KISI_INFORMATIKA_DATA, false);
+      } else if (currentSubject === "sosiologi") {
+        titleEl.textContent = "KISI-KISI SAS SOSIOLOGI KELAS XII (PAKET C)";
+        renderGroupedKisi(listEl, KISI_SOSIOLOGI_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -2562,4 +2615,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-            </html>
+  </html>
