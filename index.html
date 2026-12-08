@@ -17,7 +17,7 @@
       --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 4px 10px -6px rgba(0, 0, 0, 0.1);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: #fff; line-height: 1.58; min-height: 100vh; display: flex; flex-direction: column; position: relative; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: #fff; line-height: 1.58; min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow-x: hidden; }
     .app-shell { width: 100%; max-width: 760px; margin: 0 auto; padding: 20px 16px 56px; flex: 1; display: flex; flex-direction: column; }
     
     /* Top Bar / Floating Elements for Home */
@@ -383,7 +383,7 @@
     }
 
     /* ============================================================
-       v2.3.3: FLOATING DRAGGABLE CIRCLE BUTTON (PENGATURAN)
+       v2.3.3: FLOATING DRAGGABLE CIRCLE BUTTON + EDGE DOCK (HIDE TO SIDE)
        ============================================================ */
     .floating-settings-btn {
       position: fixed;
@@ -404,9 +404,17 @@
       cursor: grab;
       user-select: none;
       touch-action: none;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      transition: left 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  top 0.18s ease,
+                  width 0.22s ease,
+                  height 0.22s ease,
+                  border-radius 0.22s ease,
+                  opacity 0.22s ease,
+                  transform 0.15s ease,
+                  box-shadow 0.15s ease;
     }
-    .floating-settings-btn:active {
+    .floating-settings-btn.dragging {
+      transition: none !important;
       cursor: grabbing;
       transform: scale(1.06);
       box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
@@ -450,6 +458,57 @@
       place-items: center;
       border: 1.5px solid #fff;
       pointer-events: none;
+    }
+
+    /* Mode Edge Dock (Tersembunyi di tepi kanan / kiri layar seperti Edge Handle ponsel) */
+    .floating-settings-btn.docked-right {
+      width: 26px !important;
+      height: 62px !important;
+      border-radius: 16px 0 0 16px !important;
+      border-right: none !important;
+      background: rgba(247, 244, 238, 0.94);
+      border-color: #C85A32;
+      box-shadow: -4px 6px 16px rgba(0, 0, 0, 0.35);
+      opacity: 0.88;
+      padding: 0 !important;
+      overflow: hidden;
+    }
+    .floating-settings-btn.docked-left {
+      width: 26px !important;
+      height: 62px !important;
+      border-radius: 0 16px 16px 0 !important;
+      border-left: none !important;
+      background: rgba(247, 244, 238, 0.94);
+      border-color: #C85A32;
+      box-shadow: 4px 6px 16px rgba(0, 0, 0, 0.35);
+      opacity: 0.88;
+      padding: 0 !important;
+      overflow: hidden;
+    }
+    .floating-settings-btn.docked-right:hover,
+    .floating-settings-btn.docked-left:hover {
+      opacity: 1;
+    }
+    .dock-handle-indicator {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: #C85A32;
+      pointer-events: none;
+    }
+    .dock-handle-chevron {
+      font-size: 15px;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .dock-handle-bar {
+      width: 3px;
+      height: 16px;
+      border-radius: 999px;
+      background: #C85A32;
+      opacity: 0.65;
     }
 
     /* Styling Halaman PENGATURAN Profil */
@@ -758,7 +817,7 @@
           <span class="dot-online" id="topDot"></span>
           <span id="connText">MENGHUBUNGKAN...</span>
         </div>
-        <div class="profile-pill" id="topProfilePill" onclick="openAuthModal('modeSelect')" style="cursor:pointer;" title="Ganti Profil">
+        <div class="profile-pill" id="topProfilePill" onclick="openAuthModal('home')" style="cursor:pointer;" title="Ganti Profil">
           <span class="profile-pill-avatar" id="topUserAvatar">?</span>
           <span id="topUserName">Belum Masuk</span>
           <button class="btn-mini">Ganti</button>
@@ -1028,7 +1087,7 @@
           <label>Buat PIN Pribadi (4 Angka)</label>
           <input type="password" inputmode="numeric" maxlength="4" id="newPinInput" class="input" placeholder="Contoh: 1234" />
         </div>
-        <button class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Lanjutkan</button>
+        <button class="btn-full" onclick="registerNewProfile()">Simpan Profil &amp; Masuk</button>
       </div>
     </section>
 
@@ -1283,8 +1342,8 @@
     </section>
   </div>
 
-  <!-- Tombol Bulat Melayang yang Bisa Digeser-geser (Muncul saat sudah masuk profil) -->
-  <button id="floatingSettingsBtn" class="floating-settings-btn hidden" type="button" title="Geser atau ketuk untuk Pengaturan Profil">
+  <!-- Tombol Bulat Melayang yang Bisa Digeser & Di-Hide ke Samping (Edge Dock) -->
+  <button id="floatingSettingsBtn" class="floating-settings-btn hidden" type="button" title="Geser ke tepi untuk menyembunyikan, atau ketuk untuk Pengaturan Profil">
     <span class="gear-icon">&#9881;&#65039;</span>
     <span class="gear-label">Atur</span>
   </button>
@@ -1325,12 +1384,12 @@
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>1. Tombol Bulat Melayang &amp; Menu PENGATURAN Profil</strong>
-            Saat sudah masuk ke profil, tersedia tombol bulat melayang (<em>ATUR</em>) dengan tampilan baru (Isabelline &amp; Terracotta) yang dapat digeser-geser bebas untuk membuka menu <em>PENGATURAN</em>: edit nama lengkap, pasang foto profil dari galeri, reset PIN password 4 angka, dan keluar dari profil.
+            <strong>1. Tombol Bulat Melayang ATUR (Edge Dock &amp; Swipe-to-Hide)</strong>
+            Tombol bulat melayang <em>ATUR</em> kini dapat disembunyikan ke sisi kiri atau kanan layar dengan menggesernya ke tepi layar (menjadi tab pegangan kecil seperti <em>Edge Handle</em> di ponsel), dan dimunculkan kembali cukup dengan menggeser (<em>swipe</em>) ke arah dalam atau mengetuknya. Tombol ini juga otomatis hilang saat mengerjakan soal agar layar tetap fokus.
           </li>
           <li>
             <strong>2. Fitur Crop Foto Profil Custom (Presisi 1:1)</strong>
-            Kini saat memilih foto dari galeri, tersedia layar penyesuaian <em>crop</em> (geser posisi) dan <em>zoom</em> manual seperti di media sosial sebelum foto dipasang ke profil dan podium peringkat.
+            Saat memilih foto dari galeri di menu <em>PENGATURAN</em>, tersedia layar penyesuaian <em>crop</em> (geser posisi) dan <em>zoom</em> manual sebelum foto dipasang ke profil dan podium peringkat.
           </li>
           <li>
             <strong>3. Perapihan Tabel JADWAL PSAS 2026 &amp; Bank Soal Sosiologi</strong>
@@ -1417,6 +1476,7 @@
 
     let currentSubject = "bindo";
     let selectedDifficultyMode = "all";
+    let currentActiveView = "viewHome";
 
     window.setDifficultyMode = function(mode) {
       selectedDifficultyMode = mode;
@@ -1505,17 +1565,17 @@
     };
 
     const APP_VERSION = "2.3.3";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v233_crop";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v233_edgedock";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
     const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101b";
-    const LS_FLOAT_POS_KEY = "sas_bing_float_settings_pos_v233";
+    const LS_FLOAT_POS_KEY = "sas_bing_float_settings_state_v233";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
     let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
-    let pendingActionAfterAuth = "modeSelect";
+    let pendingActionAfterAuth = "home";
     let selectedLoginUserId = null;
     let currentRankTab = "all"; // 'all' (Data Murid), 30, 40, atau 50
     let selectedRankSubject = null; // null = daftar 15 mapel 2 kolom; string = daftar peringkat mapel tsb
@@ -1523,6 +1583,13 @@
 
     let activeQuiz = null;
     let timerInterval = null;
+
+    // State posisi & dock tombol melayang ATUR (v2.3.3 Edge Dock)
+    let floatSettingsState = {
+      left: null,
+      top: null,
+      dockedSide: null // null | 'left' | 'right'
+    };
 
     onValue(ref(db, ".info/connected"), (snap) => {
       const isOnline = snap.val() === true;
@@ -2049,6 +2116,7 @@
     };
 
     window.showView = function(viewId) {
+      currentActiveView = viewId;
       ["viewHome", "viewSettings", "viewSchedule", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
           const el = document.getElementById(id);
@@ -2056,6 +2124,9 @@
         });
       const target = document.getElementById(viewId);
       if (target) target.classList.remove("hidden");
+
+      // Pastikan tombol ATUR otomatis hilang saat mengerjakan soal (viewQuiz) & muncul kembali di layar lain
+      updateFloatingSettingsVisibility();
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
 
@@ -2073,10 +2144,102 @@
       return "";
     }
 
+    function updateFloatingSettingsVisibility() {
+      const floatBtn = document.getElementById("floatingSettingsBtn");
+      if (!floatBtn) return;
+
+      // Sembunyikan jika belum login ATAU sedang mengerjakan soal (viewQuiz)
+      const isQuizScreen = currentActiveView === "viewQuiz" || !document.getElementById("viewQuiz").classList.contains("hidden");
+      if (!activeUser || isQuizScreen) {
+        floatBtn.classList.add("hidden");
+        return;
+      }
+
+      floatBtn.classList.remove("hidden");
+      renderFloatingButtonContent();
+      applyFloatingButtonPosition();
+    }
+
+    function renderFloatingButtonContent() {
+      const floatBtn = document.getElementById("floatingSettingsBtn");
+      if (!floatBtn || !activeUser) return;
+
+      floatBtn.classList.remove("docked-left", "docked-right", "has-photo");
+
+      if (floatSettingsState.dockedSide === "right") {
+        floatBtn.classList.add("docked-right");
+        floatBtn.innerHTML = `<div class="dock-handle-indicator"><span class="dock-handle-chevron">&lsaquo;</span><span class="dock-handle-bar"></span></div>`;
+        return;
+      }
+
+      if (floatSettingsState.dockedSide === "left") {
+        floatBtn.classList.add("docked-left");
+        floatBtn.innerHTML = `<div class="dock-handle-indicator"><span class="dock-handle-chevron">&rsaquo;</span><span class="dock-handle-bar"></span></div>`;
+        return;
+      }
+
+      // Mode lingkaran penuh normal
+      const photo = getActiveUserPhoto();
+      if (photo) {
+        floatBtn.classList.add("has-photo");
+        floatBtn.innerHTML = `<img src="${photo}" alt="Profil" class="float-avatar-img" /><span class="mini-gear-badge">&#9881;</span>`;
+      } else {
+        floatBtn.innerHTML = `<span class="gear-icon">&#9881;&#65039;</span><span class="gear-label">Atur</span>`;
+      }
+    }
+
+    function applyFloatingButtonPosition() {
+      const floatBtn = document.getElementById("floatingSettingsBtn");
+      if (!floatBtn) return;
+
+      const winW = window.innerWidth;
+      const winH = window.innerHeight;
+      const defaultTop = Math.max(80, winH - 110);
+      const clampedTop = typeof floatSettingsState.top === "number"
+        ? Math.min(Math.max(12, floatSettingsState.top), winH - 72)
+        : defaultTop;
+
+      floatSettingsState.top = clampedTop;
+
+      if (floatSettingsState.dockedSide === "right") {
+        floatBtn.style.left = (winW - 26) + "px";
+        floatBtn.style.top = clampedTop + "px";
+        floatBtn.style.right = "auto";
+        floatBtn.style.bottom = "auto";
+        return;
+      }
+
+      if (floatSettingsState.dockedSide === "left") {
+        floatBtn.style.left = "0px";
+        floatBtn.style.top = clampedTop + "px";
+        floatBtn.style.right = "auto";
+        floatBtn.style.bottom = "auto";
+        return;
+      }
+
+      // Mode lingkaran terbuka
+      const btnW = 58;
+      const defaultLeft = Math.max(12, winW - btnW - 18);
+      const clampedLeft = typeof floatSettingsState.left === "number"
+        ? Math.min(Math.max(12, floatSettingsState.left), winW - btnW - 12)
+        : defaultLeft;
+
+      floatSettingsState.left = clampedLeft;
+      floatBtn.style.left = clampedLeft + "px";
+      floatBtn.style.top = clampedTop + "px";
+      floatBtn.style.right = "auto";
+      floatBtn.style.bottom = "auto";
+    }
+
+    function saveFloatSettingsState() {
+      try {
+        localStorage.setItem(LS_FLOAT_POS_KEY, JSON.stringify(floatSettingsState));
+      } catch (e) {}
+    }
+
     function updateHeaderUI() {
       const nameEl = document.getElementById("topUserName");
       const avatarEl = document.getElementById("topUserAvatar");
-      const floatBtn = document.getElementById("floatingSettingsBtn");
 
       if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
 
@@ -2093,41 +2256,25 @@
         }
       }
 
-      // Tampilkan tombol bulat melayang PENGATURAN hanya jika user sudah masuk ke profilnya
-      if (floatBtn) {
-        if (activeUser) {
-          floatBtn.classList.remove("hidden");
-          const photo = getActiveUserPhoto();
-          if (photo) {
-            floatBtn.classList.add("has-photo");
-            floatBtn.innerHTML = `<img src="${photo}" alt="Profil" class="float-avatar-img" /><span class="mini-gear-badge">&#9881;</span>`;
-          } else {
-            floatBtn.classList.remove("has-photo");
-            floatBtn.innerHTML = `<span class="gear-icon">&#9881;&#65039;</span><span class="gear-label">Atur</span>`;
-          }
-        } else {
-          floatBtn.classList.add("hidden");
-        }
-      }
+      updateFloatingSettingsVisibility();
     }
 
     /* =========================================================================
-       v2.3.3: LOGIKA FLOATING DRAGGABLE CIRCLE BUTTON & MENU PENGATURAN PROFIL
+       v2.3.3: FLOATING BUTTON DENGAN EDGE DOCK (HIDE KE SAMPING & SWIPE MUNCUL)
        ========================================================================= */
     function initDraggableSettingsButton() {
       const btn = document.getElementById("floatingSettingsBtn");
       if (!btn) return;
 
-      // Pulihkan posisi terakhir tombol jika pernah digeser user
+      // Pulihkan posisi & status dock terakhir dari localStorage
       try {
-        const savedPos = JSON.parse(localStorage.getItem(LS_FLOAT_POS_KEY) || "null");
-        if (savedPos && typeof savedPos.left === "number" && typeof savedPos.top === "number") {
-          const maxLeft = Math.max(8, window.innerWidth - 66);
-          const maxTop = Math.max(8, window.innerHeight - 66);
-          btn.style.left = Math.min(Math.max(8, savedPos.left), maxLeft) + "px";
-          btn.style.top = Math.min(Math.max(8, savedPos.top), maxTop) + "px";
-          btn.style.right = "auto";
-          btn.style.bottom = "auto";
+        const saved = JSON.parse(localStorage.getItem(LS_FLOAT_POS_KEY) || "null");
+        if (saved && typeof saved === "object") {
+          if (typeof saved.left === "number") floatSettingsState.left = saved.left;
+          if (typeof saved.top === "number") floatSettingsState.top = saved.top;
+          if (saved.dockedSide === "left" || saved.dockedSide === "right") {
+            floatSettingsState.dockedSide = saved.dockedSide;
+          }
         }
       } catch (e) {}
 
@@ -2147,6 +2294,7 @@
         startY = e.clientY;
         initialLeft = rect.left;
         initialTop = rect.top;
+        btn.classList.add("dragging");
         btn.setPointerCapture(e.pointerId);
       };
 
@@ -2154,15 +2302,31 @@
         if (!isPointerDown) return;
         const dx = e.clientX - startX;
         const dy = e.clientY - startY;
+
         if (Math.abs(dx) > 5 || Math.abs(dy) > 5) {
           hasMoved = true;
         }
         if (!hasMoved) return;
 
+        // Jika sebelumnya dalam kondisi docked dan pengguna mulai menggeser keluar ke tengah layar, buka kembali bentuk lingkarannya
+        if (floatSettingsState.dockedSide) {
+          const pulledInward =
+            (floatSettingsState.dockedSide === "right" && dx < -12) ||
+            (floatSettingsState.dockedSide === "left" && dx > 12);
+          if (pulledInward) {
+            floatSettingsState.dockedSide = null;
+            renderFloatingButtonContent();
+          }
+        }
+
+        const winW = window.innerWidth;
+        const winH = window.innerHeight;
         const btnW = btn.offsetWidth || 58;
         const btnH = btn.offsetHeight || 58;
-        const newLeft = Math.min(Math.max(8, initialLeft + dx), window.innerWidth - btnW - 8);
-        const newTop = Math.min(Math.max(8, initialTop + dy), window.innerHeight - btnH - 8);
+
+        // Izinkan digeser sedikit menempel tepi agar pengguna mudah menyembunyikan (dock) ke samping
+        const newLeft = Math.min(Math.max(-14, initialLeft + dx), winW - btnW + 14);
+        const newTop = Math.min(Math.max(12, initialTop + dy), winH - btnH - 12);
 
         btn.style.left = newLeft + "px";
         btn.style.top = newTop + "px";
@@ -2173,26 +2337,84 @@
       const onPointerUp = (e) => {
         if (!isPointerDown) return;
         isPointerDown = false;
+        btn.classList.remove("dragging");
         try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
 
-        if (hasMoved) {
-          const rect = btn.getBoundingClientRect();
-          localStorage.setItem(LS_FLOAT_POS_KEY, JSON.stringify({ left: rect.left, top: rect.top }));
-        } else {
-          // Dianggap ketuk / klik biasa -> buka laman PENGATURAN
-          openSettingsView();
+        const dx = e.clientX - startX;
+        const winW = window.innerWidth;
+        const rect = btn.getBoundingClientRect();
+
+        // Kasus A: Tombol sedang tersembunyi di tepi (Docked)
+        if (floatSettingsState.dockedSide) {
+          const swipedInward =
+            (floatSettingsState.dockedSide === "right" && dx < -14) ||
+            (floatSettingsState.dockedSide === "left" && dx > 14);
+
+          if (!hasMoved || swipedInward) {
+            // Munculkan kembali tombol lingkaran ATUR dari sisi layar
+            const wasRight = floatSettingsState.dockedSide === "right";
+            floatSettingsState.dockedSide = null;
+            floatSettingsState.left = wasRight ? Math.max(16, winW - 76) : 18;
+            floatSettingsState.top = rect.top;
+            renderFloatingButtonContent();
+            applyFloatingButtonPosition();
+            saveFloatSettingsState();
+          } else {
+            // Geser vertikal sepanjang tepi layar tetap dalam mode dock
+            floatSettingsState.top = rect.top;
+            applyFloatingButtonPosition();
+            saveFloatSettingsState();
+          }
+          return;
         }
+
+        // Kasus B: Tombol sedang terbuka (Lingkaran Penuh)
+        if (!hasMoved) {
+          // Ketuk biasa -> langsung buka halaman PENGATURAN Profil
+          openSettingsView();
+          return;
+        }
+
+        // Cek apakah pengguna menggeser / swipe tombol ke tepi kiri atau tepi kanan layar untuk menyembunyikannya
+        const EDGE_SNAP_THRESHOLD = 14;
+        const swipedHardRight = dx > 55 && rect.right >= winW - 28;
+        const swipedHardLeft = dx < -55 && rect.left <= 28;
+
+        if (rect.right >= winW - EDGE_SNAP_THRESHOLD || swipedHardRight) {
+          floatSettingsState.dockedSide = "right";
+          floatSettingsState.top = rect.top;
+        } else if (rect.left <= EDGE_SNAP_THRESHOLD || swipedHardLeft) {
+          floatSettingsState.dockedSide = "left";
+          floatSettingsState.top = rect.top;
+        } else {
+          floatSettingsState.dockedSide = null;
+          floatSettingsState.left = rect.left;
+          floatSettingsState.top = rect.top;
+        }
+
+        renderFloatingButtonContent();
+        applyFloatingButtonPosition();
+        saveFloatSettingsState();
       };
 
       btn.addEventListener("pointerdown", onPointerDown);
       btn.addEventListener("pointermove", onPointerMove);
       btn.addEventListener("pointerup", onPointerUp);
-      btn.addEventListener("pointercancel", () => { isPointerDown = false; });
+      btn.addEventListener("pointercancel", () => {
+        isPointerDown = false;
+        btn.classList.remove("dragging");
+      });
+
+      window.addEventListener("resize", () => {
+        if (activeUser && currentActiveView !== "viewQuiz") {
+          applyFloatingButtonPosition();
+        }
+      });
     }
 
     window.openSettingsView = function() {
       if (!activeUser) {
-        openAuthModal("modeSelect");
+        openAuthModal("home");
         return;
       }
       renderSettingsView();
@@ -2540,7 +2762,7 @@
       }
     }
 
-    window.openAuthModal = function(intent) {
+    window.openAuthModal = function(intent = "home") {
       pendingActionAfterAuth = intent;
       selectedLoginUserId = null;
       const pinBox = document.getElementById("pinVerifyBox");
@@ -2629,9 +2851,19 @@
     };
 
     function proceedAfterAuth() {
-      if (pendingActionAfterAuth === "modeSelect") showView("viewSubjects");
-      else if (pendingActionAfterAuth === "history") { renderHistory(); showView("viewHistory"); }
-      else goHome();
+      // Tetap berada di Beranda Awal (viewHome) setelah login/buat profil,
+      // kecuali jika sebelumnya user mengeklik tombol menu spesifik yang membutuhkan login
+      if (pendingActionAfterAuth === "modeSelect") {
+        pendingActionAfterAuth = "home";
+        showView("viewSubjects");
+      } else if (pendingActionAfterAuth === "history") {
+        pendingActionAfterAuth = "home";
+        renderHistory();
+        showView("viewHistory");
+      } else {
+        pendingActionAfterAuth = "home";
+        goHome();
+      }
     }
 
     // Normalisasi label tingkat kesulitan (mendukung Indonesia & Inggris)
@@ -3572,4 +3804,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-          </html>
+</html>
