@@ -392,10 +392,10 @@
       width: 58px;
       height: 58px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #C85A32, #e07046);
-      color: #fff;
-      border: 2.5px solid #fff;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(200, 90, 50, 0.25);
+      background: #F7F4EE;
+      color: #C85A32;
+      border: 2.5px solid #C85A32;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32), 0 0 0 3px rgba(200, 90, 50, 0.22);
       z-index: 950;
       display: flex;
       flex-direction: column;
@@ -427,6 +427,8 @@
     .floating-settings-btn.has-photo {
       padding: 0;
       overflow: hidden;
+      border-color: #F7F4EE;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(247, 244, 238, 0.25);
     }
     .floating-settings-btn.has-photo img.float-avatar-img {
       width: 100%;
@@ -463,17 +465,17 @@
       text-align: center;
     }
     .settings-avatar-preview {
-      width: 92px;
-      height: 92px;
+      width: 88px;
+      height: 88px;
       border-radius: 50%;
-      background: #F7F4EE;
-      color: #1B2A4A;
+      background: linear-gradient(135deg, var(--primary), #1B2A4A);
+      color: #fff;
       font-size: 34px;
       font-weight: 900;
       display: grid;
       place-items: center;
-      border: 3.5px solid #C85A32;
-      box-shadow: 0 6px 16px rgba(200, 90, 50, 0.16);
+      border: 3px solid var(--primary);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
       overflow: hidden;
       margin-bottom: 12px;
     }
@@ -530,31 +532,30 @@
       gap: 6px;
     }
 
+
     /* ============================================================
-       CUSTOM IMAGE CROPPER MODAL (SEPERTI WA / IG / GAME)
+       MODAL CROP FOTO PROFIL CUSTOM (1:1 PRESISI)
        ============================================================ */
     .crop-modal-backdrop {
       position: fixed;
       inset: 0;
-      z-index: 10050;
+      z-index: 10000;
       background: rgba(15, 23, 42, 0.86);
       backdrop-filter: blur(6px);
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 16px;
-      animation: fadeInModal 0.2s ease;
     }
     .crop-modal-card {
       width: 100%;
-      max-width: 420px;
+      max-width: 400px;
       background: var(--surface);
       color: var(--text);
       border-radius: 22px;
       border: 1.5px solid var(--border);
       box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
       overflow: hidden;
-      animation: popCard 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .crop-modal-header {
       background: #1B2A4A;
@@ -568,46 +569,46 @@
       font-size: 15.5px;
       font-weight: 800;
     }
-    .crop-modal-body {
-      padding: 16px 18px 18px;
+    .crop-stage-wrap {
+      padding: 18px 16px 14px;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
-    .crop-stage-wrap {
-      position: relative;
-      width: 260px;
-      height: 260px;
-      border-radius: 16px;
-      overflow: hidden;
+    .crop-viewport {
+      width: 240px;
+      height: 240px;
+      border-radius: 20px;
       background: #0f172a;
-      border: 2px solid #cbd5e1;
-      touch-action: none;
+      position: relative;
+      overflow: hidden;
       cursor: grab;
-      user-select: none;
-      margin-bottom: 12px;
+      touch-action: none;
+      border: 2px solid var(--primary);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
     }
-    .crop-stage-wrap:active {
+    .crop-viewport:active {
       cursor: grabbing;
     }
-    .crop-stage-wrap canvas {
+    .crop-viewport canvas {
       width: 100%;
       height: 100%;
       display: block;
+      pointer-events: none;
     }
     .crop-circle-guide {
       position: absolute;
       inset: 0;
-      pointer-events: none;
       border-radius: 50%;
-      border: 3px solid #C85A32;
-      box-shadow: 0 0 0 999px rgba(15, 23, 42, 0.56);
+      border: 2.5px dashed rgba(247, 244, 238, 0.9);
+      box-shadow: 0 0 0 9999px rgba(15, 23, 42, 0.48);
+      pointer-events: none;
     }
     .crop-hint-text {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
       font-weight: 600;
-      margin-bottom: 10px;
+      margin-top: 10px;
       text-align: center;
     }
     .crop-zoom-row {
@@ -615,47 +616,44 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      background: #fff;
-      border: 1px solid var(--border);
-      padding: 8px 12px;
-      border-radius: 12px;
-      margin-bottom: 14px;
+      margin-top: 12px;
+      padding: 0 6px;
     }
     .crop-zoom-row span {
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 800;
       color: var(--text);
-      white-space: nowrap;
     }
-    .crop-zoom-row input[type="range"] {
+    .crop-zoom-slider {
       flex: 1;
-      accent-color: #C85A32;
+      accent-color: var(--primary);
       cursor: pointer;
     }
     .crop-actions-row {
-      width: 100%;
       display: grid;
-      grid-template-columns: 1fr 1.4fr;
+      grid-template-columns: 1fr 1.35fr;
       gap: 10px;
+      width: 100%;
+      margin-top: 16px;
     }
     .btn-crop-cancel {
-      padding: 12px;
+      padding: 11px;
       border-radius: 12px;
       border: 1.5px solid var(--border);
       background: #fff;
       color: var(--text);
-      font-size: 13.5px;
       font-weight: 800;
+      font-size: 13.5px;
       cursor: pointer;
     }
-    .btn-crop-apply {
-      padding: 12px;
+    .btn-crop-save {
+      padding: 11px;
       border-radius: 12px;
       border: none;
       background: var(--primary);
       color: #fff;
-      font-size: 13.5px;
       font-weight: 800;
+      font-size: 13.5px;
       cursor: pointer;
     }
 
@@ -1291,27 +1289,27 @@
     <span class="gear-label">Atur</span>
   </button>
 
-  <!-- Modal Custom Crop Foto Profil (Seperti WA / IG / Game) -->
-  <div id="cropModal" class="crop-modal-backdrop hidden">
+  <!-- Modal Crop Foto Profil Custom (Seperti WA / IG / Game) -->
+  <div id="photoCropModal" class="crop-modal-backdrop hidden">
     <div class="crop-modal-card">
       <div class="crop-modal-header">
         <h3>&#9986;&#65039; Sesuaikan Posisi Foto Profil</h3>
-        <button type="button" class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff; padding:4px 9px;" onclick="closeCropModal()">&#10005;</button>
+        <button type="button" class="btn-mini" style="background:rgba(255,255,255,0.2); color:#fff;" onclick="closePhotoCropModal()">&#10005;</button>
       </div>
-      <div class="crop-modal-body">
-        <div class="crop-stage-wrap" id="cropStageWrap">
-          <canvas id="cropCanvas" width="260" height="260"></canvas>
+      <div class="crop-stage-wrap">
+        <div class="crop-viewport" id="cropViewport">
+          <canvas id="cropCanvas" width="240" height="240"></canvas>
           <div class="crop-circle-guide"></div>
         </div>
-        <div class="crop-hint-text">Geser foto dengan jari/mouse &amp; atur zoom agar pas di dalam lingkaran</div>
+        <div class="crop-hint-text">Geser (drag) foto untuk mengatur posisi &amp; gunakan slider untuk zoom</div>
         <div class="crop-zoom-row">
-          <span>&#128269; Zoom</span>
-          <input type="range" id="cropZoomSlider" min="1" max="3" step="0.02" value="1" oninput="onCropZoomChange(this.value)" />
-          <span id="cropZoomLabel">1.0x</span>
+          <span>&#128269; &#8722;</span>
+          <input type="range" id="cropZoomSlider" class="crop-zoom-slider" min="1" max="3" step="0.02" value="1" />
+          <span>&#43;</span>
         </div>
         <div class="crop-actions-row">
-          <button type="button" class="btn-crop-cancel" onclick="closeCropModal()">Batal</button>
-          <button type="button" class="btn-crop-apply" onclick="applyAndSaveCroppedPhoto()">Terapkan &amp; Simpan</button>
+          <button type="button" class="btn-crop-cancel" onclick="closePhotoCropModal()">Batal</button>
+          <button type="button" class="btn-crop-save" onclick="confirmCustomCropPhoto()">Gunakan Foto Ini</button>
         </div>
       </div>
     </div>
@@ -1327,20 +1325,16 @@
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>1. Penyesuaian Lingkaran Profil &amp; Custom Crop Foto (v2.3.3)</strong>
-            Lingkaran foto profil pada halaman <em>PENGATURAN</em> kini tampil dengan warna <em>Isabelline</em> (<code>#F7F4EE</code>) dan garis tepi <em>Terracotta</em> (<code>#C85A32</code>). Saat memilih foto dari galeri, kini tersedia menu <strong>Crop &amp; Geser Foto Custom</strong> (seperti WA/IG/Game) sebelum foto dipasang.
+            <strong>1. Tombol Bulat Melayang &amp; Menu PENGATURAN Profil</strong>
+            Saat sudah masuk ke profil, tersedia tombol bulat melayang (<em>ATUR</em>) dengan tampilan baru (Isabelline &amp; Terracotta) yang dapat digeser-geser bebas untuk membuka menu <em>PENGATURAN</em>: edit nama lengkap, pasang foto profil dari galeri, reset PIN password 4 angka, dan keluar dari profil.
           </li>
           <li>
-            <strong>2. Tombol Bulat Melayang &amp; Menu PENGATURAN Profil (v2.3.3)</strong>
-            Saat sudah masuk ke profil, muncul tombol bulat melayang yang dapat digeser-geser bebas untuk membuka menu <em>PENGATURAN</em>: ubah nama, pasang/crop foto profil dari galeri, reset PIN password, dan keluar dari profil.
+            <strong>2. Fitur Crop Foto Profil Custom (Presisi 1:1)</strong>
+            Kini saat memilih foto dari galeri, tersedia layar penyesuaian <em>crop</em> (geser posisi) dan <em>zoom</em> manual seperti di media sosial sebelum foto dipasang ke profil dan podium peringkat.
           </li>
           <li>
-            <strong>3. Perapihan &amp; Penyesuaian Tabel JADWAL PSAS 2026 (v2.3.2)</strong>
-            Setiap sesi waktu kini sejajar lurus dengan mata ujiannya, bebas patah baris pada jam, dan mendukung geser kanan–kiri yang nyaman di layar ponsel.
-          </li>
-          <li>
-            <strong>4. Aktivasi Menu &amp; Bank Soal SOSIOLOGI</strong>
-            Menu <em>Kisi-Kisi Resmi Ujian</em> dan <em>Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) telah aktif dengan pembahasan lengkap.
+            <strong>3. Perapihan Tabel JADWAL PSAS 2026 &amp; Bank Soal Sosiologi</strong>
+            Setiap sesi waktu pada jadwal ujian sejajar rapi dan mendukung geser kanan–kiri di layar ponsel, serta telah aktifnya Kisi-Kisi dan Latihan Soal Tryout mata pelajaran Sosiologi.
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -1511,7 +1505,7 @@
     };
 
     const APP_VERSION = "2.3.3";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v233_rev2";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v233_crop";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2234,179 +2228,156 @@
       });
     }
 
-    /* =========================================================================
-       CUSTOM CROPPER INTERAKTIF (GESER & ZOOM SEPERTI WA / IG / GAME)
-       ========================================================================= */
+    // State & Controller untuk Modal Crop Foto Profil Custom (Geser & Zoom 1:1)
     const cropState = {
       img: null,
-      scale: 1,
-      minScale: 1,
+      baseScale: 1,
+      zoom: 1,
       offsetX: 0,
       offsetY: 0,
-      dragging: false,
-      lastX: 0,
-      lastY: 0,
-      stageSize: 260
+      isDragging: false,
+      dragStartX: 0,
+      dragStartY: 0,
+      startOffsetX: 0,
+      startOffsetY: 0,
+      initialized: false
     };
-
-    function openCropModalWithFile(file) {
-      const reader = new FileReader();
-      reader.onload = (ev) => {
-        const img = new Image();
-        img.onload = () => {
-          cropState.img = img;
-          const stage = cropState.stageSize;
-          // Skala dasar agar gambar menutupi seluruh area lingkaran 260x260
-          cropState.minScale = Math.max(stage / img.width, stage / img.height);
-          cropState.scale = cropState.minScale;
-          cropState.offsetX = (stage - img.width * cropState.scale) / 2;
-          cropState.offsetY = (stage - img.height * cropState.scale) / 2;
-
-          const slider = document.getElementById("cropZoomSlider");
-          const zoomLabel = document.getElementById("cropZoomLabel");
-          if (slider) slider.value = "1";
-          if (zoomLabel) zoomLabel.textContent = "1.0x";
-
-          drawCropPreview();
-          const modal = document.getElementById("cropModal");
-          if (modal) modal.classList.remove("hidden");
-        };
-        img.onerror = () => alert("Gagal memuat gambar dari galeri.");
-        img.src = ev.target.result;
-      };
-      reader.onerror = () => alert("Gagal membaca file foto.");
-      reader.readAsDataURL(file);
-    }
 
     function clampCropOffsets() {
       if (!cropState.img) return;
-      const stage = cropState.stageSize;
-      const drawnW = cropState.img.width * cropState.scale;
-      const drawnH = cropState.img.height * cropState.scale;
-
-      // Pastikan tepi gambar tidak masuk ke dalam area lingkaran crop
-      const minX = stage - drawnW;
-      const maxX = 0;
-      const minY = stage - drawnH;
-      const maxY = 0;
-
-      cropState.offsetX = Math.min(Math.max(cropState.offsetX, minX), maxX);
-      cropState.offsetY = Math.min(Math.max(cropState.offsetY, minY), maxY);
+      const viewSize = 240;
+      const totalScale = cropState.baseScale * cropState.zoom;
+      const drawW = cropState.img.width * totalScale;
+      const drawH = cropState.img.height * totalScale;
+      const maxOffsetX = Math.max(0, (drawW - viewSize) / 2);
+      const maxOffsetY = Math.max(0, (drawH - viewSize) / 2);
+      cropState.offsetX = Math.min(maxOffsetX, Math.max(-maxOffsetX, cropState.offsetX));
+      cropState.offsetY = Math.min(maxOffsetY, Math.max(-maxOffsetY, cropState.offsetY));
     }
 
     function drawCropPreview() {
       const canvas = document.getElementById("cropCanvas");
       if (!canvas || !cropState.img) return;
       const ctx = canvas.getContext("2d");
-      const stage = cropState.stageSize;
+      const viewSize = 240;
+      ctx.clearRect(0, 0, viewSize, viewSize);
+      ctx.fillStyle = "#0f172a";
+      ctx.fillRect(0, 0, viewSize, viewSize);
 
       clampCropOffsets();
-      ctx.clearRect(0, 0, stage, stage);
-      ctx.fillStyle = "#0f172a";
-      ctx.fillRect(0, 0, stage, stage);
+      const totalScale = cropState.baseScale * cropState.zoom;
+      const drawW = cropState.img.width * totalScale;
+      const drawH = cropState.img.height * totalScale;
+      const dx = (viewSize - drawW) / 2 + cropState.offsetX;
+      const dy = (viewSize - drawH) / 2 + cropState.offsetY;
 
-      const drawnW = cropState.img.width * cropState.scale;
-      const drawnH = cropState.img.height * cropState.scale;
-      ctx.drawImage(cropState.img, cropState.offsetX, cropState.offsetY, drawnW, drawnH);
+      ctx.drawImage(cropState.img, dx, dy, drawW, drawH);
     }
 
-    function initCropStageEvents() {
-      const wrap = document.getElementById("cropStageWrap");
-      if (!wrap) return;
+    function initCropInteractiveEvents() {
+      if (cropState.initialized) return;
+      const viewport = document.getElementById("cropViewport");
+      const slider = document.getElementById("cropZoomSlider");
+      if (!viewport || !slider) return;
 
-      wrap.addEventListener("pointerdown", (e) => {
+      viewport.addEventListener("pointerdown", (e) => {
         if (!cropState.img) return;
-        cropState.dragging = true;
-        cropState.lastX = e.clientX;
-        cropState.lastY = e.clientY;
-        wrap.setPointerCapture(e.pointerId);
+        cropState.isDragging = true;
+        cropState.dragStartX = e.clientX;
+        cropState.dragStartY = e.clientY;
+        cropState.startOffsetX = cropState.offsetX;
+        cropState.startOffsetY = cropState.offsetY;
+        viewport.setPointerCapture(e.pointerId);
       });
 
-      wrap.addEventListener("pointermove", (e) => {
-        if (!cropState.dragging || !cropState.img) return;
-        const dx = e.clientX - cropState.lastX;
-        const dy = e.clientY - cropState.lastY;
-        cropState.lastX = e.clientX;
-        cropState.lastY = e.clientY;
-        cropState.offsetX += dx;
-        cropState.offsetY += dy;
+      viewport.addEventListener("pointermove", (e) => {
+        if (!cropState.isDragging || !cropState.img) return;
+        const dx = e.clientX - cropState.dragStartX;
+        const dy = e.clientY - cropState.dragStartY;
+        cropState.offsetX = cropState.startOffsetX + dx;
+        cropState.offsetY = cropState.startOffsetY + dy;
         drawCropPreview();
       });
 
-      const endDrag = (e) => {
-        if (!cropState.dragging) return;
-        cropState.dragging = false;
-        try { wrap.releasePointerCapture(e.pointerId); } catch (_) {}
+      const stopDrag = (e) => {
+        if (!cropState.isDragging) return;
+        cropState.isDragging = false;
+        try { viewport.releasePointerCapture(e.pointerId); } catch (_) {}
       };
-      wrap.addEventListener("pointerup", endDrag);
-      wrap.addEventListener("pointercancel", () => { cropState.dragging = false; });
+      viewport.addEventListener("pointerup", stopDrag);
+      viewport.addEventListener("pointercancel", () => { cropState.isDragging = false; });
+
+      slider.addEventListener("input", () => {
+        cropState.zoom = parseFloat(slider.value) || 1;
+        drawCropPreview();
+      });
+
+      cropState.initialized = true;
     }
 
-    window.onCropZoomChange = function(zoomVal) {
-      if (!cropState.img) return;
-      const mult = parseFloat(zoomVal) || 1;
-      const zoomLabel = document.getElementById("cropZoomLabel");
-      if (zoomLabel) zoomLabel.textContent = mult.toFixed(1) + "x";
+    function openPhotoCropModal(img) {
+      initCropInteractiveEvents();
+      const viewSize = 240;
+      cropState.img = img;
+      // Skala dasar agar sisi terpendek foto pas memenuhi kotak 240x240
+      cropState.baseScale = Math.max(viewSize / img.width, viewSize / img.height);
+      cropState.zoom = 1;
+      cropState.offsetX = 0;
+      cropState.offsetY = 0;
 
-      const stage = cropState.stageSize;
-      const center = stage / 2;
-      const oldScale = cropState.scale;
-      const newScale = cropState.minScale * mult;
+      const slider = document.getElementById("cropZoomSlider");
+      if (slider) slider.value = "1";
 
-      // Pertahankan titik tengah gambar saat di-zoom
-      const imgCenterX = (center - cropState.offsetX) / oldScale;
-      const imgCenterY = (center - cropState.offsetY) / oldScale;
-
-      cropState.scale = newScale;
-      cropState.offsetX = center - imgCenterX * newScale;
-      cropState.offsetY = center - imgCenterY * newScale;
-
+      const modal = document.getElementById("photoCropModal");
+      if (modal) modal.classList.remove("hidden");
       drawCropPreview();
-    };
+    }
 
-    window.closeCropModal = function() {
-      const modal = document.getElementById("cropModal");
+    window.closePhotoCropModal = function() {
+      const modal = document.getElementById("photoCropModal");
       if (modal) modal.classList.add("hidden");
       cropState.img = null;
     };
 
-    window.applyAndSaveCroppedPhoto = async function() {
+    window.confirmCustomCropPhoto = async function() {
       if (!activeUser || !cropState.img) return;
 
-      // Render hasil crop akhir ke ukuran avatar 200x200 px
-      const outSize = 200;
-      const ratio = outSize / cropState.stageSize;
+      const viewSize = 240;
+      const outSize = 180;
       const outCanvas = document.createElement("canvas");
       outCanvas.width = outSize;
       outCanvas.height = outSize;
-      const ctx = outCanvas.getContext("2d");
+      const outCtx = outCanvas.getContext("2d");
 
-      const drawnW = cropState.img.width * cropState.scale * ratio;
-      const drawnH = cropState.img.height * cropState.scale * ratio;
-      const dx = cropState.offsetX * ratio;
-      const dy = cropState.offsetY * ratio;
+      clampCropOffsets();
+      const totalScale = cropState.baseScale * cropState.zoom;
+      const drawW = cropState.img.width * totalScale;
+      const drawH = cropState.img.height * totalScale;
+      const dx = (viewSize - drawW) / 2 + cropState.offsetX;
+      const dy = (viewSize - drawH) / 2 + cropState.offsetY;
 
-      ctx.drawImage(cropState.img, dx, dy, drawnW, drawnH);
-      const croppedDataUrl = outCanvas.toDataURL("image/jpeg", 0.82);
+      const ratio = outSize / viewSize;
+      outCtx.drawImage(cropState.img, dx * ratio, dy * ratio, drawW * ratio, drawH * ratio);
 
-      closeCropModal();
-
-      const uid = activeUser.id;
-      if (!allUsers[uid]) {
-        allUsers[uid] = { name: activeUser.name, pin: "0000", createdAt: Date.now() };
-      }
-      allUsers[uid].photo = croppedDataUrl;
-      activeUser.photo = croppedDataUrl;
-
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
-
-      updateHeaderUI();
-      renderSettingsView();
-      renderExistingProfiles();
+      const dataUrl = outCanvas.toDataURL("image/jpeg", 0.80);
+      closePhotoCropModal();
 
       try {
-        await update(ref(db, "students/" + uid), { photo: croppedDataUrl });
+        const uid = activeUser.id;
+        if (!allUsers[uid]) {
+          allUsers[uid] = { name: activeUser.name, pin: "0000", createdAt: Date.now() };
+        }
+        allUsers[uid].photo = dataUrl;
+        activeUser.photo = dataUrl;
+
+        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+
+        updateHeaderUI();
+        renderSettingsView();
+        renderExistingProfiles();
+
+        await update(ref(db, "students/" + uid), { photo: dataUrl });
         alert("Foto profil berhasil disesuaikan dan disimpan!");
       } catch (err) {
         console.warn("Upload foto profil:", err);
@@ -2425,8 +2396,17 @@
         return;
       }
 
-      // Buka menu custom crop terlebih dahulu sebelum dipasang
-      openCropModalWithFile(file);
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          openPhotoCropModal(img);
+        };
+        img.onerror = () => alert("Gagal memuat gambar dari galeri.");
+        img.src = ev.target.result;
+      };
+      reader.onerror = () => alert("Gagal membaca file foto.");
+      reader.readAsDataURL(file);
       event.target.value = "";
     };
 
@@ -3587,10 +3567,9 @@
     });
 
     initDraggableSettingsButton();
-    initCropStageEvents();
     updateHeaderUI();
     checkAutosaveBanner();
     checkAutoUpdateNotification();
   </script>
 </body>
-</html>
+          </html>
