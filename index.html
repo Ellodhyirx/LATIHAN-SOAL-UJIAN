@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.2.0)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3beta)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -151,6 +151,294 @@
     .diff-pills { display: flex; flex-wrap: wrap; gap: 6px; }
     .diff-pill { border: 1px solid var(--border); background: #f8fafc; color: var(--text); padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; }
     .diff-pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    /* ============================================================
+       v2.3beta: PODIUM TOP 3 + CAROUSEL 10 BESAR & SUB-MENU MAPEL
+       ============================================================ */
+    .ranking-top-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .ranking-top-title { font-size: 17px; font-weight: 900; color: #fff; letter-spacing: -0.3px; }
+    .podium-wrapper { margin-bottom: 16px; }
+    .podium-hint { font-size: 11px; color: #cbd5e1; text-align: center; margin-bottom: 8px; font-weight: 600; }
+    .podium-carousel {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 12px 6px 14px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .podium-carousel::-webkit-scrollbar { display: none; }
+    .podium-slot {
+      flex: 0 0 calc((100% - 20px) / 3);
+      min-width: 104px;
+      scroll-snap-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 12px 8px 10px;
+      backdrop-filter: blur(6px);
+      transition: transform 0.2s ease;
+    }
+    .podium-slot.rank-1 {
+      flex: 0 0 calc((100% - 14px) / 2.65);
+      min-width: 122px;
+      background: linear-gradient(180deg, rgba(251, 191, 36, 0.28), rgba(200, 90, 50, 0.25));
+      border: 2px solid #fbbf24;
+      padding: 16px 10px 13px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+    }
+    .podium-slot.rank-2 {
+      background: linear-gradient(180deg, rgba(226, 232, 240, 0.2), rgba(255, 255, 255, 0.07));
+      border-color: #cbd5e1;
+    }
+    .podium-slot.rank-3 {
+      background: linear-gradient(180deg, rgba(251, 146, 60, 0.2), rgba(255, 255, 255, 0.07));
+      border-color: #fdba74;
+    }
+    .podium-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 19px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      margin-bottom: 8px;
+      border: 2px solid rgba(255,255,255,0.45);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.22);
+      position: relative;
+    }
+    .podium-slot.rank-1 .podium-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 19px;
+      font-size: 25px;
+      background: linear-gradient(135deg, #f59e0b, #C85A32);
+      border: 2.5px solid #fde68a;
+    }
+    .podium-slot.rank-2 .podium-avatar { background: linear-gradient(135deg, #64748b, #334155); }
+    .podium-slot.rank-3 .podium-avatar { background: linear-gradient(135deg, #d97706, #9a3412); }
+    .crown-icon {
+      position: absolute;
+      top: -13px;
+      font-size: 15px;
+      filter: drop-shadow(0 2px 3px rgba(0,0,0,0.4));
+    }
+    .podium-name {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.25;
+      max-width: 100%;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 6px;
+      min-height: 31px;
+    }
+    .podium-slot.rank-1 .podium-name {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: #fef3c7;
+      min-height: 36px;
+    }
+    .podium-badge {
+      font-size: 9.5px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      white-space: nowrap;
+    }
+    .podium-slot.rank-1 .podium-badge {
+      font-size: 10.5px;
+      padding: 4px 10px;
+      background: #fbbf24;
+      color: #1B2A4A;
+    }
+    .podium-slot.rank-2 .podium-badge { background: #e2e8f0; color: #1e293b; }
+    .podium-slot.rank-3 .podium-badge { background: #fed7aa; color: #7c2d12; }
+    .podium-score-mini {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-top: 5px;
+    }
+    .podium-slot.rank-1 .podium-score-mini { color: #fde68a; font-weight: 800; }
+
+    /* Sub-menu Grid 2 Kolom Mata Pelajaran di dalam Tab 30 / 40 / 50 */
+    .rank-subj-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .rank-subj-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 11px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      transition: all 0.15s ease;
+      color: var(--text);
+    }
+    .rank-subj-card:hover {
+      border-color: var(--primary);
+      background: #fffbeb;
+      transform: translateY(-1px);
+    }
+    .rank-subj-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .rank-subj-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .rank-subj-count {
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--muted);
+    }
+    .rank-subj-count.has-data {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+    .rank-subj-name {
+      font-size: 12.2px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text);
+    }
+    .rank-sub-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+    .rank-sub-header-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    /* ============================================================
+       v2.3beta: POP-UP NOTIFIKASI PEMBARUAN (WHAT'S NEW MODAL)
+       ============================================================ */
+    .update-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      animation: fadeInModal 0.22s ease;
+    }
+    @keyframes fadeInModal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .update-modal-card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 22px;
+      border: 1.5px solid var(--border);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.38);
+      overflow: hidden;
+      animation: popCard 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes popCard {
+      from { transform: translateY(14px) scale(0.96); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .update-modal-banner {
+      background: linear-gradient(135deg, #1B2A4A, #C85A32);
+      color: #fff;
+      padding: 18px 20px;
+    }
+    .update-ver-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fde68a;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      letter-spacing: 0.4px;
+    }
+    .update-modal-banner h3 {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+    .update-modal-body {
+      padding: 16px 20px 18px;
+      max-height: 58vh;
+      overflow-y: auto;
+    }
+    .update-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .update-list li {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.8px;
+      color: #334155;
+      line-height: 1.45;
+    }
+    .update-list li strong {
+      display: block;
+      color: var(--text);
+      font-size: 13.2px;
+      margin-bottom: 2px;
+    }
 
     /* Versi di pojok kanan bawah seperti game */
     .ver-badge-corner { position: fixed; bottom: 8px; right: 12px; z-index: 99; background: rgba(0,0,0,0.35); backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.15); color: #cbd5e1; font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 6px; cursor: pointer; }
@@ -545,26 +833,67 @@
       <div id="historyList"></div>
     </section>
 
-    <!-- VIEW RANKING -->
-    <section id="viewRanking" class="panel hidden">
-      <div class="panel-header">
-        <h2 class="panel-title">Data Murid &amp; Peringkat</h2>
+    <!-- VIEW RANKING (v2.3beta: Podium Top 3 / 10 Besar di atas kotak putih + Filter Mapel 2 Kolom) -->
+    <section id="viewRanking" class="hidden">
+      <div class="ranking-top-header">
+        <h2 class="ranking-top-title">Data Murid &amp; Peringkat</h2>
         <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
 
-      <div class="tabs">
-        <button class="tab-btn active" id="rk30" onclick="switchRankTab(30)">Ranking 30 Soal</button>
-        <button class="tab-btn" id="rk40" onclick="switchRankTab(40)">Ranking 40 Soal</button>
-        <button class="tab-btn" id="rk50" onclick="switchRankTab(50)">Ranking 50 Soal</button>
+      <!-- Podium 3 Besar (Peringkat 1 di Tengah) + Geser Kanan-Kiri 10 Besar -->
+      <div class="podium-wrapper">
+        <div class="podium-hint">&larr; Geser kanan / kiri untuk melihat 10 Besar Akumulasi Nilai &rarr;</div>
+        <div class="podium-carousel" id="podiumCarousel"></div>
       </div>
 
-      <div id="rankingList"></div>
+      <!-- Kotak Putih Utama Data Murid & Peringkat Per Paket / Mapel -->
+      <div class="panel">
+        <div class="tabs">
+          <button class="tab-btn active" id="rk_all" onclick="switchRankTab('all')">Data Murid</button>
+          <button class="tab-btn" id="rk_30" onclick="switchRankTab(30)">30 Soal</button>
+          <button class="tab-btn" id="rk_40" onclick="switchRankTab(40)">40 Soal</button>
+          <button class="tab-btn" id="rk_50" onclick="switchRankTab(50)">50 Soal</button>
+        </div>
+
+        <div id="rankingList"></div>
+      </div>
     </section>
   </div>
 
+  <!-- Pop-up Notifikasi Pembaruan Aplikasi (Muncul otomatis tiap ada versi baru) -->
+  <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
+    <div class="update-modal-card">
+      <div class="update-modal-banner">
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3beta</span>
+        <h3>Apa yang Baru di Versi Ini?</h3>
+      </div>
+      <div class="update-modal-body">
+        <ul class="update-list">
+          <li>
+            <strong>1. Podium 3 Besar &amp; Carousel 10 Besar</strong>
+            Peringkat 1 tampil lebih besar di posisi tengah pada bagian atas menu Data Murid &amp; Peringkat, serta dapat digeser kanan–kiri hingga 10 besar.
+          </li>
+          <li>
+            <strong>2. Perhitungan Akumulasi Rata-Rata Lintas Mapel</strong>
+            Nilai per paket &amp; mapel dihitung rata-ratanya terlebih dahulu agar tidak ganda, lalu dijumlahkan lintas seluruh mata pelajaran yang dikerjakan.
+          </li>
+          <li>
+            <strong>3. Tab Data Murid &amp; Filter Mata Pelajaran 2 Kolom</strong>
+            Tab baru <em>Data Murid</em> menampilkan seluruh siswa terdaftar, serta sub-menu 15 mata pelajaran tersusun 2 kolom pada kategori 30, 40, dan 50 soal.
+          </li>
+          <li>
+            <strong>4. Validasi Pengerjaan Full 30 / 40 / 50 Soal</strong>
+            Hanya sesi pengerjaan dengan jumlah soal penuh (tepat 30, 40, atau 50 soal) yang dihitung ke dalam papan peringkat resmi.
+          </li>
+        </ul>
+        <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Versi di pojok kanan bawah seperti game -->
-  <div class="ver-badge-corner" onclick="checkUpdate()" title="Versi Aplikasi">
-    v2.2.0
+  <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
+    v2.3beta
   </div>
 
   <script type="module">
@@ -624,8 +953,6 @@
       );
     }
 
-
-
     let currentSubject = "bindo";
     let selectedDifficultyMode = "all";
 
@@ -646,23 +973,26 @@
       showView("viewSubjects");
     };
 
-    const SUBJECT_LABELS = {
-      bindo: "BAHASA INDONESIA",
-      bingwajib: "BAHASA INGGRIS WAJIB",
-      matematika: "MATEMATIKA",
-      paibp: "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI",
-      sosiologi: "SOSIOLOGI",
-      ekonomi: "EKONOMI",
-      kewirausahaan: "KEWIRAUSAHAAN",
-      geografi: "GEOGRAFI",
-      sejarah: "SEJARAH",
-      informatika: "INFORMATIKA",
-      pancasila: "PENDIDIKAN PANCASILA",
-      pjok: "PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN",
-      senibudaya: "SENI BUDAYA",
-      bahasajawa: "BAHASA JAWA",
-      bing: "BAHASA INGGRIS TINGKAT LANJUT"
-    };
+    // Urutan resmi 15 mata pelajaran sesuai menu Pilih Mata Pelajaran
+    const SUBJECT_LIST_ORDERED = [
+      { key: "bindo", label: "BAHASA INDONESIA", shortLabel: "Bahasa Indonesia", icon: "&#128213;" },
+      { key: "bingwajib", label: "BAHASA INGGRIS WAJIB", shortLabel: "Bahasa Inggris Wajib", icon: "&#127760;" },
+      { key: "matematika", label: "MATEMATIKA", shortLabel: "Matematika", icon: "&#128208;" },
+      { key: "paibp", label: "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI", shortLabel: "PAIBP", icon: "&#128214;" },
+      { key: "sosiologi", label: "SOSIOLOGI", shortLabel: "Sosiologi", icon: "&#128101;" },
+      { key: "ekonomi", label: "EKONOMI", shortLabel: "Ekonomi", icon: "&#128181;" },
+      { key: "kewirausahaan", label: "KEWIRAUSAHAAN", shortLabel: "Kewirausahaan", icon: "&#128188;" },
+      { key: "geografi", label: "GEOGRAFI", shortLabel: "Geografi", icon: "&#127757;" },
+      { key: "sejarah", label: "SEJARAH", shortLabel: "Sejarah", icon: "&#127963;" },
+      { key: "informatika", label: "INFORMATIKA", shortLabel: "Informatika", icon: "&#128187;" },
+      { key: "pancasila", label: "PENDIDIKAN PANCASILA", shortLabel: "Pendidikan Pancasila", icon: "&#128220;" },
+      { key: "pjok", label: "PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN", shortLabel: "PJOK", icon: "&#9917;" },
+      { key: "senibudaya", label: "SENI BUDAYA", shortLabel: "Seni Budaya", icon: "&#127912;" },
+      { key: "bahasajawa", label: "BAHASA JAWA", shortLabel: "Bahasa Jawa", icon: "&#128220;" },
+      { key: "bing", label: "BAHASA INGGRIS TINGKAT LANJUT", shortLabel: "B. Inggris Tingkat Lanjut", icon: "&#128218;" }
+    ];
+
+    const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
     const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika"]);
 
@@ -716,7 +1046,8 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.2.0";
+    const APP_VERSION = "2.3beta";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -727,7 +1058,8 @@
     let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
     let pendingActionAfterAuth = "modeSelect";
     let selectedLoginUserId = null;
-    let currentRankPackage = 30;
+    let currentRankTab = "all"; // 'all' (Data Murid), 30, 40, atau 50
+    let selectedRankSubject = null; // null = daftar 15 mapel 2 kolom; string = daftar peringkat mapel tsb
     let lastCompletedAttempt = null;
 
     let activeQuiz = null;
@@ -756,13 +1088,20 @@
         allUsers = snapshot.val();
         localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
         renderExistingProfiles();
+        if (!document.getElementById("viewRanking").classList.contains("hidden")) {
+          renderPodiumTop10();
+          renderRankingContent();
+        }
       }
     });
 
     onValue(ref(db, "attempts"), (snapshot) => {
       allScores = snapshot.exists() ? snapshot.val() : {};
       localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
-      if (!document.getElementById("viewRanking").classList.contains("hidden")) renderRanking(currentRankPackage);
+      if (!document.getElementById("viewRanking").classList.contains("hidden")) {
+        renderPodiumTop10();
+        renderRankingContent();
+      }
       if (!document.getElementById("viewHistory").classList.contains("hidden")) renderHistory();
     });
 
@@ -1208,9 +1547,24 @@
       if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Masuk Profil";
     }
 
-    window.checkUpdate = function() {
-      alert("Aplikasi sudah menggunakan versi terbaru (v" + APP_VERSION + ").");
+    // Pop-up Notifikasi Pembaruan Otomatis & Manual
+    window.showUpdateModal = function() {
+      const modal = document.getElementById("updateModal");
+      if (modal) modal.classList.remove("hidden");
     };
+
+    window.closeUpdateModal = function() {
+      const modal = document.getElementById("updateModal");
+      if (modal) modal.classList.add("hidden");
+      localStorage.setItem(LS_SEEN_VERSION_KEY, APP_VERSION);
+    };
+
+    function checkAutoUpdateNotification() {
+      const seenVer = localStorage.getItem(LS_SEEN_VERSION_KEY);
+      if (seenVer !== APP_VERSION) {
+        showUpdateModal();
+      }
+    }
 
     window.openAuthModal = function(intent) {
       pendingActionAfterAuth = intent;
@@ -1736,24 +2090,8 @@
     };
 
     function getSubjectBadgeName(subj) {
-      const badges = {
-        bindo: "B. Indonesia",
-        bingwajib: "B. Inggris Wajib",
-        matematika: "Matematika",
-        paibp: "PAIBP",
-        sosiologi: "Sosiologi",
-        ekonomi: "Ekonomi",
-        kewirausahaan: "Kewirausahaan",
-        geografi: "Geografi",
-        sejarah: "Sejarah",
-        informatika: "Informatika",
-        pancasila: "Pancasila",
-        pjok: "PJOK",
-        senibudaya: "Seni Budaya",
-        bahasajawa: "Bahasa Jawa",
-        bing: "B. Inggris Lanjut"
-      };
-      return badges[subj] || "B. Inggris Lanjut";
+      const found = SUBJECT_LIST_ORDERED.find(s => s.key === subj);
+      return found ? found.shortLabel : "B. Inggris Tingkat Lanjut";
     }
 
     window.openHistoryView = function() {
@@ -1840,52 +2178,360 @@
       if (record && activeUser && record.userId === activeUser.id) displayResultScreen(record);
     };
 
-    window.openRankingView = function() {
-      switchRankTab(currentRankPackage);
-      showView("viewRanking");
-    };
+    /* =========================================================================
+       v2.3beta: LOGIKA PERHITUNGAN & TAMPILAN DATA MURID & PERINGKAT
+       ========================================================================= */
 
-    window.switchRankTab = function(pkgSize) {
-      currentRankPackage = pkgSize;
-      [30, 40, 50].forEach(sz => document.getElementById("rk" + sz).classList.toggle("active", sz === pkgSize));
-      renderRanking(pkgSize);
-    };
+    // Hanya paket full 30, 40, atau 50 soal yang valid dihitung di Peringkat
+    const VALID_FULL_PACKAGES = new Set([30, 40, 50]);
 
-    function renderRanking(pkgSize) {
-      const attempts = Object.values(allScores || {}).filter(a => Number(a.packageSize) === pkgSize);
-      const bestByStudent = {};
-      attempts.forEach(att => {
-        const existing = bestByStudent[att.userId];
-        if (!existing || att.score > existing.score || (att.score === existing.score && att.durationSeconds < existing.durationSeconds)) {
-          bestByStudent[att.userId] = att;
-        }
+    function isValidFullAttempt(att) {
+      if (!att || !att.userId) return false;
+      const pkg = Number(att.packageSize);
+      const totalQ = Number(att.totalQuestions || pkg);
+      return VALID_FULL_PACKAGES.has(pkg) && totalQ === pkg;
+    }
+
+    // Hitung skor akumulasi rata-rata lintas mata pelajaran untuk setiap siswa terdaftar
+    function computeOverallStudentLeaderboard() {
+      const studentMap = {};
+
+      // 1. Masukkan seluruh profil siswa terdaftar dari `students`
+      Object.entries(allUsers || {}).forEach(([uid, u]) => {
+        studentMap[uid] = {
+          userId: uid,
+          userName: u.name || "Murid",
+          createdAt: u.createdAt || 0,
+          subjectBuckets: {}, // { subjectKey: { 30: [scores], 40: [scores], 50: [scores] } }
+          totalAttempts: 0,
+          totalDuration: 0
+        };
       });
-      const ranked = Object.values(bestByStudent).sort((a, b) => b.score !== a.score ? b.score - a.score : a.durationSeconds - b.durationSeconds);
-      const listEl = document.getElementById("rankingList");
 
-      if (ranked.length === 0) {
-        listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada data nilai untuk kategori <b>${pkgSize} Soal</b>.</div>`;
+      // 2. Kumpulkan seluruh riwayat pengerjaan valid (full 30, 40, atau 50 soal)
+      Object.values(allScores || {}).forEach(att => {
+        if (!isValidFullAttempt(att)) return;
+        const uid = att.userId;
+        if (!studentMap[uid]) {
+          studentMap[uid] = {
+            userId: uid,
+            userName: att.userName || "Murid",
+            createdAt: 0,
+            subjectBuckets: {},
+            totalAttempts: 0,
+            totalDuration: 0
+          };
+        }
+        const subj = att.subject || "bing";
+        const pkg = Number(att.packageSize);
+
+        if (!studentMap[uid].subjectBuckets[subj]) {
+          studentMap[uid].subjectBuckets[subj] = {};
+        }
+        if (!studentMap[uid].subjectBuckets[subj][pkg]) {
+          studentMap[uid].subjectBuckets[subj][pkg] = [];
+        }
+        studentMap[uid].subjectBuckets[subj][pkg].push(Number(att.score) || 0);
+        studentMap[uid].totalAttempts += 1;
+        studentMap[uid].totalDuration += Number(att.durationSeconds) || 0;
+      });
+
+      // 3. Terapkan rumus berjenjang sesuai spesifikasi:
+      //    - Jika dalam 1 mapel & 1 tipe paket (misal Mat 30) dikerjakan > 1 kali -> dirata-rata dulu
+      //    - Rata-rata paket (30, 40, 50) yang dikerjakan di mapel tsb -> dirata-rata menjadi Nilai Rata-rata Mapel
+      //    - Seluruh Nilai Rata-rata Mapel dijumlahkan -> Total Akumulasi Peringkat
+      const results = Object.values(studentMap).map(stu => {
+        const subjectEntries = Object.entries(stu.subjectBuckets);
+        let totalAccumulatedScore = 0;
+        const subjectDetails = [];
+
+        subjectEntries.forEach(([subjKey, pkgObj]) => {
+          const pkgAverages = [];
+          [30, 40, 50].forEach(pkgSize => {
+            const scoresArr = pkgObj[pkgSize];
+            if (Array.isArray(scoresArr) && scoresArr.length > 0) {
+              const sumPkg = scoresArr.reduce((acc, v) => acc + v, 0);
+              const avgPkg = sumPkg / scoresArr.length;
+              pkgAverages.push(avgPkg);
+            }
+          });
+
+          if (pkgAverages.length > 0) {
+            const sumSubject = pkgAverages.reduce((acc, v) => acc + v, 0);
+            const avgSubject = sumSubject / pkgAverages.length;
+            totalAccumulatedScore += avgSubject;
+            subjectDetails.push({
+              subject: subjKey,
+              avgScore: avgSubject
+            });
+          }
+        });
+
+        return {
+          userId: stu.userId,
+          userName: stu.userName,
+          totalScore: Number(totalAccumulatedScore.toFixed(2)),
+          subjectCount: subjectDetails.length,
+          totalAttempts: stu.totalAttempts,
+          totalDuration: stu.totalDuration,
+          subjectDetails
+        };
+      });
+
+      // Urutkan dari Total Skor Akumulasi tertinggi -> jumlah mapel terbanyak -> waktu tercepat -> nama
+      results.sort((a, b) => {
+        if (b.totalScore !== a.totalScore) return b.totalScore - a.totalScore;
+        if (b.subjectCount !== a.subjectCount) return b.subjectCount - a.subjectCount;
+        if (a.totalAttempts > 0 && b.totalAttempts > 0 && a.totalDuration !== b.totalDuration) {
+          return a.totalDuration - b.totalDuration;
+        }
+        return a.userName.localeCompare(b.userName, "id");
+      });
+
+      return results;
+    }
+
+    // Hitung peringkat untuk 1 Mapel & 1 Kategori Paket (30 / 40 / 50) -> rata-rata per profil agar tidak double
+    function computeSubjectPackageLeaderboard(pkgSize, subjectKey) {
+      const byStudent = {};
+
+      Object.values(allScores || {}).forEach(att => {
+        if (!isValidFullAttempt(att)) return;
+        if (Number(att.packageSize) !== Number(pkgSize)) return;
+        const attSubj = att.subject || "bing";
+        if (attSubj !== subjectKey) return;
+
+        const uid = att.userId;
+        if (!byStudent[uid]) {
+          byStudent[uid] = {
+            userId: uid,
+            userName: (allUsers[uid] && allUsers[uid].name) || att.userName || "Murid",
+            scores: [],
+            durations: [],
+            correctCounts: []
+          };
+        }
+        byStudent[uid].scores.push(Number(att.score) || 0);
+        byStudent[uid].durations.push(Number(att.durationSeconds) || 0);
+        byStudent[uid].correctCounts.push(Number(att.correctCount) || 0);
+      });
+
+      const ranked = Object.values(byStudent).map(st => {
+        const count = st.scores.length;
+        const avgScore = st.scores.reduce((a, b) => a + b, 0) / count;
+        const avgDuration = Math.round(st.durations.reduce((a, b) => a + b, 0) / count);
+        const avgCorrect = st.correctCounts.reduce((a, b) => a + b, 0) / count;
+
+        return {
+          userId: st.userId,
+          userName: st.userName,
+          avgScore: Number(avgScore.toFixed(2)),
+          attemptCount: count,
+          avgDuration,
+          avgCorrect: Number(avgCorrect.toFixed(1)),
+          totalQuestions: Number(pkgSize)
+        };
+      });
+
+      ranked.sort((a, b) => {
+        if (b.avgScore !== a.avgScore) return b.avgScore - a.avgScore;
+        return a.avgDuration - b.avgDuration;
+      });
+
+      return ranked;
+    }
+
+    // Render Podium Top 3 (Peringkat 1 di Tengah & Lebih Besar) + Carousel Geser Kanan-Kiri hingga 10 Besar
+    function renderPodiumTop10() {
+      const container = document.getElementById("podiumCarousel");
+      if (!container) return;
+
+      const leaderboard = computeOverallStudentLeaderboard();
+      const top10 = leaderboard.slice(0, 10);
+
+      if (top10.length === 0) {
+        container.innerHTML = `<div style="width:100%; text-align:center; padding:18px; color:#cbd5e1; font-size:13px;">Belum ada data murid terdaftar.</div>`;
         return;
       }
 
-      listEl.innerHTML = ranked.map((r, idx) => {
-        const subjBadge = getSubjectBadgeName(r.subject);
+      // Susunan awal saat masuk menu: Peringkat 2 (kiri), Peringkat 1 (tengah, lebih besar), Peringkat 3 (kanan), diikuti 4..10
+      const orderedCards = [];
+      if (top10.length >= 2) orderedCards.push({ ...top10[1], rank: 2 });
+      if (top10.length >= 1) orderedCards.push({ ...top10[0], rank: 1 });
+      if (top10.length >= 3) orderedCards.push({ ...top10[2], rank: 3 });
+      for (let i = 3; i < top10.length; i++) {
+        orderedCards.push({ ...top10[i], rank: i + 1 });
+      }
+
+      container.innerHTML = orderedCards.map(item => {
+        const rankCls = item.rank === 1 ? "rank-1" : (item.rank === 2 ? "rank-2" : (item.rank === 3 ? "rank-3" : ""));
+        const initial = (item.userName || "M").trim().charAt(0).toUpperCase();
+        const crownHtml = item.rank === 1 ? `<span class="crown-icon">&#128081;</span>` : "";
         return `
-          <div class="rank-row">
-            <div style="display:flex; align-items:center; gap:11px;">
-              <div class="rank-num">${idx + 1}</div>
-              <div>
-                <div style="font-weight:800; font-size:14.5px;">${escapeHtml(r.userName)} <span style="font-size:11px; color:var(--accent);">(${subjBadge})</span></div>
-                <div style="font-size:12px; color:var(--muted);">Waktu: ${formatDuration(r.durationSeconds)}</div>
-              </div>
-            </div>
-            <div style="text-align:right;">
-              <div style="font-size:18px; font-weight:900; color:var(--text);">${r.score}</div>
-              <div style="font-size:11px; color:var(--muted);">${r.correctCount}/${r.totalQuestions} benar</div>
-            </div>
+          <div class="podium-slot ${rankCls}">
+            <div class="podium-avatar">${crownHtml}${escapeHtml(initial)}</div>
+            <div class="podium-name" title="${escapeHtml(item.userName)}">${escapeHtml(item.userName)}</div>
+            <div class="podium-badge">PERINGKAT ${item.rank}</div>
+            <div class="podium-score-mini">${item.totalScore.toFixed(2)} pts &bull; ${item.subjectCount} mapel</div>
           </div>
         `;
       }).join("");
+
+      // Pastikan posisi scroll awal tepat di awal (menampilkan 2 - 1 - 3 sejajar)
+      container.scrollLeft = 0;
+    }
+
+    window.openRankingView = function() {
+      selectedRankSubject = null;
+      renderPodiumTop10();
+      switchRankTab(currentRankTab);
+      showView("viewRanking");
+    };
+
+    window.switchRankTab = function(tabKey) {
+      currentRankTab = tabKey;
+      selectedRankSubject = null; // Reset pilihan mapel setiap pindah tab utama
+
+      ["all", 30, 40, 50].forEach(k => {
+        const btn = document.getElementById("rk_" + k);
+        if (btn) btn.classList.toggle("active", String(k) === String(tabKey));
+      });
+
+      renderRankingContent();
+    };
+
+    window.selectRankSubject = function(subjectKey) {
+      selectedRankSubject = subjectKey;
+      renderRankingContent();
+    };
+
+    window.backToRankSubjects = function() {
+      selectedRankSubject = null;
+      renderRankingContent();
+    };
+
+    function renderRankingContent() {
+      const listEl = document.getElementById("rankingList");
+      if (!listEl) return;
+
+      // MODE 1: TAB "DATA MURID" (Seluruh nama terdaftar diurutkan berdasarkan akumulasi nilai tertinggi)
+      if (currentRankTab === "all") {
+        const allRanked = computeOverallStudentLeaderboard();
+        if (allRanked.length === 0) {
+          listEl.innerHTML = `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">Belum ada murid terdaftar di database.</div>`;
+          return;
+        }
+
+        listEl.innerHTML = `
+          <div style="font-size:11.5px; color:var(--muted); margin-bottom:10px; font-weight:600;">
+            Menampilkan <strong>${allRanked.length}</strong> murid terdaftar berdasarkan akumulasi rata-rata lintas mata pelajaran:
+          </div>
+          ${allRanked.map((r, idx) => {
+            const subInfo = r.subjectCount > 0
+              ? `${r.subjectCount} Mapel &bull; ${r.totalAttempts}x Tryout`
+              : "Belum ada nilai paket full";
+            return `
+              <div class="rank-row">
+                <div style="display:flex; align-items:center; gap:11px; min-width:0;">
+                  <div class="rank-num">${idx + 1}</div>
+                  <div style="min-width:0;">
+                    <div style="font-weight:800; font-size:14.5px; word-break:break-word;">${escapeHtml(r.userName)}</div>
+                    <div style="font-size:12px; color:var(--muted);">${subInfo}</div>
+                  </div>
+                </div>
+                <div style="text-align:right; flex-shrink:0;">
+                  <div style="font-size:18px; font-weight:900; color:var(--text);">${r.totalScore.toFixed(2)}</div>
+                  <div style="font-size:10.5px; color:var(--muted); font-weight:700;">Total Poin</div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        `;
+        return;
+      }
+
+      // MODE 2: TAB 30 / 40 / 50 SOAL — BELUM MEMILIH MAPEL -> TAMPILKAN SUB-MENU 15 MAPEL (2 KOLOM)
+      const pkgSize = Number(currentRankTab);
+      if (!selectedRankSubject) {
+        // Hitung jumlah peserta unik per mapel pada kategori paket ini
+        const countBySubject = {};
+        SUBJECT_LIST_ORDERED.forEach(s => { countBySubject[s.key] = new Set(); });
+
+        Object.values(allScores || {}).forEach(att => {
+          if (!isValidFullAttempt(att)) return;
+          if (Number(att.packageSize) !== pkgSize) return;
+          const subj = att.subject || "bing";
+          if (countBySubject[subj]) {
+            countBySubject[subj].add(att.userId);
+          }
+        });
+
+        listEl.innerHTML = `
+          <div style="font-size:12px; color:var(--muted); margin-bottom:10px; font-weight:700;">
+            Pilih Mata Pelajaran untuk melihat peringkat <strong>Paket ${pkgSize} Soal</strong>:
+          </div>
+          <div class="rank-subj-grid">
+            ${SUBJECT_LIST_ORDERED.map(s => {
+              const participantCount = countBySubject[s.key] ? countBySubject[s.key].size : 0;
+              return `
+                <button class="rank-subj-card" onclick="selectRankSubject('${s.key}')">
+                  <div class="rank-subj-top">
+                    <span class="rank-subj-icon">${s.icon}</span>
+                    <span class="rank-subj-count ${participantCount > 0 ? "has-data" : ""}">${participantCount} Murid</span>
+                  </div>
+                  <div class="rank-subj-name">${escapeHtml(s.shortLabel)}</div>
+                </button>
+              `;
+            }).join("")}
+          </div>
+        `;
+        return;
+      }
+
+      // MODE 3: TAB 30 / 40 / 50 SOAL — SUDAH MEMILIH MAPEL -> TAMPILKAN PERINGKAT RATA-RATA MAPEL TSB
+      const subjLabel = getSubjectBadgeName(selectedRankSubject);
+      const ranked = computeSubjectPackageLeaderboard(pkgSize, selectedRankSubject);
+
+      const headerBar = `
+        <div class="rank-sub-header">
+          <div class="rank-sub-header-title">${escapeHtml(subjLabel)} &bull; ${pkgSize} Soal</div>
+          <button class="btn-back" style="padding:5px 10px; font-size:11.5px;" onclick="backToRankSubjects()">&larr; Daftar Mapel</button>
+        </div>
+      `;
+
+      if (ranked.length === 0) {
+        listEl.innerHTML = `
+          ${headerBar}
+          <div style="padding:24px; text-align:center; color:var(--muted); font-size:13.5px;">
+            Belum ada data pengerjaan full <b>${pkgSize} Soal</b> untuk mata pelajaran <b>${escapeHtml(subjLabel)}</b>.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = `
+        ${headerBar}
+        ${ranked.map((r, idx) => {
+          const attemptNote = r.attemptCount > 1
+            ? `Rata-rata dari ${r.attemptCount}x pengerjaan`
+            : `1x pengerjaan`;
+          return `
+            <div class="rank-row">
+              <div style="display:flex; align-items:center; gap:11px; min-width:0;">
+                <div class="rank-num">${idx + 1}</div>
+                <div style="min-width:0;">
+                  <div style="font-weight:800; font-size:14.5px; word-break:break-word;">${escapeHtml(r.userName)}</div>
+                  <div style="font-size:12px; color:var(--muted);">${attemptNote} &bull; Rata-rata waktu ${formatDuration(r.avgDuration)}</div>
+                </div>
+              </div>
+              <div style="text-align:right; flex-shrink:0;">
+                <div style="font-size:18px; font-weight:900; color:var(--text);">${r.avgScore.toFixed(2)}</div>
+                <div style="font-size:11px; color:var(--muted);">${r.avgCorrect}/${r.totalQuestions} benar</div>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      `;
     }
 
     function shuffle(arr) {
@@ -1913,6 +2559,7 @@
 
     updateHeaderUI();
     checkAutosaveBanner();
+    checkAutoUpdateNotification();
   </script>
 </body>
             </html>
