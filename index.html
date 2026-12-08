@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.2)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.3)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -27,7 +27,9 @@
     .dot-online { width: 6px; height: 6px; border-radius: 50%; background: #fde68a; }
     .dot-online.connected { background: #34d399; box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.3); }
 
-    .profile-pill { display: flex; align-items: center; gap: 6px; background: #fff; border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600; color: var(--text); max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .profile-pill { display: flex; align-items: center; gap: 6px; background: #fff; border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600; color: var(--text); max-width: 215px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .profile-pill-avatar { width: 20px; height: 20px; border-radius: 50%; background: var(--primary); color: #fff; font-size: 10px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0; overflow: hidden; }
+    .profile-pill-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .btn-mini { border: none; background: var(--border); color: var(--text); padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700; cursor: pointer; flex-shrink: 0; }
 
     /* Hero / Header Section Utama */
@@ -85,11 +87,14 @@
     .input:focus { outline: none; border-color: var(--primary); background: #fff; }
     .btn-full { width: 100%; padding: 13px; border-radius: 12px; border: none; background: var(--primary); color: #fff; font-size: 14.5px; font-weight: 800; cursor: pointer; margin-top: 4px; }
     .btn-full.accent { background: var(--accent); }
+    .btn-full.danger { background: var(--danger); }
+    .btn-full.outline-danger { background: var(--danger-soft); color: var(--danger); border: 1.5px solid #fecaca; }
     
     .profile-list { display: flex; flex-direction: column; gap: 9px; max-height: 280px; overflow-y: auto; margin-top: 10px; }
     .profile-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: #fff; cursor: pointer; }
     .profile-item:hover { border-color: var(--primary); background: #f1f5f9; }
-    .avatar-circle { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
+    .avatar-circle { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; overflow: hidden; flex-shrink: 0; }
+    .avatar-circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
     
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
     .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; }
@@ -161,9 +166,7 @@
     .diff-pill { border: 1px solid var(--border); background: #f8fafc; color: var(--text); padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; }
     .diff-pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
-    /* ============================================================
-       v2.3beta: PODIUM TOP 3 + CAROUSEL 10 BESAR & SUB-MENU MAPEL
-       ============================================================ */
+    /* PODIUM TOP 3 + CAROUSEL 10 BESAR & SUB-MENU MAPEL */
     .ranking-top-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
     .ranking-top-title { font-size: 17px; font-weight: 900; color: #fff; letter-spacing: -0.3px; }
     .podium-wrapper { margin-bottom: 16px; }
@@ -225,6 +228,14 @@
       border: 2px solid rgba(255,255,255,0.45);
       box-shadow: 0 4px 10px rgba(0,0,0,0.22);
       position: relative;
+      overflow: visible;
+    }
+    .podium-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 13px;
+      display: block;
     }
     .podium-slot.rank-1 .podium-avatar {
       width: 64px;
@@ -234,13 +245,19 @@
       background: linear-gradient(135deg, #f59e0b, #C85A32);
       border: 2.5px solid #fde68a;
     }
+    .podium-slot.rank-1 .podium-avatar img {
+      border-radius: 16px;
+    }
     .podium-slot.rank-2 .podium-avatar { background: linear-gradient(135deg, #64748b, #334155); }
     .podium-slot.rank-3 .podium-avatar { background: linear-gradient(135deg, #d97706, #9a3412); }
     .crown-icon {
       position: absolute;
-      top: -13px;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
       font-size: 15px;
       filter: drop-shadow(0 2px 3px rgba(0,0,0,0.4));
+      z-index: 2;
     }
     .podium-name {
       font-size: 12.5px;
@@ -366,7 +383,155 @@
     }
 
     /* ============================================================
-       v2.3beta: POP-UP NOTIFIKASI PEMBARUAN (WHAT'S NEW MODAL)
+       v2.3.3: FLOATING DRAGGABLE CIRCLE BUTTON (PENGATURAN)
+       ============================================================ */
+    .floating-settings-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 52px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #C85A32, #e07046);
+      color: #fff;
+      border: 2.5px solid #fff;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(200, 90, 50, 0.25);
+      z-index: 950;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .floating-settings-btn:active {
+      cursor: grabbing;
+      transform: scale(1.06);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    }
+    .floating-settings-btn .gear-icon {
+      font-size: 22px;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .floating-settings-btn .gear-label {
+      font-size: 8.5px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      margin-top: 2px;
+      pointer-events: none;
+    }
+    .floating-settings-btn.has-photo {
+      padding: 0;
+      overflow: hidden;
+    }
+    .floating-settings-btn.has-photo img.float-avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+    .floating-settings-btn.has-photo .mini-gear-badge {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #1B2A4A;
+      color: #fff;
+      font-size: 12px;
+      display: grid;
+      place-items: center;
+      border: 1.5px solid #fff;
+      pointer-events: none;
+    }
+
+    /* Styling Halaman PENGATURAN Profil */
+    .settings-avatar-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .settings-avatar-preview {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #1B2A4A);
+      color: #fff;
+      font-size: 34px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      border: 3px solid var(--primary);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .settings-avatar-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .settings-photo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .btn-photo-pick {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-photo-remove {
+      background: #f1f5f9;
+      color: var(--danger);
+      border: 1px solid #fecaca;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .settings-section-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .settings-section-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ============================================================
+       POP-UP NOTIFIKASI PEMBARUAN (WHAT'S NEW MODAL)
        ============================================================ */
     .update-modal-backdrop {
       position: fixed;
@@ -467,6 +632,7 @@
           <span id="connText">MENGHUBUNGKAN...</span>
         </div>
         <div class="profile-pill" id="topProfilePill" onclick="openAuthModal('modeSelect')" style="cursor:pointer;" title="Ganti Profil">
+          <span class="profile-pill-avatar" id="topUserAvatar">?</span>
           <span id="topUserName">Belum Masuk</span>
           <button class="btn-mini">Ganti</button>
         </div>
@@ -526,6 +692,67 @@
 
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
+
+    <!-- VIEW PENGATURAN PROFIL (v2.3.3) -->
+    <section id="viewSettings" class="panel hidden">
+      <div class="panel-header">
+        <h2 class="panel-title">&#9881;&#65039; PENGATURAN PROFIL</h2>
+        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+      </div>
+
+      <!-- Foto Profil & Upload dari Galeri -->
+      <div class="settings-avatar-box">
+        <div class="settings-avatar-preview" id="settingsAvatarPreview">M</div>
+        <div style="font-weight:800; font-size:15px; color:var(--text);" id="settingsCurrentNameDisplay">Nama Murid</div>
+        <div style="font-size:12px; color:var(--muted); margin-bottom:10px;">Foto profil tampil di beranda, daftar profil &amp; podium peringkat</div>
+        <input type="file" id="profilePhotoInput" accept="image/*" class="hidden" onchange="handleProfilePhotoUpload(event)" />
+        <div class="settings-photo-actions">
+          <button type="button" class="btn-photo-pick" onclick="document.getElementById('profilePhotoInput').click()">
+            &#128247; Pilih Foto dari Galeri
+          </button>
+          <button type="button" id="btnRemovePhoto" class="btn-photo-remove hidden" onclick="removeProfilePhoto()">
+            Hapus Foto
+          </button>
+        </div>
+      </div>
+
+      <!-- Edit Nama Profil -->
+      <div class="settings-section-card">
+        <div class="settings-section-title">&#9998;&#65039; Edit Nama Lengkap</div>
+        <div class="form-group" style="margin-bottom:10px;">
+          <label>Nama Murid</label>
+          <input type="text" id="settingsNameInput" class="input" placeholder="Masukkan nama baru" />
+        </div>
+        <button type="button" class="btn-full accent" onclick="saveUpdatedProfileName()">Simpan Perubahan Nama</button>
+      </div>
+
+      <!-- Reset / Ganti PIN Password -->
+      <div class="settings-section-card">
+        <div class="settings-section-title">&#128274; Reset Password (PIN 4 Angka)</div>
+        <div class="form-group">
+          <label>PIN Lama (4 Angka)</label>
+          <input type="password" inputmode="numeric" maxlength="4" id="settingsOldPinInput" class="input" placeholder="Masukkan PIN saat ini" />
+        </div>
+        <div class="form-group">
+          <label>PIN Baru (4 Angka)</label>
+          <input type="password" inputmode="numeric" maxlength="4" id="settingsNewPinInput" class="input" placeholder="Buat PIN baru 4 digit" />
+        </div>
+        <div class="form-group" style="margin-bottom:10px;">
+          <label>Konfirmasi PIN Baru</label>
+          <input type="password" inputmode="numeric" maxlength="4" id="settingsConfirmPinInput" class="input" placeholder="Ulangi PIN baru" />
+        </div>
+        <button type="button" class="btn-full" onclick="resetProfilePin()">Perbarui PIN Password</button>
+      </div>
+
+      <!-- Keluar dari Profil -->
+      <div class="settings-section-card" style="border-color:#fecaca; background:#fffafa; margin-bottom:0;">
+        <div class="settings-section-title" style="color:var(--danger);">&#128682; Sesi Akun Profil</div>
+        <p style="font-size:12.5px; color:var(--muted); margin-bottom:12px;">
+          Keluar dari profil aktif untuk kembali ke beranda awal tanpa profil masuk.
+        </p>
+        <button type="button" class="btn-full danger" onclick="logoutActiveProfile()">Keluar dari Profil</button>
+      </div>
+    </section>
 
     <!-- VIEW JADWAL PSAS -->
     <section id="viewSchedule" class="panel hidden">
@@ -902,7 +1129,7 @@
       <div id="historyList"></div>
     </section>
 
-    <!-- VIEW RANKING (v2.3beta: Podium Top 3 / 10 Besar di atas kotak putih + Filter Mapel 2 Kolom) -->
+    <!-- VIEW RANKING -->
     <section id="viewRanking" class="hidden">
       <div class="ranking-top-header">
         <h2 class="ranking-top-title">Data Murid &amp; Peringkat</h2>
@@ -929,22 +1156,32 @@
     </section>
   </div>
 
+  <!-- Tombol Bulat Melayang yang Bisa Digeser-geser (Muncul saat sudah masuk profil) -->
+  <button id="floatingSettingsBtn" class="floating-settings-btn hidden" type="button" title="Geser atau ketuk untuk Pengaturan Profil">
+    <span class="gear-icon">&#9881;&#65039;</span>
+    <span class="gear-label">Atur</span>
+  </button>
+
   <!-- Pop-up Notifikasi Pembaruan Aplikasi (Muncul otomatis tiap ada versi baru) -->
   <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
     <div class="update-modal-card">
       <div class="update-modal-banner">
-        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.2</span>
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.3</span>
         <h3>Apa yang Baru di Versi Ini?</h3>
       </div>
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>1. Aktivasi Menu Mata Pelajaran SOSIOLOGI</strong>
-            Menu <em>Kisi-Kisi Resmi Ujian</em> dan <em>Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) kini sudah aktif dan dapat digunakan.
+            <strong>1. Tombol Bulat Melayang &amp; Menu PENGATURAN Profil (v2.3.3)</strong>
+            Saat sudah masuk ke profil, muncul tombol bulat melayang yang dapat digeser-geser bebas untuk membuka menu <em>PENGATURAN</em>: ubah nama, upload foto profil dari galeri, reset PIN password, dan keluar dari profil.
           </li>
           <li>
-            <strong>2. Kisi-Kisi &amp; Bank Soal Lengkap Sosiologi</strong>
-            Dilengkapi kisi-kisi resmi SAS Sosiologi (No. 1–50) serta paket latihan soal berjenjang (Mudah, Menengah, dan Sulit) beserta pembahasan lengkap.
+            <strong>2. Perapihan &amp; Penyesuaian Tabel JADWAL PSAS 2026 (v2.3.2)</strong>
+            Setiap sesi waktu kini sejajar lurus dengan mata ujiannya, bebas patah baris pada jam, dan mendukung geser kanan–kiri yang nyaman di layar ponsel.
+          </li>
+          <li>
+            <strong>3. Aktivasi Menu &amp; Bank Soal SOSIOLOGI</strong>
+            Menu <em>Kisi-Kisi Resmi Ujian</em> dan <em>Latihan Soal Tryout</em> untuk mata pelajaran Sosiologi (Kelas XII Paket C) telah aktif dengan pembahasan lengkap.
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -954,12 +1191,12 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
-    v2.3.2
+    v2.3.3
   </div>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+    import { getDatabase, ref, set, update, remove, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyDacP_0cvSdSBWOImMy1IpDp9kLqVuOHIE",
@@ -1114,12 +1351,13 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.3.2";
+    const APP_VERSION = "2.3.3";
     const LS_SEEN_VERSION_KEY = "sas_bing_seen_version";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
     const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101b";
+    const LS_FLOAT_POS_KEY = "sas_bing_float_settings_pos_v233";
 
     let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
     let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
@@ -1155,6 +1393,18 @@
       if (snapshot.exists()) {
         allUsers = snapshot.val();
         localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+
+        // Sinkronisasi nama & foto terbaru jika profil aktif diperbarui
+        if (activeUser && allUsers[activeUser.id]) {
+          activeUser.name = allUsers[activeUser.id].name || activeUser.name;
+          activeUser.photo = allUsers[activeUser.id].photo || "";
+          localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+          updateHeaderUI();
+          if (!document.getElementById("viewSettings").classList.contains("hidden")) {
+            renderSettingsView();
+          }
+        }
+
         renderExistingProfiles();
         if (!document.getElementById("viewRanking").classList.contains("hidden")) {
           renderPodiumTop10();
@@ -1646,7 +1896,7 @@
     };
 
     window.showView = function(viewId) {
-      ["viewHome", "viewSchedule", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
+      ["viewHome", "viewSettings", "viewSchedule", "viewAuth", "viewSubjects", "viewSubjectHub", "viewKisiKisi", "viewPackages", "viewQuiz", "viewResult", "viewHistory", "viewRanking"]
         .forEach(id => {
           const el = document.getElementById(id);
           if (el) el.classList.add("hidden");
@@ -1663,10 +1913,346 @@
       showView("viewHome");
     };
 
+    function getActiveUserPhoto() {
+      if (!activeUser) return "";
+      if (activeUser.photo) return activeUser.photo;
+      if (allUsers[activeUser.id] && allUsers[activeUser.id].photo) return allUsers[activeUser.id].photo;
+      return "";
+    }
+
     function updateHeaderUI() {
       const nameEl = document.getElementById("topUserName");
-      if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Masuk Profil";
+      const avatarEl = document.getElementById("topUserAvatar");
+      const floatBtn = document.getElementById("floatingSettingsBtn");
+
+      if (nameEl) nameEl.textContent = activeUser ? activeUser.name : "Belum Masuk";
+
+      if (avatarEl) {
+        if (activeUser) {
+          const photo = getActiveUserPhoto();
+          if (photo) {
+            avatarEl.innerHTML = `<img src="${photo}" alt="Foto" />`;
+          } else {
+            avatarEl.textContent = (activeUser.name || "M").charAt(0).toUpperCase();
+          }
+        } else {
+          avatarEl.textContent = "?";
+        }
+      }
+
+      // Tampilkan tombol bulat melayang PENGATURAN hanya jika user sudah masuk ke profilnya
+      if (floatBtn) {
+        if (activeUser) {
+          floatBtn.classList.remove("hidden");
+          const photo = getActiveUserPhoto();
+          if (photo) {
+            floatBtn.classList.add("has-photo");
+            floatBtn.innerHTML = `<img src="${photo}" alt="Profil" class="float-avatar-img" /><span class="mini-gear-badge">&#9881;</span>`;
+          } else {
+            floatBtn.classList.remove("has-photo");
+            floatBtn.innerHTML = `<span class="gear-icon">&#9881;&#65039;</span><span class="gear-label">Atur</span>`;
+          }
+        } else {
+          floatBtn.classList.add("hidden");
+        }
+      }
     }
+
+    /* =========================================================================
+       v2.3.3: LOGIKA FLOATING DRAGGABLE CIRCLE BUTTON & MENU PENGATURAN PROFIL
+       ========================================================================= */
+    function initDraggableSettingsButton() {
+      const btn = document.getElementById("floatingSettingsBtn");
+      if (!btn) return;
+
+      // Pulihkan posisi terakhir tombol jika pernah digeser user
+      try {
+        const savedPos = JSON.parse(localStorage.getItem(LS_FLOAT_POS_KEY) || "null");
+        if (savedPos && typeof savedPos.left === "number" && typeof savedPos.top === "number") {
+          const maxLeft = Math.max(8, window.innerWidth - 66);
+          const maxTop = Math.max(8, window.innerHeight - 66);
+          btn.style.left = Math.min(Math.max(8, savedPos.left), maxLeft) + "px";
+          btn.style.top = Math.min(Math.max(8, savedPos.top), maxTop) + "px";
+          btn.style.right = "auto";
+          btn.style.bottom = "auto";
+        }
+      } catch (e) {}
+
+      let isPointerDown = false;
+      let hasMoved = false;
+      let startX = 0;
+      let startY = 0;
+      let initialLeft = 0;
+      let initialTop = 0;
+
+      const onPointerDown = (e) => {
+        if (!activeUser) return;
+        isPointerDown = true;
+        hasMoved = false;
+        const rect = btn.getBoundingClientRect();
+        startX = e.clientX;
+        startY = e.clientY;
+        initialLeft = rect.left;
+        initialTop = rect.top;
+        btn.setPointerCapture(e.pointerId);
+      };
+
+      const onPointerMove = (e) => {
+        if (!isPointerDown) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        if (Math.abs(dx) > 5 || Math.abs(dy) > 5) {
+          hasMoved = true;
+        }
+        if (!hasMoved) return;
+
+        const btnW = btn.offsetWidth || 58;
+        const btnH = btn.offsetHeight || 58;
+        const newLeft = Math.min(Math.max(8, initialLeft + dx), window.innerWidth - btnW - 8);
+        const newTop = Math.min(Math.max(8, initialTop + dy), window.innerHeight - btnH - 8);
+
+        btn.style.left = newLeft + "px";
+        btn.style.top = newTop + "px";
+        btn.style.right = "auto";
+        btn.style.bottom = "auto";
+      };
+
+      const onPointerUp = (e) => {
+        if (!isPointerDown) return;
+        isPointerDown = false;
+        try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
+
+        if (hasMoved) {
+          const rect = btn.getBoundingClientRect();
+          localStorage.setItem(LS_FLOAT_POS_KEY, JSON.stringify({ left: rect.left, top: rect.top }));
+        } else {
+          // Dianggap ketuk / klik biasa -> buka laman PENGATURAN
+          openSettingsView();
+        }
+      };
+
+      btn.addEventListener("pointerdown", onPointerDown);
+      btn.addEventListener("pointermove", onPointerMove);
+      btn.addEventListener("pointerup", onPointerUp);
+      btn.addEventListener("pointercancel", () => { isPointerDown = false; });
+    }
+
+    window.openSettingsView = function() {
+      if (!activeUser) {
+        openAuthModal("modeSelect");
+        return;
+      }
+      renderSettingsView();
+      showView("viewSettings");
+    };
+
+    function renderSettingsView() {
+      if (!activeUser) return;
+      const userRecord = allUsers[activeUser.id] || activeUser;
+      const currentName = userRecord.name || activeUser.name || "Murid";
+      const currentPhoto = userRecord.photo || activeUser.photo || "";
+
+      const previewEl = document.getElementById("settingsAvatarPreview");
+      const nameDisplayEl = document.getElementById("settingsCurrentNameDisplay");
+      const nameInputEl = document.getElementById("settingsNameInput");
+      const removePhotoBtn = document.getElementById("btnRemovePhoto");
+
+      if (previewEl) {
+        if (currentPhoto) {
+          previewEl.innerHTML = `<img src="${currentPhoto}" alt="Foto Profil" />`;
+        } else {
+          previewEl.textContent = currentName.charAt(0).toUpperCase();
+        }
+      }
+      if (nameDisplayEl) nameDisplayEl.textContent = currentName;
+      if (nameInputEl) nameInputEl.value = currentName;
+      if (removePhotoBtn) removePhotoBtn.classList.toggle("hidden", !currentPhoto);
+
+      // Bersihkan input PIN
+      ["settingsOldPinInput", "settingsNewPinInput", "settingsConfirmPinInput"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = "";
+      });
+    }
+
+    // Kompres foto dari galeri menjadi avatar persegi 180x180 px (JPEG ringan untuk Realtime DB)
+    function compressGalleryImageToDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const size = 180;
+            const canvas = document.createElement("canvas");
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext("2d");
+
+            // Crop bagian tengah (center square crop)
+            const minSide = Math.min(img.width, img.height);
+            const sx = (img.width - minSide) / 2;
+            const sy = (img.height - minSide) / 2;
+            ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+
+            const compressedDataUrl = canvas.toDataURL("image/jpeg", 0.78);
+            resolve(compressedDataUrl);
+          };
+          img.onerror = () => reject(new Error("Gagal memproses gambar dari galeri."));
+          img.src = ev.target.result;
+        };
+        reader.onerror = () => reject(new Error("Gagal membaca file foto."));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    window.handleProfilePhotoUpload = async function(event) {
+      if (!activeUser) return;
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      if (!file.type.startsWith("image/")) {
+        alert("Silakan pilih file gambar yang valid (JPG/PNG/WebP).");
+        event.target.value = "";
+        return;
+      }
+
+      try {
+        const dataUrl = await compressGalleryImageToDataUrl(file);
+        const uid = activeUser.id;
+
+        if (!allUsers[uid]) {
+          allUsers[uid] = { name: activeUser.name, pin: "0000", createdAt: Date.now() };
+        }
+        allUsers[uid].photo = dataUrl;
+        activeUser.photo = dataUrl;
+
+        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+
+        updateHeaderUI();
+        renderSettingsView();
+        renderExistingProfiles();
+
+        await update(ref(db, "students/" + uid), { photo: dataUrl });
+        alert("Foto profil berhasil diperbarui!");
+      } catch (err) {
+        console.warn("Upload foto profil:", err);
+        alert("Foto profil tersimpan di perangkat (sinkronisasi database tertunda).");
+      } finally {
+        event.target.value = "";
+      }
+    };
+
+    window.removeProfilePhoto = async function() {
+      if (!activeUser) return;
+      if (!confirm("Hapus foto profil saat ini?")) return;
+
+      const uid = activeUser.id;
+      if (allUsers[uid]) delete allUsers[uid].photo;
+      activeUser.photo = "";
+
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+
+      updateHeaderUI();
+      renderSettingsView();
+      renderExistingProfiles();
+
+      try {
+        await remove(ref(db, "students/" + uid + "/photo"));
+      } catch (e) {
+        console.warn("Hapus foto DB pending:", e);
+      }
+    };
+
+    window.saveUpdatedProfileName = async function() {
+      if (!activeUser) return;
+      const inputEl = document.getElementById("settingsNameInput");
+      const newName = (inputEl ? inputEl.value : "").trim();
+
+      if (newName.length < 2) {
+        alert("Nama lengkap minimal 2 karakter.");
+        return;
+      }
+
+      const uid = activeUser.id;
+      if (!allUsers[uid]) {
+        allUsers[uid] = { name: newName, pin: "0000", createdAt: Date.now() };
+      } else {
+        allUsers[uid].name = newName;
+      }
+      activeUser.name = newName;
+
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+
+      updateHeaderUI();
+      renderSettingsView();
+      renderExistingProfiles();
+
+      try {
+        await update(ref(db, "students/" + uid), { name: newName });
+        alert("Nama profil berhasil diubah menjadi: " + newName);
+      } catch (e) {
+        console.warn("Sync nama pending:", e);
+        alert("Nama profil berhasil diperbarui secara lokal.");
+      }
+    };
+
+    window.resetProfilePin = async function() {
+      if (!activeUser) return;
+      const uid = activeUser.id;
+      const currentRecord = allUsers[uid];
+
+      const oldPin = document.getElementById("settingsOldPinInput").value.trim();
+      const newPin = document.getElementById("settingsNewPinInput").value.trim();
+      const confirmPin = document.getElementById("settingsConfirmPinInput").value.trim();
+
+      if (currentRecord && currentRecord.pin && oldPin !== String(currentRecord.pin)) {
+        alert("PIN lama yang kamu masukkan tidak sesuai!");
+        return;
+      }
+      if (!/^\d{4}$/.test(newPin)) {
+        alert("PIN baru harus terdiri dari tepat 4 angka.");
+        return;
+      }
+      if (newPin !== confirmPin) {
+        alert("Konfirmasi PIN baru tidak cocok.");
+        return;
+      }
+
+      if (!allUsers[uid]) {
+        allUsers[uid] = { name: activeUser.name, pin: newPin, createdAt: Date.now() };
+      } else {
+        allUsers[uid].pin = newPin;
+      }
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+
+      ["settingsOldPinInput", "settingsNewPinInput", "settingsConfirmPinInput"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = "";
+      });
+
+      try {
+        await update(ref(db, "students/" + uid), { pin: newPin });
+        alert("Password PIN 4 digit berhasil di-reset!");
+      } catch (e) {
+        console.warn("Sync PIN pending:", e);
+        alert("PIN baru tersimpan secara lokal.");
+      }
+    };
+
+    window.logoutActiveProfile = function() {
+      if (!activeUser) return;
+      if (!confirm(`Keluar dari profil ${activeUser.name} dan kembali ke beranda awal?`)) return;
+
+      activeUser = null;
+      localStorage.removeItem(LS_USER_KEY);
+      stopTimer();
+      updateHeaderUI();
+      checkAutosaveBanner();
+      showView("viewHome");
+    };
 
     // Pop-up Notifikasi Pembaruan Otomatis & Manual
     window.showUpdateModal = function() {
@@ -1713,18 +2299,23 @@
         listEl.innerHTML = '<div style="padding:16px; text-align:center; color:var(--muted); font-size:13px;">Belum ada profil murid terdaftar. Silakan buat profil baru.</div>';
         return;
       }
-      listEl.innerHTML = entries.map(([uid, u]) => `
-        <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
-          <div style="display:flex; align-items:center; gap:10px;">
-            <div class="avatar-circle">${(u.name || "M").charAt(0).toUpperCase()}</div>
-            <div>
-              <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
-              <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
+      listEl.innerHTML = entries.map(([uid, u]) => {
+        const avatarInner = u.photo
+          ? `<img src="${u.photo}" alt="${escapeHtml(u.name)}" />`
+          : escapeHtml((u.name || "M").charAt(0).toUpperCase());
+        return `
+          <div class="profile-item" onclick="selectProfileForLogin('${uid}')">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <div class="avatar-circle">${avatarInner}</div>
+              <div>
+                <div style="font-weight:800; font-size:14px;">${escapeHtml(u.name)}</div>
+                <div style="font-size:11.5px; color:var(--muted);">Ketuk untuk masuk</div>
+              </div>
             </div>
+            <span style="font-weight:800; color:var(--primary);">&rsaquo;</span>
           </div>
-          <span style="font-weight:800; color:var(--primary);">&rsaquo;</span>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
     window.selectProfileForLogin = function(uid) {
@@ -1745,7 +2336,7 @@
         alert("PIN salah! Masukkan 4 digit PIN yang benar.");
         return;
       }
-      activeUser = { id: selectedLoginUserId, name: targetUser.name };
+      activeUser = { id: selectedLoginUserId, name: targetUser.name, photo: targetUser.photo || "" };
       localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       proceedAfterAuth();
@@ -1757,10 +2348,10 @@
       if (name.length < 2) { alert("Masukkan nama lengkap minimal 2 huruf."); return; }
       if (!/^\d{4}$/.test(pin)) { alert("PIN harus tepat 4 angka."); return; }
       const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
-      const userPayload = { name, pin, createdAt: Date.now() };
+      const userPayload = { name, pin, photo: "", createdAt: Date.now() };
       allUsers[uid] = userPayload;
       localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      activeUser = { id: uid, name };
+      activeUser = { id: uid, name, photo: "" };
       localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
 
@@ -2042,7 +2633,8 @@
       if (!savedRaw) return;
       activeQuiz = JSON.parse(savedRaw);
       currentSubject = activeQuiz.subject || "bindo";
-      activeUser = { id: activeQuiz.userId, name: activeQuiz.userName };
+      const existingPhoto = (allUsers[activeQuiz.userId] && allUsers[activeQuiz.userId].photo) || "";
+      activeUser = { id: activeQuiz.userId, name: activeQuiz.userName, photo: existingPhoto };
       localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       startTimer();
@@ -2330,7 +2922,7 @@
     };
 
     /* =========================================================================
-       v2.3beta: LOGIKA PERHITUNGAN & TAMPILAN DATA MURID & PERINGKAT
+       LOGIKA PERHITUNGAN & TAMPILAN DATA MURID & PERINGKAT
        ========================================================================= */
 
     // Hanya paket full 30, 40, atau 50 soal yang valid dihitung di Peringkat
@@ -2352,6 +2944,7 @@
         studentMap[uid] = {
           userId: uid,
           userName: u.name || "Murid",
+          photo: u.photo || "",
           createdAt: u.createdAt || 0,
           subjectBuckets: {}, // { subjectKey: { 30: [scores], 40: [scores], 50: [scores] } }
           totalAttempts: 0,
@@ -2367,6 +2960,7 @@
           studentMap[uid] = {
             userId: uid,
             userName: att.userName || "Murid",
+            photo: (allUsers[uid] && allUsers[uid].photo) || "",
             createdAt: 0,
             subjectBuckets: {},
             totalAttempts: 0,
@@ -2387,10 +2981,7 @@
         studentMap[uid].totalDuration += Number(att.durationSeconds) || 0;
       });
 
-      // 3. Terapkan rumus berjenjang sesuai spesifikasi:
-      //    - Jika dalam 1 mapel & 1 tipe paket (misal Mat 30) dikerjakan > 1 kali -> dirata-rata dulu
-      //    - Rata-rata paket (30, 40, 50) yang dikerjakan di mapel tsb -> dirata-rata menjadi Nilai Rata-rata Mapel
-      //    - Seluruh Nilai Rata-rata Mapel dijumlahkan -> Total Akumulasi Peringkat
+      // 3. Terapkan rumus berjenjang
       const results = Object.values(studentMap).map(stu => {
         const subjectEntries = Object.entries(stu.subjectBuckets);
         let totalAccumulatedScore = 0;
@@ -2421,6 +3012,7 @@
         return {
           userId: stu.userId,
           userName: stu.userName,
+          photo: stu.photo || "",
           totalScore: Number(totalAccumulatedScore.toFixed(2)),
           subjectCount: subjectDetails.length,
           totalAttempts: stu.totalAttempts,
@@ -2429,7 +3021,6 @@
         };
       });
 
-      // Urutkan dari Total Skor Akumulasi tertinggi -> jumlah mapel terbanyak -> waktu tercepat -> nama
       results.sort((a, b) => {
         if (b.totalScore !== a.totalScore) return b.totalScore - a.totalScore;
         if (b.subjectCount !== a.subjectCount) return b.subjectCount - a.subjectCount;
@@ -2442,7 +3033,7 @@
       return results;
     }
 
-    // Hitung peringkat untuk 1 Mapel & 1 Kategori Paket (30 / 40 / 50) -> rata-rata per profil agar tidak double
+    // Hitung peringkat untuk 1 Mapel & 1 Kategori Paket (30 / 40 / 50)
     function computeSubjectPackageLeaderboard(pkgSize, subjectKey) {
       const byStudent = {};
 
@@ -2505,7 +3096,6 @@
         return;
       }
 
-      // Susunan awal saat masuk menu: Peringkat 2 (kiri), Peringkat 1 (tengah, lebih besar), Peringkat 3 (kanan), diikuti 4..10
       const orderedCards = [];
       if (top10.length >= 2) orderedCards.push({ ...top10[1], rank: 2 });
       if (top10.length >= 1) orderedCards.push({ ...top10[0], rank: 1 });
@@ -2518,9 +3108,12 @@
         const rankCls = item.rank === 1 ? "rank-1" : (item.rank === 2 ? "rank-2" : (item.rank === 3 ? "rank-3" : ""));
         const initial = (item.userName || "M").trim().charAt(0).toUpperCase();
         const crownHtml = item.rank === 1 ? `<span class="crown-icon">&#128081;</span>` : "";
+        const avatarBody = item.photo
+          ? `<img src="${item.photo}" alt="${escapeHtml(item.userName)}" />`
+          : escapeHtml(initial);
         return `
           <div class="podium-slot ${rankCls}">
-            <div class="podium-avatar">${crownHtml}${escapeHtml(initial)}</div>
+            <div class="podium-avatar">${crownHtml}${avatarBody}</div>
             <div class="podium-name" title="${escapeHtml(item.userName)}">${escapeHtml(item.userName)}</div>
             <div class="podium-badge">PERINGKAT ${item.rank}</div>
             <div class="podium-score-mini">${item.totalScore.toFixed(2)} pts &bull; ${item.subjectCount} mapel</div>
@@ -2528,7 +3121,6 @@
         `;
       }).join("");
 
-      // Pastikan posisi scroll awal tepat di awal (menampilkan 2 - 1 - 3 sejajar)
       container.scrollLeft = 0;
     }
 
@@ -2541,7 +3133,7 @@
 
     window.switchRankTab = function(tabKey) {
       currentRankTab = tabKey;
-      selectedRankSubject = null; // Reset pilihan mapel setiap pindah tab utama
+      selectedRankSubject = null;
 
       ["all", 30, 40, 50].forEach(k => {
         const btn = document.getElementById("rk_" + k);
@@ -2565,7 +3157,7 @@
       const listEl = document.getElementById("rankingList");
       if (!listEl) return;
 
-      // MODE 1: TAB "DATA MURID" (Seluruh nama terdaftar diurutkan berdasarkan akumulasi nilai tertinggi)
+      // MODE 1: TAB "DATA MURID"
       if (currentRankTab === "all") {
         const allRanked = computeOverallStudentLeaderboard();
         if (allRanked.length === 0) {
@@ -2601,10 +3193,9 @@
         return;
       }
 
-      // MODE 2: TAB 30 / 40 / 50 SOAL — BELUM MEMILIH MAPEL -> TAMPILKAN SUB-MENU 15 MAPEL (2 KOLOM)
+      // MODE 2: TAB 30 / 40 / 50 SOAL — SUB-MENU 15 MAPEL (2 KOLOM)
       const pkgSize = Number(currentRankTab);
       if (!selectedRankSubject) {
-        // Hitung jumlah peserta unik per mapel pada kategori paket ini
         const countBySubject = {};
         SUBJECT_LIST_ORDERED.forEach(s => { countBySubject[s.key] = new Set(); });
 
@@ -2639,7 +3230,7 @@
         return;
       }
 
-      // MODE 3: TAB 30 / 40 / 50 SOAL — SUDAH MEMILIH MAPEL -> TAMPILKAN PERINGKAT RATA-RATA MAPEL TSB
+      // MODE 3: TAB 30 / 40 / 50 SOAL — PERINGKAT RATA-RATA MAPEL TSB
       const subjLabel = getSubjectBadgeName(selectedRankSubject);
       const ranked = computeSubjectPackageLeaderboard(pkgSize, selectedRankSubject);
 
@@ -2708,6 +3299,7 @@
       if (activeQuiz) { saveAutosave(); e.preventDefault(); e.returnValue = ""; }
     });
 
+    initDraggableSettingsButton();
     updateHeaderUI();
     checkAutosaveBanner();
     checkAutoUpdateNotification();
