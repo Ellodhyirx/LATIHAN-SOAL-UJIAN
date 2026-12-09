@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.3.3)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.5 Alpha)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -63,7 +63,7 @@
     .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); color: var(--text); }
     .panel-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
     .panel-title { font-size: 17px; font-weight: 800; color: var(--text); }
-    .btn-back { background: #e2e8f0; border: 1px solid var(--border); color: var(--text); padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .btn-back { background: #e2e8f0; border: 1px solid var(--border); color: var(--text); padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
     
     .subject-hub { display: flex; flex-direction: column; gap: 12px; }
     .hub-card { background: #fff; border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; color: var(--text); }
@@ -383,7 +383,7 @@
     }
 
     /* ============================================================
-       v2.3.3: FLOATING DRAGGABLE CIRCLE BUTTON + EDGE DOCK (HIDE TO SIDE)
+       FLOATING DRAGGABLE CIRCLE BUTTON + EDGE DOCK (HIDE TO SIDE)
        ============================================================ */
     .floating-settings-btn {
       position: fixed;
@@ -460,7 +460,7 @@
       pointer-events: none;
     }
 
-    /* Mode Edge Dock (Tersembunyi di tepi kanan / kiri layar seperti Edge Handle ponsel) */
+    /* Mode Edge Dock */
     .floating-settings-btn.docked-right {
       width: 26px !important;
       height: 62px !important;
@@ -590,7 +590,6 @@
       align-items: center;
       gap: 6px;
     }
-
 
     /* ============================================================
        MODAL CROP FOTO PROFIL CUSTOM (1:1 PRESISI)
@@ -879,7 +878,7 @@
       <footer class="footer-credit">by Ellodhyirx with prompt Gemini</footer>
     </main>
 
-    <!-- VIEW PENGATURAN PROFIL (v2.3.3) -->
+    <!-- VIEW PENGATURAN PROFIL -->
     <section id="viewSettings" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">&#9881;&#65039; PENGATURAN PROFIL</h2>
@@ -1091,110 +1090,23 @@
       </div>
     </section>
 
-    <!-- VIEW SUBJECTS -->
+    <!-- VIEW SUBJECTS (v2.5 Alpha: 3 Kategori Utama + Daftar Mapel per Kategori) -->
     <section id="viewSubjects" class="panel hidden">
       <div class="panel-header">
-        <h2 class="panel-title">PILIH MATA PELAJARAN</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <h2 class="panel-title" id="subjectsViewTitle">PILIH MATA PELAJARAN</h2>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <button id="btnBackToSubjectCategories" class="btn-back hidden" onclick="showSubjectCategories()">&larr; Kategori</button>
+          <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        </div>
       </div>
-      <div class="menu-stack">
-        <button class="menu-card" onclick="selectSubject('bindo')">
-          <div class="menu-icon red">&#128213;</div>
-          <div class="menu-info"><h2>BAHASA INDONESIA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('bingwajib')">
-          <div class="menu-icon green">&#127760;</div>
-          <div class="menu-info"><h2>BAHASA INGGRIS WAJIB</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('matematika')">
-          <div class="menu-icon blue">&#128208;</div>
-          <div class="menu-info"><h2>MATEMATIKA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('paibp')">
-          <div class="menu-icon green">&#128214;</div>
-          <div class="menu-info"><h2>PENDIDIKAN AGAMA ISLAM &amp; BUDI PEKERTI</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('sosiologi')">
-          <div class="menu-icon amber">&#128101;</div>
-          <div class="menu-info"><h2>SOSIOLOGI</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('ekonomi')">
-          <div class="menu-icon green">&#128181;</div>
-          <div class="menu-info"><h2>EKONOMI</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('kewirausahaan')">
-          <div class="menu-icon amber">&#128188;</div>
-          <div class="menu-info"><h2>KEWIRAUSAHAAN</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('geografi')">
-          <div class="menu-icon blue">&#127757;</div>
-          <div class="menu-info"><h2>GEOGRAFI</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('sejarah')">
-          <div class="menu-icon red">&#127963;</div>
-          <div class="menu-info"><h2>SEJARAH</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('informatika')">
-          <div class="menu-icon blue">&#128187;</div>
-          <div class="menu-info"><h2>INFORMATIKA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('pancasila')">
-          <div class="menu-icon amber">&#128220;</div>
-          <div class="menu-info"><h2>PENDIDIKAN PANCASILA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('pjok')">
-          <div class="menu-icon green">&#9917;</div>
-          <div class="menu-info"><h2>PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('senibudaya')">
-          <div class="menu-icon red">&#127912;</div>
-          <div class="menu-info"><h2>SENI BUDAYA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('bahasajawa')">
-          <div class="menu-icon amber">&#128220;</div>
-          <div class="menu-info"><h2>BAHASA JAWA</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-
-        <button class="menu-card" onclick="selectSubject('bing')">
-          <div class="menu-icon blue">&#128218;</div>
-          <div class="menu-info"><h2>BAHASA INGGRIS TINGKAT LANJUT</h2></div>
-          <span class="chevron">&rsaquo;</span>
-        </button>
-      </div>
+      <div class="menu-stack" id="subjectsMenuContainer"></div>
     </section>
 
     <!-- VIEW SUBJECT HUB -->
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
-        <button class="btn-back" onclick="showView('viewSubjects')">&larr; Pilih Mapel</button>
+        <button class="btn-back" onclick="backToSubjectCategoryList()">&larr; Pilih Mapel</button>
       </div>
       <div class="subject-hub">
         <div class="hub-card" onclick="openDetailedKisiKisi()">
@@ -1348,7 +1260,7 @@
     <span class="gear-label">Atur</span>
   </button>
 
-  <!-- Modal Crop Foto Profil Custom (Seperti WA / IG / Game) -->
+  <!-- Modal Crop Foto Profil Custom -->
   <div id="photoCropModal" class="crop-modal-backdrop hidden">
     <div class="crop-modal-card">
       <div class="crop-modal-header">
@@ -1378,22 +1290,22 @@
   <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
     <div class="update-modal-card">
       <div class="update-modal-banner">
-        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.3.3</span>
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.5 ALPHA</span>
         <h3>Apa yang Baru di Versi Ini?</h3>
       </div>
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>1. Tombol Bulat Melayang ATUR (Edge Dock &amp; Swipe-to-Hide)</strong>
-            Tombol bulat melayang <em>ATUR</em> kini dapat disembunyikan ke sisi kiri atau kanan layar dengan menggesernya ke tepi layar (menjadi tab pegangan kecil seperti <em>Edge Handle</em> di ponsel), dan dimunculkan kembali cukup dengan menggeser (<em>swipe</em>) ke arah dalam atau mengetuknya. Tombol ini juga otomatis hilang saat mengerjakan soal agar layar tetap fokus.
+            <strong>1. Pengelompokan Menu Pilihan Mata Pelajaran</strong>
+            Menu <em>Pilih Mata Pelajaran</em> kini dikelompokkan secara rapi ke dalam 3 kategori utama: <strong>Mata Pelajaran Wajib</strong>, <strong>Mata Pelajaran Pilihan</strong>, dan <strong>Mata Pelajaran Kejuruan</strong> agar lebih mudah dicari dan tidak menumpuk.
           </li>
           <li>
-            <strong>2. Fitur Crop Foto Profil Custom (Presisi 1:1)</strong>
-            Saat memilih foto dari galeri di menu <em>PENGATURAN</em>, tersedia layar penyesuaian <em>crop</em> (geser posisi) dan <em>zoom</em> manual sebelum foto dipasang ke profil dan podium peringkat.
+            <strong>2. Penambahan Kategori Mata Pelajaran Kejuruan (TKJ)</strong>
+            Menambahkan mata pelajaran <strong>Teknik Komputer dan Jaringan (TKJ)</strong> pada kategori kejuruan (saat ini berstatus <em>Materi belum terunggah</em>).
           </li>
           <li>
-            <strong>3. Perapihan Tabel JADWAL PSAS 2026 &amp; Bank Soal Sosiologi</strong>
-            Setiap sesi waktu pada jadwal ujian sejajar rapi dan mendukung geser kanan–kiri di layar ponsel, serta telah aktifnya Kisi-Kisi dan Latihan Soal Tryout mata pelajaran Sosiologi.
+            <strong>3. Perapihan Navigasi Antar-Kategori &amp; Penyesuaian Mapel Pilihan</strong>
+            Penempatan mata pelajaran <em>Informatika</em> dan <em>Bahasa Jawa</em> ke kategori <em>Mata Pelajaran Pilihan</em> sesuai ketentuan Kurikulum Merdeka, serta navigasi kembali antar-kategori yang lebih cepat dan nyaman.
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -1403,7 +1315,7 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
-    v2.3.3
+    v2.5 Alpha
   </div>
 
   <script type="module">
@@ -1475,6 +1387,7 @@
     }
 
     let currentSubject = "bindo";
+    let activeSubjectCategory = null; // null = tampilan 3 kategori utama; 'wajib' | 'pilihan' | 'kejuruan'
     let selectedDifficultyMode = "all";
     let currentActiveView = "viewHome";
 
@@ -1492,39 +1405,133 @@
 
     window.openSubjectSelection = function() {
       if (!activeUser) { openAuthModal("modeSelect"); return; }
+      showSubjectCategories();
       showView("viewSubjects");
     };
 
-    // Urutan resmi 15 mata pelajaran sesuai menu Pilih Mata Pelajaran
+    // Struktur 3 Kategori Mata Pelajaran Resmi (v2.5 Alpha)
+    const SUBJECT_CATEGORIES = [
+      {
+        key: "wajib",
+        title: "Mata Pelajaran Wajib",
+        icon: "&#128218;",
+        iconColor: "blue"
+      },
+      {
+        key: "pilihan",
+        title: "Mata Pelajaran Pilihan",
+        icon: "&#129517;",
+        iconColor: "amber"
+      },
+      {
+        key: "kejuruan",
+        title: "Mata Pelajaran Kejuruan",
+        icon: "&#128295;",
+        iconColor: "green"
+      }
+    ];
+
+    // Urutan resmi 16 mata pelajaran berdasarkan kategori masing-masing
     const SUBJECT_LIST_ORDERED = [
-      { key: "bindo", label: "BAHASA INDONESIA", shortLabel: "Bahasa Indonesia", icon: "&#128213;" },
-      { key: "bingwajib", label: "BAHASA INGGRIS WAJIB", shortLabel: "Bahasa Inggris Wajib", icon: "&#127760;" },
-      { key: "matematika", label: "MATEMATIKA", shortLabel: "Matematika", icon: "&#128208;" },
-      { key: "paibp", label: "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI", shortLabel: "PAIBP", icon: "&#128214;" },
-      { key: "sosiologi", label: "SOSIOLOGI", shortLabel: "Sosiologi", icon: "&#128101;" },
-      { key: "ekonomi", label: "EKONOMI", shortLabel: "Ekonomi", icon: "&#128181;" },
-      { key: "kewirausahaan", label: "KEWIRAUSAHAAN", shortLabel: "Kewirausahaan", icon: "&#128188;" },
-      { key: "geografi", label: "GEOGRAFI", shortLabel: "Geografi", icon: "&#127757;" },
-      { key: "sejarah", label: "SEJARAH", shortLabel: "Sejarah", icon: "&#127963;" },
-      { key: "informatika", label: "INFORMATIKA", shortLabel: "Informatika", icon: "&#128187;" },
-      { key: "pancasila", label: "PENDIDIKAN PANCASILA", shortLabel: "Pendidikan Pancasila", icon: "&#128220;" },
-      { key: "pjok", label: "PENDIDIKAN JASMANI OLAHRAGA DAN KESEHATAN", shortLabel: "PJOK", icon: "&#9917;" },
-      { key: "senibudaya", label: "SENI BUDAYA", shortLabel: "Seni Budaya", icon: "&#127912;" },
-      { key: "bahasajawa", label: "BAHASA JAWA", shortLabel: "Bahasa Jawa", icon: "&#128220;" },
-      { key: "bing", label: "BAHASA INGGRIS TINGKAT LANJUT", shortLabel: "B. Inggris Tingkat Lanjut", icon: "&#128218;" }
+      // 1. Mata Pelajaran Wajib (8 Mapel)
+      { key: "matematika", category: "wajib", label: "MATEMATIKA", shortLabel: "Matematika", icon: "&#128208;", iconColor: "blue" },
+      { key: "bindo", category: "wajib", label: "BAHASA INDONESIA", shortLabel: "Bahasa Indonesia", icon: "&#128213;", iconColor: "red" },
+      { key: "bingwajib", category: "wajib", label: "BAHASA INGGRIS WAJIB", shortLabel: "Bahasa Inggris Wajib", icon: "&#127760;", iconColor: "green" },
+      { key: "paibp", category: "wajib", label: "PENDIDIKAN AGAMA ISLAM & BUDI PEKERTI", shortLabel: "PAIBP", icon: "&#128214;", iconColor: "green" },
+      { key: "pancasila", category: "wajib", label: "PENDIDIKAN PANCASILA", shortLabel: "Pendidikan Pancasila", icon: "&#128220;", iconColor: "amber" },
+      { key: "sejarah", category: "wajib", label: "SEJARAH", shortLabel: "Sejarah", icon: "&#127963;", iconColor: "red" },
+      { key: "senibudaya", category: "wajib", label: "SENI BUDAYA", shortLabel: "Seni Budaya", icon: "&#127912;", iconColor: "red" },
+      { key: "pjok", category: "wajib", label: "PENDIDIKAN JASMANI, OLAHRAGA, DAN KESEHATAN", shortLabel: "PJOK", icon: "&#9917;", iconColor: "green" },
+
+      // 2. Mata Pelajaran Pilihan (7 Mapel)
+      { key: "informatika", category: "pilihan", label: "INFORMATIKA", shortLabel: "Informatika", icon: "&#128187;", iconColor: "blue" },
+      { key: "sosiologi", category: "pilihan", label: "SOSIOLOGI", shortLabel: "Sosiologi", icon: "&#128101;", iconColor: "amber" },
+      { key: "ekonomi", category: "pilihan", label: "EKONOMI", shortLabel: "Ekonomi", icon: "&#128181;", iconColor: "green" },
+      { key: "geografi", category: "pilihan", label: "GEOGRAFI", shortLabel: "Geografi", icon: "&#127757;", iconColor: "blue" },
+      { key: "kewirausahaan", category: "pilihan", label: "KEWIRAUSAHAAN", shortLabel: "Kewirausahaan", icon: "&#128188;", iconColor: "amber" },
+      { key: "bing", category: "pilihan", label: "BAHASA INGGRIS TINGKAT LANJUT", shortLabel: "B. Inggris Tingkat Lanjut", icon: "&#128218;", iconColor: "blue" },
+      { key: "bahasajawa", category: "pilihan", label: "BAHASA JAWA", shortLabel: "Bahasa Jawa", icon: "&#128220;", iconColor: "amber" },
+
+      // 3. Mata Pelajaran Kejuruan (1 Mapel)
+      { key: "tkj", category: "kejuruan", label: "TEKNIK KOMPUTER DAN JARINGAN (TKJ)", shortLabel: "TKJ", icon: "&#128421;", iconColor: "blue" }
     ];
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
     const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi"]);
 
+    window.showSubjectCategories = function() {
+      activeSubjectCategory = null;
+      const titleEl = document.getElementById("subjectsViewTitle");
+      const backCatBtn = document.getElementById("btnBackToSubjectCategories");
+      const container = document.getElementById("subjectsMenuContainer");
+
+      if (titleEl) titleEl.textContent = "PILIH MATA PELAJARAN";
+      if (backCatBtn) backCatBtn.classList.add("hidden");
+      if (!container) return;
+
+      container.innerHTML = SUBJECT_CATEGORIES.map(cat => `
+        <button class="menu-card" onclick="openSubjectCategory('${cat.key}')">
+          <div class="menu-icon ${cat.iconColor}">${cat.icon}</div>
+          <div class="menu-info">
+            <h2>${escapeHtml(cat.title)}</h2>
+          </div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+      `).join("");
+    };
+
+    window.openSubjectCategory = function(categoryKey) {
+      const catObj = SUBJECT_CATEGORIES.find(c => c.key === categoryKey);
+      if (!catObj) {
+        showSubjectCategories();
+        return;
+      }
+
+      activeSubjectCategory = categoryKey;
+      const titleEl = document.getElementById("subjectsViewTitle");
+      const backCatBtn = document.getElementById("btnBackToSubjectCategories");
+      const container = document.getElementById("subjectsMenuContainer");
+
+      if (titleEl) titleEl.textContent = catObj.title.toUpperCase();
+      if (backCatBtn) backCatBtn.classList.remove("hidden");
+      if (!container) return;
+
+      const filteredSubjects = SUBJECT_LIST_ORDERED.filter(s => s.category === categoryKey);
+      container.innerHTML = filteredSubjects.map(s => `
+        <button class="menu-card" onclick="selectSubject('${s.key}')">
+          <div class="menu-icon ${s.iconColor}">${s.icon}</div>
+          <div class="menu-info"><h2>${escapeHtml(s.label)}</h2></div>
+          <span class="chevron">&rsaquo;</span>
+        </button>
+      `).join("");
+    };
+
+    window.backToSubjectCategoryList = function() {
+      if (activeSubjectCategory) {
+        openSubjectCategory(activeSubjectCategory);
+      } else {
+        showSubjectCategories();
+      }
+      showView("viewSubjects");
+    };
+
     window.selectSubject = function(subjectKey) {
+      if (subjectKey === "tkj") {
+        alert("Materi belum terunggah");
+        return;
+      }
+
       if (!READY_SUBJECTS.has(subjectKey)) {
         alert("Kisi-kisi dan Bank Soal belum terdata tunggu update berikutnya");
         return;
       }
 
       currentSubject = subjectKey;
+      const subjObj = SUBJECT_LIST_ORDERED.find(s => s.key === subjectKey);
+      if (subjObj && subjObj.category) {
+        activeSubjectCategory = subjObj.category;
+      }
 
       const titleEl = document.getElementById("hubTitle");
       if (titleEl) {
@@ -1564,8 +1571,8 @@
       showView("viewPackages");
     };
 
-    const APP_VERSION = "2.3.3";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v233_edgedock";
+    const APP_VERSION = "2.5 Alpha";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v25_alpha_mapelcat";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -1578,13 +1585,13 @@
     let pendingActionAfterAuth = "home";
     let selectedLoginUserId = null;
     let currentRankTab = "all"; // 'all' (Data Murid), 30, 40, atau 50
-    let selectedRankSubject = null; // null = daftar 15 mapel 2 kolom; string = daftar peringkat mapel tsb
+    let selectedRankSubject = null; // null = daftar mapel 2 kolom; string = daftar peringkat mapel tsb
     let lastCompletedAttempt = null;
 
     let activeQuiz = null;
     let timerInterval = null;
 
-    // State posisi & dock tombol melayang ATUR (v2.3.3 Edge Dock)
+    // State posisi & dock tombol melayang ATUR (Edge Dock)
     let floatSettingsState = {
       left: null,
       top: null,
@@ -2260,13 +2267,12 @@
     }
 
     /* =========================================================================
-       v2.3.3: FLOATING BUTTON DENGAN EDGE DOCK (HIDE KE SAMPING & SWIPE MUNCUL)
+       FLOATING BUTTON DENGAN EDGE DOCK (HIDE KE SAMPING & SWIPE MUNCUL)
        ========================================================================= */
     function initDraggableSettingsButton() {
       const btn = document.getElementById("floatingSettingsBtn");
       if (!btn) return;
 
-      // Pulihkan posisi & status dock terakhir dari localStorage
       try {
         const saved = JSON.parse(localStorage.getItem(LS_FLOAT_POS_KEY) || "null");
         if (saved && typeof saved === "object") {
@@ -2308,7 +2314,6 @@
         }
         if (!hasMoved) return;
 
-        // Jika sebelumnya dalam kondisi docked dan pengguna mulai menggeser keluar ke tengah layar, buka kembali bentuk lingkarannya
         if (floatSettingsState.dockedSide) {
           const pulledInward =
             (floatSettingsState.dockedSide === "right" && dx < -12) ||
@@ -2324,7 +2329,6 @@
         const btnW = btn.offsetWidth || 58;
         const btnH = btn.offsetHeight || 58;
 
-        // Izinkan digeser sedikit menempel tepi agar pengguna mudah menyembunyikan (dock) ke samping
         const newLeft = Math.min(Math.max(-14, initialLeft + dx), winW - btnW + 14);
         const newTop = Math.min(Math.max(12, initialTop + dy), winH - btnH - 12);
 
@@ -2344,14 +2348,12 @@
         const winW = window.innerWidth;
         const rect = btn.getBoundingClientRect();
 
-        // Kasus A: Tombol sedang tersembunyi di tepi (Docked)
         if (floatSettingsState.dockedSide) {
           const swipedInward =
             (floatSettingsState.dockedSide === "right" && dx < -14) ||
             (floatSettingsState.dockedSide === "left" && dx > 14);
 
           if (!hasMoved || swipedInward) {
-            // Munculkan kembali tombol lingkaran ATUR dari sisi layar
             const wasRight = floatSettingsState.dockedSide === "right";
             floatSettingsState.dockedSide = null;
             floatSettingsState.left = wasRight ? Math.max(16, winW - 76) : 18;
@@ -2360,7 +2362,6 @@
             applyFloatingButtonPosition();
             saveFloatSettingsState();
           } else {
-            // Geser vertikal sepanjang tepi layar tetap dalam mode dock
             floatSettingsState.top = rect.top;
             applyFloatingButtonPosition();
             saveFloatSettingsState();
@@ -2368,14 +2369,11 @@
           return;
         }
 
-        // Kasus B: Tombol sedang terbuka (Lingkaran Penuh)
         if (!hasMoved) {
-          // Ketuk biasa -> langsung buka halaman PENGATURAN Profil
           openSettingsView();
           return;
         }
 
-        // Cek apakah pengguna menggeser / swipe tombol ke tepi kiri atau tepi kanan layar untuk menyembunyikannya
         const EDGE_SNAP_THRESHOLD = 14;
         const swipedHardRight = dx > 55 && rect.right >= winW - 28;
         const swipedHardLeft = dx < -55 && rect.left <= 28;
@@ -2443,14 +2441,12 @@
       if (nameInputEl) nameInputEl.value = currentName;
       if (removePhotoBtn) removePhotoBtn.classList.toggle("hidden", !currentPhoto);
 
-      // Bersihkan input PIN
       ["settingsOldPinInput", "settingsNewPinInput", "settingsConfirmPinInput"].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.value = "";
       });
     }
 
-    // State & Controller untuk Modal Crop Foto Profil Custom (Geser & Zoom 1:1)
     const cropState = {
       img: null,
       baseScale: 1,
@@ -2541,7 +2537,6 @@
       initCropInteractiveEvents();
       const viewSize = 240;
       cropState.img = img;
-      // Skala dasar agar sisi terpendek foto pas memenuhi kotak 240x240
       cropState.baseScale = Math.max(viewSize / img.width, viewSize / img.height);
       cropState.zoom = 1;
       cropState.offsetX = 0;
@@ -2851,10 +2846,9 @@
     };
 
     function proceedAfterAuth() {
-      // Tetap berada di Beranda Awal (viewHome) setelah login/buat profil,
-      // kecuali jika sebelumnya user mengeklik tombol menu spesifik yang membutuhkan login
       if (pendingActionAfterAuth === "modeSelect") {
         pendingActionAfterAuth = "home";
+        showSubjectCategories();
         showView("viewSubjects");
       } else if (pendingActionAfterAuth === "history") {
         pendingActionAfterAuth = "home";
@@ -2866,7 +2860,7 @@
       }
     }
 
-    // Normalisasi label tingkat kesulitan (mendukung Indonesia & Inggris)
+    // Normalisasi label tingkat kesulitan
     function normalizeDifficulty(rawDiff) {
       const d = String(rawDiff || "").trim().toLowerCase();
       if (d === "easy" || d === "mudah" || d === "c1") return "mudah";
@@ -2875,7 +2869,7 @@
       return "";
     }
 
-    // Registry terpusat untuk semua mata pelajaran (dengan normalisasi skema Array maupun Object A-E)
+    // Registry terpusat untuk semua mata pelajaran
     function getBankBySubject(subjectKey) {
       let rawBank = LOADED_BANKS[subjectKey];
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi" && Array.isArray(window.bankSoalSosiologiXII)) {
@@ -2936,7 +2930,6 @@
       });
     }
 
-    // Normalisasi teks untuk mendeteksi duplikasi pertanyaan/bacaan secara akurat lintas mapel
     function normalizeQuestionSignature(item) {
       const qClean = String(item.q || "").replace(/\s+/g, " ").trim().toLowerCase();
       const pClean = String(item.passage || "").replace(/\s+/g, " ").trim().toLowerCase();
@@ -2956,7 +2949,6 @@
         return;
       }
 
-      // 1. Deduplikasi bank soal sumber berdasarkan ID asli maupun kemiripan teks pertanyaan + bacaan
       const uniqueBank = [];
       const seenBankIds = new Set();
       const seenBankSignatures = new Set();
@@ -2976,7 +2968,6 @@
         uniqueBank.push({ ...item, originalId: rawId || ("Q_" + uniqueBank.length) });
       });
 
-      // Terapkan filter tingkat kesulitan jika user memilih mode khusus (mudah/menengah/sulit)
       let workingPool = uniqueBank;
       if (selectedDifficultyMode !== "all") {
         const filteredByDiff = uniqueBank.filter(q => q.difficulty === selectedDifficultyMode);
@@ -2985,7 +2976,6 @@
         }
       }
 
-      // 2. Kumpulkan riwayat ID asli (originalId) yang pernah dikerjakan siswa pada mapel ini
       const seenHistoryIds = new Set();
       Object.values(allScores || {}).forEach(att => {
         if (att.userId === activeUser.id && (att.subject || "bing") === currentSubject && Array.isArray(att.questionIds)) {
@@ -2996,11 +2986,9 @@
         }
       });
 
-      // Prioritaskan soal yang belum pernah dikerjakan pada sesi-sesi sebelumnya
       const unseenGlobal = workingPool.filter(q => !seenHistoryIds.has(q.originalId));
       const effectiveSeen = unseenGlobal.length < count ? new Set() : seenHistoryIds;
 
-      // 3. Seleksi proporsional per topik dengan jaminan ZERO DUPLICATE dalam satu sesi
       const topics = [...new Set(workingPool.map(q => q.topic || "Umum"))];
       const perTopic = Math.max(1, Math.floor(count / Math.max(1, topics.length)));
       let selected = [];
@@ -3026,7 +3014,6 @@
         return true;
       };
 
-      // Jika mode campuran (all) dan soal memiliki tag tingkat kesulitan, seimbangkan porsi mudah/menengah/sulit
       const hasDiffPool = selectedDifficultyMode === "all" && workingPool.some(q => q.difficulty);
       if (hasDiffPool) {
         const diffQuota = {
@@ -3046,7 +3033,6 @@
         });
       }
 
-      // Tahap A: Ambil soal proporsional dari tiap topik
       topics.forEach(t => {
         const pool = workingPool.filter(q => (q.topic || "Umum") === t);
         const unseen = shuffle(pool.filter(q => !effectiveSeen.has(q.originalId)));
@@ -3061,7 +3047,6 @@
         }
       });
 
-      // Tahap B: Lengkapi sisa kuota soal dari seluruh topik yang belum terpakai di sesi ini
       if (selected.length < count) {
         const remainingUnseen = shuffle(workingPool.filter(q => !effectiveSeen.has(q.originalId)));
         const remainingSeen = shuffle(workingPool.filter(q => effectiveSeen.has(q.originalId)));
@@ -3072,7 +3057,6 @@
         }
       }
 
-      // Fallback dari uniqueBank penuh jika workingPool (filter khusus) kurang dari count
       if (selected.length < count && workingPool !== uniqueBank) {
         const extraUnseen = shuffle(uniqueBank.filter(q => !effectiveSeen.has(q.originalId)));
         const extraSeen = shuffle(uniqueBank.filter(q => effectiveSeen.has(q.originalId)));
@@ -3087,7 +3071,6 @@
         return;
       }
 
-      // Acak urutan soal final di dalam sesi
       selected = shuffle(selected);
 
       activeQuiz = {
@@ -3424,7 +3407,6 @@
        LOGIKA PERHITUNGAN & TAMPILAN DATA MURID & PERINGKAT
        ========================================================================= */
 
-    // Hanya paket full 30, 40, atau 50 soal yang valid dihitung di Peringkat
     const VALID_FULL_PACKAGES = new Set([30, 40, 50]);
 
     function isValidFullAttempt(att) {
@@ -3434,24 +3416,21 @@
       return VALID_FULL_PACKAGES.has(pkg) && totalQ === pkg;
     }
 
-    // Hitung skor akumulasi rata-rata lintas mata pelajaran untuk setiap siswa terdaftar
     function computeOverallStudentLeaderboard() {
       const studentMap = {};
 
-      // 1. Masukkan seluruh profil siswa terdaftar dari `students`
       Object.entries(allUsers || {}).forEach(([uid, u]) => {
         studentMap[uid] = {
           userId: uid,
           userName: u.name || "Murid",
           photo: u.photo || "",
           createdAt: u.createdAt || 0,
-          subjectBuckets: {}, // { subjectKey: { 30: [scores], 40: [scores], 50: [scores] } }
+          subjectBuckets: {},
           totalAttempts: 0,
           totalDuration: 0
         };
       });
 
-      // 2. Kumpulkan seluruh riwayat pengerjaan valid (full 30, 40, atau 50 soal)
       Object.values(allScores || {}).forEach(att => {
         if (!isValidFullAttempt(att)) return;
         const uid = att.userId;
@@ -3480,7 +3459,6 @@
         studentMap[uid].totalDuration += Number(att.durationSeconds) || 0;
       });
 
-      // 3. Terapkan rumus berjenjang
       const results = Object.values(studentMap).map(stu => {
         const subjectEntries = Object.entries(stu.subjectBuckets);
         let totalAccumulatedScore = 0;
@@ -3532,7 +3510,6 @@
       return results;
     }
 
-    // Hitung peringkat untuk 1 Mapel & 1 Kategori Paket (30 / 40 / 50)
     function computeSubjectPackageLeaderboard(pkgSize, subjectKey) {
       const byStudent = {};
 
@@ -3582,7 +3559,6 @@
       return ranked;
     }
 
-    // Render Podium Top 3 (Peringkat 1 di Tengah & Lebih Besar) + Carousel Geser Kanan-Kiri hingga 10 Besar
     function renderPodiumTop10() {
       const container = document.getElementById("podiumCarousel");
       if (!container) return;
@@ -3656,7 +3632,6 @@
       const listEl = document.getElementById("rankingList");
       if (!listEl) return;
 
-      // MODE 1: TAB "DATA MURID"
       if (currentRankTab === "all") {
         const allRanked = computeOverallStudentLeaderboard();
         if (allRanked.length === 0) {
@@ -3692,7 +3667,6 @@
         return;
       }
 
-      // MODE 2: TAB 30 / 40 / 50 SOAL — SUB-MENU 15 MAPEL (2 KOLOM)
       const pkgSize = Number(currentRankTab);
       if (!selectedRankSubject) {
         const countBySubject = {};
@@ -3729,7 +3703,6 @@
         return;
       }
 
-      // MODE 3: TAB 30 / 40 / 50 SOAL — PERINGKAT RATA-RATA MAPEL TSB
       const subjLabel = getSubjectBadgeName(selectedRankSubject);
       const ranked = computeSubjectPackageLeaderboard(pkgSize, selectedRankSubject);
 
@@ -3804,4 +3777,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-</html>
+                </html>
