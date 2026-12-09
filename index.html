@@ -1311,6 +1311,14 @@
             <strong>4. Penambahan Menu Kisi-Kisi &amp; Slot Bank Soal Geografi</strong>
             Mengaktifkan menu <strong>1. Kisi-Kisi Resmi Ujian</strong> (materi lengkap &amp; ulasan ringkas seluruh indikator ASAS Ganjil 2026) serta <strong>2. Latihan Soal Tryout</strong> pada mata pelajaran <strong>Geografi</strong> yang siap terhubung dengan file bank soal eksternal (<code>data-geografi.js</code>).
           </li>
+          <li>
+            <strong>5. Penambahan Kisi-Kisi &amp; Rangkuman Materi Kewirausahaan (PKWU Kelas XII)</strong>
+            Menyediakan panduan belajar lengkap Bab I&ndash;IV Semester Ganjil berdasarkan Buku PKWU Kelas XII (karena kisi-kisi resmi tidak diterbitkan).
+          </li>
+          <li>
+            <strong>6. Kesiapan Bank Soal Tryout Kewirausahaan</strong>
+            Mengaktifkan menu Latihan Soal Tryout Kewirausahaan (Paket 30, 40, dan 50 soal) yang terhubung dengan file bank soal eksternal.
+          </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
       </div>
@@ -1350,7 +1358,8 @@
       pancasila: [],
       informatika: [],
       sosiologi: [],
-      geografi: []
+      geografi: [],
+      kewirausahaan: []
     };
 
     const MODULE_SOURCES = [
@@ -1362,7 +1371,8 @@
       { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"], windowKeys: ["FULL_BANK_PANCASILA"] },
       { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"], windowKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika"] },
       { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] },
-      { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] }
+      { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] },
+      { key: "kewirausahaan", path: "./data-kewirausahaan.js", exportKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan", "default"], windowKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan"] }
     ];
 
     async function loadBankModulesSafely() {
@@ -1464,7 +1474,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "geografi"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "geografi", "kewirausahaan"]);
 
     window.showSubjectCategories = function() {
       activeSubjectCategory = null;
@@ -1578,7 +1588,7 @@
     };
 
     const APP_VERSION = "2.5 Alpha";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v25_alpha_geografi";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v25_alpha_pkwu";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2185,6 +2195,54 @@
       }
     ];
 
+    const KISI_KEWIRAUSAHAAN_DATA = [
+      {
+        title: "1. Bab I — Wirausaha Produk Kerajinan untuk Pasar Lokal",
+        badge: "Bab I • Hlm. 1–38",
+        overview: "Memahami konsep dasar ekonomi kreatif, pengelolaan sumber daya 6M, analisis pasar lokal, perancangan & produksi kerajinan berstandar K3, kemasan, penghitungan HPP, promosi 4P/AIDA, hingga sistem konsinyasi.",
+        subpoints: [
+          "<strong>Konsep Ekonomi &amp; Sumber Daya Usaha (6M):</strong> Hukum penawaran (<em>supply</em>) dan permintaan (<em>demand</em>), karakter <em>limited edition</em> produk kerajinan tangan, serta pengelolaan <strong>6M</strong>: <em>Man</em> (SDM/<em>mind power</em>), <em>Money</em> (modal &amp; arus kas), <em>Material</em> (bahan alam &amp; buatan), <em>Machine</em> (peralatan), <em>Method</em> (cara kerja), dan <em>Market</em> (pasar sasaran).",
+          "<strong>4 Gelombang Ekonomi &amp; 3 Tahap Wirausaha:</strong> Evolusi ekonomi dari Gelombang Pertanian &rarr; Industri &rarr; Informasi &rarr; <strong>Ekonomi Kreatif</strong> (14 subsektor industri kreatif). Tiga tahap kewirausahaan: (1) <em>Research &amp; Development (R&amp;D)</em>, (2) <em>Production &amp; Distribution</em>, dan (3) <em>Evaluasi</em> memakai analisis <strong>SWOT</strong> (<em>Strength, Weakness, Opportunities, Threats</em>).",
+          "<strong>Perencanaan &amp; Segmentasi Pasar Lokal:</strong> Pendekatan permintaan (<em>demand</em>) vs penawaran (<em>supply</em>), serta pemetaan sasaran pasar berdasarkan segmentasi <strong>Geografis</strong> (lokasi/iklim), <strong>Demografis</strong> (usia, gender, pekerjaan, pendapatan), dan <strong>Psikografis</strong> (gaya hidup, kepribadian, selera estetis, daya beli).",
+          "<strong>Perancangan, Produksi, K3 &amp; Tingkatan Kemasan:</strong> Alur desain dari <em>Brainstorming</em> &rarr; Rasionalisasi &rarr; <em>Prototyping</em> (studi model 3D) &rarr; Penentuan desain akhir. Tahapan produksi: <strong>Pembahanan &rarr; Pembentukan &rarr; Perakitan &rarr; Finishing</strong> dengan metode <strong>Tradisional</strong> (1 orang semua tahap) atau <strong>Modern/Ban Berjalan</strong> (spesialisasi tahap), penerapan <strong>K3</strong> (sarung tangan, masker, kacamata pelindung), serta kemasan <strong>Primer</strong>, <strong>Sekunder</strong>, dan <strong>Tersier</strong>.",
+          "<strong>Penghitungan HPP, Harga Jual, Promosi &amp; Konsinyasi:</strong> Unsur biaya produksi (bahan baku + tenaga kerja langsung + <em>overhead</em>), metode <em>Full Costing</em> vs <em>Variable Costing</em>, rumus <code>HPP/unit = Total HPP &divide; Jumlah Produksi</code> dan <code>Harga Jual = HPP/unit + Laba</code>, 3 pendekatan harga (<em>Supply &amp; Demand</em>, <em>Cost Oriented/BEP</em>, <em>Market Approach</em>), bauran pemasaran <strong>4P</strong>, respon <strong>AIDA</strong>, promosi <em>Above/Below The Line</em>, serta perjanjian titip jual <strong>konsinyasi</strong> (konsinyor &amp; konsinyi)."
+        ]
+      },
+      {
+        title: "2. Bab II — Wirausaha Rekayasa Jasa Profesi dan Profesionalisme",
+        badge: "Bab II • Hlm. 39–84",
+        overview: "Mengkaji kesiapan sumber daya manusia menghadapi Masyarakat Ekonomi ASEAN (MEA), pengembangan konsep diri, sertifikasi kompetensi, ciri profesionalisme & kode etik, ragam jasa profesi, serta strategi pengembangan usaha jasa.",
+        subpoints: [
+          "<strong>Konsep Diri, MEA &amp; Persiapan Karier:</strong> Tantangan pasar tunggal <strong>Masyarakat Ekonomi ASEAN (MEA)</strong> menuntut daya saing SDM profesional. Penguatan <strong>konsep diri</strong> (dimensi fisik, karakteristik individual, motivasi, kekuatan &amp; kelemahan), pilihan jalur lulusan (bekerja, kuliah, berwirausaha), sertifikasi kompetensi melalui <strong>LSP</strong> (Pihak 1, 2, 3, Profisiensi) dan pelatihan <strong>BLK</strong>.",
+          "<strong>Profesionalisme, Kode Etik &amp; 4 Kompetensi Kerja:</strong> Ciri profesional meliputi keahlian khusus berlatar pendidikan, bekerja sebagai kegiatan utama, mandiri, tertib, berorientasi pelayanan publik, mematuhi <strong>kode etik profesi</strong> dan <strong>akuntabilitas</strong>, serta menguasai 4 kompetensi kerja: <strong>Personal, Sosial, Teknis, dan Metodologi</strong>.",
+          "<strong>Ragam Jasa Profesi &amp; Standar Lisensi:</strong> Meliputi industri kreatif digital (<em>games, animation, software, social media</em>), Bidan (IBI), <em>Aircraft Engineer</em> (inspeksi <em>Daily, Transit, Weekly, A-Check, C-Check, Overhaul</em> &amp; lisensi AMEL), Auditor/Akuntan Publik (jasa penjaminan &amp; non-penjaminan), hingga Arsitek.",
+          "<strong>Potensi Jasa Daerah, Pengembangan Usaha &amp; Harga Jasa:</strong> Pemetaan jasa sesuai karakteristik wilayah (industri, perdagangan, pemukiman, pariwisata, pertanian, peternakan, pendidikan); ekspansi <strong>skala usaha</strong> (kapasitas, teknologi, lokasi) vs <strong>cakupan usaha/diversifikasi</strong> (usaha/wilayah/produk baru) serta bentuk kerja sama (<em>Trust, Holding Company, Sindikat, Kartel</em>); penentuan harga jasa berdasarkan standar upah/sertifikasi, tingkat kesulitan, bahan/suku cadang, dan UMR daerah."
+        ]
+      },
+      {
+        title: "3. Bab III — Wirausaha Produk Budi Daya Unggas Petelur",
+        badge: "Bab III • Hlm. 85–118",
+        overview: "Memahami peran budi daya unggas petelur dalam pilar ketahanan pangan nasional, keunggulan protein hewani, karakteristik berbagai jenis unggas petelur, sarana kandang, manajemen bibit DOC, pakan, hingga panen & pascapanen.",
+        subpoints: [
+          "<strong>Ketahanan Pangan &amp; Keunggulan Protein Hewani:</strong> Tiga pilar ketahanan pangan (UU Pangan No. 18 Tahun 2012): ketersediaan cukup, distribusi lancar-merata, dan konsumsi aman-bergizi. Protein hewani telur kaya <strong>9 asam amino esensial lengkap</strong> (histidin, isoleusin, leusin, lisin, metionin, fenilalanin, treonin, triptofan, valin) serta mudah dicerna tubuh.",
+          "<strong>Karakteristik Jenis Unggas Petelur:</strong> <em>Ayam petelur ringan (putih)</em> bertubuh ramping &amp; bertelur hingga &plusmn;260 butir/tahun; <em>ayam petelur medium (cokelat)</em> berbobot lebih besar &amp; menghasilkan telur cokelat besar serta daging; <em>itik</em> (lincah); <em>entok/bebek</em> (gemuk, lamban); <em>angsa</em> (telur 3&times; telur ayam); dan <em>burung puyuh</em> (telur &frac14; telur ayam).",
+          "<strong>Sarana Kandang &amp; Pemilihan Bibit DOC:</strong> Perbedaan <strong>Kandang Postal/Koloni</strong> (fase DOC s.d. 6 bulan) dan <strong>Kandang Battery</strong> (sangkar bertingkat fase bertelur agar telur bersih &amp; mencegah kanibalisme). Syarat bibit <strong>DOC (<em>Day Old Chicken</em>)</strong>: induk sehat, bulu halus penuh, tidak cacat, nafsu makan baik, bobot normal <strong>35&ndash;40 gram</strong>, dubur bersih, serta pemanas kandang di fase awal.",
+          "<strong>Manajemen Pakan, Panen &amp; Pascapanen:</strong> Pakan adalah komponen biaya terbesar yang disesuaikan fase umur: <em>Pre-Starter/Starter</em> (0&ndash;8 minggu), <em>Grower</em> (7&ndash;20 minggu), <em>Pre-Layer</em> (16&ndash;20 minggu), dan <em>Layer</em> (&gt;20 minggu). Panen telur 3 kali sehari (10.00&ndash;11.00, 13.00&ndash;14.00, 15.00&ndash;16.00), penyortiran telur normal (oval, mulus, berat &plusmn;57,6 g, volume 63 cc), sanitasi, dan pengolahan limbah kotoran menjadi pupuk organik."
+        ]
+      },
+      {
+        title: "4. Bab IV — Wirausaha Pengolahan Makanan Khas Daerah yang Dimodifikasi",
+        badge: "Bab IV • Hlm. 119–146",
+        overview: "Menganalisis inovasi modifikasi makanan khas daerah berbahan hewani maupun nabati, perencanaan pendirian usaha & perizinan, perhitungan penyusutan alat, HPP, penerimaan kotor & laba bersih, serta promosi dan konsinyasi pangan.",
+        subpoints: [
+          "<strong>Konsep &amp; Tujuan Modifikasi Makanan Khas Daerah:</strong> Memberi variasi rasa &amp; bentuk, memperpanjang daya simpan (keawetan), meningkatkan higienitas, dan memperluas jangkauan pasar (oleh-oleh). Klasifikasi produk kering/basah, jadi/setengah jadi, serta bahan <strong>Hewani</strong> vs <strong>Nabati</strong>.",
+          "<strong>Ragam Produk Modifikasi Hewani &amp; Nabati:</strong> Contoh hewani: <em>Telur Asin</em> (Brebes &mdash; penggaraman telur bebek awet s.d. 30 hari suhu ruang), <em>Dadih</em> (Minangkabau &mdash; fermentasi alami susu kerbau dalam tabung bambu), <em>Rendang</em> (Padang &mdash; inovasi level pedas &amp; kemasan vakum). Contoh nabati: <em>Asinan</em> (Bogor &mdash; pasteurisasi 75&ndash;80&deg;C), <em>Fruit Leather</em> (lembaran buah kering), dan <em>Mochi</em> (Sukabumi).",
+          "<strong>Perencanaan Usaha (Business Plan) &amp; Legalitas:</strong> Tujuh komponen pendirian usaha: nama badan usaha (CV/Firma/Koperasi/PT), lokasi, jenis usaha, perizinan (<strong>NPWP, Akta Notaris, SIUP/TDP/TDI, PIRT Dinas Kesehatan, pendaftaran merek</strong>), SDM, aspek produksi, dan keuangan.",
+          "<strong>Analisis Keuangan, Promosi &amp; Konsinyasi Pangan:</strong> Rumus <code>Penyusutan/bulan = Total Investasi Alat &divide; Umur Ekonomis (bulan)</code>, <code>Total Biaya = Biaya Variabel + Biaya Tetap</code>, <code>HPP = Total Biaya &divide; Jumlah Produksi</code>, <code>Penerimaan Kotor = Jumlah Terjual &times; Harga Jual</code>, dan <code>Pendapatan Bersih (Laba) = Penerimaan Kotor &minus; Total Biaya</code>. Promosi bertahap (tester, pertemuan rutin, bazar, medsos, <em>Car Free Day</em>) dan konsinyasi dengan pencatatan stok serta jadwal penagihan disiplin."
+        ]
+      }
+    ];
+
     function renderGroupedKisi(listEl, groups, isRedTag) {
       listEl.innerHTML = groups.map((g) => `
         <div class="kisi-group-card">
@@ -2229,6 +2287,14 @@
       } else if (currentSubject === "geografi") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
+      } else if (currentSubject === "kewirausahaan") {
+        titleEl.textContent = "KISI-KISI BERDASARKAN BUKU PKWU XII";
+        renderGroupedKisi(listEl, KISI_KEWIRAUSAHAAN_DATA, false);
+        listEl.insertAdjacentHTML("afterbegin", `
+          <div style="background:#fffbeb; border:1px solid #f59e0b; border-left:4px solid #d97706; border-radius:12px; padding:11px 14px; font-size:12.5px; color:#78350f; line-height:1.5;">
+            <strong>Catatan:</strong> Kisi-kisi resmi tidak diterbitkan; rangkuman di bawah disusun dari <strong>Buku PKWU Kelas XII Semester Ganjil (Bab I&ndash;IV)</strong>.
+          </div>
+        `);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -3890,4 +3956,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-            </html>
+              </html>
