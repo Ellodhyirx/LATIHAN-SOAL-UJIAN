@@ -1307,6 +1307,10 @@
             <strong>3. Perapihan Navigasi Antar-Kategori &amp; Penyesuaian Mapel Pilihan</strong>
             Penempatan mata pelajaran <em>Informatika</em> dan <em>Bahasa Jawa</em> ke kategori <em>Mata Pelajaran Pilihan</em> sesuai ketentuan Kurikulum Merdeka, serta navigasi kembali antar-kategori yang lebih cepat dan nyaman.
           </li>
+          <li>
+            <strong>4. Penambahan Menu Kisi-Kisi &amp; Slot Bank Soal Geografi</strong>
+            Mengaktifkan menu <strong>1. Kisi-Kisi Resmi Ujian</strong> (materi lengkap &amp; ulasan ringkas seluruh indikator ASAS Ganjil 2026) serta <strong>2. Latihan Soal Tryout</strong> pada mata pelajaran <strong>Geografi</strong> yang siap terhubung dengan file bank soal eksternal (<code>data-geografi.js</code>).
+          </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
       </div>
@@ -1345,7 +1349,8 @@
       matematika: [],
       pancasila: [],
       informatika: [],
-      sosiologi: []
+      sosiologi: [],
+      geografi: []
     };
 
     const MODULE_SOURCES = [
@@ -1356,7 +1361,8 @@
       { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"], windowKeys: ["FULL_BANK_MATEMATIKA"] },
       { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"], windowKeys: ["FULL_BANK_PANCASILA"] },
       { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"], windowKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika"] },
-      { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] }
+      { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] },
+      { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] }
     ];
 
     async function loadBankModulesSafely() {
@@ -1458,7 +1464,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "geografi"]);
 
     window.showSubjectCategories = function() {
       activeSubjectCategory = null;
@@ -1572,7 +1578,7 @@
     };
 
     const APP_VERSION = "2.5 Alpha";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v25_alpha_mapelcat";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v25_alpha_geografi";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2025,6 +2031,110 @@
       }
     ];
 
+
+    const KISI_GEOGRAFI_DATA = [
+      {
+        title: "1. Konsep Wilayah (Formal & Fungsional), Regionalisasi & Pendekatan Ekoregion",
+        badge: "No. 1 – 4 & 41",
+        overview: "Memahami perbedaan mendasar wilayah homogen (formal) dan wilayah nodal (fungsional), tujuan perwilayahan (regionalisasi) dalam perencanaan daerah, serta pendekatan ekologis lintas batas administratif.",
+        subpoints: [
+          "<strong>Wilayah Formal / Uniform (No. 1 &amp; No. 41 • C1–C2):</strong> Wilayah yang dibentuk berdasarkan kesamaan (homogenitas) kenampakan fisik maupun sosial-budaya tertentu. Contoh: <em>Kawasan Karst Gombong Selatan</em> di Kabupaten Kebumen yang dicirikan oleh kesamaan formasi batuan kapur (gamping), jaringan gua, dan sungai bawah tanah.",
+          "<strong>Wilayah Fungsional / Nodal (No. 2 • C2):</strong> Wilayah dinamis yang dicirikan oleh adanya pusat pertumbuhan (inti/node) yang saling berinteraksi dan melayani daerah sekitarnya melalui jaringan transportasi dan ekonomi. Contoh: <em>Kawasan Metropolitan Kedungsepur</em> (Kendal, Demak, Ungaran, Salatiga, Semarang, Purwodadi) yang berpusat di Kota Semarang.",
+          "<strong>Perwilayahan / Regionalisasi dalam Pembangunan (No. 3 • C2):</strong> Pengelompokan wilayah (seperti pembagian Satuan Wilayah Pengembangan / SWP di Kabupaten Kebumen) bertujuan menyederhanakan informasi keruangan, memfokuskan potensi unggulan tiap zona, serta memeratakan program pembangunan agar efisien dan tepat sasaran.",
+          "<strong>Pengembangan Wilayah Berbasis Ekoregion (No. 4 • C4):</strong> Pendekatan pembangunan yang berlandaskan batas ekosistem alami—seperti <em>Daerah Aliran Sungai (DAS) Luk Ulo</em> yang melintasi batas administratif kabupaten—sehingga pengelolaan hulu (konservasi/resapan) dan hilir (pemanfaatan/pengendalian banjir) terintegrasi dan berkelanjutan."
+        ]
+      },
+      {
+        title: "2. Daya Dukung Wilayah, Tata Ruang (RTRW/LP2B) & Pembangunan Berkelanjutan",
+        badge: "No. 5 – 8",
+        overview: "Menganalisis batas kemampuan lingkungan menampung aktivitas manusia, perlindungan lahan pangan strategis, keseimbangan pilar pembangunan berkelanjutan, serta penataan koridor pesisir.",
+        subpoints: [
+          "<strong>Teori Daya Dukung Wilayah / Carrying Capacity (No. 5 • C4):</strong> Batas maksimum jumlah penduduk dan aktivitas ekonomi yang dapat didukung suatu lingkungan tanpa menimbulkan kerusakan permanen. Fenomena penurunan muka air tanah, kemacetan parah, dan pencemaran sungai di kota industri menunjukkan aktivitas telah <em>melampaui daya dukung wilayah (overshoot)</em>.",
+          "<strong>Rencana Tata Ruang Wilayah &amp; LP2B (No. 6 • C4):</strong> Penetapan <em>Lahan Pertanian Pangan Berkelanjutan (LP2B)</em> dalam RTRW Kabupaten Kebumen menjaga keseimbangan tiga pilar: ketahanan pangan dan pendapatan petani (ekonomi), stabilitas mata pencaharian masyarakat desa (sosial), serta fungsi daerah resapan air dan pencegah alih fungsi lahan tak terkendali (lingkungan).",
+          "<strong>Indikator Pembangunan Berkelanjutan / Sustainable Development (No. 7 • C4):</strong> Pembangunan yang hanya mengejar pertumbuhan ekonomi dengan mengabaikan daya dukung lingkungan akan memicu degradasi sumber daya alam, bencana ekologis, dan penurunan kualitas hidup yang justru melumpuhkan ekonomi dalam jangka panjang.",
+          "<strong>Penataan Ruang Koridor Transportasi &amp; Ekosistem Pesisir (No. 8 • C3):</strong> Pembukaan akses <em>Jalur Jalan Lintas Selatan (JJLS)</em> di pesisir selatan Kebumen wajib diimbangi penetapan <em>sempadan pantai</em>, zona inti konservasi <em>gumuk pasir</em> (benteng alami tsunami dan penahan intrusi air laut), serta pengendalian izin bangunan komersial di garis pantai."
+        ]
+      },
+      {
+        title: "3. Teori Lokasi Industri, Pertanian, Tempat Sentral & Struktur Keruangan Kota",
+        badge: "No. 9 – 11, 17 – 18, 44 & 46 – 47",
+        overview: "Menerapkan teori penentuan lokasi kegiatan ekonomi (Weber, von Thünen, Christaller) serta memahami struktur keruangan dan konsep tata ruang perkotaan modern (Burgess, Urban Sprawl, TOD).",
+        subpoints: [
+          "<strong>Teori Lokasi Industri Alfred Weber — Least Cost Location (No. 9 • C3):</strong> Penentuan lokasi industri berdasarkan biaya transportasi minimum. Untuk bahan baku yang mengalami penyusutan bobot besar saat diolah (<em>weight-losing material</em> / Indeks Material &gt; 1) seperti singkong menjadi tepung tapioka, pabrik paling optimal ditempatkan <strong>mendekati sumber bahan baku</strong>.",
+          "<strong>Teori Lokasi Pertanian Johann Heinrich von Thünen (No. 10 • C2):</strong> Pola pemanfaatan lahan membentuk cincin konsentris mengelilingi pusat pasar kota berdasarkan biaya angkut dan ketahanan produk. Komoditas <em>sayuran segar dan susu murni</em> ditempatkan di <strong>zona cincin terdekat kota (Zona 1)</strong> karena sifatnya mudah rusak/basi (<em>perishable</em>) dan butuh distribusi cepat.",
+          "<strong>Teori Tempat Sentral Walter Christaller — Threshold, Range &amp; Hierarki K=4 (No. 11 &amp; No. 46 • C1 &amp; C4):</strong> <em>Threshold</em> adalah jumlah minimum penduduk yang diperlukan agar suatu layanan tetap bertahan, sedangkan <em>Range</em> adalah jarak maksimum yang rela ditempuh konsumen. Rumah sakit rujukan tipe A membutuhkan <em>threshold</em> besar dan <em>range</em> luas sehingga hanya ada di kota besar, berbeda dengan puskesmas di tiap kecamatan. Hierarki <strong>K = 4</strong> berfungsi sebagai <em>asas lalu lintas optimum (transport principle)</em>.",
+          "<strong>Teori Konsentris Ernest W. Burgess — Zona Peralihan (No. 47 • C2):</strong> Struktur kota berkembang melingkar dari pusat. Zona ke-2 yang langsung mengelilingi Daerah Pusat Kegiatan (<em>Central Business District / CBD</em>) adalah <strong>Zona Peralihan (Zone in Transition)</strong> yang mengalami perubahan fungsi permukiman lama menjadi kawasan industri ringan, pergudangan, dan perdagangan.",
+          "<strong>Fenomena Urban Sprawl (No. 17 • C4):</strong> Perluasan fisik perkotaan ke wilayah pinggiran pedesaan secara acak dan memanjang (<em>ribbon development</em>) di sepanjang jalur arteri. Dampak negatifnya meliputi menyusutnya lahan pertanian produktif, tingginya biaya penyediaan infrastruktur publik, serta kemacetan komuter.",
+          "<strong>Transit Oriented Development / TOD (No. 18 &amp; No. 44 • C1–C2):</strong> Konsep tata ruang kota modern yang mengintegrasikan kawasan permukiman, perkantoran, dan pusat komersial dalam radius jalan kaki di sekitar simpul transportasi massal berkapasitas tinggi (stasiun MRT/LRT/KRL) guna mengurangi ketergantungan kendaraan pribadi dan emisi karbon."
+        ]
+      },
+      {
+        title: "4. Kutub Pertumbuhan (Growth Pole) & Model Interaksi Keruangan",
+        badge: "No. 12 – 16, 42 – 43 & 48",
+        overview: "Menganalisis dampak pusat pertumbuhan terhadap wilayah penyangga (hinterland) serta menghitung kekuatan interaksi dan lokasi titik henti antarwilayah.",
+        subpoints: [
+          "<strong>Spread Effect vs Backwash Effect &amp; Hinterland (No. 12, No. 13, No. 42 &amp; No. 43 • C1–C2):</strong> <em>Hinterland</em> adalah wilayah penyangga di sekitar pusat kota yang memasok pangan, bahan baku, dan tenaga kerja. Dampak positif kutub pertumbuhan berupa transfer modal, teknologi, dan lapangan kerja ke daerah sekitar disebut <strong>Spread Effect</strong> (Perroux/Hirschman), sedangkan dampak negatif berupa tersedotnya tenaga kerja produktif, modal, dan bahan mentah dari pinggiran ke pusat industri disebut <strong>Backwash Effect</strong> (Gunnar Myrdal).",
+          "<strong>Penghitungan Teori Titik Henti / Breaking Point Theory (No. 14 &amp; No. 48 • C3):</strong> Digunakan untuk menentukan lokasi strategis fasilitas pelayanan (pasar induk/rumah sakit) di antara dua wilayah menggunakan rumus: <code>D_AB = d_AB / (1 + &radic;(P_A / P_B))</code>, diukur dari wilayah berpenduduk lebih kecil (B).<br/>&bull; <em>Kasus No. 14:</em> Kota A = 400.000, Kota B = 100.000, jarak = 30 km &rarr; <code>30 / (1 + &radic;(400.000/100.000)) = 30 / (1 + 2) = 10 km dari Kota B</code>.<br/>&bull; <em>Kasus No. 48:</em> Kota X = 180.000, Kota Y = 20.000, jarak = 40 km &rarr; <code>40 / (1 + &radic;(180.000/20.000)) = 40 / (1 + 3) = 10 km dari Kota Y</code>.",
+          "<strong>Model Gravitasi Interaksi Keruangan W.J. Reilly (No. 15 • C3):</strong> Kekuatan interaksi dua wilayah berbanding lurus dengan hasil kali jumlah penduduknya dan berbanding terbalik dengan kuadrat jaraknya: <code>I_AB = k &times; (P_A &times; P_B) / (d_AB)&sup2;</code>. Semakin besar jumlah penduduk dan semakin dekat jaraknya, semakin kuat interaksi keruangannya.",
+          "<strong>Faktor Interaksi Antarwilayah Edward Ullman (No. 16 • C3):</strong> Tiga faktor utama interaksi wilayah: (1) <em>Regional Complementarity</em> (saling melengkapi kebutuhan), (2) <em>Intervening Opportunity</em> (kesempatan antara yang melemahkan interaksi lama), dan (3) <em>Spatial Transfer Ability</em> (kemudahan pemindahan barang/orang). Peralihan warga Kebumen timur memasok hasil bumi dari Yogyakarta ke Purworejo setelah dibangunnya pasar modern dan jalan baru yang lebih dekat merupakan penerapan faktor <strong>Intervening Opportunity (Kesempatan Antara)</strong>."
+        ]
+      },
+      {
+        title: "5. Ketimpangan Pembangunan Wilayah, Evaluasi Pemerataan & Teori Pembangunan",
+        badge: "No. 19 – 23 & 49",
+        overview: "Mengevaluasi akar ketimpangan spasial di Indonesia, teori hubungan pusat-pinggiran, indikator pemerataan (Indeks Williamson & IPM), serta inovasi mengatasi kesenjangan desa-kota.",
+        subpoints: [
+          "<strong>Teori Pusat–Pinggiran John Friedmann &amp; Teori Ketergantungan (No. 19 &amp; No. 20 • C4):</strong> Menurut Friedmann, hubungan asimetris <em>Core–Periphery</em> terjadi jika pinggiran hanya mengekspor bahan mentah murah ke inti; solusinya adalah membangun pusat pertumbuhan sekunder dan industri pengolahan di wilayah pinggiran. Secara global, <em>Dependency Theory</em> menuntut Indonesia melakukan <strong>hilirisasi industri</strong>, penguasaan teknologi, dan penguatan pasar domestik agar tidak terjebak ekspor komoditas mentah.",
+          "<strong>Faktor Ketimpangan Pembangunan Pulau Jawa vs Kawasan Timur Indonesia (No. 21 • C4):</strong> Dominasi kontribusi PDRB Pulau Jawa (&gt;57%) dipengaruhi oleh pemusatan infrastruktur konektivitas (pelabuhan hub, jalan tol, jaringan listrik/internet), konsentrasi penduduk dan pasar konsumen, serta sejarah pemusatan industri dan jasa.",
+          "<strong>Evaluasi Pemerataan Wilayah — Indeks Williamson &amp; Indeks Pembangunan Manusia (No. 22 &amp; No. 49 • C1 &amp; C5):</strong> Keberhasilan pengurangan ketimpangan spasial dievaluasi menggunakan <strong>Indeks Williamson</strong> (mengukur ketimpangan PDRB per kapita antarwilayah; makin mendekati 0 makin merata). Sementara itu, kemajuan kualitas penduduk suatu wilayah diukur melalui <strong>Indeks Pembangunan Manusia (IPM)</strong> yang mencakup 3 dimensi utama: (1) umur panjang dan hidup sehat (<em>kesehatan</em>), (2) pengetahuan (<em>pendidikan</em>), dan (3) <em>standar hidup layak</em>.",
+          "<strong>Solusi Ketimpangan Desa–Kota Berbasis Teknologi &amp; Kelembagaan (No. 23 • C3):</strong> Mengatasi keterisolasian desa pegunungan dilakukan melalui perluasan infrastruktur internet desa (BTS/digitalisasi), layanan <em>telemedicine</em> (kesehatan jarak jauh), serta penguatan BUMDes dan platform <em>e-commerce</em> pertanian untuk memutus rantai tengkulak."
+        ]
+      },
+      {
+        title: "6. Perkembangan Desa, Interaksi Desa–Kota, Agropolitan & Penguatan Ekonomi Lokal",
+        badge: "No. 24 – 28 & 50",
+        overview: "Mengklasifikasikan tingkat kemajuan dan pola keruangan desa, menganalisis dampak interaksi desa-kota, serta merumuskan strategi pengembangan perdesaan modern.",
+        subpoints: [
+          "<strong>Klasifikasi Tingkat Perkembangan Desa — Swadaya vs Swasembada (No. 24 &amp; No. 25 • C2):</strong><br/>&bull; <em>Desa Swadaya (Tradisional):</em> Pertanian subsisten (untuk kebutuhan sendiri), ikatan adat istiadat sangat kuat, sarana-prasarana terbatas, dan interaksi dengan wilayah luar rendah.<br/>&bull; <em>Desa Swakarya (Peralihan):</em> Mulai mendapat pengaruh luar, adat mulai bertransformasi, lapangan kerja mulai beragam.<br/>&bull; <em>Desa Swasembada (Maju):</em> Mampu memanfaatkan teknologi digital (seperti ekspor kerajinan daring di Kebumen), memiliki sarana-prasarana lengkap, lembaga keuangan mandiri, dan tidak lagi terikat isolasi geografis.",
+          "<strong>Pola Keruangan Desa — Pola Memanjang / Linear (No. 50 • C1):</strong> Permukiman desa yang tumbuh berderet mengikuti jalur transportasi atau sumber air (sepanjang sungai besar, garis pantai, atau jalan raya utama di dataran rendah) disebut <strong>pola memanjang (linear)</strong> guna memudahkan akses mobilitas dan distribusi hasil usaha.",
+          "<strong>Dampak Positif Interaksi Desa–Kota bagi Perkotaan (No. 26 • C2):</strong> Wilayah kota memperoleh pasokan bahan pangan segar, pasokan bahan baku industri dari desa, ketersediaan tenaga kerja produktif, serta perluasan pasar bagi barang dan jasa perkotaan.",
+          "<strong>Konsep Kawasan Agropolitan &amp; Strategi Konektivitas Regional (No. 27 &amp; No. 28 • C2 &amp; C4):</strong> <em>Agropolitan</em> mengembangkan kota pertanian di kawasan perdesaan agar pengolahan hasil tani dan jasa penunjang tersedia di desa sehingga menahan arus urbanisasi berlebihan. Menghadapi pembangunan jalan tol dan jalur ganda kereta api lintas selatan Jawa, pemda dan UMKM lokal harus meningkatkan <strong>daya saing kualitas produk, sertifikasi, digitalisasi pemasaran, dan integrasi destinasi wisata/sentra oleh-oleh</strong> agar tidak sekadar menjadi wilayah perlintasan."
+        ]
+      },
+      {
+        title: "7. Kerja Sama Ekonomi Regional, Subregional & Global dalam Perspektif Geografi",
+        badge: "No. 29 – 32, 34, 37 – 38, 40 & 45",
+        overview: "Menganalisis posisi strategis Indonesia dalam kerja sama perdagangan bebas, investasi lintas negara, relokasi industri global, serta penguatan ketahanan ekonomi nasional.",
+        subpoints: [
+          "<strong>ASEAN &amp; Kawasan Perdagangan Bebas AFTA (No. 29 &amp; No. 45 • C1 &amp; C4):</strong> <em>ASEAN</em> membentuk <em>AFTA (ASEAN Free Trade Area)</em> untuk menghapus hambatan tarif bea masuk dan nontarif di Asia Tenggara. Dampaknya bersifat ganda: membuka peluang pasar ekspor lebih luas, namun sekaligus menuntut peningkatan efisiensi industri dan sertifikasi kompetensi tenaga kerja lokal agar tidak kalah bersaing dari produk impor ASEAN.",
+          "<strong>Sikap Strategis terhadap BRI &amp; Regulasi Penanaman Modal Asing / FDI (No. 30 &amp; No. 31 • C3–C4):</strong> Dalam kerja sama infrastruktur <em>Belt and Road Initiative (BRI)</em>, Indonesia harus bersikap kritis dengan memastikan kelayakan finansial (menghindari jebakan utang/<em>debt trap</em>), alih teknologi, dan penggunaan tenaga kerja lokal. Untuk <em>FDI</em> di sektor pertambangan dan perkebunan, pemerintah wajib menegakkan <strong>AMDAL, kewajiban reklamasi pascatambang, serta kemitraan dengan masyarakat lokal</strong>.",
+          "<strong>Kerja Sama Kota Kembar / Sister City (No. 32 • C2):</strong> Kemitraan antarkota lintas negara (seperti Surabaya–Busan, Bandung–Suwon, Jakarta–Tokyo) bermanfaat untuk pertukaran inovasi tata kelola kota cerdas (<em>smart city</em>), manajemen transportasi dan limbah perkotaan, pendidikan, serta promosi investasi dan budaya.",
+          "<strong>Posisi Geografis Indonesia dalam APEC &amp; Kerja Sama Subregional IMT-GT / BIMP-EAGA (No. 34 &amp; No. 37 • C2):</strong> Posisi silang Indonesia di antara Samudra Hindia dan Samudra Pasifik menjadikannya jalur pelayaran dan rantai pasok strategis bagi negara-negara ekonomi Asia-Pasifik (<em>APEC</em>). Sementara itu, <em>IMT-GT</em> (Indonesia–Malaysia–Thailand Growth Triangle) dan <em>BIMP-EAGA</em> bertujuan mempercepat pemerataan pembangunan ekonomi, perdagangan, dan konektivitas di <strong>wilayah perbatasan dan luar Pulau Jawa</strong>.",
+          "<strong>Relokasi Industri Manufaktur Global &amp; Ketahanan Ekonomi (No. 38 &amp; No. 40 • C4–C5):</strong> Relokasi pabrik elektronik global ke Jawa Tengah ditarik oleh faktor ketersediaan tenaga kerja kompetitif, perbaikan infrastruktur jalan tol/pelabuhan/kawasan industri terpadu, serta stabilitas regulasi. Untuk menjaga ketahanan ekonomi dari fluktuasi harga komoditas mentah dunia, kunci utamanya adalah <strong>diversifikasi ekonomi, hilirisasi industri bernilai tambah tinggi, dan penguatan inovasi/SDM</strong>."
+        ]
+      },
+      {
+        title: "8. Kerja Sama Lingkungan Lintas Batas, SDGs, Perdagangan Karbon & Konservasi Laut",
+        badge: "No. 33, 35 – 36 & 39",
+        overview: "Memahami peran strategis Indonesia dalam mitigasi perubahan iklim global, pencapaian target SDGs daerah, mekanisme carbon trading, dan perlindungan keanekaragaman hayati laut.",
+        subpoints: [
+          "<strong>Kerja Sama Lingkungan Lintas Batas (No. 33 • C4):</strong> Kerja sama bilateral, regional, maupun multilateral di bidang lingkungan memiliki kesamaan tujuan utama karena isu kerusakan ekosistem dan perubahan iklim bersifat <em>transboundary</em> (lintas batas negara) sehingga memerlukan tanggung jawab kolektif dalam menjaga keberlanjutan biosfer.",
+          "<strong>Implementasi SDGs Tujuan ke-11 &amp; ke-13 di Daerah (No. 35 • C3):</strong> <em>SDG 11 (Kota dan Permukiman Berkelanjutan)</em> dan <em>SDG 13 (Penanganan Perubahan Iklim)</em> diimplementasikan di tingkat daerah melalui pengembangan transportasi publik rendah emisi, penyediaan Ruang Terbuka Hijau (RTH), pengelolaan sampah terpadu, dan penguatan sistem peringatan dini bencana iklim.",
+          "<strong>Potensi Indonesia dalam Perdagangan Karbon Global / Carbon Trading (No. 36 • C2):</strong> Indonesia memiliki potensi besar sebagai penyerap karbon alami (<em>carbon sink</em>) dunia karena memiliki <strong>hutan hujan tropis yang luas, ekosistem lahan gambut, serta hutan mangrove terluas di dunia</strong> yang mampu menyerap emisi karbon dalam jumlah besar.",
+          "<strong>Coral Triangle Initiative / CTI (No. 39 • C2):</strong> Kerja sama enam negara di kawasan Segitiga Terumbu Karang (Indonesia, Malaysia, Filipina, Papua Nugini, Kepulauan Solomon, dan Timor-Leste) yang berfokus pada <strong>pelestarian ekosistem terumbu karang, ketahanan pangan perikanan berkelanjutan, dan adaptasi perubahan iklim pesisir</strong>."
+        ]
+      },
+      {
+        title: "9. Identitas & Struktur Resmi Ujian ASAS Ganjil Geografi",
+        badge: "50 Soal Pilihan Ganda • Kelas XII Fase F",
+        overview: "Acuan resmi Sanggar Kegiatan Belajar (SKB) Kabupaten Kebumen untuk Asesmen Sumatif Akhir Semester (ASAS) Ganjil Tahun Pelajaran 2026/2027 Program Pendidikan Kesetaraan Paket C Kelas XII Fase F.",
+        subpoints: [
+          "<strong>Format &amp; Sebaran Soal (Nomor 1 – 50):</strong> Seluruh soal berbentuk Pilihan Ganda (50 butir) yang mencakup level kognitif <strong>C1 (Mengingat)</strong>, <strong>C2 (Memahami)</strong>, <strong>C3 (Menerapkan / Penghitungan &amp; Studi Kasus)</strong>, <strong>C4 (Menganalisis)</strong>, hingga <strong>C5 (Mengevaluasi)</strong>.",
+          "<strong>Kesiapan Latihan &amp; Impor Bank Soal Eksternal:</strong> Menu latihan soal tryout Geografi (Paket 30, 40, dan 50 soal) telah aktif dan dirancang untuk memuat bank soal eksternal secara otomatis melalui file <code>data-geografi.js</code>."
+        ]
+      }
+    ];
+
     const KISI_SOSIOLOGI_DATA = [
       {
         title: "1. Perubahan Sosial: Konsep, Bentuk, Faktor Penyebab, Agen, Dampak & Sikap Bijak",
@@ -2116,6 +2226,9 @@
       } else if (currentSubject === "sosiologi") {
         titleEl.textContent = "KISI-KISI SAS SOSIOLOGI KELAS XII (PAKET C)";
         renderGroupedKisi(listEl, KISI_SOSIOLOGI_DATA, false);
+      } else if (currentSubject === "geografi") {
+        titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
+        renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
       } else {
         titleEl.textContent = "KISI-KISI PSAS B. INGGRIS TINGKAT LANJUT KELAS XII";
         renderGroupedKisi(listEl, KISI_BING_DATA, false);
@@ -3777,4 +3890,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-                </html>
+            </html>
