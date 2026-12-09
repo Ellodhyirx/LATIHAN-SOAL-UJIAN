@@ -819,7 +819,7 @@
         <div class="profile-pill" id="topProfilePill" onclick="openAuthModal('home')" style="cursor:pointer;" title="Ganti Profil">
           <span class="profile-pill-avatar" id="topUserAvatar">?</span>
           <span id="topUserName">Belum Masuk</span>
-          <button class="btn-mini">Ganti</button>
+          <button type="button" class="btn-mini">Ganti</button>
         </div>
       </div>
 
@@ -882,7 +882,7 @@
     <section id="viewSettings" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">&#9881;&#65039; PENGATURAN PROFIL</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
 
       <!-- Foto Profil & Upload dari Galeri -->
@@ -943,7 +943,7 @@
     <section id="viewSchedule" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">JADWAL PSAS 2026</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
       <p style="font-size:13px; color:var(--muted); margin-bottom:10px;">Program Pendidikan Kesetaraan Paket C &bull; SKB Kabupaten Kebumen (Tahun Ajaran 2026/2027)</p>
       <div class="schedule-scroll-hint">&larr; Geser tabel ke kanan / kiri untuk melihat detail penuh &rarr;</div>
@@ -1055,7 +1055,7 @@
     <section id="viewAuth" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Profil Murid</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Kembali</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Kembali</button>
       </div>
 
       <div class="tabs">
@@ -1095,8 +1095,8 @@
       <div class="panel-header">
         <h2 class="panel-title" id="subjectsViewTitle">PILIH MATA PELAJARAN</h2>
         <div style="display:flex; gap:6px; align-items:center;">
-          <button id="btnBackToSubjectCategories" class="btn-back hidden" onclick="showSubjectCategories()">&larr; Kategori</button>
-          <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+          <button type="button" id="btnBackToSubjectCategories" class="btn-back hidden" onclick="showSubjectCategories()">&larr; Kategori</button>
+          <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
         </div>
       </div>
       <div class="menu-stack" id="subjectsMenuContainer"></div>
@@ -1106,7 +1106,7 @@
     <section id="viewSubjectHub" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="hubTitle">Menu Mata Pelajaran</h2>
-        <button class="btn-back" onclick="backToSubjectCategoryList()">&larr; Pilih Mapel</button>
+        <button type="button" class="btn-back" onclick="backToSubjectCategoryList()">&larr; Pilih Mapel</button>
       </div>
       <div class="subject-hub">
         <div class="hub-card" onclick="openDetailedKisiKisi()">
@@ -1131,7 +1131,7 @@
     <section id="viewKisiKisi" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="kisiHeaderTitle">KISI-KISI RESMI UJIAN</h2>
-        <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
+        <button type="button" class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
       <div id="tkjKisiTabs" class="tabs hidden">
         <button class="tab-btn active" id="tkj_tab_rbj" onclick="switchTkjKisiTab('rbj')">Rancang Bangun Jaringan (RBJ)</button>
@@ -1145,7 +1145,7 @@
     <section id="viewTkjQuizSelect" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">LATIHAN SOAL &bull; TKJ</h2>
-        <button class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
+        <button type="button" class="btn-back" onclick="showView('viewSubjectHub')">&larr; Menu Mapel</button>
       </div>
       <div class="subject-hub">
         <div class="hub-card" onclick="selectTkjQuizTrack('tkj_konsentrasi')">
@@ -1170,7 +1170,7 @@
     <section id="viewPackages" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title" id="pkgSubjectTitle">PILIHAN PAKET SOAL</h2>
-        <button class="btn-back" onclick="showView(currentSubject === 'tkj' ? 'viewTkjQuizSelect' : 'viewSubjectHub')">&larr; Kembali</button>
+        <button type="button" class="btn-back" onclick="backFromPackages()">&larr; Kembali</button>
       </div>
 
       <div id="diffFilterContainer" class="diff-filter-box hidden">
@@ -1228,7 +1228,7 @@
     <section id="viewResult" class="panel hidden">
       <div class="panel-header">
         <h2 class="panel-title">Hasil &amp; Pembahasan</h2>
-        <button class="btn-back" onclick="goHome()">Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">Beranda</button>
       </div>
 
       <div style="text-align:center; padding:18px; background:#f8fafc; border-radius:16px; border:1px solid var(--border); margin-bottom:16px;">
@@ -1251,7 +1251,7 @@
         <h2 class="panel-title" id="historyOwnerTitle">History Pengerjaan</h2>
         <div style="display:flex; gap:8px; align-items:center;">
           <button id="btnClearAllHistory" class="btn-del-item hidden" onclick="clearAllMyHistory()">Hapus Semua</button>
-          <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+          <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
         </div>
       </div>
       <div id="historyList"></div>
@@ -1261,7 +1261,7 @@
     <section id="viewRanking" class="hidden">
       <div class="ranking-top-header">
         <h2 class="ranking-top-title">Data Murid &amp; Peringkat</h2>
-        <button class="btn-back" onclick="goHome()">&larr; Beranda</button>
+        <button type="button" class="btn-back" onclick="goHome()">&larr; Beranda</button>
       </div>
 
       <!-- Podium 3 Besar (Peringkat 1 di Tengah) + Geser Kanan-Kiri 10 Besar -->
@@ -1628,6 +1628,19 @@
       }
 
       showView("viewPackages");
+    };
+
+    window.backFromPackages = function() {
+      if (currentSubject === "tkj") {
+        showView("viewTkjQuizSelect");
+        return;
+      }
+
+      const titleEl = document.getElementById("hubTitle");
+      if (titleEl && currentSubject) {
+        titleEl.textContent = SUBJECT_LABELS[currentSubject] || "MATA PELAJARAN";
+      }
+      showView("viewSubjectHub");
     };
 
     window.selectTkjQuizTrack = async function(trackKey) {
@@ -4209,7 +4222,7 @@
       const headerBar = `
         <div class="rank-sub-header">
           <div class="rank-sub-header-title">${escapeHtml(subjLabel)} &bull; ${pkgSize} Soal</div>
-          <button class="btn-back" style="padding:5px 10px; font-size:11.5px;" onclick="backToRankSubjects()">&larr; Daftar Mapel</button>
+          <button type="button" class="btn-back" style="padding:5px 10px; font-size:11.5px;" onclick="backToRankSubjects()">&larr; Daftar Mapel</button>
         </div>
       `;
 
@@ -4277,4 +4290,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-              </html>
+                </html>
