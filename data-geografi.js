@@ -8,10 +8,12 @@
  *  - Bab 3: Dinamika Kerja Sama Antarnegara dan Ketahanan Wilayah Indonesia
  *
  * Catatan Integrasi HTML:
- *  - Variabel global `bankSoal` (dan alias `soalGeografi` / `questions`) siap langsung
- *    diakses oleh skrip HTML melalui tag <script src="bank_soal_geografi_xii.js"></script>.
+ *  - Variabel global `bankSoal` (dan alias `FULL_BANK_GEOGRAFI` / `bankSoalGeografiXII` /
+ *    `bankSoalGeografi` / `soalGeografi` / `questions`) siap langsung diakses oleh skrip HTML
+ *    melalui tag <script src="data-geografi.js"></script> maupun ES Module import.
  *  - Setiap objek soal dilengkapi properti `narasi` (utuh per objek soal sehingga aman
- *    saat dilakukan pengacakan/randomizer urutan soal).
+ *    saat dilakukan pengacakan/randomizer urutan soal) serta properti `pembahasan` dan
+ *    `whyRight` (penjelasan konsep lengkap dari kunci jawaban).
  */
 
 const bankSoal = [
@@ -28,7 +30,9 @@ const bankSoal = [
       "D": "Wilayah fungsional (nodal region) yang berpusat pada satu titik simpul kegiatan ekonomi",
       "E": "Wilayah formal (uniform region) yang memiliki homogenitas kenampakan fisik maupun sosial"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Wilayah formal (uniform region) adalah wilayah yang dibentuk berdasarkan kesamaan atau homogenitas karakteristik tertentu, baik aspek fisik (seperti jenis tanah, iklim, topografi) maupun aspek sosial-ekonomi (seperti daerah pertanian padi atau kawasan industri). Sebaliknya, wilayah fungsional berpusat pada interaksi antarbagian, wilayah perencanaan dibatasi administrasi/kebijakan, dan wilayah vernakular terbentuk dari persepsi masyarakat.",
+    "whyRight": "Wilayah formal (uniform region) adalah wilayah yang dibentuk berdasarkan kesamaan atau homogenitas karakteristik tertentu, baik aspek fisik (seperti jenis tanah, iklim, topografi) maupun aspek sosial-ekonomi (seperti daerah pertanian padi atau kawasan industri). Sebaliknya, wilayah fungsional berpusat pada interaksi antarbagian, wilayah perencanaan dibatasi administrasi/kebijakan, dan wilayah vernakular terbentuk dari persepsi masyarakat."
   },
   {
     "id": 2,
@@ -43,7 +47,9 @@ const bankSoal = [
       "D": "Zona penyangga (buffer zone) yang berfungsi melindungi kawasan lindung hutan",
       "E": "Kutub pertumbuhan (growth pole) atau pusat pelayanan utama (nodal)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Dalam teori tempat sentral dan pengembangan wilayah, pusat kota yang menyediakan layanan jasa, perdagangan, dan transportasi bagi daerah penyangga (hinterland) di sekitarnya berperan sebagai pusat pelayanan utama (nodal) sekaligus kutub pertumbuhan (growth pole) yang menggerakkan aktivitas ekonomi kawasan.",
+    "whyRight": "Dalam teori tempat sentral dan pengembangan wilayah, pusat kota yang menyediakan layanan jasa, perdagangan, dan transportasi bagi daerah penyangga (hinterland) di sekitarnya berperan sebagai pusat pelayanan utama (nodal) sekaligus kutub pertumbuhan (growth pole) yang menggerakkan aktivitas ekonomi kawasan."
   },
   {
     "id": 3,
@@ -58,7 +64,9 @@ const bankSoal = [
       "D": "Kawasan lindung dan kawasan budi daya",
       "E": "Kawasan industri dan kawasan permukiman"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Berdasarkan Pasal 5 Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang, klasifikasi kawasan berdasarkan fungsi utamanya dibagi menjadi dua kategori besar, yaitu kawasan lindung (berfungsi utama melindungi kelestarian lingkungan hidup) dan kawasan budi daya (ditetapkan dengan fungsi utama untuk dibudidayakan atas dasar kondisi dan potensi sumber daya).",
+    "whyRight": "Berdasarkan Pasal 5 Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang, klasifikasi kawasan berdasarkan fungsi utamanya dibagi menjadi dua kategori besar, yaitu kawasan lindung (berfungsi utama melindungi kelestarian lingkungan hidup) dan kawasan budi daya (ditetapkan dengan fungsi utama untuk dibudidayakan atas dasar kondisi dan potensi sumber daya)."
   },
   {
     "id": 4,
@@ -73,7 +81,9 @@ const bankSoal = [
       "D": "Rencana Detail Tata Ruang (RDTR) tingkat kecamatan",
       "E": "Rencana Tata Ruang Wilayah Nasional (RTRWN)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Rencana Tata Ruang Wilayah Nasional (RTRWN) merupakan arahan kebijakan dan strategi pemanfaatan ruang wilayah negara yang berlaku selama 20 tahun dan ditinjau kembali 1 kali dalam 5 tahun (atau lebih cepat jika terjadi perubahan lingkungan strategis seperti bencana besar).",
+    "whyRight": "Rencana Tata Ruang Wilayah Nasional (RTRWN) merupakan arahan kebijakan dan strategi pemanfaatan ruang wilayah negara yang berlaku selama 20 tahun dan ditinjau kembali 1 kali dalam 5 tahun (atau lebih cepat jika terjadi perubahan lingkungan strategis seperti bencana besar)."
   },
   {
     "id": 5,
@@ -88,7 +98,9 @@ const bankSoal = [
       "D": "Johann Heinrich von Thunen",
       "E": "Alfred Weber"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Teori Kutub Pertumbuhan (Growth Pole Theory) dikemukakan oleh ekonom Prancis, Francois Perroux, pada tahun 1955. Ia menjelaskan bahwa pertumbuhan ekonomi tidak muncul di mana-mana secara serentak, melainkan terkonsentrasi pada titik-titik atau kutub-kutub tertentu dengan intensitas yang berbeda-beda sebelum menjalar ke wilayah sekitarnya.",
+    "whyRight": "Teori Kutub Pertumbuhan (Growth Pole Theory) dikemukakan oleh ekonom Prancis, Francois Perroux, pada tahun 1955. Ia menjelaskan bahwa pertumbuhan ekonomi tidak muncul di mana-mana secara serentak, melainkan terkonsentrasi pada titik-titik atau kutub-kutub tertentu dengan intensitas yang berbeda-beda sebelum menjalar ke wilayah sekitarnya."
   },
   {
     "id": 6,
@@ -103,7 +115,9 @@ const bankSoal = [
       "D": "K = 3",
       "E": "K = 7"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Dalam teori Tempat Sentral Walter Christaller, hierarki K = 3 merupakan asas pasar optimal (market-optimizing principle), di mana satu pusat pelayanan melayani seluruh wilayahnya sendiri (1) ditambah sepertiga bagian dari enam wilayah heksagonal di sekitarnya (6 × 1/3 = 2), sehingga totalnya adalah 1 + 2 = 3.",
+    "whyRight": "Dalam teori Tempat Sentral Walter Christaller, hierarki K = 3 merupakan asas pasar optimal (market-optimizing principle), di mana satu pusat pelayanan melayani seluruh wilayahnya sendiri (1) ditambah sepertiga bagian dari enam wilayah heksagonal di sekitarnya (6 × 1/3 = 2), sehingga totalnya adalah 1 + 2 = 3."
   },
   {
     "id": 7,
@@ -118,7 +132,9 @@ const bankSoal = [
       "D": "K = 7",
       "E": "K = 5"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Hierarki K = 4 dalam teori Tempat Sentral Walter Christaller berorientasi pada asas lalu lintas/transportasi optimal (traffic-optimizing principle), di mana pusat pelayanan terletak di sepanjang jalur transportasi utama sehingga satu pusat melayani wilayahnya sendiri (1) ditambah setengah dari enam wilayah tetangganya (6 × 1/2 = 3), menghasilkan total K = 4.",
+    "whyRight": "Hierarki K = 4 dalam teori Tempat Sentral Walter Christaller berorientasi pada asas lalu lintas/transportasi optimal (traffic-optimizing principle), di mana pusat pelayanan terletak di sepanjang jalur transportasi utama sehingga satu pusat melayani wilayahnya sendiri (1) ditambah setengah dari enam wilayah tetangganya (6 × 1/2 = 3), menghasilkan total K = 4."
   },
   {
     "id": 8,
@@ -133,7 +149,9 @@ const bankSoal = [
       "D": "K = 8",
       "E": "K = 7"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Hierarki K = 7 dalam teori Tempat Sentral Walter Christaller mencerminkan asas administratif optimal (administrative-optimizing principle), di mana enam wilayah bawahan berada sepenuhnya (utuh) di dalam batas kendali satu pusat pemerintahan utama (1 + 6 = 7) tanpa terbagi ke pusat lain.",
+    "whyRight": "Hierarki K = 7 dalam teori Tempat Sentral Walter Christaller mencerminkan asas administratif optimal (administrative-optimizing principle), di mana enam wilayah bawahan berada sepenuhnya (utuh) di dalam batas kendali satu pusat pemerintahan utama (1 + 6 = 7) tanpa terbagi ke pusat lain."
   },
   {
     "id": 9,
@@ -148,7 +166,9 @@ const bankSoal = [
       "D": "Kawasan metropolitan",
       "E": "Kawasan agropolitan"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Kawasan lindung adalah wilayah yang ditetapkan dengan fungsi utama melindungi kelestarian lingkungan hidup yang mencakup sumber daya alam dan sumber daya buatan, seperti hutan lindung, kawasan resapan air, sempadan pantai/sungai, dan kawasan cagar alam.",
+    "whyRight": "Kawasan lindung adalah wilayah yang ditetapkan dengan fungsi utama melindungi kelestarian lingkungan hidup yang mencakup sumber daya alam dan sumber daya buatan, seperti hutan lindung, kawasan resapan air, sempadan pantai/sungai, dan kawasan cagar alam."
   },
   {
     "id": 10,
@@ -163,7 +183,9 @@ const bankSoal = [
       "D": "15 persen dari luas wilayah kota yang seluruhnya dikelola oleh pihak swasta",
       "E": "40 persen dari luas wilayah kota yang dialokasikan khusus untuk lahan pertanian"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Sesuai ketentuan Pasal 29 UU Nomor 26 Tahun 2007 tentang Penataan Ruang, proporsi Ruang Terbuka Hijau (RTH) pada wilayah kota paling sedikit adalah 30 persen dari luas wilayah kota, yang terdiri atas minimal 20 persen RTH publik dan 10 persen RTH privat.",
+    "whyRight": "Sesuai ketentuan Pasal 29 UU Nomor 26 Tahun 2007 tentang Penataan Ruang, proporsi Ruang Terbuka Hijau (RTH) pada wilayah kota paling sedikit adalah 30 persen dari luas wilayah kota, yang terdiri atas minimal 20 persen RTH publik dan 10 persen RTH privat."
   },
   {
     "id": 11,
@@ -178,7 +200,9 @@ const bankSoal = [
       "D": "Urban sprawl (pemekaran kota acak)",
       "E": "Backwash effect (efek kurasan)"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Spread effect (efek sebaran/penjalaran) adalah dampak positif dari berkembangnya suatu pusat pertumbuhan terhadap wilayah pinggiran (hinterland) di sekitarnya, seperti penyerapan tenaga kerja, peningkatan permintaan bahan baku desa, masuknya investasi, dan alih teknologi.",
+    "whyRight": "Spread effect (efek sebaran/penjalaran) adalah dampak positif dari berkembangnya suatu pusat pertumbuhan terhadap wilayah pinggiran (hinterland) di sekitarnya, seperti penyerapan tenaga kerja, peningkatan permintaan bahan baku desa, masuknya investasi, dan alih teknologi."
   },
   {
     "id": 12,
@@ -193,7 +217,9 @@ const bankSoal = [
       "D": "Spread effect (efek penjalaran)",
       "E": "Multiplier effect (efek pengganda)"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Backwash effect (efek kurasan) adalah dampak negatif pusat pertumbuhan terhadap wilayah pinggiran akibat tersedotnya tenaga kerja produktif/terdidik, modal finansial, dan bahan mentah ke kota besar sehingga wilayah pinggiran mengalami ketertinggalan.",
+    "whyRight": "Backwash effect (efek kurasan) adalah dampak negatif pusat pertumbuhan terhadap wilayah pinggiran akibat tersedotnya tenaga kerja produktif/terdidik, modal finansial, dan bahan mentah ke kota besar sehingga wilayah pinggiran mengalami ketertinggalan."
   },
   {
     "id": 13,
@@ -208,7 +234,9 @@ const bankSoal = [
       "D": "Meningkatkan pendapatan asli daerah melalui pajak bangunan komersial bertingkat",
       "E": "Menjaga ketersediaan tata air tanah dan mencegah bencana banjir maupun kekeringan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Kawasan sekitar sumber mata air, sempadan sungai, dan kawasan resapan air termasuk kawasan perlindungan setempat dan kawasan yang memberikan perlindungan terhadap kawasan bawahannya, sehingga pemanfaatannya difokuskan untuk menjaga tata air tanah serta mencegah banjir dan kekeringan.",
+    "whyRight": "Kawasan sekitar sumber mata air, sempadan sungai, dan kawasan resapan air termasuk kawasan perlindungan setempat dan kawasan yang memberikan perlindungan terhadap kawasan bawahannya, sehingga pemanfaatannya difokuskan untuk menjaga tata air tanah serta mencegah banjir dan kekeringan."
   },
   {
     "id": 14,
@@ -223,7 +251,9 @@ const bankSoal = [
       "D": "Neraca Perdagangan Regional",
       "E": "Indeks Kebahagiaan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Indeks Kebahagiaan merupakan indikator komposit yang digunakan Badan Pusat Statistik (BPS) untuk mengukur tingkat kesejahteraan subjektif masyarakat Indonesia berdasarkan tiga dimensi utama: Kepuasan Hidup, Perasaan (affect), dan Makna Hidup (eudaimonia).",
+    "whyRight": "Indeks Kebahagiaan merupakan indikator komposit yang digunakan Badan Pusat Statistik (BPS) untuk mengukur tingkat kesejahteraan subjektif masyarakat Indonesia berdasarkan tiga dimensi utama: Kepuasan Hidup, Perasaan (affect), dan Makna Hidup (eudaimonia)."
   },
   {
     "id": 15,
@@ -238,7 +268,9 @@ const bankSoal = [
       "D": "Keadaan lingkungan dan kondisi rumah serta aset yang dimiliki",
       "E": "Jumlah kepemilikan kendaraan bermotor pribadi di setiap rumah tangga"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Dalam survei Indeks Kebahagiaan BPS, dimensi Kepuasan Hidup terbagi atas subdimensi personal dan sosial, di mana indikator keadaan lingkungan serta kondisi rumah dan aset menjadi komponen fisik yang berkaitan langsung dengan kualitas tata ruang permukiman.",
+    "whyRight": "Dalam survei Indeks Kebahagiaan BPS, dimensi Kepuasan Hidup terbagi atas subdimensi personal dan sosial, di mana indikator keadaan lingkungan serta kondisi rumah dan aset menjadi komponen fisik yang berkaitan langsung dengan kualitas tata ruang permukiman."
   },
   {
     "id": 16,
@@ -253,7 +285,9 @@ const bankSoal = [
       "D": "Megapolitan",
       "E": "Teknopolitan"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Agropolitan adalah konsep pengembangan wilayah berbasis perdesaan yang menitikberatkan pada pembangunan sektor pertanian terpadu (hulu hingga hilir) dengan dukungan fasilitas perkotaan dan agroindustri pengolahan hasil pertanian di kota tani setempat.",
+    "whyRight": "Agropolitan adalah konsep pengembangan wilayah berbasis perdesaan yang menitikberatkan pada pembangunan sektor pertanian terpadu (hulu hingga hilir) dengan dukungan fasilitas perkotaan dan agroindustri pengolahan hasil pertanian di kota tani setempat."
   },
   {
     "id": 17,
@@ -268,7 +302,9 @@ const bankSoal = [
       "D": "Agropolitan",
       "E": "Konurbasi"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Minapolitan adalah konsepsi pembangunan ekonomi kelautan dan perikanan berbasis kawasan berdasarkan prinsip-prinsip terintegrasi, efisiensi, berkualitas, dan percepatan, yang menjadikan sektor kelautan dan perikanan sebagai penggerak utama ekonomi wilayah pesisir.",
+    "whyRight": "Minapolitan adalah konsepsi pembangunan ekonomi kelautan dan perikanan berbasis kawasan berdasarkan prinsip-prinsip terintegrasi, efisiensi, berkualitas, dan percepatan, yang menjadikan sektor kelautan dan perikanan sebagai penggerak utama ekonomi wilayah pesisir."
   },
   {
     "id": 18,
@@ -283,7 +319,9 @@ const bankSoal = [
       "D": "Perdagangan saham, perbankan syariah, dan asuransi jiwa",
       "E": "Pendidikan dasar, perguruan tinggi, dan lembaga kursus"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Struktur ruang wilayah nasional mencakup susunan pusat-pusat permukiman dan sistem jaringan prasarana utama yang berfungsi sebagai pendukung kegiatan sosial ekonomi masyarakat, yaitu jaringan transportasi, energi, telekomunikasi, dan sumber daya air.",
+    "whyRight": "Struktur ruang wilayah nasional mencakup susunan pusat-pusat permukiman dan sistem jaringan prasarana utama yang berfungsi sebagai pendukung kegiatan sosial ekonomi masyarakat, yaitu jaringan transportasi, energi, telekomunikasi, dan sumber daya air."
   },
   {
     "id": 19,
@@ -298,7 +336,9 @@ const bankSoal = [
       "D": "Di luar batas wilayah administratif kota agar terhindar dari pajak lahan",
       "E": "Berada di lereng pegunungan tinggi yang memiliki suhu udara sangat dingin"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Dalam model cincin konsentris Johann Heinrich von Thunen, komoditas yang cepat membusuk/rusak (perishable) dan berbiaya angkut mahal seperti sayuran segar, buah-buahan, serta produk susu ditempatkan pada cincin paling dekat dengan pusat pasar kota.",
+    "whyRight": "Dalam model cincin konsentris Johann Heinrich von Thunen, komoditas yang cepat membusuk/rusak (perishable) dan berbiaya angkut mahal seperti sayuran segar, buah-buahan, serta produk susu ditempatkan pada cincin paling dekat dengan pusat pasar kota."
   },
   {
     "id": 20,
@@ -313,7 +353,9 @@ const bankSoal = [
       "D": "Di sepanjang garis pantai tanpa memperhatikan jarak ke bahan baku",
       "E": "Di kawasan permukiman padat penduduk agar dekat dengan tenaga kerja"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Menurut teori lokasi industri Alfred Weber (least cost location), apabila bahan baku utama bersifat susut berat (weight-losing) selama proses produksi—sehingga berat bahan mentah jauh lebih besar daripada produk jadi—maka pabrik harus ditempatkan mendekati sumber bahan baku untuk menekan biaya transportasi.",
+    "whyRight": "Menurut teori lokasi industri Alfred Weber (least cost location), apabila bahan baku utama bersifat susut berat (weight-losing) selama proses produksi—sehingga berat bahan mentah jauh lebih besar daripada produk jadi—maka pabrik harus ditempatkan mendekati sumber bahan baku untuk menekan biaya transportasi."
   },
   {
     "id": 21,
@@ -328,7 +370,9 @@ const bankSoal = [
       "D": "Aglomerasi",
       "E": "Urban sprawl"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Urban sprawl adalah proses perluasan fisik kawasan perkotaan secara horizontal dan tidak terkendali ke wilayah pinggiran perdesaan yang umumnya mengonversi lahan pertanian produktif dan meningkatkan ketergantungan pada kendaraan pribadi.",
+    "whyRight": "Urban sprawl adalah proses perluasan fisik kawasan perkotaan secara horizontal dan tidak terkendali ke wilayah pinggiran perdesaan yang umumnya mengonversi lahan pertanian produktif dan meningkatkan ketergantungan pada kendaraan pribadi."
   },
   {
     "id": 22,
@@ -343,7 +387,9 @@ const bankSoal = [
       "D": "Deindustrialisasi",
       "E": "Aglomerasi industri"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Aglomerasi industri adalah pemusatan berbagai jenis industri dan kegiatan ekonomi pendukung pada suatu kawasan tertentu guna memperoleh efisiensi biaya produksi, kemudahan infrastruktur bersama, dan kedekatan rantai pasok.",
+    "whyRight": "Aglomerasi industri adalah pemusatan berbagai jenis industri dan kegiatan ekonomi pendukung pada suatu kawasan tertentu guna memperoleh efisiensi biaya produksi, kemudahan infrastruktur bersama, dan kedekatan rantai pasok."
   },
   {
     "id": 23,
@@ -358,7 +404,9 @@ const bankSoal = [
       "D": "Peningkatan pendapatan per kapita penduduk dari sektor manufaktur berat",
       "E": "Percepatan alih fungsi lahan hijau menjadi pusat perbelanjaan modern"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Taman kota, jalur pedestrian ramah disabilitas, dan ruang publik yang aman memperkuat modal sosial, memperluas interaksi antarwarga, serta mendukung aktivitas fisik dan kesehatan mental masyarakat perkotaan yang berkontribusi langsung pada kebahagiaan warga.",
+    "whyRight": "Taman kota, jalur pedestrian ramah disabilitas, dan ruang publik yang aman memperkuat modal sosial, memperluas interaksi antarwarga, serta mendukung aktivitas fisik dan kesehatan mental masyarakat perkotaan yang berkontribusi langsung pada kebahagiaan warga."
   },
   {
     "id": 24,
@@ -373,7 +421,9 @@ const bankSoal = [
       "D": "Kawasan Perdagangan Bebas Lokal",
       "E": "Kawasan Strategis Nasional (KSN)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Kawasan Strategis Nasional (KSN) adalah wilayah yang penataan ruangnya diprioritaskan karena mempunyai pengaruh sangat penting secara nasional terhadap kedaulatan negara, pertahanan dan keamanan negara, ekonomi, sosial, budaya, dan/atau lingkungan.",
+    "whyRight": "Kawasan Strategis Nasional (KSN) adalah wilayah yang penataan ruangnya diprioritaskan karena mempunyai pengaruh sangat penting secara nasional terhadap kedaulatan negara, pertahanan dan keamanan negara, ekonomi, sosial, budaya, dan/atau lingkungan."
   },
   {
     "id": 25,
@@ -388,7 +438,9 @@ const bankSoal = [
       "D": "Historis kultural",
       "E": "Ekologis statis"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Pendekatan fungsional (nodal) memandang wilayah sebagai suatu sistem keruangan yang dinamis dan terbuka, ditandai oleh adanya pusat (node) dan wilayah belakang (hinterland) yang saling terhubung melalui arus barang, jasa, modal, informasi, dan mobilitas penduduk.",
+    "whyRight": "Pendekatan fungsional (nodal) memandang wilayah sebagai suatu sistem keruangan yang dinamis dan terbuka, ditandai oleh adanya pusat (node) dan wilayah belakang (hinterland) yang saling terhubung melalui arus barang, jasa, modal, informasi, dan mobilitas penduduk."
   },
   {
     "id": 26,
@@ -403,7 +455,9 @@ const bankSoal = [
       "D": "Kabupaten X berperan sebagai kutub pertumbuhan utama yang menarik tenaga kerja profesional dari kawasan perkotaan Kota Y",
       "E": "Kota Y merupakan wilayah formal berbasis industri berat, sedangkan Kabupaten X berfungsi sebagai wilayah perencanaan terpadu lintas provinsi"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Delapan kecamatan di Kabupaten X memiliki keseragaman kenampakan fisik dataran rendah aluvial dan aktivitas agraris padi sawah sehingga membentuk wilayah formal. Sementara itu, keterkaitan fungsi produksi padi di Kabupaten X dengan pusat pengolahan, perbankan, dan pelabuhan di Kota Y membentuk satu kesatuan sistem wilayah fungsional.",
+    "whyRight": "Delapan kecamatan di Kabupaten X memiliki keseragaman kenampakan fisik dataran rendah aluvial dan aktivitas agraris padi sawah sehingga membentuk wilayah formal. Sementara itu, keterkaitan fungsi produksi padi di Kabupaten X dengan pusat pengolahan, perbankan, dan pelabuhan di Kota Y membentuk satu kesatuan sistem wilayah fungsional."
   },
   {
     "id": 27,
@@ -418,7 +472,9 @@ const bankSoal = [
       "D": "Tepat di titik tengah antara hutan produksi dan pusat pasar untuk menyeimbangkan biaya upah tenaga kerja dan sewa lahan",
       "E": "Di wilayah perdesaan padat penduduk meskipun jaraknya sangat jauh dari sumber kayu maupun jalur transportasi utama"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Karena kayu gelondongan menyusut hingga 60 persen (weight-losing) menjadi tripleks dan biaya angkut bahan mentahnya jauh lebih mahal daripada produk jadinya, maka berdasarkan prinsip biaya transportasi minimum Alfred Weber, pabrik paling efisien ditempatkan mendekati hutan produksi sumber bahan baku.",
+    "whyRight": "Karena kayu gelondongan menyusut hingga 60 persen (weight-losing) menjadi tripleks dan biaya angkut bahan mentahnya jauh lebih mahal daripada produk jadinya, maka berdasarkan prinsip biaya transportasi minimum Alfred Weber, pabrik paling efisien ditempatkan mendekati hutan produksi sumber bahan baku."
   },
   {
     "id": 28,
@@ -433,7 +489,9 @@ const bankSoal = [
       "D": "Mewajibkan setiap pengembang perumahan membangun saluran drainase tertutup yang langsung bermuara ke kawasan permukiman padat",
       "E": "Mengubah status seluruh kawasan lindung di bagian hulu menjadi kawasan budi daya pertanian tanaman semusim"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Banjir genangan akibat alih fungsi 65 persen zona resapan dan sempadan sungai harus ditangani dari akarnya melalui penegakan hukum tata ruang, moratorium izin mendirikan bangunan di kawasan lindung/resapan, serta pemulihan RTH dan sempadan sungai agar kapasitas infiltrasi tanah kembali pulih.",
+    "whyRight": "Banjir genangan akibat alih fungsi 65 persen zona resapan dan sempadan sungai harus ditangani dari akarnya melalui penegakan hukum tata ruang, moratorium izin mendirikan bangunan di kawasan lindung/resapan, serta pemulihan RTH dan sempadan sungai agar kapasitas infiltrasi tanah kembali pulih."
   },
   {
     "id": 29,
@@ -448,7 +506,9 @@ const bankSoal = [
       "D": "Backwash effect berupa meningkatnya pendapatan warga dari usaha kos dan spread effect berupa menyempitnya luas lahan pertanian",
       "E": "Urban sprawl yang menyebabkan seluruh lahan pertanian berubah menjadi kawasan hutan lindung dan cagar alam nasional"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Tumbuhnya usaha pendukung lokal (warung, kos, bengkel) di desa sekitar kawasan industri merupakan spread effect (efek penjalaran ekonomi positif), sedangkan tersedotnya pemuda desa meninggalkan sektor pertanian hingga sawah terbengkalai merupakan wujud backwash effect (efek kurasan tenaga kerja).",
+    "whyRight": "Tumbuhnya usaha pendukung lokal (warung, kos, bengkel) di desa sekitar kawasan industri merupakan spread effect (efek penjalaran ekonomi positif), sedangkan tersedotnya pemuda desa meninggalkan sektor pertanian hingga sawah terbengkalai merupakan wujud backwash effect (efek kurasan tenaga kerja)."
   },
   {
     "id": 30,
@@ -463,7 +523,9 @@ const bankSoal = [
       "D": "Sentralisasi penuh dengan menghapus seluruh hak pengelolaan lahan pertanian masyarakat demi kelancaran investasi pertambangan",
       "E": "Ekspansi ruang budi daya dengan mengonversi sebagian besar kawasan hutan lindung menjadi wilayah permukiman pekerja tambang"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Prinsip utama penataan ruang menurut UU No. 26 Tahun 2007 adalah keterpaduan, keberlanjutan, dan perlindungan fungsi daya dukung lingkungan hidup serta ketahanan pangan (LP2B) sebagai fondasi kehidupan jangka panjang, sehingga tidak boleh dikorbankan oleh aktivitas ekstraktif yang merusak.",
+    "whyRight": "Prinsip utama penataan ruang menurut UU No. 26 Tahun 2007 adalah keterpaduan, keberlanjutan, dan perlindungan fungsi daya dukung lingkungan hidup serta ketahanan pangan (LP2B) sebagai fondasi kehidupan jangka panjang, sehingga tidak boleh dikorbankan oleh aktivitas ekstraktif yang merusak."
   },
   {
     "id": 31,
@@ -478,7 +540,9 @@ const bankSoal = [
       "D": "Indeks kebahagiaan suatu wilayah hanya ditentukan oleh besarnya pendapatan per kapita penduduk tanpa dipengaruhi oleh kondisi tata ruang dan kualitas lingkungan",
       "E": "Pengembangan ruang terbuka hijau dan transportasi publik di perkotaan terbukti menghambat produktivitas ekonomi dan menurunkan kesejahteraan subjektif warga"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Perbandingan Kota A dan Kota B membuktikan bahwa pertumbuhan ekonomi makro (PDRB tinggi) tidak otomatis menjamin kebahagiaan warga apabila disertai kemacetan, polusi, dan minimnya ruang publik. Sebaliknya, tata ruang yang nyaman, RTH luas, transportasi terintegrasi, dan rasa aman meningkatkan kesejahteraan subjektif (kebahagiaan) secara nyata.",
+    "whyRight": "Perbandingan Kota A dan Kota B membuktikan bahwa pertumbuhan ekonomi makro (PDRB tinggi) tidak otomatis menjamin kebahagiaan warga apabila disertai kemacetan, polusi, dan minimnya ruang publik. Sebaliknya, tata ruang yang nyaman, RTH luas, transportasi terintegrasi, dan rasa aman meningkatkan kesejahteraan subjektif (kebahagiaan) secara nyata."
   },
   {
     "id": 32,
@@ -493,7 +557,9 @@ const bankSoal = [
       "D": "Memusatkan seluruh fasilitas perbankan dan pergudangan pertanian hanya di pusat ibu kota negara agar pengawasannya lebih mudah",
       "E": "Mendorong seluruh petani menjual lahan pertaniannya kepada investor properti untuk dibangun kawasan vila dan hotel berbintang"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Konsep agropolitan memecahkan masalah anjloknya harga saat panen raya dan jauhnya pasar dengan menghadirkan infrastruktur agribisnis (unit pengolahan pascapanen, gudang pendingin/cold storage, dan pasar komoditas) di pusat kota kecamatan terdekat agar nilai tambah tetap dinikmati petani lokal.",
+    "whyRight": "Konsep agropolitan memecahkan masalah anjloknya harga saat panen raya dan jauhnya pasar dengan menghadirkan infrastruktur agribisnis (unit pengolahan pascapanen, gudang pendingin/cold storage, dan pasar komoditas) di pusat kota kecamatan terdekat agar nilai tambah tetap dinikmati petani lokal."
   },
   {
     "id": 33,
@@ -508,7 +574,9 @@ const bankSoal = [
       "D": "Mengizinkan eksploitasi air tanah dalam skala besar oleh hotel-hotel mewah guna menarik sebanyak mungkin wisatawan mancanegara",
       "E": "Memusatkan permukiman padat penduduk tepat di garis pantai terluar untuk memudahkan akses transportasi laut antarpulau"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Pulau kecil memiliki ekosistem rentan serta keterbatasan cadangan air tawar dan ruang daratan. Oleh karena itu, tata ruang pulau kecil wajib membatasi pembangunan berdasarkan daya dukung dan daya tampung lingkungan, menjaga ketat sempadan pantai, serta mengembangkan ekowisata bahari rendah dampak.",
+    "whyRight": "Pulau kecil memiliki ekosistem rentan serta keterbatasan cadangan air tawar dan ruang daratan. Oleh karena itu, tata ruang pulau kecil wajib membatasi pembangunan berdasarkan daya dukung dan daya tampung lingkungan, menjaga ketat sempadan pantai, serta mengembangkan ekowisata bahari rendah dampak."
   },
   {
     "id": 34,
@@ -523,7 +591,9 @@ const bankSoal = [
       "D": "Peternakan sapi perah, pertanian tanaman pangan ekstensif, pertanian intensif hortikultura, serta kawasan industri pengolahan berat",
       "E": "Peternakan penggembalaan luas, pertanian tanaman pangan ekstensif, hutan penghasil kayu bakar, serta pertanian intensif hortikultura"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Urutan cincin konsentris Von Thunen dari pusat pasar ke arah luar didasarkan pada biaya angkut dan kerentanan barang: (1) pertanian intensif hortikultura & sapi perah yang mudah rusak, (2) hutan penghasil kayu bakar yang berat dan mahal diangkut, (3) pertanian tanaman pangan ekstensif (biji-bijian) yang tahan lama, dan (4) peternakan penggembalaan luas.",
+    "whyRight": "Urutan cincin konsentris Von Thunen dari pusat pasar ke arah luar didasarkan pada biaya angkut dan kerentanan barang: (1) pertanian intensif hortikultura & sapi perah yang mudah rusak, (2) hutan penghasil kayu bakar yang berat dan mahal diangkut, (3) pertanian tanaman pangan ekstensif (biji-bijian) yang tahan lama, dan (4) peternakan penggembalaan luas."
   },
   {
     "id": 35,
@@ -538,7 +608,9 @@ const bankSoal = [
       "D": "Menurunnya nilai lahan di sekitar stasiun kereta komuter akibat meningkatnya aksesibilitas transportasi massal",
       "E": "Hilangnya fungsi wilayah fungsional dan berubahnya seluruh kawasan metropolitan menjadi wilayah homogen agraris tradisional"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Pembangunan jalan tol lingkar dan kereta komuter meningkatkan aksesibilitas koridor pinggiran kota inti, sehingga memicu kenaikan harga lahan dan tekanan alih fungsi lahan pertanian beririgasi teknis menjadi perumahan maupun kawasan komersial secara melebar (urban sprawl) jika tidak dikendalikan dengan zonasi ketat.",
+    "whyRight": "Pembangunan jalan tol lingkar dan kereta komuter meningkatkan aksesibilitas koridor pinggiran kota inti, sehingga memicu kenaikan harga lahan dan tekanan alih fungsi lahan pertanian beririgasi teknis menjadi perumahan maupun kawasan komersial secara melebar (urban sprawl) jika tidak dikendalikan dengan zonasi ketat."
   },
   {
     "id": 36,
@@ -553,7 +625,9 @@ const bankSoal = [
       "D": "Mempercepat aliran limpasan air permukaan (run-off) menuju saluran drainase kota agar tidak menggenangi halaman rumah",
       "E": "Menjamin tersedianya bidang resapan air hujan langsung ke dalam tanah dan menjaga sirkulasi udara mikro di lingkungan permukiman"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Koefisien Dasar Bangunan (KDB) membatasi persentase luas lantai dasar bangunan terhadap luas persil, sedangkan Koefisien Dasar Hijau (KDH) mewajibkan proporsi minimal lahan terbuka hijau pada persil tersebut. Secara ekologis, aturan ini menjamin bidang resapan air hujan langsung ke tanah dan menjaga sirkulasi udara mikro.",
+    "whyRight": "Koefisien Dasar Bangunan (KDB) membatasi persentase luas lantai dasar bangunan terhadap luas persil, sedangkan Koefisien Dasar Hijau (KDH) mewajibkan proporsi minimal lahan terbuka hijau pada persil tersebut. Secara ekologis, aturan ini menjamin bidang resapan air hujan langsung ke tanah dan menjaga sirkulasi udara mikro."
   },
   {
     "id": 37,
@@ -568,7 +642,9 @@ const bankSoal = [
       "D": "Pemerintah membagi anggaran pembangunan secara sama rata ke seluruh desa terpencil tanpa membangun pusat pelayanan kota mana pun",
       "E": "Pembangunan industri berat wajib ditempatkan di kawasan taman nasional agar dekat dengan sumber keanekaragaman hayati"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Dalam perencanaan pembangunan wilayah di Indonesia, konsep kutub pertumbuhan diterapkan dengan memusatkan investasi infrastruktur dan sektor unggulan pada pusat-pusat pertumbuhan strategis (seperti kawasan industri atau kota pusat kegiatan nasional) dengan harapan memicu efek penjalaran (spread effect) ke wilayah belakangnya.",
+    "whyRight": "Dalam perencanaan pembangunan wilayah di Indonesia, konsep kutub pertumbuhan diterapkan dengan memusatkan investasi infrastruktur dan sektor unggulan pada pusat-pusat pertumbuhan strategis (seperti kawasan industri atau kota pusat kegiatan nasional) dengan harapan memicu efek penjalaran (spread effect) ke wilayah belakangnya."
   },
   {
     "id": 38,
@@ -583,7 +659,9 @@ const bankSoal = [
       "D": "Bertambahnya panjang ruas jalan tol berbayar yang membelah kawasan permukiman padat tanpa fasilitas penyeberangan warga",
       "E": "Meningkatnya jumlah pusat perbelanjaan mewah yang menggantikan seluruh taman kota dan lapangan olahraga umum"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Tata ruang yang mendukung kebahagiaan warga perkotaan ditandai oleh keadilan spasial dan kualitas lingkungan hidup, yakni kemudahan warga dari berbagai lapisan untuk mengakses taman publik, transportasi massal yang aman dan terjangkau, permukiman layak huni, serta udara bersih.",
+    "whyRight": "Tata ruang yang mendukung kebahagiaan warga perkotaan ditandai oleh keadilan spasial dan kualitas lingkungan hidup, yakni kemudahan warga dari berbagai lapisan untuk mengakses taman publik, transportasi massal yang aman dan terjangkau, permukiman layak huni, serta udara bersih."
   },
   {
     "id": 39,
@@ -598,7 +676,9 @@ const bankSoal = [
       "D": "Membangun kawasan permukiman padat penduduk di atas lembah dolina yang berfungsi sebagai titik masuk utama air hujan",
       "E": "Menjadikan gua-gua karst alami sebagai lokasi pembuangan akhir limbah industri agar tidak mencemari sungai permukaan"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Bentang alam karst berfungsi sebagai tandon air bawah tanah alami yang menopang kehidupan masyarakat sekitar. Kebijakan tata ruang yang tepat adalah menetapkannya sebagai Kawasan Lindung Geologi dan melarang/membatasi penambangan batu gamping di zona inti resapan air bawah tanah.",
+    "whyRight": "Bentang alam karst berfungsi sebagai tandon air bawah tanah alami yang menopang kehidupan masyarakat sekitar. Kebijakan tata ruang yang tepat adalah menetapkannya sebagai Kawasan Lindung Geologi dan melarang/membatasi penambangan batu gamping di zona inti resapan air bawah tanah."
   },
   {
     "id": 40,
@@ -613,7 +693,9 @@ const bankSoal = [
       "D": "Penurunan hierarki pusat pelayanan kawasan pesisir akibat berkurangnya jumlah penduduk yang bekerja di sektor pertanian daratan",
       "E": "Berubahnya wilayah pesisir menjadi wilayah formal tertutup yang tidak lagi membutuhkan pasokan barang dari wilayah pedalaman"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Berkembangnya industri pengolahan ikan, galangan kapal, dan pelabuhan memicu migrasi masuk penduduk sehingga meningkatkan jumlah populasi pendukung (threshold) dan memperluas jangkauan layanan (range) kawasan pesisir tersebut. Akibatnya, hierarki atau orde pusat pelayanan kawasan pesisir naik menjadi lebih tinggi.",
+    "whyRight": "Berkembangnya industri pengolahan ikan, galangan kapal, dan pelabuhan memicu migrasi masuk penduduk sehingga meningkatkan jumlah populasi pendukung (threshold) dan memperluas jangkauan layanan (range) kawasan pesisir tersebut. Akibatnya, hierarki atau orde pusat pelayanan kawasan pesisir naik menjadi lebih tinggi."
   },
   {
     "id": 41,
@@ -628,7 +710,9 @@ const bankSoal = [
       "D": "Rencana Tata Ruang Wilayah Nasional (RTRWN) yang memuat arahan struktur ruang lintas pulau",
       "E": "Laporan hasil sensus penduduk sepuluh tahunan yang diterbitkan oleh Badan Pusat Statistik"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Rencana Detail Tata Ruang (RDTR) merupakan rencana rinci tata ruang kabupaten/kota berketelitian skala 1:5.000 yang memuat peraturan zonasi (zoning regulation) per blok lahan dan terintegrasi langsung dengan sistem perizinan berusaha elektronik (OSS) sebagai dasar penerbitan Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR).",
+    "whyRight": "Rencana Detail Tata Ruang (RDTR) merupakan rencana rinci tata ruang kabupaten/kota berketelitian skala 1:5.000 yang memuat peraturan zonasi (zoning regulation) per blok lahan dan terintegrasi langsung dengan sistem perizinan berusaha elektronik (OSS) sebagai dasar penerbitan Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR)."
   },
   {
     "id": 42,
@@ -643,7 +727,9 @@ const bankSoal = [
       "D": "Terbentuknya batas dinding fisik yang memisahkan kawasan permukiman perkotaan dengan lahan pertanian desa",
       "E": "Bercampurnya lahan pertanian sawah intensif dengan kawasan industri ringan, permukiman komuter, dan aktivitas jasa nonpertanian secara berdampingan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Zona desakota (Terry McGee) merupakan wilayah peralihan di koridor antara dua kota besar yang ditandai oleh percampuran keruangan antara pertanian sawah intensif dengan kawasan industri ringan, permukiman pekerja komuter, pergudangan, dan jasa nonpertanian secara berdampingan.",
+    "whyRight": "Zona desakota (Terry McGee) merupakan wilayah peralihan di koridor antara dua kota besar yang ditandai oleh percampuran keruangan antara pertanian sawah intensif dengan kawasan industri ringan, permukiman pekerja komuter, pergudangan, dan jasa nonpertanian secara berdampingan."
   },
   {
     "id": 43,
@@ -658,7 +744,9 @@ const bankSoal = [
       "D": "Ruang komunal terbuka di kawasan permukiman hanya berfungsi sebagai cadangan lahan parkir kendaraan komersial",
       "E": "Kualitas kebahagiaan warga perumahan hanya ditentukan oleh luas bangunan rumah pribadi tanpa dipengaruhi lingkungan sekitarnya"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Ruang interaksi sosial terbuka di kawasan permukiman memfasilitasi pertemuan dan komunikasi sehari-hari antarwarga, sehingga memperkuat ikatan sosial (social capital), menumbuhkan rasa aman bersama, dan meningkatkan kebahagiaan kolektif penghuninya dibandingkan permukiman tertutup (gated).",
+    "whyRight": "Ruang interaksi sosial terbuka di kawasan permukiman memfasilitasi pertemuan dan komunikasi sehari-hari antarwarga, sehingga memperkuat ikatan sosial (social capital), menumbuhkan rasa aman bersama, dan meningkatkan kebahagiaan kolektif penghuninya dibandingkan permukiman tertutup (gated)."
   },
   {
     "id": 44,
@@ -673,7 +761,9 @@ const bankSoal = [
       "D": "Melestarikan dan merehabilitasi sabuk hijau (green belt) hutan mangrove di zona sempadan pantai serta mengendalikan pengambilan air tanah dalam",
       "E": "Mengeksploitasi air tanah dalam secara masif di kawasan pesisir untuk memenuhi kebutuhan air bersih permukiman baru"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Sabuk hijau (green belt) hutan mangrove di zona sempadan pantai meredam energi gelombang, menahan abrasi, dan menjaga keseimbangan ekosistem pesisir, sementara pengendalian pengambilan air tanah dalam mencegah penurunan muka air tanah tawar yang memicu intrusi air laut ke daratan.",
+    "whyRight": "Sabuk hijau (green belt) hutan mangrove di zona sempadan pantai meredam energi gelombang, menahan abrasi, dan menjaga keseimbangan ekosistem pesisir, sementara pengendalian pengambilan air tanah dalam mencegah penurunan muka air tanah tawar yang memicu intrusi air laut ke daratan."
   },
   {
     "id": 45,
@@ -688,7 +778,9 @@ const bankSoal = [
       "D": "Menutup seluruh akses keluar-masuk wilayah perbatasan agar sumber daya alamnya tidak dimanfaatkan oleh pihak mana pun",
       "E": "Memindahkan seluruh penduduk asli daerah perbatasan ke kota metropolitan di pulau lain secara permanen"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Daerah perbatasan yang terisolasi akibat mahalnya biaya logistik membutuhkan pembangunan infrastruktur konektivitas dasar (jalan, pelabuhan/bandara perintis, dan jaringan telekomunikasi) terlebih dahulu sebagai prasyarat untuk memperlancar arus barang, jasa, mobilitas penduduk, dan masuknya investasi.",
+    "whyRight": "Daerah perbatasan yang terisolasi akibat mahalnya biaya logistik membutuhkan pembangunan infrastruktur konektivitas dasar (jalan, pelabuhan/bandara perintis, dan jaringan telekomunikasi) terlebih dahulu sebagai prasyarat untuk memperlancar arus barang, jasa, mobilitas penduduk, dan masuknya investasi."
   },
   {
     "id": 46,
@@ -703,7 +795,9 @@ const bankSoal = [
       "D": "Fasilitas dengan threshold rendah hanya dapat bertahan apabila ditempatkan di ibu kota negara dengan jutaan penduduk",
       "E": "Jangkauan pelayanan (range) rumah sakit spesialis lebih sempit karena masyarakat hanya mau berobat dalam jarak kurang dari 500 meter"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Ambang batas penduduk (threshold) adalah jumlah minimal penduduk yang diperlukan agar suatu layanan dapat beroperasi secara ekonomis, sedangkan jangkauan (range) adalah jarak maksimal yang bersedia ditempuh konsumen. Rumah sakit rujukan spesialis membutuhkan populasi pendukung jauh lebih besar dan melayani wilayah yang jauh lebih luas dibandingkan warung harian.",
+    "whyRight": "Ambang batas penduduk (threshold) adalah jumlah minimal penduduk yang diperlukan agar suatu layanan dapat beroperasi secara ekonomis, sedangkan jangkauan (range) adalah jarak maksimal yang bersedia ditempuh konsumen. Rumah sakit rujukan spesialis membutuhkan populasi pendukung jauh lebih besar dan melayani wilayah yang jauh lebih luas dibandingkan warung harian."
   },
   {
     "id": 47,
@@ -718,7 +812,9 @@ const bankSoal = [
       "D": "Memungkinkan setiap pemilik modal membangun pabrik di zona mana pun asalkan bersedia membayar retribusi tambahan",
       "E": "Menghapus kewajiban penyusunan Analisis Mengenai Dampak Lingkungan (AMDAL) bagi seluruh kegiatan industri berskala besar"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Kejelasan zonasi dalam Peta Rencana Pola Ruang memberikan kepastian hukum bagi pelaku usaha/investor mengenai lokasi yang diizinkan untuk kegiatan budi daya, sekaligus menjadi instrumen hukum untuk melindungi kawasan lindung dan zona rawan bencana dari ekspansi bangunan.",
+    "whyRight": "Kejelasan zonasi dalam Peta Rencana Pola Ruang memberikan kepastian hukum bagi pelaku usaha/investor mengenai lokasi yang diizinkan untuk kegiatan budi daya, sekaligus menjadi instrumen hukum untuk melindungi kawasan lindung dan zona rawan bencana dari ekspansi bangunan."
   },
   {
     "id": 48,
@@ -733,7 +829,9 @@ const bankSoal = [
       "D": "Mengurangi ketergantungan wilayah terhadap jaringan telekomunikasi digital dalam kegiatan distribusi barang",
       "E": "Menggantikan seluruh jalur transportasi laut antarpulau dengan jaringan jalan darat meskipun membelah kawasan hutan lindung"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Pengembangan koridor ekonomi yang menghubungkan beberapa pusat pertumbuhan melalui jaringan kereta barang dan jalan tol bertujuan mempercepat integrasi pasar domestik, menekan biaya logistik antarpusat produksi, dan mendorong pemerataan pertumbuhan ekonomi di sepanjang koridor wilayah.",
+    "whyRight": "Pengembangan koridor ekonomi yang menghubungkan beberapa pusat pertumbuhan melalui jaringan kereta barang dan jalan tol bertujuan mempercepat integrasi pasar domestik, menekan biaya logistik antarpusat produksi, dan mendorong pemerataan pertumbuhan ekonomi di sepanjang koridor wilayah."
   },
   {
     "id": 49,
@@ -748,7 +846,9 @@ const bankSoal = [
       "D": "Memindahkan seluruh fasilitas sekolah dan rumah sakit ke luar batas kota yang berjarak minimal 15 kilometer dari permukiman",
       "E": "Membatasi waktu operasional seluruh pusat layanan publik dan ruang terbuka hijau hanya selama 15 menit setiap harinya"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Konsep 15-Minute City (Kota 15 Menit) merancang struktur tata ruang permukiman campuran sehingga setiap warga dapat memenuhi kebutuhan harian (bekerja, sekolah, belanja, layanan kesehatan, dan rekreasi taman) dalam waktu maksimal 15 menit berjalan kaki atau bersepeda, yang menekan emisi kendaraan sekaligus meningkatkan kebahagiaan warga.",
+    "whyRight": "Konsep 15-Minute City (Kota 15 Menit) merancang struktur tata ruang permukiman campuran sehingga setiap warga dapat memenuhi kebutuhan harian (bekerja, sekolah, belanja, layanan kesehatan, dan rekreasi taman) dalam waktu maksimal 15 menit berjalan kaki atau bersepeda, yang menekan emisi kendaraan sekaligus meningkatkan kebahagiaan warga."
   },
   {
     "id": 50,
@@ -763,7 +863,9 @@ const bankSoal = [
       "D": "Penghapusan seluruh izin pemanfaatan ruang yang telah diterbitkan pada periode perencanaan lima tahun sebelumnya",
       "E": "Pengaturan tata ruang yang hanya berfokus pada perumusan undang-undang di tingkat lembaga legislatif pusat"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Dalam siklus penataan ruang menurut UU No. 26 Tahun 2007, pengendalian pemanfaatan ruang—yang dilaksanakan melalui peraturan zonasi, perizinan, pemberian insentif dan disinsentif, serta pengenaan sanksi—merupakan bagian dari tahapan pelaksanaan penataan ruang agar realisasi di lapangan sesuai dengan rencana.",
+    "whyRight": "Dalam siklus penataan ruang menurut UU No. 26 Tahun 2007, pengendalian pemanfaatan ruang—yang dilaksanakan melalui peraturan zonasi, perizinan, pemberian insentif dan disinsentif, serta pengenaan sanksi—merupakan bagian dari tahapan pelaksanaan penataan ruang agar realisasi di lapangan sesuai dengan rencana."
   },
   {
     "id": 51,
@@ -778,7 +880,9 @@ const bankSoal = [
       "D": "Kabupaten Q memperoleh spread effect lebih besar karena kedekatan jarak dan kelengkapan rantai pasok dengan Kota P, sedangkan Kabupaten R rentan mengalami backwash effect akibat hambatan aksesibilitas dan kualitas SDM",
       "E": "Kabupaten R akan tumbuh lebih cepat daripada Kabupaten Q karena jaraknya yang jauh melindunginya dari dampak negatif urbanisasi dan menarik seluruh modal industri dari Kota P"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Kabupaten Q berjarak dekat (45 km) dari kutub pertumbuhan Kota P dan memiliki struktur ekonomi komplementer (pertanian dan industri pangan), sehingga menerima efek penjalaran positif (spread effect) yang kuat. Sebaliknya, Kabupaten R berjarak jauh (160 km) dengan infrastruktur buruk dan SDM rendah, sehingga kesulitan menangkap peluang ekonomi dan justru rentan mengalami pengurasan SDM/modal (backwash effect).",
+    "whyRight": "Kabupaten Q berjarak dekat (45 km) dari kutub pertumbuhan Kota P dan memiliki struktur ekonomi komplementer (pertanian dan industri pangan), sehingga menerima efek penjalaran positif (spread effect) yang kuat. Sebaliknya, Kabupaten R berjarak jauh (160 km) dengan infrastruktur buruk dan SDM rendah, sehingga kesulitan menangkap peluang ekonomi dan justru rentan mengalami pengurasan SDM/modal (backwash effect)."
   },
   {
     "id": 52,
@@ -793,7 +897,9 @@ const bankSoal = [
       "D": "Mengizinkan pembangunan pabrik secara tersebar di tengah area persawahan agar biaya pembebasan lahan menjadi lebih murah bagi investor",
       "E": "Menolak seluruh bentuk investasi industri dan jasa modern serta membatasi aktivitas ekonomi masyarakat hanya pada pertanian subsisten tradisional"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Menjaga ketahanan pangan (LP2B) dan kelestarian hidrologi kawasan karst lindung tidak boleh dikorbankan. Solusi tata ruang berkelanjutan adalah mengarahkan industri padat karya ke lahan non-produktif berlereng landai dengan menerapkan desain kawasan industri vertikal/hemat lahan agar pertumbuhan ekonomi tetap tercapai tanpa merusak daya dukung lingkungan.",
+    "whyRight": "Menjaga ketahanan pangan (LP2B) dan kelestarian hidrologi kawasan karst lindung tidak boleh dikorbankan. Solusi tata ruang berkelanjutan adalah mengarahkan industri padat karya ke lahan non-produktif berlereng landai dengan menerapkan desain kawasan industri vertikal/hemat lahan agar pertumbuhan ekonomi tetap tercapai tanpa merusak daya dukung lingkungan."
   },
   {
     "id": 53,
@@ -808,7 +914,9 @@ const bankSoal = [
       "D": "Bentuk wilayah pelayanan di bagian timur menjadi lebih kecil dan rapat karena ambang batas penduduk (threshold) cepat terpenuhi, sedangkan di bagian barat wilayah pelayanannya memanjang dan luas mengikuti lembah dan jalur transportasi",
       "E": "Pusat pelayanan orde 1 harus dipindahkan ke puncak pegunungan bagian barat agar jarak geometris heksagonal ke seluruh batas provinsi menjadi simetris"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Model heksagonal Walter Christaller mengasumsikan dataran homogen dengan kepadatan penduduk merata. Dalam realitas geografis, wilayah dataran rendah timur yang padat penduduk membuat ambang batas penduduk (threshold) cepat terpenuhi sehingga wilayah pelayanannya lebih kecil dan rapat; sebaliknya, wilayah pegunungan barat yang jarang penduduk membuat wilayah pelayanannya memanjang dan luas mengikuti lembah serta jalur transportasi.",
+    "whyRight": "Model heksagonal Walter Christaller mengasumsikan dataran homogen dengan kepadatan penduduk merata. Dalam realitas geografis, wilayah dataran rendah timur yang padat penduduk membuat ambang batas penduduk (threshold) cepat terpenuhi sehingga wilayah pelayanannya lebih kecil dan rapat; sebaliknya, wilayah pegunungan barat yang jarang penduduk membuat wilayah pelayanannya memanjang dan luas mengikuti lembah serta jalur transportasi."
   },
   {
     "id": 54,
@@ -823,7 +931,9 @@ const bankSoal = [
       "D": "Keberhasilan pembangunan wilayah tidak cukup diukur dari akumulasi fisik dan pertumbuhan makroekonomi semata, melainkan dari keadilan spasial, kualitas ekologis lingkungan hidup, dan inklusivitas sosial warga",
       "E": "Indeks kebahagiaan masyarakat merupakan indikator yang sepenuhnya bersifat subjektif sehingga tidak memiliki keterkaitan dengan kebijakan penataan ruang wilayah"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Paradoks antara Wilayah Metropolitan X dan Y menunjukkan bahwa pertumbuhan ekonomi tinggi dan pembangunan fisik masif tidak otomatis menciptakan kebahagiaan apabila mengabaikan kualitas lingkungan dan keadilan sosial. Pembangunan wilayah berbasis kebahagiaan menuntut keadilan spasial, pemulihan ekologis, transportasi publik inklusif, dan penataan permukiman yang manusiawi.",
+    "whyRight": "Paradoks antara Wilayah Metropolitan X dan Y menunjukkan bahwa pertumbuhan ekonomi tinggi dan pembangunan fisik masif tidak otomatis menciptakan kebahagiaan apabila mengabaikan kualitas lingkungan dan keadilan sosial. Pembangunan wilayah berbasis kebahagiaan menuntut keadilan spasial, pemulihan ekologis, transportasi publik inklusif, dan penataan permukiman yang manusiawi."
   },
   {
     "id": 55,
@@ -838,7 +948,9 @@ const bankSoal = [
       "D": "Membangun kembali seluruh gedung perkantoran dan rumah sakit tepat di atas jalur sesar aktif menggunakan pondasi beton bertulang tanpa mengubah peta zonasi ruang",
       "E": "Menetapkan jalur sempadan sesar aktif sebagai ruang terbuka hijau bebas bangunan permanen, merelokasi fasilitas vital ke zona aman geologi, membangun sabuk hijau pesisir, dan menetapkan jalur evakuasi vertikal maupun horizontal"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Mitigasi bencana dalam RTRW kota pesisir yang dilintasi sesar aktif dan rawan tsunami menuntut kombinasi pengendalian zonasi fisik dan kesiapsiagaan: menjadikan jalur sempadan sesar sebagai RTH bebas bangunan permanen, merelokasi fasilitas vital ke zona geologi aman, membangun sabuk hijau pesisir peredam tsunami, serta menyiapkan jalur dan tempat evakuasi vertikal maupun horizontal.",
+    "whyRight": "Mitigasi bencana dalam RTRW kota pesisir yang dilintasi sesar aktif dan rawan tsunami menuntut kombinasi pengendalian zonasi fisik dan kesiapsiagaan: menjadikan jalur sempadan sesar sebagai RTH bebas bangunan permanen, merelokasi fasilitas vital ke zona geologi aman, membangun sabuk hijau pesisir peredam tsunami, serta menyiapkan jalur dan tempat evakuasi vertikal maupun horizontal."
   },
   {
     "id": 56,
@@ -853,7 +965,9 @@ const bankSoal = [
       "D": "Lokasi pabrik tetap harus ditempatkan di dekat sumber mata air pegunungan karena komponen bahan baku utama (air) bersifat terlokalisasi (localized material) dengan biaya angkut bahan mentah cair yang sangat mahal",
       "E": "Pabrik harus dipisahkan menjadi dua unit di pulau yang berbeda antara unit pengisian air dan unit pemasangan tutup botol untuk menekan upah buruh"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Air pegunungan murni merupakan bahan baku terlokalisasi (localized material) dengan bobot dominan (85 persen) yang biaya pengangkutan bahan mentah cairnya dalam jumlah besar sangat mahal dan rentan kontaminasi. Oleh karena itu, berdasarkan teori lokasi industri Weber, pabrik paling rasional ditempatkan di dekat sumber mata air pegunungan.",
+    "whyRight": "Air pegunungan murni merupakan bahan baku terlokalisasi (localized material) dengan bobot dominan (85 persen) yang biaya pengangkutan bahan mentah cairnya dalam jumlah besar sangat mahal dan rentan kontaminasi. Oleh karena itu, berdasarkan teori lokasi industri Weber, pabrik paling rasional ditempatkan di dekat sumber mata air pegunungan."
   },
   {
     "id": 57,
@@ -868,7 +982,9 @@ const bankSoal = [
       "D": "Timbulnya ketidakpastian hukum pemanfaatan ruang, konflik agraria berkepanjangan antara masyarakat dan pemegang izin, serta lemahnya pengendalian kerusakan kawasan lindung",
       "E": "Meningkatnya efisiensi penerbitan izin berusaha karena investor dapat memilih peta mana pun yang paling menguntungkan bagi proyeknya"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Tumpang tindih spasial hingga 28 persen antara batas kawasan hutan, HGU perkebunan, dan wilayah desa mengakibatkan ketidakpastian hukum pemanfaatan ruang, memicu sengketa agraria berkepanjangan antara masyarakat dan pemegang izin, serta melemahkan penegakan hukum terhadap perambahan kawasan lindung.",
+    "whyRight": "Tumpang tindih spasial hingga 28 persen antara batas kawasan hutan, HGU perkebunan, dan wilayah desa mengakibatkan ketidakpastian hukum pemanfaatan ruang, memicu sengketa agraria berkepanjangan antara masyarakat dan pemegang izin, serta melemahkan penegakan hukum terhadap perambahan kawasan lindung."
   },
   {
     "id": 58,
@@ -883,7 +999,9 @@ const bankSoal = [
       "D": "Ketimpangan kapasitas daya dukung lingkungan Pulau Jawa yang mulai terlampaui sementara potensi sumber daya alam dan posisi strategis geoekonomi luar Jawa belum teroptimalkan secara merata",
       "E": "Pulau Jawa tidak lagi memiliki akses jaringan transportasi laut dan udara untuk mendistribusikan barang ke wilayah kepulauan lainnya"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pergeseran paradigma pembangunan dari Jawa-sentris menuju Indonesia-sentris didasari oleh realitas geografis bahwa daya dukung dan daya tampung lingkungan Pulau Jawa sudah semakin terlampaui (kepadatan tinggi, krisis air, penurunan muka tanah, alih fungsi lahan), sementara potensi sumber daya alam dan posisi geoekonomi luar Jawa sangat besar untuk pemerataan nasional.",
+    "whyRight": "Pergeseran paradigma pembangunan dari Jawa-sentris menuju Indonesia-sentris didasari oleh realitas geografis bahwa daya dukung dan daya tampung lingkungan Pulau Jawa sudah semakin terlampaui (kepadatan tinggi, krisis air, penurunan muka tanah, alih fungsi lahan), sementara potensi sumber daya alam dan posisi geoekonomi luar Jawa sangat besar untuk pemerataan nasional."
   },
   {
     "id": 59,
@@ -898,7 +1016,9 @@ const bankSoal = [
       "D": "Konsep agropolitan hanya cocok diterapkan di kawasan pesisir pantai datar dan tidak dapat dijalankan di wilayah pegunungan mana pun",
       "E": "Solusi terbaik adalah mengeruk sedimentasi waduk setiap bulan sambil terus mengizinkan pembukaan hutan lindung hingga ke puncak gunung"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Keberhasilan ekonomi agropolitan di dataran tinggi menjadi tidak berkelanjutan karena ekspansi lahan pertanian telah melanggar batas kawasan lindung pada lereng curam (>1.500 mdpl) tanpa teknik konservasi tanah, sehingga melampaui daya dukung ekologis hulu dan memicu erosi serta sedimentasi waduk sebesar 300 persen di hilir.",
+    "whyRight": "Keberhasilan ekonomi agropolitan di dataran tinggi menjadi tidak berkelanjutan karena ekspansi lahan pertanian telah melanggar batas kawasan lindung pada lereng curam (>1.500 mdpl) tanpa teknik konservasi tanah, sehingga melampaui daya dukung ekologis hulu dan memicu erosi serta sedimentasi waduk sebesar 300 persen di hilir."
   },
   {
     "id": 60,
@@ -913,7 +1033,9 @@ const bankSoal = [
       "D": "Meningkatnya solidaritas sosial antarwarga karena setiap kelompok ekonomi memiliki kawasan tertutup yang terpisah dari kelompok lainnya",
       "E": "Meningkatnya indeks kebahagiaan seluruh lapisan masyarakat secara merata akibat berkurangnya interaksi antara warga kaya dan warga miskin"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Privatisasi ruang kota dan maraknya kawasan tertutup eksklusif (gated communities) menciptakan segregasi spasial antarkelas sosial ekonomi. Dalam jangka panjang, minimnya ruang pertemuan publik lintas kelompok menurunkan rasa saling percaya sosial (social trust), mengurangi empati, dan meningkatkan kerentanan konflik horizontal.",
+    "whyRight": "Privatisasi ruang kota dan maraknya kawasan tertutup eksklusif (gated communities) menciptakan segregasi spasial antarkelas sosial ekonomi. Dalam jangka panjang, minimnya ruang pertemuan publik lintas kelompok menurunkan rasa saling percaya sosial (social trust), mengurangi empati, dan meningkatkan kerentanan konflik horizontal."
   },
   {
     "id": 61,
@@ -928,7 +1050,9 @@ const bankSoal = [
       "D": "Memberikan pembebasan pajak sepenuhnya bagi perusahaan yang memindahkan seluruh bahan baku mentah dari daerah pinggiran ke kota inti tanpa pengolahan lokal",
       "E": "Menghapus jaringan jalan penghubung antara kota inti dan desa pinggiran agar penduduk desa tidak dapat berpindah ke kawasan perkotaan"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Untuk mengatasi dominasi backwash effect dari kota inti terhadap wilayah pinggiran, intervensi keruangan tidak cukup hanya membangun jalan penghubung, melainkan harus membangun pusat-pusat pertumbuhan sekunder (sub-centers) di daerah pinggiran, memperkuat industri pengolahan lokal agar nilai tambah tetap di daerah, serta meningkatkan kualitas pendidikan dan kesehatan warga hinterland.",
+    "whyRight": "Untuk mengatasi dominasi backwash effect dari kota inti terhadap wilayah pinggiran, intervensi keruangan tidak cukup hanya membangun jalan penghubung, melainkan harus membangun pusat-pusat pertumbuhan sekunder (sub-centers) di daerah pinggiran, memperkuat industri pengolahan lokal agar nilai tambah tetap di daerah, serta meningkatkan kualitas pendidikan dan kesehatan warga hinterland."
   },
   {
     "id": 62,
@@ -943,7 +1067,9 @@ const bankSoal = [
       "D": "KLHS menggantikan sepenuhnya fungsi RTRW sehingga pemerintah daerah tidak lagi memerlukan peta zonasi pola ruang dan struktur ruang",
       "E": "KLHS berfokus pada perhitungan keuntungan finansial investor, sedangkan AMDAL hanya mengevaluasi aspek estetika arsitektur bangunan"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Kajian Lingkungan Hidup Strategis (KLHS) merupakan instrumen pencegahan kerusakan lingkungan pada tingkat makro (kebijakan, rencana, dan program seperti penyusunan RTRW) untuk memastikan prinsip pembangunan berkelanjutan terintegrasi sejak awal. Sementara itu, AMDAL adalah kajian kelayakan lingkungan pada tingkat mikro untuk suatu rencana usaha atau proyek fisik spesifik.",
+    "whyRight": "Kajian Lingkungan Hidup Strategis (KLHS) merupakan instrumen pencegahan kerusakan lingkungan pada tingkat makro (kebijakan, rencana, dan program seperti penyusunan RTRW) untuk memastikan prinsip pembangunan berkelanjutan terintegrasi sejak awal. Sementara itu, AMDAL adalah kajian kelayakan lingkungan pada tingkat mikro untuk suatu rencana usaha atau proyek fisik spesifik."
   },
   {
     "id": 63,
@@ -958,7 +1084,9 @@ const bankSoal = [
       "D": "Mengembangkan sistem pemanenan air hujan, desalinasi air laut bertenaga surya, pembangkit listrik energi terbarukan lokal, serta pembatasan kuota wisatawan sesuai daya dukung pulau",
       "E": "Mendatangkan seluruh kebutuhan air tawar dan bahan bakar fosil menggunakan kapal tanker raksasa setiap hari tanpa membatasi jumlah wisatawan"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pulau kecil terluar memiliki keterbatasan air tanah tawar dan ketergantungan pada bahan bakar fosil impor. Strategi pengembangan yang paling adaptif adalah kemandirian sumber daya melalui pemanenan air hujan, desalinasi air laut bertenaga surya, pembangkit energi terbarukan lokal, serta pembatasan kuota wisatawan sesuai daya dukung ekosistem pulau.",
+    "whyRight": "Pulau kecil terluar memiliki keterbatasan air tanah tawar dan ketergantungan pada bahan bakar fosil impor. Strategi pengembangan yang paling adaptif adalah kemandirian sumber daya melalui pemanenan air hujan, desalinasi air laut bertenaga surya, pembangkit energi terbarukan lokal, serta pembatasan kuota wisatawan sesuai daya dukung ekosistem pulau."
   },
   {
     "id": 64,
@@ -973,7 +1101,9 @@ const bankSoal = [
       "D": "Memperluas penyebaran perumahan tapak berdensitas rendah ke wilayah pinggiran jauh karena warga semakin mudah menggunakan mobil pribadi melalui jalan tol",
       "E": "Menurunkan nilai ekonomi lahan di sekitar stasiun transit akibat meningkatnya kepadatan aktivitas komersial dan hunian vertikal"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Konsep Transit Oriented Development (TOD) memusatkan pembangunan hunian vertikal, perkantoran, dan area komersial secara campuran (mixed-use) dalam radius berjalan kaki dari simpul transportasi massal (stasiun MRT/kereta/BRT), sehingga mengurangi ketergantungan pada kendaraan pribadi, menekan kemacetan, dan mencegah pemekaran kota acak (urban sprawl).",
+    "whyRight": "Konsep Transit Oriented Development (TOD) memusatkan pembangunan hunian vertikal, perkantoran, dan area komersial secara campuran (mixed-use) dalam radius berjalan kaki dari simpul transportasi massal (stasiun MRT/kereta/BRT), sehingga mengurangi ketergantungan pada kendaraan pribadi, menekan kemacetan, dan mencegah pemekaran kota acak (urban sprawl)."
   },
   {
     "id": 65,
@@ -988,7 +1118,9 @@ const bankSoal = [
       "D": "Ketimpangan infrastruktur antarprovinsi tidak memengaruhi dimensi kepuasan hidup personal karena kebahagiaan sepenuhnya terlepas dari kondisi fisik ruang",
       "E": "Kuatnya modal sosial, kearifan lokal, gotong royong, serta keseimbangan antara ritme kerja dan kualitas lingkungan hidup di wilayah non-metropolitan mampu mengompensasi keterbatasan materi"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Indeks Kebahagiaan mencakup dimensi kepuasan hidup sosial, perasaan, dan makna hidup. Provinsi non-metropolitan sering mencatat skor makna hidup dan keharmonisan sosial tinggi karena kuatnya modal sosial, tradisi gotong royong, kedekatan kekerabatan, serta ritme kerja yang lebih seimbang dengan kualitas lingkungan alam.",
+    "whyRight": "Indeks Kebahagiaan mencakup dimensi kepuasan hidup sosial, perasaan, dan makna hidup. Provinsi non-metropolitan sering mencatat skor makna hidup dan keharmonisan sosial tinggi karena kuatnya modal sosial, tradisi gotong royong, kedekatan kekerabatan, serta ritme kerja yang lebih seimbang dengan kualitas lingkungan alam."
   },
   {
     "id": 66,
@@ -1003,7 +1135,9 @@ const bankSoal = [
       "D": "10 kilometer dari Kota B atau 30 kilometer dari Kota A",
       "E": "10 kilometer dari Kota A atau 30 kilometer dari Kota B"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Berdasarkan rumus Titik Henti (Breaking Point) Reilly: DAB = d / (1 + √(PA / PB)), di mana d = 40 km, PA = 900.000, dan PB = 100.000. Maka DAB = 40 / (1 + √(900.000 / 100.000)) = 40 / (1 + √9) = 40 / (1 + 3) = 40 / 4 = 10 km diukur dari kota yang jumlah penduduknya lebih kecil (Kota B), atau 30 km dari Kota A.",
+    "whyRight": "Berdasarkan rumus Titik Henti (Breaking Point) Reilly: DAB = d / (1 + √(PA / PB)), di mana d = 40 km, PA = 900.000, dan PB = 100.000. Maka DAB = 40 / (1 + √(900.000 / 100.000)) = 40 / (1 + √9) = 40 / (1 + 3) = 40 / 4 = 10 km diukur dari kota yang jumlah penduduknya lebih kecil (Kota B), atau 30 km dari Kota A."
   },
   {
     "id": 67,
@@ -1018,7 +1152,9 @@ const bankSoal = [
       "D": "Memprioritaskan perluasan RTH, sistem drainase berkelanjutan, dan peremajaan permukiman layak huni yang aman bencana bagi warga berpenghasilan rendah tanpa menggusur mereka jauh dari akses mata pencaharian",
       "E": "Mengizinkan pembangunan permukiman baru di zona sempadan pantai dan bantaran sungai asalkan bangunan dibuat bertingkat lebih dari tiga lantai"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Keadilan iklim (climate justice) dalam tata ruang perkotaan berarti melindungi kelompok masyarakat rentan/berpenghasilan rendah yang paling terdampak risiko banjir dan gelombang panas kota melalui perluasan RTH, perbaikan drainase berkelanjutan, dan peremajaan permukiman layak huni yang aman bencana tanpa menggusur mereka jauh dari akses sumber penghidupan.",
+    "whyRight": "Keadilan iklim (climate justice) dalam tata ruang perkotaan berarti melindungi kelompok masyarakat rentan/berpenghasilan rendah yang paling terdampak risiko banjir dan gelombang panas kota melalui perluasan RTH, perbaikan drainase berkelanjutan, dan peremajaan permukiman layak huni yang aman bencana tanpa menggusur mereka jauh dari akses sumber penghidupan."
   },
   {
     "id": 68,
@@ -1033,7 +1169,9 @@ const bankSoal = [
       "D": "Pemanfaatan kembali lahan telantar di dalam kota (infill development), tata guna lahan campuran (mixed-use), pelestarian lahan pertanian pinggiran, dan penguatan transportasi publik",
       "E": "Pembukaan jalan tol baru menembus kawasan hutan lindung untuk memfasilitasi pembangunan perumahan tapak berdensitas rendah di pinggiran kota"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Prinsip Smart Growth (Pertumbuhan Cerdas) menekankan efisiensi pemanfaatan ruang kota yang sudah terbangun (infill development), tata guna lahan campuran (mixed-use) yang mendekatkan hunian dengan tempat kerja, pelestarian lahan pertanian dan ruang terbuka di pinggiran kota, serta penguatan jaringan transportasi publik massal.",
+    "whyRight": "Prinsip Smart Growth (Pertumbuhan Cerdas) menekankan efisiensi pemanfaatan ruang kota yang sudah terbangun (infill development), tata guna lahan campuran (mixed-use) yang mendekatkan hunian dengan tempat kerja, pelestarian lahan pertanian dan ruang terbuka di pinggiran kota, serta penguatan jaringan transportasi publik massal."
   },
   {
     "id": 69,
@@ -1048,7 +1186,9 @@ const bankSoal = [
       "D": "Meningkatkan ketinggian cerobong asap pabrik di dasar cekungan tanpa memasang alat penyaring emisi gas buang industri",
       "E": "Membatasi izin industri beremisi tinggi di dasar cekungan, mewajibkan koridor hijau penyaring polutan, serta mempercepat transisi transportasi massal rendah emisi"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Topografi cekungan antarpegunungan (intermontane basin) sangat rentan mengalami fenomena inversi suhu yang memerangkap polutan udara di lapisan bawah. Penyesuaian tata ruang yang tepat adalah membatasi izin industri beremisi tinggi di dasar cekungan, membangun sabuk/koridor hijau penyaring polutan, dan mempercepat transisi menuju transportasi massal rendah emisi.",
+    "whyRight": "Topografi cekungan antarpegunungan (intermontane basin) sangat rentan mengalami fenomena inversi suhu yang memerangkap polutan udara di lapisan bawah. Penyesuaian tata ruang yang tepat adalah membatasi izin industri beremisi tinggi di dasar cekungan, membangun sabuk/koridor hijau penyaring polutan, dan mempercepat transisi menuju transportasi massal rendah emisi."
   },
   {
     "id": 70,
@@ -1063,7 +1203,9 @@ const bankSoal = [
       "D": "Memastikan seluruh lahan di Kalimantan Timur dikonversi menjadi kawasan perkotaan padat penduduk agar setara dengan kepadatan Pulau Jawa dalam sepuluh tahun",
       "E": "Mengendalikan spekulasi lahan dan migrasi masuk yang tidak terkendali di wilayah penyangga sekitar agar tidak memicu deforestasi hutan hujan tropis dan pembukaan lahan gambut ilegal"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Pembangunan ibu kota baru sebagai kutub pertumbuhan baru berpotensi memicu daya tarik migrasi besar-besaran dan spekulasi lahan di wilayah sekitarnya. Tantangan ekologis terbesarnya adalah mengendalikan tata ruang dan pertumbuhan permukiman di wilayah penyangga sekitar agar tidak memicu deforestasi hutan hujan tropis dan pembukaan lahan gambut ilegal.",
+    "whyRight": "Pembangunan ibu kota baru sebagai kutub pertumbuhan baru berpotensi memicu daya tarik migrasi besar-besaran dan spekulasi lahan di wilayah sekitarnya. Tantangan ekologis terbesarnya adalah mengendalikan tata ruang dan pertumbuhan permukiman di wilayah penyangga sekitar agar tidak memicu deforestasi hutan hujan tropis dan pembukaan lahan gambut ilegal."
   },
   {
     "id": 71,
@@ -1078,7 +1220,9 @@ const bankSoal = [
       "D": "Revolusi Hijau Agraris",
       "E": "Revolusi Industri 4.0"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Revolusi Industri 4.0 ditandai oleh penggabungan teknologi fisik, digital, dan biologis melalui sistem siber-fisik, kecerdasan buatan (AI), Internet of Things (IoT), robotika canggih, serta mahadata (big data).",
+    "whyRight": "Revolusi Industri 4.0 ditandai oleh penggabungan teknologi fisik, digital, dan biologis melalui sistem siber-fisik, kecerdasan buatan (AI), Internet of Things (IoT), robotika canggih, serta mahadata (big data)."
   },
   {
     "id": 72,
@@ -1093,7 +1237,9 @@ const bankSoal = [
       "D": "Revolusi Industri 1.0",
       "E": "Revolusi Industri 3.0"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Revolusi Industri 1.0 dimulai pada akhir abad ke-18 di Inggris ditandai dengan penemuan dan penyempurnaan mesin uap oleh James Watt yang menggantikan tenaga otot manusia, hewan, angin, dan air dalam proses mekanisasi produksi.",
+    "whyRight": "Revolusi Industri 1.0 dimulai pada akhir abad ke-18 di Inggris ditandai dengan penemuan dan penyempurnaan mesin uap oleh James Watt yang menggantikan tenaga otot manusia, hewan, angin, dan air dalam proses mekanisasi produksi."
   },
   {
     "id": 73,
@@ -1108,7 +1254,9 @@ const bankSoal = [
       "D": "Produksi Lini Perakitan",
       "E": "Cloud Storage Offline"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Internet of Things (IoT) adalah konsep jaringan perangkat fisik yang dilengkapi sensor, perangkat lunak, dan konektivitas internet sehingga mampu mengumpulkan serta bertukar data lingkungan maupun operasional secara waktu nyata (real-time).",
+    "whyRight": "Internet of Things (IoT) adalah konsep jaringan perangkat fisik yang dilengkapi sensor, perangkat lunak, dan konektivitas internet sehingga mampu mengumpulkan serta bertukar data lingkungan maupun operasional secara waktu nyata (real-time)."
   },
   {
     "id": 74,
@@ -1123,7 +1271,9 @@ const bankSoal = [
       "D": "Amerika Serikat",
       "E": "Tiongkok"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Konsep Masyarakat 5.0 (Society 5.0) pertama kali digagas dan diperkenalkan oleh Pemerintah Jepang pada tahun 2016 dalam Rencana Dasar Sains dan Teknologi ke-5 sebagai visi masyarakat masa depan yang berpusat pada manusia (human-centered).",
+    "whyRight": "Konsep Masyarakat 5.0 (Society 5.0) pertama kali digagas dan diperkenalkan oleh Pemerintah Jepang pada tahun 2016 dalam Rencana Dasar Sains dan Teknologi ke-5 sebagai visi masyarakat masa depan yang berpusat pada manusia (human-centered)."
   },
   {
     "id": 75,
@@ -1138,7 +1288,9 @@ const bankSoal = [
       "D": "Revolusi Industri 4.0 berfokus pada efisiensi otomatisasi produksi industri, sedangkan Masyarakat 5.0 berfokus pada pemanfaatan teknologi untuk kesejahteraan dan pemecahan masalah sosial manusia",
       "E": "Revolusi Industri 4.0 melarang penggunaan kecerdasan buatan, sedangkan Masyarakat 5.0 mewajibkan penghapusan seluruh interaksi sosial langsung antarmanusia"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Revolusi Industri 4.0 berfokus pada efisiensi dan otomatisasi proses produksi melalui integrasi teknologi digital dan mesin pintar, sedangkan Masyarakat 5.0 menempatkan manusia sebagai pusatnya (human-centered) dengan memanfaatkan teknologi 4.0 untuk memecahkan masalah sosial dan meningkatkan kualitas hidup.",
+    "whyRight": "Revolusi Industri 4.0 berfokus pada efisiensi dan otomatisasi proses produksi melalui integrasi teknologi digital dan mesin pintar, sedangkan Masyarakat 5.0 menempatkan manusia sebagai pusatnya (human-centered) dengan memanfaatkan teknologi 4.0 untuk memecahkan masalah sosial dan meningkatkan kualitas hidup."
   },
   {
     "id": 76,
@@ -1153,7 +1305,9 @@ const bankSoal = [
       "D": "Rasio Ketergantungan (Dependency Ratio)",
       "E": "Produk Domestik Bruto (PDB)"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Indeks Pembangunan Manusia (IPM) yang diperkenalkan UNDP mengukur capaian pembangunan manusia berbasis sejumlah komponen dasar kualitas hidup, meliputi tiga dimensi: umur panjang dan hidup sehat, pengetahuan, serta standar hidup layak.",
+    "whyRight": "Indeks Pembangunan Manusia (IPM) yang diperkenalkan UNDP mengukur capaian pembangunan manusia berbasis sejumlah komponen dasar kualitas hidup, meliputi tiga dimensi: umur panjang dan hidup sehat, pengetahuan, serta standar hidup layak."
   },
   {
     "id": 77,
@@ -1168,7 +1322,9 @@ const bankSoal = [
       "D": "Pembangunan eksploitatif jangka pendek",
       "E": "Industrialisasi berbasis bahan bakar fosil"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Berdasarkan Laporan Brundtland (1987), pembangunan berkelanjutan (sustainable development) didefinisikan sebagai pembangunan yang memenuhi kebutuhan generasi masa kini tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhannya sendiri.",
+    "whyRight": "Berdasarkan Laporan Brundtland (1987), pembangunan berkelanjutan (sustainable development) didefinisikan sebagai pembangunan yang memenuhi kebutuhan generasi masa kini tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhannya sendiri."
   },
   {
     "id": 78,
@@ -1183,7 +1339,9 @@ const bankSoal = [
       "D": "Sistem kartografi manual berbasis lukisan tangan",
       "E": "Masa pra-industri agraris tradisional"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Pemanfaatan citra satelit penginderaan jauh yang diintegrasikan dengan komputasi awan dan analisis big data geospasial untuk pemantauan tutupan lahan serta titik panas kebakaran hutan secara cepat merupakan ciri penerapan Geografi di era Revolusi Industri 4.0 dan Masyarakat 5.0.",
+    "whyRight": "Pemanfaatan citra satelit penginderaan jauh yang diintegrasikan dengan komputasi awan dan analisis big data geospasial untuk pemantauan tutupan lahan serta titik panas kebakaran hutan secara cepat merupakan ciri penerapan Geografi di era Revolusi Industri 4.0 dan Masyarakat 5.0."
   },
   {
     "id": 79,
@@ -1198,7 +1356,9 @@ const bankSoal = [
       "D": "Masyarakat agraris, masyarakat digital, masyarakat uap, dan masyarakat maritim tradisional",
       "E": "Masyarakat berburu-meramu, masyarakat agraris, masyarakat industri, dan masyarakat informasi"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Dalam kerangka evolusi peradaban Masyarakat 5.0, tahapan perkembangan masyarakat dimulai dari Masyarakat 1.0 (berburu dan meramu), Masyarakat 2.0 (agraris/pertanian), Masyarakat 3.0 (industri), Masyarakat 4.0 (informasi), hingga menuju Masyarakat 5.0 (masyarakat super cerdas berpusat pada manusia).",
+    "whyRight": "Dalam kerangka evolusi peradaban Masyarakat 5.0, tahapan perkembangan masyarakat dimulai dari Masyarakat 1.0 (berburu dan meramu), Masyarakat 2.0 (agraris/pertanian), Masyarakat 3.0 (industri), Masyarakat 4.0 (informasi), hingga menuju Masyarakat 5.0 (masyarakat super cerdas berpusat pada manusia)."
   },
   {
     "id": 80,
@@ -1213,7 +1373,9 @@ const bankSoal = [
       "D": "Pilar pertambangan, pilar industri berat, dan pilar reklamasi pantai",
       "E": "Pilar militer, pilar moneter, dan pilar ekspansi teritorial"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Konsep pembangunan berkelanjutan (Sustainable Development Goals/SDGs) bertumpu pada keseimbangan tiga pilar utama yang saling terkait, yaitu pilar pembangunan ekonomi, pilar pembangunan sosial, dan pilar perlindungan lingkungan hidup.",
+    "whyRight": "Konsep pembangunan berkelanjutan (Sustainable Development Goals/SDGs) bertumpu pada keseimbangan tiga pilar utama yang saling terkait, yaitu pilar pembangunan ekonomi, pilar pembangunan sosial, dan pilar perlindungan lingkungan hidup."
   },
   {
     "id": 81,
@@ -1228,7 +1390,9 @@ const bankSoal = [
       "D": "Pertanian ladang berpindah (shifting cultivation)",
       "E": "Pertanian presisi (precision agriculture)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Pertanian presisi (precision agriculture) memanfaatkan teknologi modern seperti drone bersensor multispektral, GPS, dan sensor tanah untuk memantau kondisi tanaman secara spesifik sehingga pemberian air, pupuk, dan pestisida dilakukan tepat dosis dan tepat lokasi.",
+    "whyRight": "Pertanian presisi (precision agriculture) memanfaatkan teknologi modern seperti drone bersensor multispektral, GPS, dan sensor tanah untuk memantau kondisi tanaman secara spesifik sehingga pemberian air, pupuk, dan pestisida dilakukan tepat dosis dan tepat lokasi."
   },
   {
     "id": 82,
@@ -1243,7 +1407,9 @@ const bankSoal = [
       "D": "Tingkat konsumsi obat-obatan impor per kapita",
       "E": "Jumlah kepemilikan polis asuransi kesehatan swasta"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Dalam penghitungan Indeks Pembangunan Manusia (IPM), dimensi umur panjang dan hidup sehat diukur menggunakan indikator Angka Harapan Hidup saat lahir (AHH) yang mencerminkan derajat kesehatan masyarakat suatu wilayah.",
+    "whyRight": "Dalam penghitungan Indeks Pembangunan Manusia (IPM), dimensi umur panjang dan hidup sehat diukur menggunakan indikator Angka Harapan Hidup saat lahir (AHH) yang mencerminkan derajat kesehatan masyarakat suatu wilayah."
   },
   {
     "id": 83,
@@ -1258,7 +1424,9 @@ const bankSoal = [
       "D": "Rasio kepemilikan gawai pintar pada siswa sekolah dasar",
       "E": "Harapan Lama Sekolah (HLS) dan Rata-rata Lama Sekolah (RLS)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Dimensi pengetahuan dalam penghitungan Indeks Pembangunan Manusia (IPM) metode baru di Indonesia diukur melalui dua indikator utama, yaitu Harapan Lama Sekolah (HLS) bagi penduduk usia 7 tahun ke atas dan Rata-rata Lama Sekolah (RLS) bagi penduduk usia 25 tahun ke atas.",
+    "whyRight": "Dimensi pengetahuan dalam penghitungan Indeks Pembangunan Manusia (IPM) metode baru di Indonesia diukur melalui dua indikator utama, yaitu Harapan Lama Sekolah (HLS) bagi penduduk usia 7 tahun ke atas dan Rata-rata Lama Sekolah (RLS) bagi penduduk usia 25 tahun ke atas."
   },
   {
     "id": 84,
@@ -1273,7 +1441,9 @@ const bankSoal = [
       "D": "Forest City (Kota Hutan Alami)",
       "E": "Garden City (Kota Taman Klasik)"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Sistem transportasi cerdas (Intelligent Transport System) yang mengatur lampu lalu lintas secara adaptif berbasis sensor kepadatan kendaraan merupakan bagian dari pilar mobilitas cerdas dalam konsep Smart City (Kota Cerdas).",
+    "whyRight": "Sistem transportasi cerdas (Intelligent Transport System) yang mengatur lampu lalu lintas secara adaptif berbasis sensor kepadatan kendaraan merupakan bagian dari pilar mobilitas cerdas dalam konsep Smart City (Kota Cerdas)."
   },
   {
     "id": 85,
@@ -1288,7 +1458,9 @@ const bankSoal = [
       "D": "Membatasi mobilitas penduduk perdesaan agar tidak pernah berkunjung ke fasilitas kesehatan kota",
       "E": "Menutup seluruh pusat kesehatan masyarakat dan rumah sakit daerah di wilayah kepulauan terpencil"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Dalam kerangka Masyarakat 5.0, pemanfaatan layanan telemedisin dan pengiriman logistik medis menggunakan drone bertujuan meruntuhkan hambatan jarak geografis dan keterbatasan tenaga spesialis agar masyarakat di wilayah terpencil tetap memperoleh layanan kesehatan yang adil.",
+    "whyRight": "Dalam kerangka Masyarakat 5.0, pemanfaatan layanan telemedisin dan pengiriman logistik medis menggunakan drone bertujuan meruntuhkan hambatan jarak geografis dan keterbatasan tenaga spesialis agar masyarakat di wilayah terpencil tetap memperoleh layanan kesehatan yang adil."
   },
   {
     "id": 86,
@@ -1303,7 +1475,9 @@ const bankSoal = [
       "D": "Catatan pembukuan tertulis",
       "E": "Arsip cetak manual"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Big data (mahadata) merujuk pada himpunan data dalam volume sangat besar, kecepatan pertumbuhan tinggi (velocity), dan variasi format beragam (variety) yang dianalisis secara komputasional untuk mengungkap pola spasial maupun perilaku masyarakat.",
+    "whyRight": "Big data (mahadata) merujuk pada himpunan data dalam volume sangat besar, kecepatan pertumbuhan tinggi (velocity), dan variasi format beragam (variety) yang dianalisis secara komputasional untuk mengungkap pola spasial maupun perilaku masyarakat."
   },
   {
     "id": 87,
@@ -1318,7 +1492,9 @@ const bankSoal = [
       "D": "Ekonomi spekulatif properti",
       "E": "Ekonomi subsisten tertutup"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Ekonomi biru (blue economy) adalah model pembangunan berkelanjutan yang memanfaatkan sumber daya kelautan dan pesisir secara bijak untuk mendorong pertumbuhan ekonomi, peningkatan kesejahteraan masyarakat pesisir, serta pelestarian ekosistem laut.",
+    "whyRight": "Ekonomi biru (blue economy) adalah model pembangunan berkelanjutan yang memanfaatkan sumber daya kelautan dan pesisir secara bijak untuk mendorong pertumbuhan ekonomi, peningkatan kesejahteraan masyarakat pesisir, serta pelestarian ekosistem laut."
   },
   {
     "id": 88,
@@ -1333,7 +1509,9 @@ const bankSoal = [
       "D": "Ekonomi autarki tertutup",
       "E": "Ekonomi sirkular (circular economy)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Ekonomi sirkular (circular economy) merupakan sistem ekonomi yang dirancang untuk meminimalkan timbulan limbah dan mempertahankan nilai sumber daya selama mungkin melalui proses pengurangan (reduce), penggunaan kembali (reuse), perbaikan, dan daur ulang (recycle).",
+    "whyRight": "Ekonomi sirkular (circular economy) merupakan sistem ekonomi yang dirancang untuk meminimalkan timbulan limbah dan mempertahankan nilai sumber daya selama mungkin melalui proses pengurangan (reduce), penggunaan kembali (reuse), perbaikan, dan daur ulang (recycle)."
   },
   {
     "id": 89,
@@ -1348,7 +1526,9 @@ const bankSoal = [
       "D": "Menghilangnya kebutuhan terhadap jaringan infrastruktur logistik, pelabuhan, dan pergudangan",
       "E": "Terhentinya seluruh aktivitas pengiriman barang fisik antarprovinsi dan antarpulau di Indonesia"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Platform perdagangan elektronik (e-commerce) dan sistem pembayaran digital memperluas jangkauan pasar (range) pelaku UMKM daerah sehingga hambatan jarak fisik menuju konsumen di wilayah lain berkurang secara signifikan.",
+    "whyRight": "Platform perdagangan elektronik (e-commerce) dan sistem pembayaran digital memperluas jangkauan pasar (range) pelaku UMKM daerah sehingga hambatan jarak fisik menuju konsumen di wilayah lain berkurang secara signifikan."
   },
   {
     "id": 90,
@@ -1363,7 +1543,9 @@ const bankSoal = [
       "D": "Sentralisasi seluruh fasilitas pelayanan publik hanya bagi penduduk usia produktif",
       "E": "Pengurangan anggaran jaminan sosial dan pelayanan kesehatan bagi kelompok lansia"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Pemanfaatan AI dan robotika pendamping untuk membantu penduduk lanjut usia (lansia) serta penyandang disabilitas mencerminkan prinsip inklusivitas sosial dalam Masyarakat 5.0, di mana teknologi hadir untuk memberdayakan seluruh lapisan masyarakat tanpa terkecuali.",
+    "whyRight": "Pemanfaatan AI dan robotika pendamping untuk membantu penduduk lanjut usia (lansia) serta penyandang disabilitas mencerminkan prinsip inklusivitas sosial dalam Masyarakat 5.0, di mana teknologi hadir untuk memberdayakan seluruh lapisan masyarakat tanpa terkecuali."
   },
   {
     "id": 91,
@@ -1378,7 +1560,9 @@ const bankSoal = [
       "D": "Pertumbuhan ekonomi hanya mengukur kenaikan output/PDRB secara kuantitatif, sedangkan pembangunan ekonomi mencakup perubahan struktur ekonomi, pemerataan, dan peningkatan kualitas hidup masyarakat",
       "E": "Pertumbuhan ekonomi berfokus pada kelestarian lingkungan hidup, sedangkan pembangunan ekonomi hanya menghitung jumlah ekspor bahan mentah"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pertumbuhan ekonomi (economic growth) bersifat kuantitatif karena hanya mengukur kenaikan output barang/jasa atau PDRB dari tahun ke tahun, sedangkan pembangunan ekonomi (economic development) bersifat kualitatif dan struktural karena mencakup pemerataan pendapatan, transformasi struktur ekonomi, dan peningkatan kesejahteraan masyarakat.",
+    "whyRight": "Pertumbuhan ekonomi (economic growth) bersifat kuantitatif karena hanya mengukur kenaikan output barang/jasa atau PDRB dari tahun ke tahun, sedangkan pembangunan ekonomi (economic development) bersifat kualitatif dan struktural karena mencakup pemerataan pendapatan, transformasi struktur ekonomi, dan peningkatan kesejahteraan masyarakat."
   },
   {
     "id": 92,
@@ -1393,7 +1577,9 @@ const bankSoal = [
       "D": "Jaringan telegraf kabel tunggal",
       "E": "Cloud computing (komputasi awan)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Cloud computing (komputasi awan) memungkinkan penyimpanan, pemrosesan, dan analisis data geospasial berukuran raksasa melalui server jaringan internet tanpa bergantung pada kapasitas perangkat keras komputer lokal.",
+    "whyRight": "Cloud computing (komputasi awan) memungkinkan penyimpanan, pemrosesan, dan analisis data geospasial berukuran raksasa melalui server jaringan internet tanpa bergantung pada kapasitas perangkat keras komputer lokal."
   },
   {
     "id": 93,
@@ -1408,7 +1594,9 @@ const bankSoal = [
       "D": "Berbasis eksploitasi air tanah dalam dan bahan bakar batu bara",
       "E": "Inklusif, aman, tangguh, dan berkelanjutan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Tujuan Pembangunan Berkelanjutan (SDGs) ke-11 secara khusus berfokus pada kota dan permukiman berkelanjutan dengan target menjadikan kota dan permukiman inklusif, aman, tangguh, dan berkelanjutan.",
+    "whyRight": "Tujuan Pembangunan Berkelanjutan (SDGs) ke-11 secara khusus berfokus pada kota dan permukiman berkelanjutan dengan target menjadikan kota dan permukiman inklusif, aman, tangguh, dan berkelanjutan."
   },
   {
     "id": 94,
@@ -1423,7 +1611,9 @@ const bankSoal = [
       "D": "Kemampuan memproduksi komponen secara terdesentralisasi di dekat lokasi kebutuhan sehingga mengurangi biaya pengiriman barang jarak jauh",
       "E": "Peningkatan limbah sisa potongan bahan baku logam dan plastik hingga lebih dari 80 persen"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Teknologi pencetakan tiga dimensi (3D printing) atau manufaktur aditif memungkinkan produksi suku cadang maupun komponen konstruksi dilakukan secara terdesentralisasi di dekat lokasi kebutuhan, sehingga memotong rantai pasok panjang dan biaya transportasi antarwilayah.",
+    "whyRight": "Teknologi pencetakan tiga dimensi (3D printing) atau manufaktur aditif memungkinkan produksi suku cadang maupun komponen konstruksi dilakukan secara terdesentralisasi di dekat lokasi kebutuhan, sehingga memotong rantai pasok panjang dan biaya transportasi antarwilayah."
   },
   {
     "id": 95,
@@ -1438,7 +1628,9 @@ const bankSoal = [
       "D": "Data dari ruang siber dicetak menjadi arsip kertas manual untuk disimpan di gudang arsip pemerintah daerah tanpa dianalisis",
       "E": "Ruang fisik dikosongkan dari aktivitas pertanian dan permukiman agar seluruh permukaan bumi diisi pusat data komputer"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Mekanisme kerja Masyarakat 5.0 memadukan ruang fisik dan ruang siber secara terintegrasi: sensor di ruang fisik mengumpulkan data lingkungan dan sosial ke ruang siber, kecerdasan buatan menganalisis big data tersebut, lalu hasilnya dikembalikan ke ruang fisik dalam bentuk layanan dan solusi nyata bagi manusia.",
+    "whyRight": "Mekanisme kerja Masyarakat 5.0 memadukan ruang fisik dan ruang siber secara terintegrasi: sensor di ruang fisik mengumpulkan data lingkungan dan sosial ke ruang siber, kecerdasan buatan menganalisis big data tersebut, lalu hasilnya dikembalikan ke ruang fisik dalam bentuk layanan dan solusi nyata bagi manusia."
   },
   {
     "id": 96,
@@ -1453,7 +1645,9 @@ const bankSoal = [
       "D": "Menurunnya luas lahan pertanian produktif akibat pemasangan sensor cuaca yang memakan lebih dari separuh area persawahan desa",
       "E": "Meningkatnya ketergantungan petani terhadap tengkulak lokal karena informasi harga pasar hanya dapat diakses oleh pedagang besar"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Integrasi stasiun cuaca IoT, sensor kelembapan tanah, dan aplikasi informasi harga waktu nyata memungkinkan petani bawang merah mengatur irigasi serta pemupukan secara presisi, mengantisipasi serangan hama/cuaca ekstrem lebih dini, dan mengetahui harga pasar yang wajar sehingga posisi tawarnya meningkat.",
+    "whyRight": "Integrasi stasiun cuaca IoT, sensor kelembapan tanah, dan aplikasi informasi harga waktu nyata memungkinkan petani bawang merah mengatur irigasi serta pemupukan secara presisi, mengantisipasi serangan hama/cuaca ekstrem lebih dini, dan mengetahui harga pasar yang wajar sehingga posisi tawarnya meningkat."
   },
   {
     "id": 97,
@@ -1468,7 +1662,9 @@ const bankSoal = [
       "D": "Membatasi penggunaan teknologi digital hanya di ibu kota provinsi agar jaringan internet tidak terbebani oleh penduduk pulau kecil",
       "E": "Menunggu hingga seluruh pulau kecil terhubung oleh jembatan fisik beton sebelum memberikan layanan pendidikan dan kesehatan modern"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Kondisi geografis kepulauan dengan jarak antar-pulau berjauhan dan gelombang laut tinggi membutuhkan solusi konektivitas digital (internet satelit/nirkabel) untuk menghadirkan telemedisin, pendidikan jarak jauh interaktif, dan pengiriman obat/logistik ringan berbasis drone tanpa harus menunggu pembangunan jembatan fisik.",
+    "whyRight": "Kondisi geografis kepulauan dengan jarak antar-pulau berjauhan dan gelombang laut tinggi membutuhkan solusi konektivitas digital (internet satelit/nirkabel) untuk menghadirkan telemedisin, pendidikan jarak jauh interaktif, dan pengiriman obat/logistik ringan berbasis drone tanpa harus menunggu pembangunan jembatan fisik."
   },
   {
     "id": 98,
@@ -1483,7 +1679,9 @@ const bankSoal = [
       "D": "Kabupaten L mengalami kemunduran ekonomi karena tingkat pengangguran terbukanya lebih rendah daripada Kabupaten K",
       "E": "Kabupaten K lebih berhasil dalam meningkatkan kesejahteraan seluruh lapisan penduduknya karena memiliki angka pertumbuhan PDRB lebih tinggi"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Meskipun laju pertumbuhan PDRB Kabupaten L (5,3%) sedikit lebih rendah daripada Kabupaten K (6,8%), Kabupaten L memiliki capaian IPM jauh lebih tinggi (75,8 vs 66,4), ketimpangan pendapatan jauh lebih rendah (Rasio Gini 0,31 vs 0,43), serta tingkat pengangguran lebih rendah (3,8% vs 7,9%), yang menunjukkan pembangunan yang jauh lebih inklusif dan berkualitas.",
+    "whyRight": "Meskipun laju pertumbuhan PDRB Kabupaten L (5,3%) sedikit lebih rendah daripada Kabupaten K (6,8%), Kabupaten L memiliki capaian IPM jauh lebih tinggi (75,8 vs 66,4), ketimpangan pendapatan jauh lebih rendah (Rasio Gini 0,31 vs 0,43), serta tingkat pengangguran lebih rendah (3,8% vs 7,9%), yang menunjukkan pembangunan yang jauh lebih inklusif dan berkualitas."
   },
   {
     "id": 99,
@@ -1498,7 +1696,9 @@ const bankSoal = [
       "D": "Berkurangnya ketergantungan mutlak usaha ritel pada lokasi strategis tepi jalan utama (CBD) serta meningkatnya mobilitas logistik jarak pendek di kawasan permukiman",
       "E": "Meningkatnya harga sewa lahan pusat perbelanjaan konvensional hingga sepuluh kali lipat akibat seluruh transaksi beralih ke toko fisik"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Kemunculan cloud kitchen dan toko daring memungkinkan pelaku usaha kuliner maupun ritel beroperasi dari kawasan permukiman berbiaya sewa rendah tanpa harus menyewa ruko mahal di pusat bisnis (CBD), sekaligus meningkatkan frekuensi pergerakan kurir logistik jarak pendek di lingkungan permukiman.",
+    "whyRight": "Kemunculan cloud kitchen dan toko daring memungkinkan pelaku usaha kuliner maupun ritel beroperasi dari kawasan permukiman berbiaya sewa rendah tanpa harus menyewa ruko mahal di pusat bisnis (CBD), sekaligus meningkatkan frekuensi pergerakan kurir logistik jarak pendek di lingkungan permukiman."
   },
   {
     "id": 100,
@@ -1513,7 +1713,9 @@ const bankSoal = [
       "D": "Masyarakat di zona rawan banjir tidak lagi memerlukan jalur evakuasi fisik karena seluruh penyelamatan dilakukan secara virtual",
       "E": "Informasi peringatan dini hanya dibagikan kepada pengelola gedung komersial besar agar tidak menimbulkan kepanikan di permukiman warga"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Sistem peringatan dini banjir berbasis AI tersebut mencerminkan esensi Masyarakat 5.0 karena menggabungkan pengumpulan data dari sensor fisik dan radar cuaca ke ruang siber, mengolahnya dengan kecerdasan buatan, dan mengembalikannya menjadi informasi rute evakuasi personal yang menyelamatkan jiwa manusia secara cepat.",
+    "whyRight": "Sistem peringatan dini banjir berbasis AI tersebut mencerminkan esensi Masyarakat 5.0 karena menggabungkan pengumpulan data dari sensor fisik dan radar cuaca ke ruang siber, mengolahnya dengan kecerdasan buatan, dan mengembalikannya menjadi informasi rute evakuasi personal yang menyelamatkan jiwa manusia secara cepat."
   },
   {
     "id": 101,
@@ -1528,7 +1730,9 @@ const bankSoal = [
       "D": "Kurangnya jumlah izin pertambangan yang diterbitkan pemerintah daerah sehingga cadangan mineral tidak habis dieksploitasi",
       "E": "Terlalu besarnya alokasi anggaran daerah untuk sektor pendidikan vokasi dan pengembangan ekonomi sirkular di luar sektor pertambangan"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Daerah pertambangan tersebut terjebak dalam ketergantungan tunggal pada sumber daya alam tak terbarukan (resource curse) tanpa menyiapkan diversifikasi ekonomi hijau dan tanpa melaksanakan kewajiban reklamasi lahan pascatambang, sehingga memicu krisis ekonomi dan kerusakan ekologis begitu cadangan habis.",
+    "whyRight": "Daerah pertambangan tersebut terjebak dalam ketergantungan tunggal pada sumber daya alam tak terbarukan (resource curse) tanpa menyiapkan diversifikasi ekonomi hijau dan tanpa melaksanakan kewajiban reklamasi lahan pascatambang, sehingga memicu krisis ekonomi dan kerusakan ekologis begitu cadangan habis."
   },
   {
     "id": 102,
@@ -1543,7 +1747,9 @@ const bankSoal = [
       "D": "Melakukan transformasi pendidikan vokasi dan pelatihan ulang (reskilling/upskilling) tenaga kerja menuju literasi digital, analisis data, dan pemeliharaan sistem otomasi",
       "E": "Mengurangi jam pelajaran sains, teknologi, dan literasi digital di sekolah menengah kejuruan demi memperbanyak pekerjaan administratif manual"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Tren Smart Factory mengotomatisasi pekerjaan rutin dan meningkatkan permintaan tenaga kerja terampil di bidang digital. Oleh karena itu, pemerintah daerah perlu segera mentransformasi pendidikan vokasi dan menyelenggarakan pelatihan ulang (reskilling/upskilling) menuju literasi digital, analisis data, dan pemeliharaan sistem otomasi.",
+    "whyRight": "Tren Smart Factory mengotomatisasi pekerjaan rutin dan meningkatkan permintaan tenaga kerja terampil di bidang digital. Oleh karena itu, pemerintah daerah perlu segera mentransformasi pendidikan vokasi dan menyelenggarakan pelatihan ulang (reskilling/upskilling) menuju literasi digital, analisis data, dan pemeliharaan sistem otomasi."
   },
   {
     "id": 103,
@@ -1558,7 +1764,9 @@ const bankSoal = [
       "D": "Menaikkan biaya produksi secara drastis sehingga produk pangan lokal tidak mampu bersaing di pasar domestik",
       "E": "Meningkatkan ketergantungan pabrik terhadap pasokan bahan bakar fosil impor dan memperluas lahan tempat pembuangan akhir sampah"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Pemanfaatan limbah kulit buah dan ampas tebu menjadi pakan ternak, pupuk organik, dan energi biomassa mencerminkan ekonomi sirkular yang memberikan manfaat ganda: mengurangi pencemaran limbah di lingkungan sekitar sekaligus menciptakan nilai tambah ekonomi dan menghemat biaya energi pabrik.",
+    "whyRight": "Pemanfaatan limbah kulit buah dan ampas tebu menjadi pakan ternak, pupuk organik, dan energi biomassa mencerminkan ekonomi sirkular yang memberikan manfaat ganda: mengurangi pencemaran limbah di lingkungan sekitar sekaligus menciptakan nilai tambah ekonomi dan menghemat biaya energi pabrik."
   },
   {
     "id": 104,
@@ -1573,7 +1781,9 @@ const bankSoal = [
       "D": "Menunda pembangunan infrastruktur internet di perdesaan hingga seluruh penduduk lanjut usia berpindah ke kawasan perkotaan",
       "E": "Memanfaatkan teknologi tepat guna, pertanian cerdas, dan layanan publik digital agar produktivitas desa tetap tinggi dan menarik minat generasi muda untuk berinovasi di daerahnya"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Indonesia dapat mengadaptasi prinsip Masyarakat 5.0 di wilayah perdesaan dengan menghadirkan teknologi pertanian cerdas, konektivitas internet, dan layanan publik digital agar produktivitas desa meningkat sekaligus menciptakan ekosistem kewirausahaan inovatif yang menarik minat generasi muda untuk berkarya di desa.",
+    "whyRight": "Indonesia dapat mengadaptasi prinsip Masyarakat 5.0 di wilayah perdesaan dengan menghadirkan teknologi pertanian cerdas, konektivitas internet, dan layanan publik digital agar produktivitas desa meningkat sekaligus menciptakan ekosistem kewirausahaan inovatif yang menarik minat generasi muda untuk berkarya di desa."
   },
   {
     "id": 105,
@@ -1588,7 +1798,9 @@ const bankSoal = [
       "D": "Menggantikan peran penyuluh pertanian lapangan dengan sistem satelit yang secara otomatis memanen padi dari luar angkasa",
       "E": "Membuat seluruh lahan pertanian di Indonesia menghasilkan jumlah panen yang sama persis tanpa dipengaruhi jenis tanah dan iklim"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Prediksi produksi padi berbasis citra satelit dan machine learning memberikan informasi geospasial dini bagi pemerintah untuk merencanakan distribusi cadangan beras dari wilayah surplus ke wilayah defisit secara tepat waktu, menjaga stabilitas harga, dan mencegah kelangkaan pangan.",
+    "whyRight": "Prediksi produksi padi berbasis citra satelit dan machine learning memberikan informasi geospasial dini bagi pemerintah untuk merencanakan distribusi cadangan beras dari wilayah surplus ke wilayah defisit secara tepat waktu, menjaga stabilitas harga, dan mencegah kelangkaan pangan."
   },
   {
     "id": 106,
@@ -1603,7 +1815,9 @@ const bankSoal = [
       "D": "Membuang seluruh sampah plastik dan limbah cair perhotelan ke laut lepas pada malam hari agar tidak terlihat oleh wisatawan",
       "E": "Mengganti seluruh atraksi seni budaya dan kuliner tradisional masyarakat setempat dengan budaya impor agar lebih modern"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Pembangunan pariwisata berkelanjutan (sustainable tourism) mencegah degradasi lingkungan dan marginalisasi warga lokal melalui pembatasan daya dukung wisatawan, kewajiban pengelolaan limbah dan konservasi air bagi hotel/usaha wisata, serta pelibatan UMKM dan budaya lokal sebagai pelaku utama.",
+    "whyRight": "Pembangunan pariwisata berkelanjutan (sustainable tourism) mencegah degradasi lingkungan dan marginalisasi warga lokal melalui pembatasan daya dukung wisatawan, kewajiban pengelolaan limbah dan konservasi air bagi hotel/usaha wisata, serta pelibatan UMKM dan budaya lokal sebagai pelaku utama."
   },
   {
     "id": 107,
@@ -1618,7 +1832,9 @@ const bankSoal = [
       "D": "Menghapus kebutuhan terhadap armada kapal laut dan pelabuhan pengumpan karena seluruh barang berat dikirim menggunakan jaringan nirkabel",
       "E": "Memusatkan seluruh arus perdagangan ekspor dan impor hanya pada satu pelabuhan di Pulau Jawa agar pengawasannya lebih sederhana"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Digitalisasi logistik maritim melalui pelacakan GPS, sensor kontainer, dan manajemen pelabuhan digital mempercepat proses bongkar muat dan transparansi jadwal kapal, sehingga menurunkan biaya logistik pelayaran antarpulau dan mempersempit selisih harga barang antara Indonesia bagian barat dan timur.",
+    "whyRight": "Digitalisasi logistik maritim melalui pelacakan GPS, sensor kontainer, dan manajemen pelabuhan digital mempercepat proses bongkar muat dan transparansi jadwal kapal, sehingga menurunkan biaya logistik pelayaran antarpulau dan mempersempit selisih harga barang antara Indonesia bagian barat dan timur."
   },
   {
     "id": 108,
@@ -1633,7 +1849,9 @@ const bankSoal = [
       "D": "Terwujudnya kolaborasi aktif antara pemerintah dan warga (citizen-centric governance) dalam memelihara kualitas ruang kota secara transparan dan responsif",
       "E": "Terbatasnya akses pelayanan publik hanya bagi warga yang tinggal di sekitar kantor balai kota dan gedung pemerintahan pusat"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Aplikasi pelaporan warga berbasis koordinat GPS yang terhubung langsung dengan unit reaksi cepat pemerintah kota mewujudkan tata kelola pemerintahan yang berpusat pada warga (citizen-centric governance), di mana masyarakat berpartisipasi aktif mengawasi kualitas ruang kota secara transparan.",
+    "whyRight": "Aplikasi pelaporan warga berbasis koordinat GPS yang terhubung langsung dengan unit reaksi cepat pemerintah kota mewujudkan tata kelola pemerintahan yang berpusat pada warga (citizen-centric governance), di mana masyarakat berpartisipasi aktif mengawasi kualitas ruang kota secara transparan."
   },
   {
     "id": 109,
@@ -1648,7 +1866,9 @@ const bankSoal = [
       "D": "Mengurangi anggaran pendidikan dan kesehatan di dua kota besar tanpa mengalihkannya ke kabupaten pedalaman",
       "E": "Memusatkan kembali seluruh pembangunan sekolah unggulan dan rumah sakit modern di dua kota besar agar rata-rata IPM provinsi terus naik"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Ketimpangan spasial IPM di mana kemajuan hanya terpusat di dua kota besar sementara lima kabupaten pedalaman stagnan menuntut kebijakan afirmasi (keberpihakan anggaran dan program) untuk mempercepat pembangunan sarana pendidikan, layanan kesehatan dasar, dan aksesibilitas ekonomi di kabupaten pedalaman.",
+    "whyRight": "Ketimpangan spasial IPM di mana kemajuan hanya terpusat di dua kota besar sementara lima kabupaten pedalaman stagnan menuntut kebijakan afirmasi (keberpihakan anggaran dan program) untuk mempercepat pembangunan sarana pendidikan, layanan kesehatan dasar, dan aksesibilitas ekonomi di kabupaten pedalaman."
   },
   {
     "id": 110,
@@ -1663,7 +1883,9 @@ const bankSoal = [
       "D": "Hilangnya seluruh pusat kegiatan bisnis di kota besar dalam waktu singkat akibat ditutupnya seluruh sektor jasa keuangan dan logistik",
       "E": "Menurunnya minat masyarakat terhadap hunian yang memiliki ruang terbuka hijau dan kualitas udara bersih di luar kota metropolitan"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Tren kerja jarak jauh (remote working) yang didukung internet cepat melepaskan sebagian pekerja sektor digital dan kreatif dari keharusan tinggal di pusat kota metropolitan yang padat, sehingga membuka peluang desentralisasi ekonomi ke kota-kota kecil atau kawasan penyangga yang memiliki lingkungan nyaman dan asri.",
+    "whyRight": "Tren kerja jarak jauh (remote working) yang didukung internet cepat melepaskan sebagian pekerja sektor digital dan kreatif dari keharusan tinggal di pusat kota metropolitan yang padat, sehingga membuka peluang desentralisasi ekonomi ke kota-kota kecil atau kawasan penyangga yang memiliki lingkungan nyaman dan asri."
   },
   {
     "id": 111,
@@ -1678,7 +1900,9 @@ const bankSoal = [
       "D": "Peningkatan pembukaan lahan gambut untuk perkebunan monokultur berskala besar yang didukung pembangkit listrik tenaga batu bara",
       "E": "Penggantian seluruh kawasan hutan lindung dengan kawasan permukiman padat penduduk untuk mendorong pertumbuhan konsumsi energi"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Pembangunan rendah karbon (Low Carbon Development) memadukan perlindungan penyerap karbon alami (moratorium pembukaan gambut dan hutan primer) dengan pengurangan emisi sektor energi dan transportasi (transisi energi surya/panas bumi serta transportasi massal berbasis listrik).",
+    "whyRight": "Pembangunan rendah karbon (Low Carbon Development) memadukan perlindungan penyerap karbon alami (moratorium pembukaan gambut dan hutan primer) dengan pengurangan emisi sektor energi dan transportasi (transisi energi surya/panas bumi serta transportasi massal berbasis listrik)."
   },
   {
     "id": 112,
@@ -1693,7 +1917,9 @@ const bankSoal = [
       "D": "Memaksa seluruh pedagang pasar tradisional menutup usahanya karena transaksi tunai dilarang sepenuhnya di wilayah perdesaan",
       "E": "Menghilangkan kebutuhan masyarakat desa terhadap hasil produksi pertanian dan perikanan karena seluruh kebutuhan pangan terpenuhi secara digital"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Inklusi keuangan digital bagi pelaku usaha mikro, petani, dan nelayan desa mempermudah pencatatan transaksi, memperluas akses permodalan resmi yang aman, mempercepat pembayaran hasil panen/tangkapan, serta membebaskan warga desa dari jeratan rentenir berbunga tinggi.",
+    "whyRight": "Inklusi keuangan digital bagi pelaku usaha mikro, petani, dan nelayan desa mempermudah pencatatan transaksi, memperluas akses permodalan resmi yang aman, mempercepat pembayaran hasil panen/tangkapan, serta membebaskan warga desa dari jeratan rentenir berbunga tinggi."
   },
   {
     "id": 113,
@@ -1708,7 +1934,9 @@ const bankSoal = [
       "D": "Menjamin bahwa suatu kota tidak akan pernah mengalami gempa bumi maupun perubahan iklim global di masa depan",
       "E": "Menggantikan seluruh kebutuhan pembangunan infrastruktur fisik di dunia nyata sehingga warga kota cukup tinggal di dalam simulasi komputer"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Teknologi Digital Twin (kembaran digital) memungkinkan perencana wilayah melakukan simulasi dampak tata ruang—seperti pengaruh pembangunan gedung tinggi terhadap kemacetan lalu lintas, aliran angin, atau genangan banjir—di dunia virtual sebelum proyek fisik dibangun, sehingga meminimalkan kesalahan perencanaan.",
+    "whyRight": "Teknologi Digital Twin (kembaran digital) memungkinkan perencana wilayah melakukan simulasi dampak tata ruang—seperti pengaruh pembangunan gedung tinggi terhadap kemacetan lalu lintas, aliran angin, atau genangan banjir—di dunia virtual sebelum proyek fisik dibangun, sehingga meminimalkan kesalahan perencanaan."
   },
   {
     "id": 114,
@@ -1723,7 +1951,9 @@ const bankSoal = [
       "D": "Perikanan tangkap berkelanjutan mewajibkan penggunaan pukat harimau berukuran raksasa agar hasil tangkapan meningkat dalam satu hari",
       "E": "Ekonomi biru berfokus pada penambangan pasir laut secara besar-besaran untuk memperluas daratan pulau-pulau kecil"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Dalam konsep Ekonomi Biru, zona inti konservasi terumbu karang berperan sebagai daerah pemijahan dan pembesaran alami (spawning and nursery ground) bagi berbagai spesies ikan. Kelestarian zona inti ini secara ekologis akan melimpahkan stok ikan ke zona perikanan tangkap nelayan di sekitarnya secara berkelanjutan.",
+    "whyRight": "Dalam konsep Ekonomi Biru, zona inti konservasi terumbu karang berperan sebagai daerah pemijahan dan pembesaran alami (spawning and nursery ground) bagi berbagai spesies ikan. Kelestarian zona inti ini secara ekologis akan melimpahkan stok ikan ke zona perikanan tangkap nelayan di sekitarnya secara berkelanjutan."
   },
   {
     "id": 115,
@@ -1738,7 +1968,9 @@ const bankSoal = [
       "D": "Memeratakan pembangunan infrastruktur jaringan telekomunikasi hingga wilayah terluar sekaligus meningkatkan literasi digital dan keamanan siber masyarakat secara merata",
       "E": "Membagikan perangkat gawai mahal secara massal ke daerah terpencil tanpa membangun menara pemancar sinyal maupun jaringan listrik"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Mengatasi kesenjangan digital (digital divide) memerlukan pendekatan dua sisi secara bersamaan: pemerataan infrastruktur fisik jaringan telekomunikasi dan listrik hingga wilayah terluar (3T), serta peningkatan literasi digital dan kesadaran keamanan siber masyarakat agar teknologi dimanfaatkan secara produktif.",
+    "whyRight": "Mengatasi kesenjangan digital (digital divide) memerlukan pendekatan dua sisi secara bersamaan: pemerataan infrastruktur fisik jaringan telekomunikasi dan listrik hingga wilayah terluar (3T), serta peningkatan literasi digital dan kesadaran keamanan siber masyarakat agar teknologi dimanfaatkan secara produktif."
   },
   {
     "id": 116,
@@ -1753,7 +1985,9 @@ const bankSoal = [
       "D": "Menyembunyikan lokasi asal kebun perkebunan agar perusahaan bebas membuka lahan baru di dalam kawasan taman nasional",
       "E": "Menghapus kewajiban sertifikasi kelestarian lingkungan bagi seluruh perusahaan perkebunan skala besar"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Teknologi blockchain mencatat seluruh riwayat rantai pasok komoditas secara transparan dan tidak dapat dimanipulasi, sehingga produsen dapat membuktikan secara sah bahwa kopi, kakao, atau sawit dihasilkan secara legal tanpa merambah kawasan hutan lindung (deforestation-free), yang menjadi syarat utama pasar global.",
+    "whyRight": "Teknologi blockchain mencatat seluruh riwayat rantai pasok komoditas secara transparan dan tidak dapat dimanipulasi, sehingga produsen dapat membuktikan secara sah bahwa kopi, kakao, atau sawit dihasilkan secara legal tanpa merambah kawasan hutan lindung (deforestation-free), yang menjadi syarat utama pasar global."
   },
   {
     "id": 117,
@@ -1768,7 +2002,9 @@ const bankSoal = [
       "D": "Menggusur seluruh pasar tradisional di sekitar jalan arteri lama untuk dijadikan lahan parkir kendaraan logistik berat",
       "E": "Melarang seluruh pelaku UMKM lokal berjualan di kawasan rest area jalan tol dan hanya mengizinkan waralaba makanan asing beroperasi"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Agar pembangunan jalan tol tidak mematikan ekonomi lokal di sepanjang jalan arteri lama, pemerintah perlu membangun akses gerbang keluar (exit toll) yang terhubung ke sentra ekonomi lokal serta menyediakan ruang strategis yang terjangkau bagi UMKM dan kuliner khas daerah di kawasan rest area.",
+    "whyRight": "Agar pembangunan jalan tol tidak mematikan ekonomi lokal di sepanjang jalan arteri lama, pemerintah perlu membangun akses gerbang keluar (exit toll) yang terhubung ke sentra ekonomi lokal serta menyediakan ruang strategis yang terjangkau bagi UMKM dan kuliner khas daerah di kawasan rest area."
   },
   {
     "id": 118,
@@ -1783,7 +2019,9 @@ const bankSoal = [
       "D": "Berubahnya seluruh lahan pertanian desa menjadi kawasan perkantoran bertingkat dan hilangnya lembaga adat serta gotong royong warga",
       "E": "Penyerahan seluruh aset tanah kas desa kepada perusahaan teknologi swasta sebagai imbalan pemasangan jaringan internet gratis"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Desa Cerdas (Smart Village) dalam kerangka Masyarakat 5.0 memadukan inovasi digital dengan pemberdayaan komunitas: meningkatkan transparansi tata kelola pemerintahan/dana desa, memperluas pemasaran produk BUMDes melalui e-commerce, serta menjaga kearifan budaya dan lingkungan desa secara partisipatif.",
+    "whyRight": "Desa Cerdas (Smart Village) dalam kerangka Masyarakat 5.0 memadukan inovasi digital dengan pemberdayaan komunitas: meningkatkan transparansi tata kelola pemerintahan/dana desa, memperluas pemasaran produk BUMDes melalui e-commerce, serta menjaga kearifan budaya dan lingkungan desa secara partisipatif."
   },
   {
     "id": 119,
@@ -1798,7 +2036,9 @@ const bankSoal = [
       "D": "Mengurangi kuota pendidikan menengah dan tinggi agar angkatan kerja muda segera masuk ke sektor pekerjaan kasar berupah rendah",
       "E": "Memusatkan seluruh balai latihan kerja hanya di satu provinsi dan menutup akses pelatihan bagi pencari kerja di luar daerah"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Otomatisasi memang menggantikan pekerjaan fisik yang berulang, tetapi meningkatkan permintaan terhadap keahlian yang tidak mudah digantikan mesin. Oleh karena itu, wilayah dengan bonus demografi harus memperkuat pendidikan berbasis berpikir kritis, pemecahan masalah kompleks, literasi data, dan kewirausahaan kreatif.",
+    "whyRight": "Otomatisasi memang menggantikan pekerjaan fisik yang berulang, tetapi meningkatkan permintaan terhadap keahlian yang tidak mudah digantikan mesin. Oleh karena itu, wilayah dengan bonus demografi harus memperkuat pendidikan berbasis berpikir kritis, pemecahan masalah kompleks, literasi data, dan kewirausahaan kreatif."
   },
   {
     "id": 120,
@@ -1813,7 +2053,9 @@ const bankSoal = [
       "D": "Membagikan seluruh pendapatan daerah dalam bentuk bantuan tunai habis pakai tanpa membangun infrastruktur pendidikan maupun layanan kesehatan",
       "E": "Pengembangan industri hilirisasi di daerah penghasil, kemitraan rantai pasok dengan pengusaha lokal, serta alokasi dana bagi hasil untuk pendidikan dan kesehatan warga setempat"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Untuk mengubah kekayaan sumber daya alam menjadi kesejahteraan inklusif masyarakat lokal (menghindari fenomena pertumbuhan tanpa pemerataan), pemerintah perlu mendorong hilirisasi industri di daerah penghasil, mewajibkan kemitraan rantai pasok dengan pengusaha lokal, dan mengalokasikan dana bagi hasil untuk pendidikan serta kesehatan warga setempat.",
+    "whyRight": "Untuk mengubah kekayaan sumber daya alam menjadi kesejahteraan inklusif masyarakat lokal (menghindari fenomena pertumbuhan tanpa pemerataan), pemerintah perlu mendorong hilirisasi industri di daerah penghasil, mewajibkan kemitraan rantai pasok dengan pengusaha lokal, dan mengalokasikan dana bagi hasil untuk pendidikan serta kesehatan warga setempat."
   },
   {
     "id": 121,
@@ -1828,7 +2070,9 @@ const bankSoal = [
       "D": "Membangun hub logistik maritim terintegrasi dengan sistem pelacakan rantai pasok digital, fasilitas cold storage bertenaga surya di sentra produksi, serta platform perdagangan digital yang menghubungkan langsung nelayan dan petani dengan pasar nasional maupun ekspor",
       "E": "Mewajibkan seluruh nelayan dan petani menjual hasil panen mentahnya kepada satu perusahaan monopoli terpusat di Pulau Jawa agar biaya pengolahan di daerah dapat dihilangkan"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Transformasi wilayah kepulauan membutuhkan sinergi antara infrastruktur fisik dan digital era 4.0: membangun hub logistik maritim yang terintegrasi dengan pelacakan rantai pasok digital, menyediakan cold storage bertenaga surya di sentra produksi perikanan/rempah untuk menjaga mutu, serta menghadirkan platform niaga digital yang memotong rantai tengkulak.",
+    "whyRight": "Transformasi wilayah kepulauan membutuhkan sinergi antara infrastruktur fisik dan digital era 4.0: membangun hub logistik maritim yang terintegrasi dengan pelacakan rantai pasok digital, menyediakan cold storage bertenaga surya di sentra produksi perikanan/rempah untuk menjaga mutu, serta menghadirkan platform niaga digital yang memotong rantai tengkulak."
   },
   {
     "id": 122,
@@ -1843,7 +2087,9 @@ const bankSoal = [
       "D": "Pembangunan ruang terbuka hijau dan sistem drainase perkotaan tidak memiliki keterkaitan dengan konsep kota cerdas karena keduanya termasuk teknologi tradisional",
       "E": "Konsep Smart City dan Masyarakat 5.0 memang tidak dirancang untuk menyelesaikan permasalahan lingkungan fisik dan sosial perkotaan melainkan hanya untuk meningkatkan pendapatan perusahaan perangkat lunak"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Banyak proyek Smart City terjebak pada pendekatan 'techno-centric' yang hanya membeli perangkat digital mahal tanpa membenahi masalah struktural ruang kota. Dalam paradigma Masyarakat 5.0, teknologi hanyalah alat bantu yang harus dipadukan dengan pembenahan tata ruang fisik, drainase, transportasi massal, dan ruang hijau demi kualitas hidup warga.",
+    "whyRight": "Banyak proyek Smart City terjebak pada pendekatan 'techno-centric' yang hanya membeli perangkat digital mahal tanpa membenahi masalah struktural ruang kota. Dalam paradigma Masyarakat 5.0, teknologi hanyalah alat bantu yang harus dipadukan dengan pembenahan tata ruang fisik, drainase, transportasi massal, dan ruang hijau demi kualitas hidup warga."
   },
   {
     "id": 123,
@@ -1858,7 +2104,9 @@ const bankSoal = [
       "D": "Penurunan tajam Indeks Kualitas Lingkungan Hidup merupakan indikator positif yang menunjukkan bahwa seluruh lahan tidak produktif telah berhasil dimaksimalkan untuk pertumbuhan industri",
       "E": "Strategi terbaik bagi pemerintah kabupaten adalah mempercepat pembukaan sisa hutan lindung untuk meningkatkan laju kenaikan PDRB per kapita hingga 100 persen"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Lonjakan PDRB per kapita sebesar 42 persen yang disertai anjloknya Indeks Kualitas Lingkungan Hidup (IKLH) dari 74,0 menjadi 56,8 serta meningkatnya banjir bandang menunjukkan pola pertumbuhan ekonomi semu berbasis ekstraksi sumber daya (unsustainable growth). Kerusakan modal alam tersebut pada akhirnya akan memicu biaya pemulihan bencana yang mahal dan mengancam keberlanjutan ekonomi wilayah.",
+    "whyRight": "Lonjakan PDRB per kapita sebesar 42 persen yang disertai anjloknya Indeks Kualitas Lingkungan Hidup (IKLH) dari 74,0 menjadi 56,8 serta meningkatnya banjir bandang menunjukkan pola pertumbuhan ekonomi semu berbasis ekstraksi sumber daya (unsustainable growth). Kerusakan modal alam tersebut pada akhirnya akan memicu biaya pemulihan bencana yang mahal dan mengancam keberlanjutan ekonomi wilayah."
   },
   {
     "id": 124,
@@ -1873,7 +2121,9 @@ const bankSoal = [
       "D": "Negara berkembang harus menghentikan seluruh program hilirisasi mineral dan kembali mengekspor bahan mentah secara utuh karena industri pengolahan tidak lagi dibutuhkan dunia",
       "E": "Negara berkembang tidak lagi dapat mengandalkan keunggulan komparatif upah buruh murah semata, melainkan harus membangun ekosistem inovasi teknologi, hilirisasi sumber daya alam bernilai tambah tinggi, dan kualitas SDM unggul agar tetap kompetitif dalam rantai pasok global"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Fenomena reshoring membuktikan bahwa otomatisasi dan robotika membuat keunggulan upah buruh murah di negara berkembang tidak lagi menjadi daya tarik utama investasi manufaktur. Negara berkembang seperti Indonesia harus bertransformasi membangun ekosistem inovasi teknologi, hilirisasi sumber daya bernilai tambah tinggi, dan peningkatan kualitas SDM terampil.",
+    "whyRight": "Fenomena reshoring membuktikan bahwa otomatisasi dan robotika membuat keunggulan upah buruh murah di negara berkembang tidak lagi menjadi daya tarik utama investasi manufaktur. Negara berkembang seperti Indonesia harus bertransformasi membangun ekosistem inovasi teknologi, hilirisasi sumber daya bernilai tambah tinggi, dan peningkatan kualitas SDM terampil."
   },
   {
     "id": 125,
@@ -1888,7 +2138,9 @@ const bankSoal = [
       "D": "Penggantian seluruh tanaman kopi arabika lokal dengan pabrik manufaktur elektronik berat karena perubahan iklim membuat seluruh sektor pertanian di Indonesia tidak lagi dapat dijalankan",
       "E": "Pelarangan penggunaan teknologi informasi di desa penghasil kopi agar petani muda tidak terpengaruh oleh gaya hidup perkotaan dan tetap bertani secara tradisional"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Menghadapi pergeseran zona ketinggian kopi akibat perubahan iklim dan krisis regenerasi petani muda memerlukan pendekatan Masyarakat 5.0 yang utuh: pemetaan mikro-klimat dengan SIG dan sensor IoT untuk adaptasi varietas tahan suhu hangat, penerapan agroforestri konservasi, serta inkubasi wirausaha muda melalui pemasaran digital dan agrowisata.",
+    "whyRight": "Menghadapi pergeseran zona ketinggian kopi akibat perubahan iklim dan krisis regenerasi petani muda memerlukan pendekatan Masyarakat 5.0 yang utuh: pemetaan mikro-klimat dengan SIG dan sensor IoT untuk adaptasi varietas tahan suhu hangat, penerapan agroforestri konservasi, serta inkubasi wirausaha muda melalui pemasaran digital dan agrowisata."
   },
   {
     "id": 126,
@@ -1903,7 +2155,9 @@ const bankSoal = [
       "D": "Kerangka Ekonomi Donat menyarankan penghapusan seluruh kawasan lindung di wilayah perkotaan agar pertumbuhan ekonomi fisik dapat berlangsung tanpa batasan ruang",
       "E": "Pembangunan wilayah harus memaksimalkan eksploitasi pagu ekologis hingga melampaui batas kritis agar seluruh fondasi sosial masyarakat dapat dipenuhi melalui impor barang konsumsi"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Kerangka Ekonomi Donat (Donut Economics) dari Kate Raworth menempatkan ruang pembangunan yang aman dan adil di antara fondasi sosial minimum (agar tidak ada warga yang tertinggal dalam kemiskinan) dan batas luar pagu ekologis (agar aktivitas ekonomi tidak melampaui daya dukung lingkungan).",
+    "whyRight": "Kerangka Ekonomi Donat (Donut Economics) dari Kate Raworth menempatkan ruang pembangunan yang aman dan adil di antara fondasi sosial minimum (agar tidak ada warga yang tertinggal dalam kemiskinan) dan batas luar pagu ekologis (agar aktivitas ekonomi tidak melampaui daya dukung lingkungan)."
   },
   {
     "id": 127,
@@ -1918,7 +2172,9 @@ const bankSoal = [
       "D": "Menggunakan seluruh cadangan air tanah dangkal masyarakat pedesaan sebagai sistem pendingin terbuka yang langsung dibuang ke sungai dalam kondisi bersuhu tinggi",
       "E": "Menempatkannya di kawasan padat penduduk yang sering mengalami defisit listrik dan krisis air bersih agar dekat dengan pengguna aplikasi media sosial harian"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Pusat data hyperscale mengonsumsi energi listrik dan air pendingin dalam jumlah sangat besar serta sensitif terhadap guncangan geologis. Lokasi yang berkelanjutan harus bebas dari jalur sesar aktif dan banjir, terintegrasi dengan pembangkit energi baru terbarukan (panas bumi/surya), serta memakai sistem pendinginan sirkular hemat air.",
+    "whyRight": "Pusat data hyperscale mengonsumsi energi listrik dan air pendingin dalam jumlah sangat besar serta sensitif terhadap guncangan geologis. Lokasi yang berkelanjutan harus bebas dari jalur sesar aktif dan banjir, terintegrasi dengan pembangkit energi baru terbarukan (panas bumi/surya), serta memakai sistem pendinginan sirkular hemat air."
   },
   {
     "id": 128,
@@ -1933,7 +2189,9 @@ const bankSoal = [
       "D": "Perlindungan privasi dan keamanan data pribadi warga melalui anonimisasi data geospasial secara ketat serta jaminan bahwa hasil analisis digunakan untuk layanan publik yang inklusif bagi seluruh lapisan masyarakat",
       "E": "Penghapusan seluruh survei lapangan langsung dan konsultasi masyarakat karena data sinyal telepon seluler dianggap sudah mewakili seluruh kelompok rentan termasuk yang tidak memiliki gawai"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pemanfaatan big data mobilitas warga dari sinyal telekomunikasi untuk perencanaan kota membawa risiko pelanggaran privasi dan bias data (karena kelompok rentan tertentu mungkin tidak memiliki gawai). Oleh sebab itu, pemerintah wajib menjamin anonimisasi data pribadi secara ketat serta melengkapinya dengan pendekatan inklusif bagi seluruh lapisan masyarakat.",
+    "whyRight": "Pemanfaatan big data mobilitas warga dari sinyal telekomunikasi untuk perencanaan kota membawa risiko pelanggaran privasi dan bias data (karena kelompok rentan tertentu mungkin tidak memiliki gawai). Oleh sebab itu, pemerintah wajib menjamin anonimisasi data pribadi secara ketat serta melengkapinya dengan pendekatan inklusif bagi seluruh lapisan masyarakat."
   },
   {
     "id": 129,
@@ -1948,7 +2206,9 @@ const bankSoal = [
       "D": "Green GDP menambahkan seluruh nilai kerugian akibat bencana banjir dan pencemaran limbah industri sebagai komponen penambah pertumbuhan ekonomi daerah",
       "E": "Green GDP hanya menghitung nilai produksi dari sektor pertanian organik dan mengecualikan seluruh kontribusi sektor jasa, pendidikan, serta teknologi informasi"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Berbeda dengan PDB konvensional yang hanya menjumlahkan seluruh nilai output ekonomi tanpa menghitung kerusakan lingkungan, Green GDP mengurangkan nilai deplesi (penyusutan) sumber daya alam dan biaya degradasi lingkungan (eksternalitas negatif) sehingga mencerminkan pertumbuhan kekayaan wilayah yang berkelanjutan.",
+    "whyRight": "Berbeda dengan PDB konvensional yang hanya menjumlahkan seluruh nilai output ekonomi tanpa menghitung kerusakan lingkungan, Green GDP mengurangkan nilai deplesi (penyusutan) sumber daya alam dan biaya degradasi lingkungan (eksternalitas negatif) sehingga mencerminkan pertumbuhan kekayaan wilayah yang berkelanjutan."
   },
   {
     "id": 130,
@@ -1963,7 +2223,9 @@ const bankSoal = [
       "D": "Menggantikan sepenuhnya peran pengadilan tata usaha negara dan aparat penegak hukum dalam menjatuhkan sanksi pidana pelanggaran tata ruang",
       "E": "Membatasi akses informasi peta tata ruang hanya bagi perusahaan pengembang properti besar agar tidak diketahui oleh masyarakat umum"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Integrasi kecerdasan buatan dengan citra satelit multitemporal (GeoAI) mampu mendeteksi perubahan tutupan lahan dan indikasi pelanggaran zonasi tata ruang secara otomatis, cepat, dan objektif, sehingga aparat pemerintah dapat melakukan penertiban dini sebelum pelanggaran bangunan berkembang masif.",
+    "whyRight": "Integrasi kecerdasan buatan dengan citra satelit multitemporal (GeoAI) mampu mendeteksi perubahan tutupan lahan dan indikasi pelanggaran zonasi tata ruang secara otomatis, cepat, dan objektif, sehingga aparat pemerintah dapat melakukan penertiban dini sebelum pelanggaran bangunan berkembang masif."
   },
   {
     "id": 131,
@@ -1978,7 +2240,9 @@ const bankSoal = [
       "D": "Menaikkan harga jual bahan pangan di pasar lokal hingga melampaui daya beli masyarakat berpenghasilan rendah",
       "E": "Menciptakan monopoli tunggal oleh jaringan hotel mewah yang memaksa seluruh petani kecil menyerahkan hak kepemilikan tanah pertanian mereka"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Platform logistik pertanian kolaboratif yang menyelaraskan jadwal tanam petani dengan prediksi kebutuhan pasar kota mengatasi masalah klasik kelebihan pasokan saat panen raya, menekan pemborosan pangan (food loss), menstabilkan harga di tingkat petani kecil, serta memangkas jarak dan emisi karbon distribusi.",
+    "whyRight": "Platform logistik pertanian kolaboratif yang menyelaraskan jadwal tanam petani dengan prediksi kebutuhan pasar kota mengatasi masalah klasik kelebihan pasokan saat panen raya, menekan pemborosan pangan (food loss), menstabilkan harga di tingkat petani kecil, serta memangkas jarak dan emisi karbon distribusi."
   },
   {
     "id": 132,
@@ -1993,7 +2257,9 @@ const bankSoal = [
       "D": "Memusatkan seluruh pabrik pemurnian mineral (smelter) di Pulau Jawa dan mengangkut jutaan ton bijih mentah melintasi lautan untuk mengurangi biaya investasi di luar Jawa",
       "E": "Menghapus seluruh kawasan konservasi laut dan hutan lindung di sekitar lokasi tambang mineral kritis demi mempercepat target produksi baterai dunia"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Hilirisasi mineral kritis (nikel, bauksit, tembaga, logam tanah jarang) memberikan nilai tambah ekonomi strategis bagi Indonesia dalam rantai pasok energi bersih dunia, namun berisiko menimbulkan deforestasi, pencemaran pesisir akibat limbah tailing, dan konflik lahan adat jika tidak dikelola dengan standar lingkungan ketat serta transisi energi bersih.",
+    "whyRight": "Hilirisasi mineral kritis (nikel, bauksit, tembaga, logam tanah jarang) memberikan nilai tambah ekonomi strategis bagi Indonesia dalam rantai pasok energi bersih dunia, namun berisiko menimbulkan deforestasi, pencemaran pesisir akibat limbah tailing, dan konflik lahan adat jika tidak dikelola dengan standar lingkungan ketat serta transisi energi bersih."
   },
   {
     "id": 133,
@@ -2008,7 +2274,9 @@ const bankSoal = [
       "D": "Meningkatkan kebutuhan penggunaan pendingin udara berdaya listrik tinggi di seluruh gedung perkantoran karena bangunan dirancang tertutup total dari sirkulasi angin alami",
       "E": "Menurunkan konsumsi energi listrik untuk pendinginan ruangan dan pencahayaan buatan secara signifikan sehingga menekan emisi gas rumah kaca perkotaan serta mengurangi efek pulau bahang (urban heat island)"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Building Information Modeling (BIM) yang dipadukan dengan analisis iklim mikro dan geospasial memungkinkan arsitek merancang orientasi bangunan dan ventilasi alami yang optimal terhadap lintasan matahari serta arah angin lokal, sehingga menurunkan kebutuhan listrik pendingin ruangan (AC), mengurangi emisi karbon, dan meredam efek pulau bahang perkotaan (urban heat island).",
+    "whyRight": "Building Information Modeling (BIM) yang dipadukan dengan analisis iklim mikro dan geospasial memungkinkan arsitek merancang orientasi bangunan dan ventilasi alami yang optimal terhadap lintasan matahari serta arah angin lokal, sehingga menurunkan kebutuhan listrik pendingin ruangan (AC), mengurangi emisi karbon, dan meredam efek pulau bahang perkotaan (urban heat island)."
   },
   {
     "id": 134,
@@ -2023,7 +2291,9 @@ const bankSoal = [
       "D": "Inovasi teknologi yang dihasilkan langsung teruji kesesuaiannya dengan kondisi geografis, sosial budaya, dan kebutuhan riil masyarakat setempat sehingga tingkat adopsi dan keberlanjutannya jauh lebih tinggi",
       "E": "Seluruh anggaran pembangunan infrastruktur fisik pemerintah daerah dialihkan sepenuhnya untuk membiayai publikasi jurnal ilmiah internasional tanpa implementasi lapangan"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Ekosistem Living Lab melibatkan masyarakat secara langsung dalam merancang dan menguji inovasi di lingkungan kehidupan nyata mereka. Pendekatan ini memastikan solusi teknologi sesuai dengan karakteristik geografis, sosial budaya, dan kemampuan pemeliharaan warga lokal sehingga tingkat adopsinya jauh lebih berkelanjutan.",
+    "whyRight": "Ekosistem Living Lab melibatkan masyarakat secara langsung dalam merancang dan menguji inovasi di lingkungan kehidupan nyata mereka. Pendekatan ini memastikan solusi teknologi sesuai dengan karakteristik geografis, sosial budaya, dan kemampuan pemeliharaan warga lokal sehingga tingkat adopsinya jauh lebih berkelanjutan."
   },
   {
     "id": 135,
@@ -2038,7 +2308,9 @@ const bankSoal = [
       "D": "Spesialisasi ekonomi ekstrem pada satu komoditas ekspor tunggal yang harganya sangat bergantung pada fluktuasi pasar keuangan internasional",
       "E": "Ketergantungan mutlak pada impor bahan pangan pokok dan energi dari luar negeri karena seluruh lahan lokal dialihfungsikan menjadi kawasan properti mewah"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Resiliensi wilayah (ketangguhan wilayah) terhadap guncangan ekonomi, pandemi, maupun bencana alam ditentukan oleh struktur ekonomi yang terdiversifikasi (tidak bergantung pada satu sektor), kemandirian rantai pasok pangan dan energi lokal, tata ruang tangguh bencana, serta kohesi sosial masyarakat yang kuat.",
+    "whyRight": "Resiliensi wilayah (ketangguhan wilayah) terhadap guncangan ekonomi, pandemi, maupun bencana alam ditentukan oleh struktur ekonomi yang terdiversifikasi (tidak bergantung pada satu sektor), kemandirian rantai pasok pangan dan energi lokal, tata ruang tangguh bencana, serta kohesi sosial masyarakat yang kuat."
   },
   {
     "id": 136,
@@ -2053,7 +2325,9 @@ const bankSoal = [
       "D": "Menghapus seluruh zona pejalan kaki di kawasan pusat bisnis karena kendaraan otonom memerlukan seluruh lebar jalan raya untuk beroperasi",
       "E": "Meningkatkan kepadatan tempat parkir bertingkat di seluruh tepi pantai dan bantaran sungai guna menampung kendaraan yang tidak beroperasi"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Apabila mobilitas berbagi otonom dan transportasi massal menggantikan dominasi mobil pribadi, kebutuhan ruang parkir yang selama ini menyita luas lahan strategis di pusat kota akan menurun drastis. Lahan bekas parkir tersebut dapat direvitalisasi menjadi ruang terbuka hijau publik, jalur pedestrian/sepeda, dan hunian vertikal terjangkau.",
+    "whyRight": "Apabila mobilitas berbagi otonom dan transportasi massal menggantikan dominasi mobil pribadi, kebutuhan ruang parkir yang selama ini menyita luas lahan strategis di pusat kota akan menurun drastis. Lahan bekas parkir tersebut dapat direvitalisasi menjadi ruang terbuka hijau publik, jalur pedestrian/sepeda, dan hunian vertikal terjangkau."
   },
   {
     "id": 137,
@@ -2068,7 +2342,9 @@ const bankSoal = [
       "D": "Menghilangkan kewajiban instansi pemerintah untuk melakukan pemantauan kualitas lingkungan karena seluruh tugas pengukuran diserahkan kepada warga",
       "E": "Memungkinkan perusahaan swasta mematenkan data curah hujan dan peta kebencanaan nasional sehingga masyarakat harus membayar untuk mengakses informasi peringatan dini"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Kebijakan Data Commons (keterbukaan data lingkungan, kualitas udara, kebencanaan, dan transportasi) memberdayakan akademisi, komunitas warga, dan jurnalis untuk melakukan pemantauan independen terhadap efektivitas kebijakan tata ruang dan kualitas lingkungan, sehingga memperkuat akuntabilitas publik dan partisipasi warga.",
+    "whyRight": "Kebijakan Data Commons (keterbukaan data lingkungan, kualitas udara, kebencanaan, dan transportasi) memberdayakan akademisi, komunitas warga, dan jurnalis untuk melakukan pemantauan independen terhadap efektivitas kebijakan tata ruang dan kualitas lingkungan, sehingga memperkuat akuntabilitas publik dan partisipasi warga."
   },
   {
     "id": 138,
@@ -2083,7 +2359,9 @@ const bankSoal = [
       "D": "Meningkatkan investasi riset dan pengembangan (R&D), memperkuat keterkaitan antara universitas dan industri lokal, membangun rantai nilai teknologi tinggi, serta memperbaiki kualitas kelembagaan dan tata kelola",
       "E": "Membatasi penggunaan teknologi otomasi dan digitalisasi pada seluruh sektor jasa keuangan, logistik, dan manufaktur nasional"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Untuk melampaui jebakan pendapatan menengah (Middle Income Trap), suatu negara tidak dapat lagi mengandalkan eksploitasi sumber daya mentah dan upah murah, melainkan harus meningkatkan investasi riset dan pengembangan (R&D), memperkuat kolaborasi universitas-industri, mengembangkan industri berteknologi tinggi, dan memperbaiki tata kelola kelembagaan.",
+    "whyRight": "Untuk melampaui jebakan pendapatan menengah (Middle Income Trap), suatu negara tidak dapat lagi mengandalkan eksploitasi sumber daya mentah dan upah murah, melainkan harus meningkatkan investasi riset dan pengembangan (R&D), memperkuat kolaborasi universitas-industri, mengembangkan industri berteknologi tinggi, dan memperbaiki tata kelola kelembagaan."
   },
   {
     "id": 139,
@@ -2098,7 +2376,9 @@ const bankSoal = [
       "D": "Menggantikan seluruh ekosistem terumbu karang alami dengan jaringan kabel sensor bawah laut di sepanjang garis pantai kepulauan",
       "E": "Memungkinkan kapal penangkap ikan asing berukuran raksasa beroperasi bebas di zona ekonomi eksklusif tanpa terdeteksi oleh otoritas maritim"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Integrasi sensor akustik bawah air, citra satelit, dan sistem identifikasi otomatis (AIS) berbasis AI memungkinkan otoritas maritim mendeteksi kapal pelaku penangkapan ikan ilegal (IUU Fishing) dan pencemaran minyak secara real-time, sehingga memperkuat kedaulatan perairan dan menjaga kelestarian stok ikan bagi nelayan nasional.",
+    "whyRight": "Integrasi sensor akustik bawah air, citra satelit, dan sistem identifikasi otomatis (AIS) berbasis AI memungkinkan otoritas maritim mendeteksi kapal pelaku penangkapan ikan ilegal (IUU Fishing) dan pencemaran minyak secara real-time, sehingga memperkuat kedaulatan perairan dan menjaga kelestarian stok ikan bagi nelayan nasional."
   },
   {
     "id": 140,
@@ -2113,7 +2393,9 @@ const bankSoal = [
       "D": "Penggantian seluruh upacara adat dan musyawarah desa dengan sistem pemungutan suara robotik yang menghapus interaksi tatap muka antarwarga",
       "E": "Penggusuran kawasan permukiman adat bersejarah untuk dibangun pusat perbelanjaan modern dan menara telekomunikasi tanpa persetujuan masyarakat adat"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Masyarakat 5.0 menyeimbangkan kemajuan teknologi dengan pelestarian identitas budaya. Pemanfaatan drone dan SIG untuk pemetaan partisipatif wilayah adat guna melindungi hutan adat, digitalisasi bahasa daerah, serta pemasaran produk kerajinan tradisional melalui platform digital menunjukkan harmoni nyata antara teknologi tinggi dan kearifan lokal.",
+    "whyRight": "Masyarakat 5.0 menyeimbangkan kemajuan teknologi dengan pelestarian identitas budaya. Pemanfaatan drone dan SIG untuk pemetaan partisipatif wilayah adat guna melindungi hutan adat, digitalisasi bahasa daerah, serta pemasaran produk kerajinan tradisional melalui platform digital menunjukkan harmoni nyata antara teknologi tinggi dan kearifan lokal."
   },
   {
     "id": 141,
@@ -2128,7 +2410,9 @@ const bankSoal = [
       "D": "Kerja sama bilateral",
       "E": "Kerja sama regional"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Kerja sama bilateral adalah bentuk kerja sama internasional yang dilakukan antara dua negara berdaulat untuk mencapai tujuan dan kepentingan bersama di berbagai bidang seperti perdagangan, keamanan batas, maupun kebudayaan.",
+    "whyRight": "Kerja sama bilateral adalah bentuk kerja sama internasional yang dilakukan antara dua negara berdaulat untuk mencapai tujuan dan kepentingan bersama di berbagai bidang seperti perdagangan, keamanan batas, maupun kebudayaan."
   },
   {
     "id": 142,
@@ -2143,7 +2427,9 @@ const bankSoal = [
       "D": "NAFTA (North American Free Trade Agreement)",
       "E": "APEC (Asia-Pacific Economic Cooperation)"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "ASEAN (Association of Southeast Asian Nations) didirikan pada tanggal 8 Agustus 1967 di Bangkok, Thailand melalui penandatanganan Deklarasi Bangkok oleh lima negara pendiri: Indonesia, Malaysia, Filipina, Singapura, dan Thailand.",
+    "whyRight": "ASEAN (Association of Southeast Asian Nations) didirikan pada tanggal 8 Agustus 1967 di Bangkok, Thailand melalui penandatanganan Deklarasi Bangkok oleh lima negara pendiri: Indonesia, Malaysia, Filipina, Singapura, dan Thailand."
   },
   {
     "id": 143,
@@ -2158,7 +2444,9 @@ const bankSoal = [
       "D": "Ketahanan nasional (ketahanan wilayah)",
       "E": "Ekspansi teritorial luar negeri"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Ketahanan nasional (ketahanan wilayah) adalah kondisi dinamis suatu bangsa yang berisi keuletan dan ketangguhan yang mengandung kemampuan mengembangkan kekuatan nasional dalam menghadapi segala ancaman, tantangan, hambatan, dan gangguan demi menjamin kelangsungan hidup bangsa dan negara.",
+    "whyRight": "Ketahanan nasional (ketahanan wilayah) adalah kondisi dinamis suatu bangsa yang berisi keuletan dan ketangguhan yang mengandung kemampuan mengembangkan kekuatan nasional dalam menghadapi segala ancaman, tantangan, hambatan, dan gangguan demi menjamin kelangsungan hidup bangsa dan negara."
   },
   {
     "id": 144,
@@ -2173,7 +2461,9 @@ const bankSoal = [
       "D": "Benua Afrika dan Benua Australia serta Samudra Hindia dan Samudra Selatan",
       "E": "Benua Amerika dan Benua Australia serta Samudra Pasifik dan Samudra Arktik"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Secara geografis, Indonesia berada pada posisi silang dunia yang sangat strategis karena terletak di antara dua benua (Benua Asia di barat laut dan Benua Australia di tenggara) serta dua samudra (Samudra Hindia di barat-selatan dan Samudra Pasifik di timur-utara).",
+    "whyRight": "Secara geografis, Indonesia berada pada posisi silang dunia yang sangat strategis karena terletak di antara dua benua (Benua Asia di barat laut dan Benua Australia di tenggara) serta dua samudra (Samudra Hindia di barat-selatan dan Samudra Pasifik di timur-utara)."
   },
   {
     "id": 145,
@@ -2188,7 +2478,9 @@ const bankSoal = [
       "D": "ALKI I (Selat Sunda–Laut Natuna), ALKI II (Selat Lombok–Selat Makassar), dan ALKI III (Laut Sawu–Laut Banda–Laut Maluku)",
       "E": "ALKI I (Selat Dampier–Teluk Cenderawasih), ALKI II (Selat Alas–Laut Sawu), dan ALKI III (Selat Malaka–Samudra Pasifik)"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Berdasarkan Peraturan Pemerintah Nomor 37 Tahun 2002, Indonesia menetapkan tiga jalur Alur Laut Kepulauan Indonesia (ALKI): ALKI I (Selat Sunda–Selat Karimata–Laut Natuna–Laut Tiongkok Selatan), ALKI II (Selat Lombok–Selat Makassar–Laut Sulawesi), dan ALKI III (Laut Sawu/Selat Ombai/Laut Timor–Laut Banda–Laut Seram–Laut Maluku–Samudra Pasifik).",
+    "whyRight": "Berdasarkan Peraturan Pemerintah Nomor 37 Tahun 2002, Indonesia menetapkan tiga jalur Alur Laut Kepulauan Indonesia (ALKI): ALKI I (Selat Sunda–Selat Karimata–Laut Natuna–Laut Tiongkok Selatan), ALKI II (Selat Lombok–Selat Makassar–Laut Sulawesi), dan ALKI III (Laut Sawu/Selat Ombai/Laut Timor–Laut Banda–Laut Seram–Laut Maluku–Samudra Pasifik)."
   },
   {
     "id": 146,
@@ -2203,7 +2495,9 @@ const bankSoal = [
       "D": "G20 (Group of Twenty)",
       "E": "Mekong River Commission (MRC)"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "IMT-GT (Indonesia–Malaysia–Thailand Growth Triangle) merupakan kerja sama subregional yang dibentuk tahun 1993 untuk mempercepat pertumbuhan ekonomi dan integrasi wilayah di kawasan sekitar Selat Malaka (Sumatra di Indonesia, negara bagian utara Malaysia, dan provinsi selatan Thailand).",
+    "whyRight": "IMT-GT (Indonesia–Malaysia–Thailand Growth Triangle) merupakan kerja sama subregional yang dibentuk tahun 1993 untuk mempercepat pertumbuhan ekonomi dan integrasi wilayah di kawasan sekitar Selat Malaka (Sumatra di Indonesia, negara bagian utara Malaysia, dan provinsi selatan Thailand)."
   },
   {
     "id": 147,
@@ -2218,7 +2512,9 @@ const bankSoal = [
       "D": "IORA",
       "E": "APEC"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "BIMP-EAGA (Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area) merupakan kerja sama subregional yang berfokus pada percepatan pembangunan ekonomi, konektivitas, dan perdagangan wilayah perbatasan di kawasan timur ASEAN.",
+    "whyRight": "BIMP-EAGA (Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area) merupakan kerja sama subregional yang berfokus pada percepatan pembangunan ekonomi, konektivitas, dan perdagangan wilayah perbatasan di kawasan timur ASEAN."
   },
   {
     "id": 148,
@@ -2233,7 +2529,9 @@ const bankSoal = [
       "D": "Laut Lepas (High Seas)",
       "E": "Landas Kontinen"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Laut Teritorial adalah jalur laut selebar 12 mil laut yang diukur dari garis pangkal kepulauan Indonesia, di mana Indonesia memiliki kedaulatan penuh atas air, ruang udara di atasnya, dasar laut, serta tanah di bawahnya dengan tetap menghormati hak lintas damai kapal asing.",
+    "whyRight": "Laut Teritorial adalah jalur laut selebar 12 mil laut yang diukur dari garis pangkal kepulauan Indonesia, di mana Indonesia memiliki kedaulatan penuh atas air, ruang udara di atasnya, dasar laut, serta tanah di bawahnya dengan tetap menghormati hak lintas damai kapal asing."
   },
   {
     "id": 149,
@@ -2248,7 +2546,9 @@ const bankSoal = [
       "D": "Alur Laut Kepulauan",
       "E": "Laut Teritorial"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Zona Ekonomi Eksklusif (ZEE) adalah jalur perairan di luar dan berbatasan dengan laut teritorial selebar 200 mil laut dari garis pangkal kepulauan, di mana Indonesia memiliki hak berdaulat untuk melakukan eksplorasi, eksploitasi, konservasi, dan pengelolaan sumber daya alam hayati maupun nonhayati.",
+    "whyRight": "Zona Ekonomi Eksklusif (ZEE) adalah jalur perairan di luar dan berbatasan dengan laut teritorial selebar 200 mil laut dari garis pangkal kepulauan, di mana Indonesia memiliki hak berdaulat untuk melakukan eksplorasi, eksploitasi, konservasi, dan pengelolaan sumber daya alam hayati maupun nonhayati."
   },
   {
     "id": 150,
@@ -2263,7 +2563,9 @@ const bankSoal = [
       "D": "Politik Pintu Tertutup",
       "E": "Doktrin Ruang Hidup Ekspansionis"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Wawasan Nusantara adalah cara pandang dan sikap bangsa Indonesia mengenai diri dan lingkungannya yang serba beragam dan bernilai strategis dengan mengutamakan persatuan dan kesatuan bangsa serta kesatuan wilayah (daratan, lautan, dan ruang udara) dalam penyelenggaraan kehidupan bermasyarakat, berbangsa, dan bernegara.",
+    "whyRight": "Wawasan Nusantara adalah cara pandang dan sikap bangsa Indonesia mengenai diri dan lingkungannya yang serba beragam dan bernilai strategis dengan mengutamakan persatuan dan kesatuan bangsa serta kesatuan wilayah (daratan, lautan, dan ruang udara) dalam penyelenggaraan kehidupan bermasyarakat, berbangsa, dan bernegara."
   },
   {
     "id": 151,
@@ -2278,7 +2580,9 @@ const bankSoal = [
       "D": "OPEC (Organization of the Petroleum Exporting Countries)",
       "E": "EFTA (Asosiasi Perdagangan Bebas Eropa)"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "IORA (Indian Ocean Rim Association) adalah organisasi antarpemerintah negara-negara di kawasan lingkar Samudra Hindia yang mendorong kerja sama maritim, perdagangan, investasi, ekonomi biru, dan mitigasi risiko bencana di kawasan Samudra Hindia.",
+    "whyRight": "IORA (Indian Ocean Rim Association) adalah organisasi antarpemerintah negara-negara di kawasan lingkar Samudra Hindia yang mendorong kerja sama maritim, perdagangan, investasi, ekonomi biru, dan mitigasi risiko bencana di kawasan Samudra Hindia."
   },
   {
     "id": 152,
@@ -2293,7 +2597,9 @@ const bankSoal = [
       "D": "Menutup seluruh pelabuhan negara anggota ASEAN dari kapal dagang yang berasal dari luar kawasan Asia Tenggara",
       "E": "Memusatkan seluruh industri manufaktur Asia Tenggara hanya di satu negara anggota dengan wilayah terluas"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "AFTA (ASEAN Free Trade Area) bertujuan meningkatkan daya saing ekonomi kawasan ASEAN sebagai basis produksi pasar dunia melalui penghapusan bea masuk (tarif) dan hambatan nontarif antarnegara anggota sehingga arus perdagangan intra-ASEAN semakin efisien.",
+    "whyRight": "AFTA (ASEAN Free Trade Area) bertujuan meningkatkan daya saing ekonomi kawasan ASEAN sebagai basis produksi pasar dunia melalui penghapusan bea masuk (tarif) dan hambatan nontarif antarnegara anggota sehingga arus perdagangan intra-ASEAN semakin efisien."
   },
   {
     "id": 153,
@@ -2308,7 +2614,9 @@ const bankSoal = [
       "D": "Pertumbuhan ekonomi makro, stabilitas moneter, dan ketahanan sosial budaya",
       "E": "Letak geografis negara, keadaan dan kekayaan alam, serta keadaan dan kemampuan penduduk"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Dalam konsepsi Ketahanan Nasional Indonesia (Astagatra), Trigatra merupakan tiga aspek alamiah yang bersifat relatif statis, terdiri atas: (1) letak dan bentuk geografis negara, (2) keadaan dan kekayaan alam, serta (3) keadaan dan kemampuan penduduk.",
+    "whyRight": "Dalam konsepsi Ketahanan Nasional Indonesia (Astagatra), Trigatra merupakan tiga aspek alamiah yang bersifat relatif statis, terdiri atas: (1) letak dan bentuk geografis negara, (2) keadaan dan kekayaan alam, serta (3) keadaan dan kemampuan penduduk."
   },
   {
     "id": 154,
@@ -2323,7 +2631,9 @@ const bankSoal = [
       "D": "Ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan",
       "E": "Topografi, iklim, hidrologi, jenis tanah, serta keanekaragaman hayati"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pancagatra merupakan lima aspek kehidupan sosial kemasyarakatan yang bersifat dinamis dalam konsepsi Ketahanan Nasional Indonesia, yaitu bidang Ideologi, Politik, Ekonomi, Sosial Budaya, serta Pertahanan dan Keamanan (Ipoleksosbudhankam).",
+    "whyRight": "Pancagatra merupakan lima aspek kehidupan sosial kemasyarakatan yang bersifat dinamis dalam konsepsi Ketahanan Nasional Indonesia, yaitu bidang Ideologi, Politik, Ekonomi, Sosial Budaya, serta Pertahanan dan Keamanan (Ipoleksosbudhankam)."
   },
   {
     "id": 155,
@@ -2338,7 +2648,9 @@ const bankSoal = [
       "D": "Federasi Agraris Pedalaman",
       "E": "Poros Maritim Dunia"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Poros Maritim Dunia adalah visi strategis pembangunan Indonesia yang bertujuan menjadikan Indonesia sebagai negara maritim yang besar, kuat, dan makmur melalui pengembalian identitas maritim, pengamanan kepentingan kelautan, serta pemberdayaan potensi maritim di kawasan Indo-Pasifik.",
+    "whyRight": "Poros Maritim Dunia adalah visi strategis pembangunan Indonesia yang bertujuan menjadikan Indonesia sebagai negara maritim yang besar, kuat, dan makmur melalui pengembalian identitas maritim, pengamanan kepentingan kelautan, serta pemberdayaan potensi maritim di kawasan Indo-Pasifik."
   },
   {
     "id": 156,
@@ -2353,7 +2665,9 @@ const bankSoal = [
       "D": "Membuka seluruh perairan pedalaman Indonesia sebagai laut bebas yang dapat dieksploitasi oleh kapal penangkap ikan asing tanpa izin",
       "E": "Menghapus hak lintas damai bagi seluruh kapal dagang internasional yang melintasi perairan Samudra Hindia dan Pasifik"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Deklarasi Djuanda tanggal 13 Desember 1957 menyatakan bahwa segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau yang termasuk daratan NKRI merupakan bagian yang wajar dari wilayah daratan negara, sehingga menegaskan asas negara kepulauan (archipelagic state) yang menyatukan seluruh wilayah Indonesia.",
+    "whyRight": "Deklarasi Djuanda tanggal 13 Desember 1957 menyatakan bahwa segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau yang termasuk daratan NKRI merupakan bagian yang wajar dari wilayah daratan negara, sehingga menegaskan asas negara kepulauan (archipelagic state) yang menyatukan seluruh wilayah Indonesia."
   },
   {
     "id": 157,
@@ -2368,7 +2682,9 @@ const bankSoal = [
       "D": "Lokasi pembuangan akhir limbah industri berat dan bahan berbahaya dari kawasan metropolitan",
       "E": "Titik pangkal penarikan garis batas maritim negara serta garda terdepan kedaulatan dan pertahanan wilayah"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Pulau-pulau kecil terluar berfungsi sebagai titik-titik dasar (base points) penarikan garis pangkal kepulauan dalam penetapan batas wilayah maritim negara dengan negara tetangga, sekaligus menjadi beranda terdepan kedaulatan dan pertahanan negara.",
+    "whyRight": "Pulau-pulau kecil terluar berfungsi sebagai titik-titik dasar (base points) penarikan garis pangkal kepulauan dalam penetapan batas wilayah maritim negara dengan negara tetangga, sekaligus menjadi beranda terdepan kedaulatan dan pertahanan negara."
   },
   {
     "id": 158,
@@ -2383,7 +2699,9 @@ const bankSoal = [
       "D": "AU (African Union)",
       "E": "OPEC (Organization of the Petroleum Exporting Countries)"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "APEC (Asia-Pacific Economic Cooperation) adalah forum kerja sama ekonomi bagi 21 entitas ekonomi di kawasan lingkar Samudra Pasifik yang bertujuan mendorong pertumbuhan ekonomi inklusif dan memfasilitasi perdagangan serta investasi bebas dan terbuka.",
+    "whyRight": "APEC (Asia-Pacific Economic Cooperation) adalah forum kerja sama ekonomi bagi 21 entitas ekonomi di kawasan lingkar Samudra Pasifik yang bertujuan mendorong pertumbuhan ekonomi inklusif dan memfasilitasi perdagangan serta investasi bebas dan terbuka."
   },
   {
     "id": 159,
@@ -2398,7 +2716,9 @@ const bankSoal = [
       "D": "Menjadikan seluruh wilayah perbatasan darat sebagai zona tertutup tanpa aktivitas ekonomi masyarakat sipil",
       "E": "Mengubah kawasan perbatasan dari halaman belakang yang tertinggal menjadi beranda depan negara yang berdaulat dan sejahtera"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Pembangunan Pos Lintas Batas Negara (PLBN) terpadu beserta infrastruktur jalan paralel perbatasan, pasar rakyat, dan pelayanan dasar bertujuan mengubah paradigma pengelolaan perbatasan dari sekadar halaman belakang yang terisolasi menjadi beranda depan negara yang berdaulat, maju, dan sejahtera.",
+    "whyRight": "Pembangunan Pos Lintas Batas Negara (PLBN) terpadu beserta infrastruktur jalan paralel perbatasan, pasar rakyat, dan pelayanan dasar bertujuan mengubah paradigma pengelolaan perbatasan dari sekadar halaman belakang yang terisolasi menjadi beranda depan negara yang berdaulat, maju, dan sejahtera."
   },
   {
     "id": 160,
@@ -2413,7 +2733,9 @@ const bankSoal = [
       "D": "Terbebas sepenuhnya dari ancaman kejahatan transnasional seperti penyelundupan dan pencurian ikan",
       "E": "Tidak memerlukan pembangunan armada kapal niaga nasional karena seluruh distribusi ditangani negara tetangga"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Posisi silang Indonesia di antara dua benua dan dua samudra menempatkan wilayah Indonesia pada jalur utama pelayaran dan penerbangan internasional, yang memberikan keuntungan geoekonomi berupa potensi pengembangan jasa kepelabuhanan, pusat logistik maritim, perdagangan, dan pariwisata.",
+    "whyRight": "Posisi silang Indonesia di antara dua benua dan dua samudra menempatkan wilayah Indonesia pada jalur utama pelayaran dan penerbangan internasional, yang memberikan keuntungan geoekonomi berupa potensi pengembangan jasa kepelabuhanan, pusat logistik maritim, perdagangan, dan pariwisata."
   },
   {
     "id": 161,
@@ -2428,7 +2750,9 @@ const bankSoal = [
       "D": "Indonesia memiliki potensi sumber daya mineral, panas bumi, dan jasa maritim yang sangat besar, namun wajib membangun tata ruang tangguh bencana geologis serta sistem keamanan maritim yang kuat",
       "E": "Posisi di antara dua samudra menghilangkan pengaruh angin muson sehingga seluruh wilayah kepulauan memiliki curah hujan seragam setiap bulan"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Pertemuan tiga lempeng tektonik memberikan kekayaan sumber daya mineral dan energi panas bumi sekaligus kerentanan bencana gempa bumi, tsunami, dan letusan gunung api. Sementara itu, posisi silang maritim memberikan peluang ekonomi kelautan sekaligus tuntutan pengamanan laut. Oleh karena itu, Indonesia harus memadukan optimalisasi potensi dengan tata ruang tangguh bencana dan keamanan maritim.",
+    "whyRight": "Pertemuan tiga lempeng tektonik memberikan kekayaan sumber daya mineral dan energi panas bumi sekaligus kerentanan bencana gempa bumi, tsunami, dan letusan gunung api. Sementara itu, posisi silang maritim memberikan peluang ekonomi kelautan sekaligus tuntutan pengamanan laut. Oleh karena itu, Indonesia harus memadukan optimalisasi potensi dengan tata ruang tangguh bencana dan keamanan maritim."
   },
   {
     "id": 162,
@@ -2443,7 +2767,9 @@ const bankSoal = [
       "D": "Membuka akses pasar regional langsung bagi kawasan timur Indonesia sehingga tidak selalu bergantung pada jalur distribusi terpusat melalui Pulau Jawa",
       "E": "Memindahkan seluruh pusat pemerintahan dan industri manufaktur Pulau Jawa ke wilayah perbatasan Kalimantan dalam jangka waktu satu tahun"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Kerja sama subregional BIMP-EAGA membuka jalur konektivitas transportasi dan perdagangan langsung antara wilayah Kalimantan, Sulawesi, Maluku, dan Papua dengan negara tetangga di kawasan timur ASEAN, sehingga mendorong pemerataan ekonomi dan mengurangi ketergantungan distribusi barang melalui Pulau Jawa.",
+    "whyRight": "Kerja sama subregional BIMP-EAGA membuka jalur konektivitas transportasi dan perdagangan langsung antara wilayah Kalimantan, Sulawesi, Maluku, dan Papua dengan negara tetangga di kawasan timur ASEAN, sehingga mendorong pemerataan ekonomi dan mengurangi ketergantungan distribusi barang melalui Pulau Jawa."
   },
   {
     "id": 163,
@@ -2458,7 +2784,9 @@ const bankSoal = [
       "D": "Membebaskan mata uang asing digunakan sebagai alat pembayaran utama di seluruh wilayah kabupaten perbatasan",
       "E": "Memindahkan secara paksa seluruh penduduk desa perbatasan ke kawasan industri di Pulau Jawa agar tidak lagi berinteraksi dengan negara tetangga"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Ketergantungan warga perbatasan terhadap produk dan pasar negara tetangga umumnya disebabkan oleh keterisolasian akses menuju pusat ekonomi domestik. Solusi yang tepat adalah membangun infrastruktur jalan penghubung ke pusat layanan dalam negeri, menyediakan pasar rakyat dengan harga terjangkau, dan meningkatkan kualitas pendidikan serta kesehatan lokal.",
+    "whyRight": "Ketergantungan warga perbatasan terhadap produk dan pasar negara tetangga umumnya disebabkan oleh keterisolasian akses menuju pusat ekonomi domestik. Solusi yang tepat adalah membangun infrastruktur jalan penghubung ke pusat layanan dalam negeri, menyediakan pasar rakyat dengan harga terjangkau, dan meningkatkan kualitas pendidikan serta kesehatan lokal."
   },
   {
     "id": 164,
@@ -2473,7 +2801,9 @@ const bankSoal = [
       "D": "Membatasi ekspor produk unggulan nasional hanya untuk konsumsi pasar dalam negeri guna mencegah persaingan harga di tingkat regional",
       "E": "Meningkatkan kualitas sertifikasi kompetensi tenaga kerja, memperkuat daya saing inovasi industri hilir domestik, serta memfasilitasi UMKM lokal menembus rantai pasok regional"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Agar Indonesia tidak hanya menjadi pasar konsumsi barang dan tenaga kerja asing dalam Masyarakat Ekonomi ASEAN (MEA), Indonesia harus meningkatkan kualitas sertifikasi kompetensi tenaga kerja lokal, memperkuat daya saing industri hilir domestik, dan memfasilitasi UMKM agar mampu masuk ke rantai pasok regional.",
+    "whyRight": "Agar Indonesia tidak hanya menjadi pasar konsumsi barang dan tenaga kerja asing dalam Masyarakat Ekonomi ASEAN (MEA), Indonesia harus meningkatkan kualitas sertifikasi kompetensi tenaga kerja lokal, memperkuat daya saing industri hilir domestik, dan memfasilitasi UMKM agar mampu masuk ke rantai pasok regional."
   },
   {
     "id": 165,
@@ -2488,7 +2818,9 @@ const bankSoal = [
       "D": "Pembentukan komisi bersama pengelolaan DAS lintas batas untuk menyelaraskan konservasi hutan hulu, pemantauan kualitas air, dan sistem peringatan dini banjir",
       "E": "Eksploitasi hutan lindung secara maksimal di bagian hulu perbatasan karena dampak banjir dan sedimentasi hanya akan dirasakan oleh negara di bagian hilir"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Daerah Aliran Sungai (DAS) lintas negara merupakan satu kesatuan hidrologis yang tidak mengenal batas politik. Pengelolaan yang berkelanjutan memerlukan pembentukan komisi bersama antarnegara untuk menyelaraskan konservasi hutan di hulu, pemantauan kualitas air, dan sistem peringatan dini banjir di hilir.",
+    "whyRight": "Daerah Aliran Sungai (DAS) lintas negara merupakan satu kesatuan hidrologis yang tidak mengenal batas politik. Pengelolaan yang berkelanjutan memerlukan pembentukan komisi bersama antarnegara untuk menyelaraskan konservasi hutan di hulu, pemantauan kualitas air, dan sistem peringatan dini banjir di hilir."
   },
   {
     "id": 166,
@@ -2503,7 +2835,9 @@ const bankSoal = [
       "D": "Berkurangnya jumlah kapal dagang internasional yang melintasi perairan Asia Tenggara akibat dibukanya jalur pelayaran ALKI",
       "E": "Terhentinya aktivitas pelayaran nelayan lokal karena seluruh perairan Indonesia berubah menjadi pangkalan militer asing"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Sebagai jalur pelayaran internasional yang padat, koridor ALKI menghadapi ancaman keamanan non-tradisional dan ekologis seperti penyimpangan jalur lintas kapal asing, risiko pencemaran tumpahan minyak di selat-selat sempit, kejahatan transnasional laut (penyelundupan, perompakan), serta kerusakan ekosistem terumbu karang.",
+    "whyRight": "Sebagai jalur pelayaran internasional yang padat, koridor ALKI menghadapi ancaman keamanan non-tradisional dan ekologis seperti penyimpangan jalur lintas kapal asing, risiko pencemaran tumpahan minyak di selat-selat sempit, kejahatan transnasional laut (penyelundupan, perompakan), serta kerusakan ekosistem terumbu karang."
   },
   {
     "id": 167,
@@ -2518,7 +2852,9 @@ const bankSoal = [
       "D": "Memungkinkan negara mitra mengeksploitasi seluruh sumber daya alam Indonesia tanpa kewajiban mematuhi peraturan lingkungan hidup nasional",
       "E": "Mendorong masuknya investasi asing langsung yang disertai alih teknologi dan peningkatan kapasitas SDM industri lokal sehingga memperkuat struktur ekonomi jangka panjang"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Perjanjian Kemitraan Ekonomi Komprehensif (CEPA) memiliki cakupan lebih luas daripada FTA konvensional karena tidak hanya menurunkan tarif bea masuk, tetapi juga mencakup perlindungan investasi, kerja sama peningkatan kapasitas SDM, serta alih teknologi yang memperkuat struktur industri nasional.",
+    "whyRight": "Perjanjian Kemitraan Ekonomi Komprehensif (CEPA) memiliki cakupan lebih luas daripada FTA konvensional karena tidak hanya menurunkan tarif bea masuk, tetapi juga mencakup perlindungan investasi, kerja sama peningkatan kapasitas SDM, serta alih teknologi yang memperkuat struktur industri nasional."
   },
   {
     "id": 168,
@@ -2533,7 +2869,9 @@ const bankSoal = [
       "D": "Menghapus subsidi irigasi dan pupuk bagi petani kecil di daerah serta menyerahkan seluruh pasokan pangan nasional kepada mekanisme impor",
       "E": "Menyeragamkan konsumsi pangan seluruh penduduk Indonesia dari Sabang sampai Merauke hanya pada beras impor dan gandum luar negeri"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Ketahanan pangan berkelanjutan di negara kepulauan yang beragam agroekosistemnya dicapai melalui diversifikasi sumber pangan lokal sesuai potensi tiap daerah (sagu di timur, jagung/sorgum di wilayah kering, singkong, dan beras), perlindungan lahan pertanian berkelanjutan (LP2B), serta penguatan cadangan pangan regional.",
+    "whyRight": "Ketahanan pangan berkelanjutan di negara kepulauan yang beragam agroekosistemnya dicapai melalui diversifikasi sumber pangan lokal sesuai potensi tiap daerah (sagu di timur, jagung/sorgum di wilayah kering, singkong, dan beras), perlindungan lahan pertanian berkelanjutan (LP2B), serta penguatan cadangan pangan regional."
   },
   {
     "id": 169,
@@ -2548,7 +2886,9 @@ const bankSoal = [
       "D": "Mengalihkan seluruh anggaran pembangunan infrastruktur desa untuk membiayai proyek pembangunan di negara-negara maju",
       "E": "Memperkuat posisi tawar Indonesia dalam menarik pendanaan hijau, transfer teknologi bersih, dan menjaga stabilitas geopolitik kawasan Indo-Pasifik sebagai syarat kelancaran pembangunan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Kepemimpinan aktif Indonesia dalam forum global dan regional seperti G20 dan ASEAN memperkuat posisi tawar diplomatik Indonesia untuk menarik investasi hijau, memfasilitasi transfer teknologi bersih, serta menjaga stabilitas geopolitik kawasan Indo-Pasifik sebagai prasyarat kelancaran pembangunan nasional.",
+    "whyRight": "Kepemimpinan aktif Indonesia dalam forum global dan regional seperti G20 dan ASEAN memperkuat posisi tawar diplomatik Indonesia untuk menarik investasi hijau, memfasilitasi transfer teknologi bersih, serta menjaga stabilitas geopolitik kawasan Indo-Pasifik sebagai prasyarat kelancaran pembangunan nasional."
   },
   {
     "id": 170,
@@ -2563,7 +2903,9 @@ const bankSoal = [
       "D": "Memperkuat kehadiran armada patroli keamanan laut terpadu, mengembangkan sentra perikanan terpadu dan infrastruktur ekonomi bagi nelayan lokal, serta mengoptimalkan eksplorasi energi nasional di zona ZEE",
       "E": "Menarik mundur batas Zona Ekonomi Eksklusif Indonesia sejauh 100 mil laut ke arah selatan agar menjauh dari jalur pelayaran internasional"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Penegasan kedaulatan dan ketahanan wilayah di Laut Natuna Utara memerlukan sinergi antara pendekatan keamanan dan kesejahteraan (prosperity and security approach): memperkuat patroli keamanan laut terpadu, membangun sentra kelautan dan perikanan terpadu bagi nelayan nasional, serta mengoptimalkan pemanfaatan energi di zona ZEE.",
+    "whyRight": "Penegasan kedaulatan dan ketahanan wilayah di Laut Natuna Utara memerlukan sinergi antara pendekatan keamanan dan kesejahteraan (prosperity and security approach): memperkuat patroli keamanan laut terpadu, membangun sentra kelautan dan perikanan terpadu bagi nelayan nasional, serta mengoptimalkan pemanfaatan energi di zona ZEE."
   },
   {
     "id": 171,
@@ -2578,7 +2920,9 @@ const bankSoal = [
       "D": "Melarang kapal-kapal pelayaran rakyat dan swasta beroperasi di kawasan timur Indonesia agar seluruh angkutan dimonopoli kapal pemerintah",
       "E": "Memusatkan pengiriman barang hanya dari kawasan timur menuju Pulau Jawa tanpa membawa muatan balik ke pelabuhan terpencil"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Program Tol Laut menghadirkan konektivitas pelayaran logistik secara rutin dan terjadwal dari pelabuhan utama hingga pelabuhan terpencil di kawasan timur Indonesia dengan dukungan subsidi angkutan barang, sehingga menekan biaya logistik dan menurunkan disparitas harga kebutuhan pokok antarpulau.",
+    "whyRight": "Program Tol Laut menghadirkan konektivitas pelayaran logistik secara rutin dan terjadwal dari pelabuhan utama hingga pelabuhan terpencil di kawasan timur Indonesia dengan dukungan subsidi angkutan barang, sehingga menekan biaya logistik dan menurunkan disparitas harga kebutuhan pokok antarpulau."
   },
   {
     "id": 172,
@@ -2593,7 +2937,9 @@ const bankSoal = [
       "D": "Mengeringkan seluruh kawasan lahan gambut tropis untuk diubah menjadi kawasan industri berat agar tidak lagi memiliki vegetasi yang mudah terbakar",
       "E": "Implementasi aktif Perjanjian ASEAN tentang Pencemaran Asap Lintas Batas melalui pertukaran data titik panas satelit, bantuan teknis pemadaman, dan restorasi ekosistem gambut bersama"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Kabut asap lintas batas merupakan persoalan ekologis regional yang membutuhkan kerja sama kolektif melalui implementasi Perjanjian ASEAN tentang Pencemaran Asap Lintas Batas (AATHP), mencakup pertukaran data titik panas satelit secara cepat, bantuan teknis pemadaman, penegakan hukum, dan restorasi lahan gambut.",
+    "whyRight": "Kabut asap lintas batas merupakan persoalan ekologis regional yang membutuhkan kerja sama kolektif melalui implementasi Perjanjian ASEAN tentang Pencemaran Asap Lintas Batas (AATHP), mencakup pertukaran data titik panas satelit secara cepat, bantuan teknis pemadaman, penegakan hukum, dan restorasi lahan gambut."
   },
   {
     "id": 173,
@@ -2608,7 +2954,9 @@ const bankSoal = [
       "D": "Meningkatkan emisi karbon nasional secara drastis akibat pembakaran batu bara berkalori rendah di setiap pulau kecil terluar",
       "E": "Menghapus seluruh kawasan konservasi sungai dan pegunungan vulkanik untuk dibangun waduk raksasa tanpa kajian analisis dampak lingkungan"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Desentralisasi pembangkitan energi terbarukan berbasis potensi lokal (panas bumi, surya, hidro, arus laut) mengurangi ketergantungan wilayah terhadap pasokan bahan bakar fosil impor dan distribusi energi jarak jauh, sehingga meningkatkan kemandirian dan ketahanan pasokan listrik di setiap pulau.",
+    "whyRight": "Desentralisasi pembangkitan energi terbarukan berbasis potensi lokal (panas bumi, surya, hidro, arus laut) mengurangi ketergantungan wilayah terhadap pasokan bahan bakar fosil impor dan distribusi energi jarak jauh, sehingga meningkatkan kemandirian dan ketahanan pasokan listrik di setiap pulau."
   },
   {
     "id": 174,
@@ -2623,7 +2971,9 @@ const bankSoal = [
       "D": "Menghapus kewajiban masyarakat lokal untuk memiliki pengetahuan mitigasi bencana dasar karena tim internasional akan selalu datang seketika",
       "E": "Mewajibkan negara terdampak bencana menyerahkan pengelolaan sumber daya alamnya sebagai kompensasi atas bantuan logistik yang diterima"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Keberadaan AHA Centre mempercepat koordinasi tanggap darurat regional ASEAN ketika terjadi bencana berskala besar melalui mobilisasi bantuan logistik terstandar, pengiriman tim penyelamat terlatih, dan pertukaran informasi kebencanaan lintas negara.",
+    "whyRight": "Keberadaan AHA Centre mempercepat koordinasi tanggap darurat regional ASEAN ketika terjadi bencana berskala besar melalui mobilisasi bantuan logistik terstandar, pengiriman tim penyelamat terlatih, dan pertukaran informasi kebencanaan lintas negara."
   },
   {
     "id": 175,
@@ -2638,7 +2988,9 @@ const bankSoal = [
       "D": "Memutus seluruh hubungan diplomatik dan perdagangan maritim dengan negara-negara di luar kawasan Asia Tenggara demi menghindari persaingan global",
       "E": "Menutup seluruh selat strategis di wilayah perairan Indonesia bagi kapal-kapal dagang dari negara yang terlibat persaingan geopolitik"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Menghadapi persaingan geopolitik kekuatan besar di kawasan Indo-Pasifik, Indonesia menerapkan politik luar negeri bebas aktif dan memperkuat sentralitas ASEAN untuk menjaga Indo-Pasifik tetap menjadi kawasan yang damai, terbuka, inklusif, dan bebas dari dominasi militer blok mana pun.",
+    "whyRight": "Menghadapi persaingan geopolitik kekuatan besar di kawasan Indo-Pasifik, Indonesia menerapkan politik luar negeri bebas aktif dan memperkuat sentralitas ASEAN untuk menjaga Indo-Pasifik tetap menjadi kawasan yang damai, terbuka, inklusif, dan bebas dari dominasi militer blok mana pun."
   },
   {
     "id": 176,
@@ -2653,7 +3005,9 @@ const bankSoal = [
       "D": "Pengurangan anggaran kesehatan ibu dan anak serta gizi masyarakat karena fokus pembangunan hanya diarahkan pada infrastruktur jalan tol",
       "E": "Pendorongan migrasi massal seluruh angkatan kerja muda dari seluruh provinsi ke satu kota metropolitan untuk bekerja di sektor informal"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Bonus demografi akan menjadi modal ketahanan wilayah apabila penduduk usia produktif memiliki kualitas kesehatan dan keterampilan yang tinggi. Kebijakan kuncinya adalah penguatan pendidikan vokasi sesuai kebutuhan pasar kerja, peningkatan layanan kesehatan, penciptaan lapangan kerja berbasis potensi daerah, dan dukungan kewirausahaan muda.",
+    "whyRight": "Bonus demografi akan menjadi modal ketahanan wilayah apabila penduduk usia produktif memiliki kualitas kesehatan dan keterampilan yang tinggi. Kebijakan kuncinya adalah penguatan pendidikan vokasi sesuai kebutuhan pasar kerja, peningkatan layanan kesehatan, penciptaan lapangan kerja berbasis potensi daerah, dan dukungan kewirausahaan muda."
   },
   {
     "id": 177,
@@ -2668,7 +3022,9 @@ const bankSoal = [
       "D": "Menyerahkan hak kepemilikan tanah kawasan hutan lindung secara permanen kepada negara pemberi dana sebagai imbalan atas bantuan keuangan iklim",
       "E": "Memastikan mekanisme pendanaan transparan, menghormati hak masyarakat hukum adat penjaga hutan, serta tidak menghambat hak pembangunan berkelanjutan bagi masyarakat lokal"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Dalam kerja sama pendanaan iklim dan perdagangan karbon internasional, Indonesia harus menjaga kedaulatan dan keadilan sosial dengan memastikan transparansi tata kelola dana, mengakui dan melindungi hak masyarakat hukum adat penjaga hutan, serta menjaga ruang bagi pembangunan berkelanjutan masyarakat lokal.",
+    "whyRight": "Dalam kerja sama pendanaan iklim dan perdagangan karbon internasional, Indonesia harus menjaga kedaulatan dan keadilan sosial dengan memastikan transparansi tata kelola dana, mengakui dan melindungi hak masyarakat hukum adat penjaga hutan, serta menjaga ruang bagi pembangunan berkelanjutan masyarakat lokal."
   },
   {
     "id": 178,
@@ -2683,7 +3039,9 @@ const bankSoal = [
       "D": "Membangun kedaulatan infrastruktur digital nasional, memperkuat sistem pertahanan siber terpadu, mencetak talenta keamanan siber, serta menjalin kerja sama intelijen siber internasional",
       "E": "Menyerahkan pengelolaan penuh keamanan siber infrastruktur vital negara kepada perusahaan swasta asing tanpa pengawasan otoritas nasional"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Ancaman serangan siber terhadap infrastruktur vital negara membutuhkan penguatan kedaulatan infrastruktur digital nasional, sistem pertahanan siber yang terintegrasi antarlembaga, pengembangan sumber daya manusia keamanan siber, serta kerja sama intelijen siber internasional.",
+    "whyRight": "Ancaman serangan siber terhadap infrastruktur vital negara membutuhkan penguatan kedaulatan infrastruktur digital nasional, sistem pertahanan siber yang terintegrasi antarlembaga, pengembangan sumber daya manusia keamanan siber, serta kerja sama intelijen siber internasional."
   },
   {
     "id": 179,
@@ -2698,7 +3056,9 @@ const bankSoal = [
       "D": "Meningkatkan efisiensi dan modernisasi layanan pelabuhan hub internasional, mengembangkan ekonomi biru serta pusat industri logistik di koridor ALKI, dan memperkuat kerja sama maritim Indo-Pasifik",
       "E": "Menutup jalur pelayaran ALKI II dan ALKI III agar seluruh kapal pelayaran internasional terpaksa berputar melalui Selat Malaka"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Untuk mengantisipasi potensi pergeseran rute pelayaran global akibat pencairan es Arktik, Indonesia perlu meningkatkan efisiensi dan daya saing pelabuhan hub internasional, mengembangkan kawasan industri logistik dan ekonomi biru di sepanjang koridor ALKI, serta memperkuat kerja sama maritim di kawasan Indo-Pasifik.",
+    "whyRight": "Untuk mengantisipasi potensi pergeseran rute pelayaran global akibat pencairan es Arktik, Indonesia perlu meningkatkan efisiensi dan daya saing pelabuhan hub internasional, mengembangkan kawasan industri logistik dan ekonomi biru di sepanjang koridor ALKI, serta memperkuat kerja sama maritim di kawasan Indo-Pasifik."
   },
   {
     "id": 180,
@@ -2713,7 +3073,9 @@ const bankSoal = [
       "D": "Menghapus pengakuan wilayah kelola masyarakat hukum adat agar seluruh hutan adat dan pesisir dapat dikonversi menjadi perkebunan monokultur",
       "E": "Membatasi penerapan kearifan lokal hanya pada generasi lanjut usia tanpa mewariskannya dalam kurikulum pendidikan generasi muda"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Integrasi kearifan lokal seperti Subak, Sasi, dan Lubuk Larangan ke dalam kebijakan tata ruang modern memperkuat ketahanan sosial-ekologis karena norma pelestarian sumber daya alam dan air berakar pada nilai budaya, kesadaran kolektif, dan partisipasi aktif masyarakat setempat.",
+    "whyRight": "Integrasi kearifan lokal seperti Subak, Sasi, dan Lubuk Larangan ke dalam kebijakan tata ruang modern memperkuat ketahanan sosial-ekologis karena norma pelestarian sumber daya alam dan air berakar pada nilai budaya, kesadaran kolektif, dan partisipasi aktif masyarakat setempat."
   },
   {
     "id": 181,
@@ -2728,7 +3090,9 @@ const bankSoal = [
       "D": "Membangun ratusan pelabuhan peti kemas berskala raksasa secara serentak di setiap pulau kecil tanpa mengintegrasikannya dengan kawasan industri maupun jaringan distribusi hinterland",
       "E": "Menyerahkan seluruh pengelolaan kepelabuhanan dan kedaulatan pengawasan navigasi di sepanjang selat-selat strategis Indonesia kepada perusahaan pelayaran asing"
     },
-    "jawaban": "A"
+    "jawaban": "A",
+    "pembahasan": "Agar koridor ALKI tidak sekadar menjadi jalur lintas kapal asing yang minim nilai tambah bagi ekonomi nasional, Indonesia perlu mengintegrasikan pelabuhan hub internasional berstandar global dengan kawasan industri hilirisasi berorientasi ekspor, layanan logistik dan pengisian bahan bakar kapal (bunkering), jaringan pelayaran pengumpan domestik, serta sistem navigasi maritim modern.",
+    "whyRight": "Agar koridor ALKI tidak sekadar menjadi jalur lintas kapal asing yang minim nilai tambah bagi ekonomi nasional, Indonesia perlu mengintegrasikan pelabuhan hub internasional berstandar global dengan kawasan industri hilirisasi berorientasi ekspor, layanan logistik dan pengisian bahan bakar kapal (bunkering), jaringan pelayaran pengumpan domestik, serta sistem navigasi maritim modern."
   },
   {
     "id": 182,
@@ -2743,7 +3107,9 @@ const bankSoal = [
       "D": "Mengembangkan infrastruktur dasar ramah lingkungan (energi surya, pemanenan air hujan, konektivitas digital), pemberdayaan ekonomi lokal berbasis ekowisata dan hasil hutan bukan kayu, pengakuan wilayah adat, serta penguatan pos pengamanan terpadu",
       "E": "Merelokasi seluruh penduduk asli kawasan perbatasan darat dan pulau terluar ke kawasan industri di Pulau Jawa sehingga wilayah perbatasan dibiarkan kosong tanpa penghuni"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Ketahanan wilayah perbatasan darat dan pulau terluar menuntut keterpaduan tiga aspek: kesejahteraan (infrastruktur energi surya, air bersih, konektivitas digital, dan ekonomi lokal), kelestarian ekologis (ekowisata, hasil hutan bukan kayu, dan pengakuan wilayah adat), serta keamanan (penguatan pos pengamanan terpadu lintas batas).",
+    "whyRight": "Ketahanan wilayah perbatasan darat dan pulau terluar menuntut keterpaduan tiga aspek: kesejahteraan (infrastruktur energi surya, air bersih, konektivitas digital, dan ekonomi lokal), kelestarian ekologis (ekowisata, hasil hutan bukan kayu, dan pengakuan wilayah adat), serta keamanan (penguatan pos pengamanan terpadu lintas batas)."
   },
   {
     "id": 183,
@@ -2758,7 +3124,9 @@ const bankSoal = [
       "D": "Menghapus seluruh peraturan perlindungan kawasan hutan lindung dan lahan gambut agar biaya produksi komoditas ekspor menjadi jauh lebih murah",
       "E": "Mengalihkan seluruh lahan pertanian pangan nasional menjadi pabrik semen dan pembangkit listrik tenaga batu bara untuk pasar domestik"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Menghadapi regulasi lingkungan ketat pasar global (seperti aturan anti-deforestasi dan pajak karbon lintas batas), Indonesia perlu memperkuat sistem sertifikasi keberlanjutan dan ketertelusuran geospasial komoditas unggulan, mendorong transisi energi bersih pada industri hilir, serta melakukan diplomasi dagang yang adil.",
+    "whyRight": "Menghadapi regulasi lingkungan ketat pasar global (seperti aturan anti-deforestasi dan pajak karbon lintas batas), Indonesia perlu memperkuat sistem sertifikasi keberlanjutan dan ketertelusuran geospasial komoditas unggulan, mendorong transisi energi bersih pada industri hilir, serta melakukan diplomasi dagang yang adil."
   },
   {
     "id": 184,
@@ -2773,7 +3141,9 @@ const bankSoal = [
       "D": "Melarang distribusi bahan pangan antarprovinsi agar setiap kabupaten dipaksa memproduksi seluruh jenis komoditas pangan meskipun tidak sesuai dengan iklim setempat",
       "E": "Membangun lumbung pangan terdesentralisasi berbasis keanekaragaman hayati lokal di setiap koridor pulau, memperkuat irigasi hemat air dan varietas tahan kering, serta mengintegrasikan jaringan logistik pangan antarpulau"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Ketahanan pangan negara kepulauan dalam menghadapi anomali iklim seperti El Nino tidak dapat bertumpu pada satu jenis komoditas (beras) dan satu pulau (Jawa). Strategi yang tangguh adalah membangun lumbung pangan terdesentralisasi berbasis pangan lokal tiap koridor pulau, mengembangkan irigasi hemat air dan varietas tahan kering, serta mengintegrasikan logistik pangan antarpulau.",
+    "whyRight": "Ketahanan pangan negara kepulauan dalam menghadapi anomali iklim seperti El Nino tidak dapat bertumpu pada satu jenis komoditas (beras) dan satu pulau (Jawa). Strategi yang tangguh adalah membangun lumbung pangan terdesentralisasi berbasis pangan lokal tiap koridor pulau, mengembangkan irigasi hemat air dan varietas tahan kering, serta mengintegrasikan logistik pangan antarpulau."
   },
   {
     "id": 185,
@@ -2788,7 +3158,9 @@ const bankSoal = [
       "D": "Penempatan jaringan kabel serat optik utama tanpa perlindungan pada zona labuh jangkar pelabuhan internasional tersibuk agar mudah diperbaiki",
       "E": "Penghentian seluruh pembangunan jaringan telekomunikasi bawah laut antarpulau dan menggantinya sepenuhnya dengan kurir kapal kayu tradisional"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Perencanaan infrastruktur dasar laut (kabel serat optik, pipa energi, maupun terowongan) di perairan Indonesia yang kompleks secara tektonik memerlukan survei batimetri dan pemetaan sesar aktif resolusi tinggi untuk menghindari zona rawan gempa/longsor bawah laut, penetapan koridor perlindungan dari jangkar kapal, serta koordinasi internasional sesuai hukum laut UNCLOS.",
+    "whyRight": "Perencanaan infrastruktur dasar laut (kabel serat optik, pipa energi, maupun terowongan) di perairan Indonesia yang kompleks secara tektonik memerlukan survei batimetri dan pemetaan sesar aktif resolusi tinggi untuk menghindari zona rawan gempa/longsor bawah laut, penetapan koridor perlindungan dari jangkar kapal, serta koordinasi internasional sesuai hukum laut UNCLOS."
   },
   {
     "id": 186,
@@ -2803,7 +3175,9 @@ const bankSoal = [
       "D": "Penerapan prinsip perlombaan tangkap bebas (open access race to fish) di mana setiap negara berlomba mengerahkan kapal penangkap ikan terbesar sebelum stok ikan habis",
       "E": "Penetapan kuota tangkap terukur berbasis riset stok bersama, pertukaran data pemantauan kapal perikanan waktu nyata, harmonisasi sanksi hukum terhadap pelaku IUU Fishing, dan perlindungan bersama zona pemijahan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Karena sumber daya ikan pelagis bermigrasi melintasi batas ZEE antarnegara, pengelolaan berkelanjutan menuntut pendekatan berbasis ekosistem (EAFM) melalui penetapan kuota tangkap terukur berbasis riset stok bersama, pertukaran data pemantauan kapal secara real-time, harmonisasi penegakan hukum terhadap IUU Fishing, dan perlindungan zona pemijahan bersama.",
+    "whyRight": "Karena sumber daya ikan pelagis bermigrasi melintasi batas ZEE antarnegara, pengelolaan berkelanjutan menuntut pendekatan berbasis ekosistem (EAFM) melalui penetapan kuota tangkap terukur berbasis riset stok bersama, pertukaran data pemantauan kapal secara real-time, harmonisasi penegakan hukum terhadap IUU Fishing, dan perlindungan zona pemijahan bersama."
   },
   {
     "id": 187,
@@ -2818,7 +3192,9 @@ const bankSoal = [
       "D": "Menyerahkan pengelolaan seluruh infrastruktur energi, telekomunikasi, dan cadangan pangan strategis nasional kepada perusahaan asing agar lebih efisien",
       "E": "Membangun kemandirian rantai pasok pangan-energi-teknologi nasional, memperkuat literasi digital dan kohesi sosial budaya berbasis kebinekaan, serta menegakkan tata kelola lingkungan berkelanjutan"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Ancaman non-konvensional abad ke-21 menyasar kerentanan rantai pasok, teknologi, kohesi sosial, dan lingkungan. Penguatan Pancagatra Ketahanan Nasional dilakukan dengan membangun kemandirian rantai pasok pangan-energi-teknologi, memperkuat literasi digital dan kerukunan dalam kebinekaan, serta menegakkan tata kelola lingkungan berkelanjutan.",
+    "whyRight": "Ancaman non-konvensional abad ke-21 menyasar kerentanan rantai pasok, teknologi, kohesi sosial, dan lingkungan. Penguatan Pancagatra Ketahanan Nasional dilakukan dengan membangun kemandirian rantai pasok pangan-energi-teknologi, memperkuat literasi digital dan kerukunan dalam kebinekaan, serta menegakkan tata kelola lingkungan berkelanjutan."
   },
   {
     "id": 188,
@@ -2833,7 +3209,9 @@ const bankSoal = [
       "D": "Menjadikan Indonesia sebagai pusat riset biodiversitas dan bioprospeksi global (obat-obatan dan pangan masa depan) yang bernilai ekonomi tinggi apabila dijaga melalui tata ruang konservasi dan perlindungan hak kekayaan intelektual hayati",
       "E": "Menyeragamkan seluruh ekosistem hutan di Papua dan Sulawesi dengan menanam spesies tumbuhan dari Sumatra agar pengelolaan kehutanan menjadi lebih seragam"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Posisi biogeografis Indonesia yang mencakup Paparan Sunda (Oriental), zona peralihan Wallacea dengan spesies endemik tinggi, dan Paparan Sahul (Australasia) menjadikan Indonesia mega-biodiversitas global. Kekayaan ini bernilai strategis bagi diplomasi sains dan ekonomi hijau sebagai pusat riset bioprospeksi (farmasi dan pangan masa depan) yang dilindungi tata ruang konservasi dan perlindungan hak kekayaan intelektual hayati.",
+    "whyRight": "Posisi biogeografis Indonesia yang mencakup Paparan Sunda (Oriental), zona peralihan Wallacea dengan spesies endemik tinggi, dan Paparan Sahul (Australasia) menjadikan Indonesia mega-biodiversitas global. Kekayaan ini bernilai strategis bagi diplomasi sains dan ekonomi hijau sebagai pusat riset bioprospeksi (farmasi dan pangan masa depan) yang dilindungi tata ruang konservasi dan perlindungan hak kekayaan intelektual hayati."
   },
   {
     "id": 189,
@@ -2848,7 +3226,9 @@ const bankSoal = [
       "D": "Tidak adanya minat pelaku usaha swasta untuk berinvestasi di wilayah perbatasan; solusinya adalah melarang perdagangan lintas batas secara permanen",
       "E": "Berlebihannya infrastruktur pelabuhan dan bandara internasional di wilayah perbatasan; solusinya adalah menutup sebagian infrastruktur transportasi lintas negara"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Kerja sama segitiga pertumbuhan seperti IMT-GT dan BIMP-EAGA sering kurang optimal karena wilayah perbatasan yang terlibat menghasilkan komoditas primer sejenis (sehingga bersaing, bukan saling melengkapi) serta terhambat regulasi lintas batas. Solusinya adalah spesialisasi rantai nilai pengolahan, harmonisasi prosedur kepabeanan, dan integrasi logistik regional.",
+    "whyRight": "Kerja sama segitiga pertumbuhan seperti IMT-GT dan BIMP-EAGA sering kurang optimal karena wilayah perbatasan yang terlibat menghasilkan komoditas primer sejenis (sehingga bersaing, bukan saling melengkapi) serta terhambat regulasi lintas batas. Solusinya adalah spesialisasi rantai nilai pengolahan, harmonisasi prosedur kepabeanan, dan integrasi logistik regional."
   },
   {
     "id": 190,
@@ -2863,7 +3243,9 @@ const bankSoal = [
       "D": "Ekosistem daratan (DAS) dan perairan pesisir-laut merupakan satu kesatuan hidrologis dan ekologis yang saling terhubung, sehingga kerusakan di darat langsung merusak produktivitas perikanan, terumbu karang, dan ketahanan pesisir",
       "E": "Integrasi tata ruang darat dan laut bertujuan menghapus batas antara zona lindung hutan dengan zona jalur pelayaran kapal tanker internasional"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Di negara kepulauan, daratan (Daerah Aliran Sungai) dan perairan pesisir-laut merupakan satu kesatuan ekosistem hidrologis yang saling memengaruhi. Kerusakan hutan, erosi, dan pencemaran limbah di daratan akan terbawa aliran sungai ke pesisir dan merusak terumbu karang, padang lamun, serta stok perikanan, sehingga tata ruang darat (RTRW) dan laut (RZWP3K) wajib disinergikan.",
+    "whyRight": "Di negara kepulauan, daratan (Daerah Aliran Sungai) dan perairan pesisir-laut merupakan satu kesatuan ekosistem hidrologis yang saling memengaruhi. Kerusakan hutan, erosi, dan pencemaran limbah di daratan akan terbawa aliran sungai ke pesisir dan merusak terumbu karang, padang lamun, serta stok perikanan, sehingga tata ruang darat (RTRW) dan laut (RZWP3K) wajib disinergikan."
   },
   {
     "id": 191,
@@ -2878,7 +3260,9 @@ const bankSoal = [
       "D": "Menjadikan seluruh pulau-pulau kecil terluar Indonesia sebagai zona bebas militer dan bebas hukum yang terbuka bagi ekspansi negara lain",
       "E": "Mengisolasi perekonomian Indonesia dari investasi infrastruktur konektivitas lintas negara di kawasan Samudra Hindia dan Pasifik"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Prakarsa Indonesia dalam ASEAN Outlook on the Indo-Pacific (AOIP) menegaskan posisi strategis Indonesia sebagai kekuatan penengah (middle power) yang menjaga sentralitas ASEAN, mencegah kawasan Indo-Pasifik terbelah oleh rivalitas blok kekuatan besar, serta mengarahkan kerja sama kawasan pada dialog inklusif, konektivitas, dan ekonomi biru.",
+    "whyRight": "Prakarsa Indonesia dalam ASEAN Outlook on the Indo-Pacific (AOIP) menegaskan posisi strategis Indonesia sebagai kekuatan penengah (middle power) yang menjaga sentralitas ASEAN, mencegah kawasan Indo-Pasifik terbelah oleh rivalitas blok kekuatan besar, serta mengarahkan kerja sama kawasan pada dialog inklusif, konektivitas, dan ekonomi biru."
   },
   {
     "id": 192,
@@ -2893,7 +3277,9 @@ const bankSoal = [
       "D": "Menghentikan seluruh pembangunan infrastruktur transportasi dan energi di luar Pulau Jawa agar seluruh anggaran terfokus pada pengeringan air laut",
       "E": "Meningkatkan pemompaan air tanah dalam secara besar-besaran di kawasan industri pesisir untuk membiayai pembangunan tanggul laut raksasa tanpa memperbaiki tata ruang"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Ancaman tenggelamnya pesisir utara Jawa akibat penurunan muka tanah (land subsidence) dan kenaikan muka air laut membutuhkan solusi jangka panjang yang menyeluruh: penghentian penyedotan air tanah dalam melalui penyediaan air bersih perpipaan, rehabilitasi sabuk hijau mangrove dan sistem pengendalian banjir terpadu, serta pengembangan kutub-kutub pertumbuhan baru di luar Pulau Jawa untuk mengurangi tekanan urbanisasi.",
+    "whyRight": "Ancaman tenggelamnya pesisir utara Jawa akibat penurunan muka tanah (land subsidence) dan kenaikan muka air laut membutuhkan solusi jangka panjang yang menyeluruh: penghentian penyedotan air tanah dalam melalui penyediaan air bersih perpipaan, rehabilitasi sabuk hijau mangrove dan sistem pengendalian banjir terpadu, serta pengembangan kutub-kutub pertumbuhan baru di luar Pulau Jawa untuk mengurangi tekanan urbanisasi."
   },
   {
     "id": 193,
@@ -2908,7 +3294,9 @@ const bankSoal = [
       "D": "Memblokir seluruh jaringan internet internasional dan melarang warga negara mengakses platform perdagangan global secara permanen",
       "E": "Menerapkan standar mutu dan keamanan produk impor secara ketat, mengenakan bea masuk serta pajak digital yang adil, serta memberikan insentif inovasi dan akselerasi ekspor bagi UMKM lokal"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Menghadapi arus perdagangan digital lintas batas (cross-border e-commerce), pemerintah perlu menjaga keseimbangan antara keterbukaan pasar dan perlindungan industri domestik dengan menerapkan standar mutu (SNI) dan keamanan produk impor secara ketat, mengenakan bea masuk serta pajak digital yang setara, serta memperkuat insentif inovasi dan ekspor bagi UMKM lokal.",
+    "whyRight": "Menghadapi arus perdagangan digital lintas batas (cross-border e-commerce), pemerintah perlu menjaga keseimbangan antara keterbukaan pasar dan perlindungan industri domestik dengan menerapkan standar mutu (SNI) dan keamanan produk impor secara ketat, mengenakan bea masuk serta pajak digital yang setara, serta memperkuat insentif inovasi dan ekspor bagi UMKM lokal."
   },
   {
     "id": 194,
@@ -2923,7 +3311,9 @@ const bankSoal = [
       "D": "Terlalu mudahnya pergerakan transportasi darat antarpulau sehingga tidak diperlukan pembangunan armada pelayaran maupun penerbangan perintis",
       "E": "Keseragaman mutlak kondisi iklim, budaya, dan sumber daya alam di seluruh pulau sehingga setiap daerah tidak perlu melakukan perdagangan antarpulau"
     },
-    "jawaban": "C"
+    "jawaban": "C",
+    "pembahasan": "Sebagai negara berbentuk kepulauan terpisah (fragmented) dengan bentang lebih dari 5.000 km, tantangan utama Indonesia adalah tingginya biaya logistik antarpulau, ketimpangan pembangunan wilayah, dan kerentanan perbatasan maritim. Strategi geopolitik yang tepat adalah penguatan sistem transportasi laut-udara terpadu, pemerataan pembangunan antarkawasan, dan penegakan Wawasan Nusantara.",
+    "whyRight": "Sebagai negara berbentuk kepulauan terpisah (fragmented) dengan bentang lebih dari 5.000 km, tantangan utama Indonesia adalah tingginya biaya logistik antarpulau, ketimpangan pembangunan wilayah, dan kerentanan perbatasan maritim. Strategi geopolitik yang tepat adalah penguatan sistem transportasi laut-udara terpadu, pemerataan pembangunan antarkawasan, dan penegakan Wawasan Nusantara."
   },
   {
     "id": 195,
@@ -2938,7 +3328,9 @@ const bankSoal = [
       "D": "Membuka jalur pelayaran kapal tanker pengangkut bahan kimia berbahaya melintasi zona inti terumbu karang demi memperpendek waktu tempuh pelayaran",
       "E": "Menghentikan seluruh riset kelautan internasional dan menutup akses data kesehatan terumbu karang dari komunitas ilmiah nasional"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Melalui kerja sama regional Coral Triangle Initiative dan kebijakan tata ruang laut nasional, kelestarian serta nilai ekonomi Segitiga Terumbu Karang dijaga dengan memperluas jejaring kawasan konservasi perairan yang dikelola efektif, mengembangkan ekowisata bahari berkelanjutan, memberantas penangkapan ikan destruktif lintas batas, dan memberdayakan masyarakat pesisir.",
+    "whyRight": "Melalui kerja sama regional Coral Triangle Initiative dan kebijakan tata ruang laut nasional, kelestarian serta nilai ekonomi Segitiga Terumbu Karang dijaga dengan memperluas jejaring kawasan konservasi perairan yang dikelola efektif, mengembangkan ekowisata bahari berkelanjutan, memberantas penangkapan ikan destruktif lintas batas, dan memberdayakan masyarakat pesisir."
   },
   {
     "id": 196,
@@ -2953,7 +3345,9 @@ const bankSoal = [
       "D": "Kewajiban transfer teknologi dan riset bersama, penyerapan serta peningkatan kapasitas tenaga kerja lokal, keterkaitan rantai pasok dengan industri domestik, dan kepatuhan ketat terhadap standar lingkungan berkelanjutan",
       "E": "Penghapusan kewajiban pembayaran royalti dan pajak daerah agar tingkat pengembalian modal investor tercapai dalam waktu kurang dari dua tahun"
     },
-    "jawaban": "D"
+    "jawaban": "D",
+    "pembahasan": "Kerja sama investasi hilirisasi mineral dan baterai kendaraan listrik akan memberikan dampak transformatif bagi ketahanan nasional apabila disertai syarat wajib transfer teknologi dan riset bersama, peningkatan kapasitas serta penyerapan tenaga kerja lokal, keterkaitan rantai pasok dengan industri domestik, dan kepatuhan ketat terhadap standar kelestarian lingkungan.",
+    "whyRight": "Kerja sama investasi hilirisasi mineral dan baterai kendaraan listrik akan memberikan dampak transformatif bagi ketahanan nasional apabila disertai syarat wajib transfer teknologi dan riset bersama, peningkatan kapasitas serta penyerapan tenaga kerja lokal, keterkaitan rantai pasok dengan industri domestik, dan kepatuhan ketat terhadap standar kelestarian lingkungan."
   },
   {
     "id": 197,
@@ -2968,7 +3362,9 @@ const bankSoal = [
       "D": "Menebang seluruh vegetasi di sekitar waduk dan sungai untuk mempermudah alat berat melakukan pengerukan sedimentasi setiap tahun",
       "E": "Restorasi ekosistem hulu DAS dan lahan gambut, penegakan sempadan sungai dan zona rawan longsor dalam RTRW, pembangunan infrastruktur hijau-abu-abu (sponge city), serta penguatan sistem peringatan dini berbasis komunitas"
     },
-    "jawaban": "E"
+    "jawaban": "E",
+    "pembahasan": "Mitigasi bencana hidrometeorologi (banjir bandang, longsor, kekeringan) menuntut integrasi tata ruang dan adaptasi iklim dari hulu ke hilir: restorasi hutan hulu DAS dan ekosistem gambut, penegakan batas sempadan sungai dan zona rawan longsor dalam RTRW, penerapan konsep kota spons (sponge city) yang memadukan infrastruktur hijau dan drainase, serta sistem peringatan dini berbasis komunitas.",
+    "whyRight": "Mitigasi bencana hidrometeorologi (banjir bandang, longsor, kekeringan) menuntut integrasi tata ruang dan adaptasi iklim dari hulu ke hilir: restorasi hutan hulu DAS dan ekosistem gambut, penegakan batas sempadan sungai dan zona rawan longsor dalam RTRW, penerapan konsep kota spons (sponge city) yang memadukan infrastruktur hijau dan drainase, serta sistem peringatan dini berbasis komunitas."
   },
   {
     "id": 198,
@@ -2983,7 +3379,9 @@ const bankSoal = [
       "D": "Menggantikan sepenuhnya kebutuhan terhadap kekuatan pertahanan maritim, ketahanan pangan, dan kemandirian teknologi nasional",
       "E": "Mendorong Indonesia untuk mencampuri urusan politik dalam negeri negara lain secara sepihak tanpa menghormati kedaulatan masing-masing negara"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Modal soft power Indonesia sebagai negara demokrasi kepulauan yang majemuk dan menjunjung toleransi dalam bingkai Bhinneka Tunggal Ika meningkatkan kredibilitas serta kepercayaan komunitas internasional terhadap Indonesia sebagai mediator konflik kawasan, mitra strategis kerja sama Selatan-Selatan, dan teladan harmoni sosial global.",
+    "whyRight": "Modal soft power Indonesia sebagai negara demokrasi kepulauan yang majemuk dan menjunjung toleransi dalam bingkai Bhinneka Tunggal Ika meningkatkan kredibilitas serta kepercayaan komunitas internasional terhadap Indonesia sebagai mediator konflik kawasan, mitra strategis kerja sama Selatan-Selatan, dan teladan harmoni sosial global."
   },
   {
     "id": 199,
@@ -2998,7 +3396,9 @@ const bankSoal = [
       "D": "Menghentikan pembangunan pembangkit listrik energi terbarukan di pulau-pulau kecil Indonesia karena seluruh kebutuhan listrik diimpor dari negara tetangga",
       "E": "Menguras seluruh cadangan energi domestik untuk dijual ke luar negeri sementara wilayah pedalaman Indonesia sendiri masih mengalami pemadaman listrik bergilir"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Keterlibatan Indonesia dalam integrasi jaringan energi regional seperti ASEAN Power Grid memberikan peluang strategis untuk mengekspor surplus energi baru terbarukan (seperti pembangkit listrik tenaga air dan surya) dari wilayah kaya potensi alam, sekaligus memperkuat keandalan pasokan energi dan stabilitas kerja sama kawasan Asia Tenggara.",
+    "whyRight": "Keterlibatan Indonesia dalam integrasi jaringan energi regional seperti ASEAN Power Grid memberikan peluang strategis untuk mengekspor surplus energi baru terbarukan (seperti pembangkit listrik tenaga air dan surya) dari wilayah kaya potensi alam, sekaligus memperkuat keandalan pasokan energi dan stabilitas kerja sama kawasan Asia Tenggara."
   },
   {
     "id": 200,
@@ -3013,7 +3413,9 @@ const bankSoal = [
       "D": "Penutupan seluruh akses perdagangan dan kerja sama teknologi internasional agar Indonesia berkembang secara terisolasi tanpa pengaruh dinamika global",
       "E": "Penyerahan seluruh pengelolaan tata ruang kota dan desa kepada algoritma kecerdasan buatan tanpa melibatkan partisipasi masyarakat lokal maupun nilai kearifan budaya"
     },
-    "jawaban": "B"
+    "jawaban": "B",
+    "pembahasan": "Integrasi Bab 1, Bab 2, dan Bab 3 merumuskan visi pembangunan wilayah Indonesia menuju Indonesia Emas 2045 secara utuh: mewujudkan tata ruang kepulauan yang berkeadilan dan tangguh bencana untuk kebahagiaan warga (Bab 1), memanfaatkan teknologi Revolusi Industri 4.0 yang berpusat pada manusia/Masyarakat 5.0 (Bab 2), serta memperkuat kemandirian ekonomi biru-hijau dan kedaulatan wilayah dalam kerja sama global (Bab 3).",
+    "whyRight": "Integrasi Bab 1, Bab 2, dan Bab 3 merumuskan visi pembangunan wilayah Indonesia menuju Indonesia Emas 2045 secara utuh: mewujudkan tata ruang kepulauan yang berkeadilan dan tangguh bencana untuk kebahagiaan warga (Bab 1), memanfaatkan teknologi Revolusi Industri 4.0 yang berpusat pada manusia/Masyarakat 5.0 (Bab 2), serta memperkuat kemandirian ekonomi biru-hijau dan kedaulatan wilayah dalam kerja sama global (Bab 3)."
   }
 ];
 
