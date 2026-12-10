@@ -1342,8 +1342,8 @@
             Menyiapkan slot terpisah untuk <code>data-tkj-rbj.js</code>, <code>data-tkj-server.js</code>, dan <code>data-tkj-pkkwu.js</code> serta papan peringkat khusus per sub-menu TKJ.
           </li>
           <li>
-            <strong>5. Aktivasi Mata Pelajaran Ekonomi &amp; Slot Bank Soal Eksternal</strong>
-            Menu <strong>Ekonomi</strong> kini aktif lengkap dengan <strong>Kisi-Kisi Resmi Ujian</strong> (Konsep Dasar Ilmu Ekonomi, Lembaga Keuangan Perbankan, dan Ketenagakerjaan) serta slot impor otomatis bank soal melalui file <code>data-ekonomi.js</code>.
+            <strong>5. Aktivasi Mata Pelajaran Ekonomi &amp; Bahasa Jawa</strong>
+            Menu <strong>Ekonomi</strong> (<code>data-ekonomi.js</code>) dan <strong>Bahasa Jawa</strong> (<code>data-bahasajawa.js</code>) kini aktif bersamaan lengkap dengan <strong>Kisi-Kisi Resmi Ujian</strong> serta <strong>Latihan Soal Tryout</strong>.
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -1387,6 +1387,7 @@
       ekonomi: [],
       geografi: [],
       kewirausahaan: [],
+      bahasajawa: [],
       tkj_rbj: [],
       tkj_asj: [],
       tkj_pkkwu: []
@@ -1404,6 +1405,7 @@
       { key: "ekonomi", path: "./data-ekonomi.js", exportKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi", "default"], windowKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi"] },
       { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] },
       { key: "kewirausahaan", path: "./data-kewirausahaan.js", exportKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan", "default"], windowKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan"] },
+      { key: "bahasajawa", path: "./data-bahasajawa.js", exportKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa", "default"], windowKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa"] },
       { key: "tkj_rbj", path: "./data-tkj-rbj.js", exportKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ", "default"], windowKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ"] },
       { key: "tkj_asj", path: "./data-tkj-server.js", exportKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer", "default"], windowKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer"] },
       { key: "tkj_pkkwu", path: "./data-tkj-pkkwu.js", exportKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU", "default"], windowKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU"] }
@@ -1508,7 +1510,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "tkj"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
     let activeTkjKisiTab = "rbj";
     let activeTkjQuizTrack = "tkj_konsentrasi"; // 'tkj_konsentrasi' | 'tkj_pkkwu'
 
@@ -1701,7 +1703,7 @@
     };
 
     const APP_VERSION = "2.6 Alpha";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v26_alpha_ekonomi";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v26_alpha_ekonomi_bahasajawa";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2556,6 +2558,89 @@
       }
     ];
 
+    const KISI_BAHASAJAWA_DATA = [
+      {
+        title: "1. Aksara Jawa (Nulis Jawa)",
+        badge: "Materi 1",
+        overview: "Menguasai kaidah penulisan dan pembacaan aksara Jawa tradisional maupun perangkat pelengkap tata tulis Jawa.",
+        subpoints: [
+          "<strong>Aksara Dasar &amp; Pelengkap:</strong> Aksara Nglegena (Carakan 20 aksara), Sandhangan (swara, panyigeg wanda, wyanjana), dan Pasangan aksara Jawa.",
+          "<strong>Aksara Khusus &amp; Bilangan:</strong> Penggunaan Aksara Murda, Aksara Swara, Aksara Rekan, serta penulisan Angka Jawa dalam kalimat."
+        ]
+      },
+      {
+        title: "2. Pewayangan: Pandawa Lima dan Punakawan",
+        badge: "Materi 2",
+        overview: "Memahami tokoh-tokoh sentral pewayangan Jawa beserta nilai kepemimpinan, kesetiaan, dan kebijaksanaan lokal.",
+        subpoints: [
+          "<strong>Pandawa Lima:</strong> Silsilah keluarga Pandawa, nama lain (<em>dasanama</em>), senjata/pusaka andalan, wilayah <em>kasatriyan</em>, dan watak masing-masing tokoh (Puntadewa, Werkudara, Janaka, Nakula, Sadewa).",
+          "<strong>Punakawan:</strong> Filosofi hidup dan karakter khas tokoh Punakawan (Semar, Gareng, Petruk, Bagong) sebagai pamomong para kesatria."
+        ]
+      },
+      {
+        title: "3. Tembang Macapat",
+        badge: "Materi 3",
+        overview: "Menganalisis struktur aturan metrum tradisional, karakter rasa, serta ajaran moral dalam karya sastra piwulang Jawa.",
+        subpoints: [
+          "<strong>Pengertian &amp; Paugeran:</strong> Ketentuan baku <em>guru gatra</em> (jumlah baris), <em>guru wilangan</em> (jumlah suku kata), dan <em>guru lagu</em> (bunyi vokal akhir baris).",
+          "<strong>Watak &amp; Makna Filosofis:</strong> Karakteristik dan makna filosofis 11 tembang macapat (perjalanan hidup manusia) termasuk kajian <em>Serat Wedhatama</em> dan <em>Serat Tripama</em>."
+        ]
+      },
+      {
+        title: "4. Geguritan (Puisi Jawa Modern)",
+        badge: "Materi 4",
+        overview: "Memahami bentuk puisi berbahasa Jawa, struktur pembangun karya sastra, serta teknik penyajian lisan yang ekspresif.",
+        subpoints: [
+          "<strong>Pengertian &amp; Ragam Gagrag:</strong> Perbedaan ciri antara geguritan <em>gagrag lawas</em> (terikat aturan lama) dan <em>gagrag anyar</em> (puisi bebas modern).",
+          "<strong>Unsur Pembangun &amp; Teknik Membaca (4W):</strong> Analisis unsur intrinsik dan ekstrinsik serta penerapan 4W (<em>Wicara, Wirama, Wirasa, Wiraga</em>) saat membacakan geguritan."
+        ]
+      },
+      {
+        title: "5. Cerita Rakyat (Cerita Legendha)",
+        badge: "Materi 5",
+        overview: "Menelaah ragam prosa rakyat Nusantara/Jawa yang berkembang secara lisan dan nilai-nilai kearifan di dalamnya.",
+        subpoints: [
+          "<strong>Pengertian &amp; Klasifikasi:</strong> Membedakan jenis cerita rakyat meliputi <em>mite</em>, <em>legendha</em> (asal-usul tempat/peristiwa), <em>sage</em>, dan <em>fabel</em>.",
+          "<strong>Unsur Intrinsik &amp; Nilai Moral:</strong> Mengidentifikasi tema, alur, tokoh, latar, sudut pandang, serta pesan moral dalam cerita legendha."
+        ]
+      },
+      {
+        title: "6. Unggah-Ungguh Basa Jawa",
+        badge: "Materi 6",
+        overview: "Menerapkan kesantunan berbahasa Jawa sesuai kedudukan, usia, dan keakraban antara penutur dan mitra tutur.",
+        subpoints: [
+          "<strong>Tingkatan Tutur Bahasa:</strong> Penggunaan ragam <em>Ngoko Lugu</em>, <em>Ngoko Alus</em>, <em>Krama Lugu</em>, dan <em>Krama Alus</em> secara tepat.",
+          "<strong>Penerapan Kosakata:</strong> Ketepatan pemakaian leksikon <em>krama inggil</em> (menghormati orang lain) dan <em>krama andhap</em> (merendahkan diri sendiri)."
+        ]
+      },
+      {
+        title: "7. Kawruh Kagunan Basa (Ungkapan Tradisional)",
+        badge: "Materi 7",
+        overview: "Memahami kekayaan gaya bahasa dan ungkapan tradisional Jawa yang sarat makna kiasan maupun permainan bunyi.",
+        subpoints: [
+          "<strong>Perbedaan &amp; Contoh Ungkapan:</strong> Membedakan arti dan contoh <em>Paribasan</em>, <em>Bebasan</em>, <em>Saloka</em>, <em>Wangsalan</em> (teka-teki bersajak), serta <em>Parikan</em> (pantun Jawa)."
+        ]
+      },
+      {
+        title: "8. Teks Pawarta dan Artikel Budaya Jawa",
+        badge: "Materi 8",
+        overview: "Menganalisis informasi jurnalistik berbahasa Jawa dan mengenal simbol-simbol artefak budaya tradisional Jawa.",
+        subpoints: [
+          "<strong>Teks Pawarta:</strong> Struktur dan kelengkapan unsur berita berdasarkan formula <em>5W+1H / Adiksimba</em> (Apa, Sapa, Kapan, Ing Ngendi, Geneya, Kepriye).",
+          "<strong>Wawasan Budaya Jawa:</strong> Pemahaman makna filosofis dan bagian-bagian <em>Busana Adat Jawa</em> serta arsitektur <em>Rumah Adat Joglo</em>."
+        ]
+      },
+      {
+        title: "9. Sesorah (Pidato Bahasa Jawa)",
+        badge: "Materi 9",
+        overview: "Menguasai sistematika penyusunan naskah pidato resmi berbahasa Jawa dan etika penyampaian di depan umum.",
+        subpoints: [
+          "<strong>Struktur &amp; Metode Sesorah:</strong> Urutan bagian teks sesorah (<em>salam pambuka, purwaka, surasa basa, dudutan, pangarep-arep, wasana basa, salam panutup</em>) serta metode berpidato (naskah, apalan, ekstemporan, impromptu).",
+          "<strong>Sikap Pembicara (Subasita):</strong> Penerapan tata krama, olah vokal, gestur, dan penampilan (<em>subasita</em>) yang santun saat berpidato."
+        ]
+      }
+    ];
+
     window.renderKisiKisiContent = function() {
       const titleEl = document.getElementById("kisiHeaderTitle");
       const listEl = document.getElementById("kisiContentList");
@@ -2612,6 +2697,9 @@
       } else if (currentSubject === "geografi") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
+      } else if (currentSubject === "bahasajawa") {
+        titleEl.textContent = "KISI-KISI RESMI UJIAN • BAHASA JAWA";
+        renderGroupedKisi(listEl, KISI_BAHASAJAWA_DATA, false);
       } else if (currentSubject === "kewirausahaan") {
         titleEl.textContent = "KISI-KISI BERDASARKAN BUKU PKWU XII";
         renderGroupedKisi(listEl, KISI_KEWIRAUSAHAAN_DATA, false);
@@ -3382,6 +3470,10 @@
       }
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi" && Array.isArray(window.bankSoalEkonomiXII)) {
         rawBank = window.bankSoalEkonomiXII;
+        LOADED_BANKS[subjectKey] = rawBank;
+      }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa" && Array.isArray(window.bankSoalBahasaJawaXII)) {
+        rawBank = window.bankSoalBahasaJawaXII;
         LOADED_BANKS[subjectKey] = rawBank;
       }
       if (!Array.isArray(rawBank)) return null;
@@ -4346,4 +4438,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-                                          </html>
+  </html>
