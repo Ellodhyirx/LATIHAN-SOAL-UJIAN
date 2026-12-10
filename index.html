@@ -1341,6 +1341,10 @@
             <strong>4. Tiga Slot Bank Soal Eksternal TKJ</strong>
             Menyiapkan slot terpisah untuk <code>data-tkj-rbj.js</code>, <code>data-tkj-server.js</code>, dan <code>data-tkj-pkkwu.js</code> serta papan peringkat khusus per sub-menu TKJ.
           </li>
+          <li>
+            <strong>5. Aktivasi Mata Pelajaran Ekonomi &amp; Slot Bank Soal Eksternal</strong>
+            Menu <strong>Ekonomi</strong> kini aktif lengkap dengan <strong>Kisi-Kisi Resmi Ujian</strong> (Konsep Dasar Ilmu Ekonomi, Lembaga Keuangan Perbankan, dan Ketenagakerjaan) serta slot impor otomatis bank soal melalui file <code>data-ekonomi.js</code>.
+          </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
       </div>
@@ -1380,6 +1384,7 @@
       pancasila: [],
       informatika: [],
       sosiologi: [],
+      ekonomi: [],
       geografi: [],
       kewirausahaan: [],
       tkj_rbj: [],
@@ -1396,6 +1401,7 @@
       { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"], windowKeys: ["FULL_BANK_PANCASILA"] },
       { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"], windowKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika"] },
       { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] },
+      { key: "ekonomi", path: "./data-ekonomi.js", exportKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi", "default"], windowKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi"] },
       { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] },
       { key: "kewirausahaan", path: "./data-kewirausahaan.js", exportKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan", "default"], windowKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan"] },
       { key: "tkj_rbj", path: "./data-tkj-rbj.js", exportKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ", "default"], windowKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ"] },
@@ -1502,7 +1508,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "geografi", "kewirausahaan", "tkj"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "tkj"]);
     let activeTkjKisiTab = "rbj";
     let activeTkjQuizTrack = "tkj_konsentrasi"; // 'tkj_konsentrasi' | 'tkj_pkkwu'
 
@@ -1695,7 +1701,7 @@
     };
 
     const APP_VERSION = "2.6 Alpha";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v26_alpha_tkj";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v26_alpha_ekonomi";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2507,6 +2513,49 @@
       }
     ];
 
+    const KISI_EKONOMI_DATA = [
+      {
+        title: "1. Konsep Dasar Ilmu Ekonomi",
+        badge: "Bab I • Konsep Dasar, Kelangkaan, Biaya Peluang & Sistem Ekonomi",
+        overview: "Memahami hakikat dan pembagian ilmu ekonomi, akar masalah kelangkaan (scarcity), penyusunan skala prioritas, penghitungan biaya peluang (opportunity cost), penerapan prinsip ekonomi, serta perbandingan berbagai sistem ekonomi.",
+        subpoints: [
+          "<strong>Pengertian &amp; Pembagian Ilmu Ekonomi:</strong> Definisi ilmu ekonomi sebagai studi pengelolaan sumber daya terbatas untuk memenuhi kebutuhan tidak terbatas; pembagian <em>ekonomi deskriptif</em>, <em>teori ekonomi</em> (ekonomi mikro &amp; ekonomi makro), <em>ekonomi terapan</em>, serta prinsip dasar ekonomi syariah.",
+          "<strong>Kelangkaan (<em>Scarcity</em>) &amp; Kebutuhan Manusia:</strong> Faktor penyebab kelangkaan sumber daya alam, tenaga kerja, modal, dan kewirausahaan; penyusunan skala prioritas kebutuhan; klasifikasi kebutuhan berdasarkan intensitas (primer, sekunder, tersier), waktu, sifat, dan subjek; serta jenis alat pemuas kebutuhan (barang bebas, ekonomi, illith, substitusi, dan komplementer).",
+          "<strong>Biaya Peluang (<em>Opportunity Cost</em>) &amp; Prinsip Ekonomi:</strong> Konsep dan penghitungan biaya peluang dari pilihan terbaik yang dikorbankan saat mengambil keputusan ekonomi; motif ekonomi intrinsik dan ekstrinsik; serta penerapan prinsip ekonomi dalam kegiatan konsumsi, produksi, dan distribusi.",
+          "<strong>Masalah Pokok Ekonomi &amp; Sistem Ekonomi:</strong> Perbedaan masalah pokok ekonomi klasik (produksi, distribusi, konsumsi) dan modern (<em>What, How, For Whom</em>), serta perbandingan mekanisme, kelebihan, dan kelemahan sistem ekonomi tradisional, komando/terpusat, pasar/liberal, campuran, dan sistem ekonomi Pancasila."
+        ]
+      },
+      {
+        title: "2. Lembaga Keuangan Perbankan (dan Jasa Keuangan)",
+        badge: "Bab II • Bank Sentral, Bank Umum, BPR, OJK & Fintech",
+        overview: "Menganalisis peran strategis Bank Indonesia sebagai bank sentral, fungsi intermediasi bank umum dan BPR, serta wewenang Otoritas Jasa Keuangan (OJK) dalam mengawasi sektor perbankan maupun inovasi keuangan digital (fintech).",
+        subpoints: [
+          "<strong>Bank Sentral (Bank Indonesia):</strong> Pengertian, tujuan tunggal menjaga dan memelihara kestabilan nilai rupiah, tiga pilar tugas utama (menetapkan dan melaksanakan kebijakan moneter, mengatur dan menjaga kelancaran sistem pembayaran termasuk digitalisasi QRIS/BI-FAST, serta menjaga stabilitas sistem keuangan), dan instrumen kebijakan moneter (operasi pasar terbuka, politik diskonto, cadangan wajib minimum/GWM, imbauan moral).",
+          "<strong>Perbankan Umum &amp; Bank Perkreditan Rakyat (BPR):</strong> Fungsi bank sebagai lembaga intermediasi keuangan (<em>agent of trust, agent of development, agent of services</em>), perbedaan kegiatan usaha Bank Umum (Konvensional &amp; Syariah) dengan BPR, serta produk penghimpunan dana (giro, tabungan, deposito) dan penyaluran dana (kredit/pembiayaan).",
+          "<strong>Otoritas Jasa Keuangan (OJK) &amp; Inovasi Keuangan Digital (<em>Fintech</em>):</strong> Tujuan, fungsi, tugas, dan wewenang OJK dalam mengatur serta mengawasi sektor perbankan, pasar modal, Industri Keuangan Non-Bank (IKNB), dan layanan <em>fintech</em> (<em>crowdfunding, microfinancing, peer-to-peer lending</em> / P2P lending) guna melindungi konsumen dari pinjaman daring ilegal."
+        ]
+      },
+      {
+        title: "3. Ketenagakerjaan",
+        badge: "Bab III • Angkatan Kerja, Peningkatan SDM, Sistem Upah & Pengangguran",
+        overview: "Mengkaji struktur penduduk usia kerja dan angkatan kerja, strategi peningkatan kualitas sumber daya manusia, mekanisme sistem pengupahan, serta analisis jenis, dampak, dan solusi mengatasi pengangguran.",
+        subpoints: [
+          "<strong>Konsep &amp; Klasifikasi Ketenagakerjaan:</strong> Perbedaan penduduk usia kerja, angkatan kerja (<em>labor force</em>), bukan angkatan kerja, kesempatan kerja (<em>demand for labor</em>), tingkat partisipasi angkatan kerja (TPAK), serta klasifikasi tenaga kerja terdidik, terlatih, dan tidak terdidik/tidak terlatih.",
+          "<strong>Upaya Peningkatan Kualitas SDM &amp; Sistem Upah:</strong> Peran pendidikan formal, pelatihan kerja/vokasi/magang, pemeliharaan kesehatan, dan iklim investasi dalam meningkatkan produktivitas tenaga kerja; sistem pemberian upah (upah menurut waktu, satuan/hasil, borongan, bonus/mitra usaha); serta mekanisme penetapan Upah Minimum Provinsi/Kabupaten (UMP/UMK).",
+          "<strong>Masalah Ketenagakerjaan &amp; Pengangguran:</strong> Klasifikasi pengangguran berdasarkan penyebabnya (friksional, struktural, siklikal/konjungtur, musiman, teknologi) dan berdasarkan lama waktu kerja (pengangguran terbuka, setengah menganggur, pengangguran terselubung), dampak pengangguran terhadap pendapatan nasional serta stabilitas sosial-ekonomi, dan strategi pemerintah mengatasinya (proyek padat karya, pembinaan UMKM/kewirausahaan, serta perluasan investasi)."
+        ]
+      },
+      {
+        title: "4. Struktur Latihan Soal & Impor Bank Soal Eksternal",
+        badge: "Paket 30, 40 & 50 Soal • File Eksternal data-ekonomi.js",
+        overview: "Acuan kesiapan modul latihan soal Ekonomi pada aplikasi LATIHAN SOAL UJIAN (v2.6 Alpha) dengan dukungan pemuatan bank soal eksternal secara otomatis.",
+        subpoints: [
+          "<strong>Paket Evaluasi Berjenjang:</strong> Tersedia pilihan paket latihan 30 soal, 40 soal, dan 50 soal Pilihan Ganda dengan fitur pengacakan soal, pembahasan jawaban, serta filter tingkat kesulitan otomatis apabila bank soal memiliki tag kesulitan.",
+          "<strong>Koneksi File Bank Soal Eksternal:</strong> Aplikasi secara otomatis membaca file <code>data-ekonomi.js</code> di direktori yang sama (mendukung format export <code>FULL_BANK_EKONOMI</code>, <code>bankSoalEkonomiXII</code>, <code>bankSoalEkonomi</code>, atau <code>default</code>)."
+        ]
+      }
+    ];
+
     window.renderKisiKisiContent = function() {
       const titleEl = document.getElementById("kisiHeaderTitle");
       const listEl = document.getElementById("kisiContentList");
@@ -2557,6 +2606,9 @@
       } else if (currentSubject === "sosiologi") {
         titleEl.textContent = "KISI-KISI SAS SOSIOLOGI KELAS XII (PAKET C)";
         renderGroupedKisi(listEl, KISI_SOSIOLOGI_DATA, false);
+      } else if (currentSubject === "ekonomi") {
+        titleEl.textContent = "KISI-KISI UJIAN MATA PELAJARAN EKONOMI";
+        renderGroupedKisi(listEl, KISI_EKONOMI_DATA, false);
       } else if (currentSubject === "geografi") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
@@ -3326,6 +3378,10 @@
       let rawBank = LOADED_BANKS[subjectKey];
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi" && Array.isArray(window.bankSoalSosiologiXII)) {
         rawBank = window.bankSoalSosiologiXII;
+        LOADED_BANKS[subjectKey] = rawBank;
+      }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi" && Array.isArray(window.bankSoalEkonomiXII)) {
+        rawBank = window.bankSoalEkonomiXII;
         LOADED_BANKS[subjectKey] = rawBank;
       }
       if (!Array.isArray(rawBank)) return null;
@@ -4290,4 +4346,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-                </html>
+                                          </html>
