@@ -1326,6 +1326,10 @@
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
+            <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran Sejarah</strong>
+            Menu <strong>Sejarah</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS Sejarah Kelas XII dari Pengantar Konsep Sejarah hingga Demokrasi Liberal 1950–1959) serta <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-sejarah.js</code>.
+          </li>
+          <li>
             <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran Seni Budaya</strong>
             Menu <strong>Seni Budaya</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (50 indikator ASAS Ganjil Kelas XII dalam 4 cabang seni: Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater) serta <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-senibudaya.js</code>.
           </li>
@@ -1386,6 +1390,7 @@
       paibp: [],
       matematika: [],
       pancasila: [],
+      sejarah: [],
       informatika: [],
       sosiologi: [],
       ekonomi: [],
@@ -1405,6 +1410,7 @@
       { key: "paibp", path: "./data-paibp.js", exportKeys: ["FULL_BANK_PAIBP", "default"], windowKeys: ["FULL_BANK_PAIBP"] },
       { key: "matematika", path: "./data-matematika.js", exportKeys: ["FULL_BANK_MATEMATIKA", "default"], windowKeys: ["FULL_BANK_MATEMATIKA"] },
       { key: "pancasila", path: "./data-pancasila.js", exportKeys: ["FULL_BANK_PANCASILA", "default"], windowKeys: ["FULL_BANK_PANCASILA"] },
+      { key: "sejarah", path: "./data-sejarah.js", exportKeys: ["FULL_BANK_SEJARAH", "bankSoalSejarahXII", "bankSoalSejarah", "default"], windowKeys: ["FULL_BANK_SEJARAH", "bankSoalSejarahXII", "bankSoalSejarah"] },
       { key: "informatika", path: "./data-informatika.js", exportKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika", "default"], windowKeys: ["FULL_BANK_INFORMATIKA", "bankSoalInformatika"] },
       { key: "sosiologi", path: "./data-sosiologi.js", exportKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi", "default"], windowKeys: ["FULL_BANK_SOSIOLOGI", "bankSoalSosiologiXII", "bankSoalSosiologi"] },
       { key: "ekonomi", path: "./data-ekonomi.js", exportKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi", "default"], windowKeys: ["FULL_BANK_EKONOMI", "bankSoalEkonomiXII", "bankSoalEkonomi"] },
@@ -1560,7 +1566,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "senibudaya", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "sejarah", "senibudaya", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
     let activeTkjKisiTab = "rbj";
     let activeTkjQuizTrack = "tkj_konsentrasi"; // 'tkj_konsentrasi' | 'tkj_pkkwu'
 
@@ -1753,7 +1759,7 @@
     };
 
     const APP_VERSION = "v3gamma";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v3gamma_senibudaya";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v3gamma_sejarah";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2657,6 +2663,68 @@
       }
     ];
 
+    const KISI_SEJARAH_DATA = [
+      {
+        title: "1. Pengantar & Konsep Dasar Sejarah",
+        badge: "Materi 1 • Sedang 70% • Sulit 30%",
+        overview: "Memahami hakikat sejarah sebagai peristiwa, kisah, ilmu, dan seni beserta dimensi manusia, ruang, waktu, serta dinamika perubahan dan keberlanjutan.",
+        subpoints: [
+          "<strong>Sejarah sebagai Peristiwa, Kisah, Ilmu, dan Seni:</strong> Perbedaan sifat objektif dan unik peristiwa masa lalu (<em>einmalig</em>), rekonstruksi narasi sejarawan berdasarkan kritik dan sudut pandang sumber, metode penelitian ilmiah yang empiris-verifikatif, serta gaya penyajian historis yang estetis.",
+          "<strong>Unsur Manusia, Ruang, dan Waktu:</strong> Keterkaitan antara manusia sebagai pelaku dan penggerak peristiwa, ruang (dimensi spasial) sebagai lokasi terjadinya peristiwa, serta waktu (dimensi temporal) yang meliputi kronologi, periodisasi, dan anakronisme.",
+          "<strong>Perkembangan, Kesinambungan, dan Pengulangan:</strong> Analisis dinamika masyarakat dari bentuk sederhana ke kompleks, pewarisan tradisi/institusi lintas zaman, serta pola peristiwa serupa yang berulang pada kurun waktu berbeda."
+        ]
+      },
+      {
+        title: "2. Kehidupan Masa Praaksara di Indonesia",
+        badge: "Materi 2 • Sedang 70% • Sulit 30%",
+        overview: "Mengkaji proses pembentukan kepulauan Nusantara, karakteristik manusia purba, migrasi nenek moyang, serta evolusi corak kehidupan dan teknologi praaksara.",
+        subpoints: [
+          "<strong>Pembentukan Kepulauan Indonesia &amp; Manusia Purba:</strong> Proses geologis terbentuknya Paparan Sunda, Paparan Sahul, dan jalur cincin api, serta ciri fisik dan lokasi penemuan manusia purba di Indonesia (<em>Meganthropus paleojavanicus</em>, <em>Pithecanthropus erectus</em>, dan <em>Homo sapiens</em>).",
+          "<strong>Asal-Usul Nenek Moyang Bangsa Indonesia:</strong> Teori migrasi serta persebaran jalur dan kebudayaan ras Proto Melayu, Deutero Melayu, dan Melanesoid ke kepulauan Nusantara.",
+          "<strong>Corak Kehidupan, Budaya &amp; Teknologi Praaksara:</strong> Perkembangan pola hunian dan mata pencaharian dari masa berburu dan mengumpulkan makanan (<em>food gathering</em>), bercocok tanam (<em>food producing</em>), hingga masa perundagian, disertai hasil kebudayaan batu (Paleolitikum, Mesolitikum, Neolitikum, Megalitikum) dan logam."
+        ]
+      },
+      {
+        title: "3. Masa Hindu-Buddha di Indonesia",
+        badge: "Materi 3 • Sedang 70% • Sulit 30%",
+        overview: "Menganalisis teori masuknya pengaruh kebudayaan India ke Nusantara serta kejayaan dan warisan peradaban kerajaan-kerajaan Hindu-Buddha.",
+        subpoints: [
+          "<strong>Jalur Masuk Pengaruh Hindu-Buddha:</strong> Evaluasi teori masuk dan berkembangnya agama serta kebudayaan Hindu-Buddha di Nusantara (Teori Brahmana, Ksatria, Waisya, dan Arus Balik) melalui jaringan pelayaran dan perdagangan maritim.",
+          "<strong>Perkembangan Kerajaan-Kerajaan Hindu-Buddha:</strong> Kehidupan politik, kemaritiman, agraris, serta warisan prasasti dan karya sastra dari Kerajaan Kutai, Tarumanegara, Sriwijaya, Mataram Kuno, Kediri, Singhasari, hingga Majapahit."
+        ]
+      },
+      {
+        title: "4. Kolonialisme dan Imperialisme Barat",
+        badge: "Materi 4 • Sedang 70% • Sulit 30%",
+        overview: "Mengkaji latar belakang penjelajahan samudra bangsa Eropa, perubahan kebijakan kolonial dari era VOC hingga Politik Etis, serta perlawanan rakyat Nusantara.",
+        subpoints: [
+          "<strong>Semboyan 3G, Jalur Rempah &amp; Kedatangan Bangsa Barat:</strong> Faktor pendorong penjelajahan samudra (<em>Gold, Gospel, Glory</em>), jatuhnya Konstantinopel, perkembangan teknologi navigasi, serta ekspedisi Portugis, Spanyol, Belanda, dan Inggris ke Nusantara.",
+          "<strong>Kebijakan Kolonial (VOC hingga Politik Etis):</strong> Hak oktroi dan praktik monopoli VOC, pemerintahan pertahanan Herman Willem Daendels, sistem sewa tanah (<em>landrent</em>) Thomas Stamford Raffles, Sistem Tanam Paksa (<em>Cultuurstelsel</em>) Van den Bosch, Politik Pintu Terbuka (Liberal), serta pelaksanaan Trilogi Van Deventer (Politik Etis: irigasi, edukasi, emigrasi).",
+          "<strong>Perlawanan Rakyat Terhadap Kolonialisme:</strong> Strategi dan dinamika perlawanan kedaerahan terhadap kekuasaan kolonial (seperti Perang Diponegoro, Perang Padri, Perang Aceh, Perang Bali, dan perlawanan di Maluku) serta dampaknya bagi kehidupan sosial-politik."
+        ]
+      },
+      {
+        title: "5. Masa Pendudukan Jepang",
+        badge: "Materi 5 • Sedang 70% • Sulit 30%",
+        overview: "Menganalisis peralihan kekuasaan ke tangan militer Jepang, mobilisasi organisasi dan ekonomi perang, hingga gerakan perjuangan menuju kemerdekaan.",
+        subpoints: [
+          "<strong>Pergantian Kekuasaan Belanda &amp; Propaganda Jepang:</strong> Penyerahan tanpa syarat Belanda melalui Kapitulasi Kalijati (Maret 1942) serta strategi propaganda Gerakan 3A dan semboyan 'Saudara Tua' untuk meraih dukungan rakyat Indonesia.",
+          "<strong>Organisasi Bentukan Jepang, Romusha &amp; Dampak Sosial-Ekonomi:</strong> Pembentukan organisasi sosial-politik (Putera, Jawa Hokokai, Fujinkai) dan organisasi semi-militer/militer (Seinendan, Keibodan, PETA, Heiho), serta dampak pengerahan tenaga kerja paksa (<em>romusha</em>) dan eksploitasi sumber daya ekonomi.",
+          "<strong>Gerakan Bawah Tanah &amp; Persiapan Kemerdekaan:</strong> Perjuangan bawah tanah kelompok Sutan Sjahrir, Amir Sjarifuddin, dan golongan pemuda, pembentukan BPUPKI dan PPKI, hingga peristiwa Rengasdengklok dan Proklamasi Kemerdekaan 17 Agustus 1945."
+        ]
+      },
+      {
+        title: "6. Masa Demokrasi Liberal / Parlementer (1950–1959)",
+        badge: "Materi 6 • Sedang 70% • Sulit 30%",
+        overview: "Mengkaji dinamika politik pemerintahan parlementer di bawah UUDS 1950, pelaksanaan Pemilu 1955, krisis konstitusional, kebijakan ekonomi nasional, serta diplomasi KAA.",
+        subpoints: [
+          "<strong>Sistem Parlementer &amp; Pergantian Kabinet:</strong> Kembalinya RIS ke bentuk NKRI melalui Mosi Integral Natsir (17 Agustus 1950), penerapan UUDS 1950 dengan sistem multipartai, serta instabilitas dan jatuh bangunnya tujuh kabinet (Natsir, Sukiman, Wilopo, Ali Sastroamidjojo I, Burhanuddin Harahap, Ali Sastroamidjojo II, dan Djuanda).",
+          "<strong>Pelaksanaan Pemilu 1955 &amp; Dinamika Konstituante:</strong> Penyelenggaraan Pemilu pertama tahun 1955 untuk memilih anggota DPR dan Dewan Konstituante (memunculkan empat besar: PNI, Masyumi, NU, PKI), perdebatan dasar negara yang berujung kebuntuan sidang Konstituante, gejolak daerah (DI/TII, PRRI/Permesta), hingga Dekrit Presiden 5 Juli 1959.",
+          "<strong>Kondisi Ekonomi-Keuangan &amp; Diplomasi:</strong> Kebijakan penanggulangan krisis ekonomi seperti Gunting Syafruddin, Gerakan Benteng, Rencana Pembangunan Lima Tahun (RPLT), nasionalisasi perusahaan Belanda (UU No. 86 Tahun 1958 termasuk pembentukan Bank Indonesia dari <em>De Javasche Bank</em>), serta keberhasilan penyelenggaraan Konferensi Asia-Afrika (KAA) Bandung 1955."
+        ]
+      }
+    ];
+
     const KISI_SENIBUDAYA_DATA = [
       {
         title: "1. Seni Rupa (Apresiasi, Kritik, Aliran Kontemporer & Manajemen Pameran)",
@@ -2843,6 +2911,9 @@
       } else if (currentSubject === "geografi") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
+      } else if (currentSubject === "sejarah") {
+        titleEl.textContent = "KISI-KISI SAS SEJARAH KELAS XII";
+        renderGroupedKisi(listEl, KISI_SEJARAH_DATA, false);
       } else if (currentSubject === "senibudaya") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL SENI BUDAYA KELAS XII";
         renderGroupedKisi(listEl, KISI_SENIBUDAYA_DATA, false);
@@ -3619,6 +3690,10 @@
       }
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi") {
         const extracted = extractQuestionArrayFromExport(window.bankSoalEkonomiXII || window.FULL_BANK_EKONOMI || window.bankSoalEkonomi);
+        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
+      }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sejarah") {
+        const extracted = extractQuestionArrayFromExport(window.bankSoalSejarahXII || window.FULL_BANK_SEJARAH || window.bankSoalSejarah);
         if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
       }
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "senibudaya") {
@@ -4625,4 +4700,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-  </html>
+        </html>
