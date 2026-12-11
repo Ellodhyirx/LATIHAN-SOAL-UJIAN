@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v2.6 Alpha)</title>
+  <title>LATIHAN SOAL UJIAN — Kisi-Kisi &amp; Evaluasi PSAS &amp; ASAS 2026 (v3 Gamma)</title>
   <meta name="theme-color" content="#1B2A4A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -97,8 +97,8 @@
     .avatar-circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
     
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
-    .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; }
-    .pkg-card:hover, .pkg-card:active { border-color: var(--primary); background: #fffbeb; }
+    .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; }
+    .pkg-card:hover { border-color: var(--primary); background: #fffbeb; }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
     
     .quiz-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700; color: var(--text); }
@@ -1184,15 +1184,15 @@
       </div>
 
       <div class="pkg-grid">
-        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(30)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(30);}">
+        <div class="pkg-card" onclick="startQuiz(30)">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
-        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(40)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(40);}">
+        <div class="pkg-card" onclick="startQuiz(40)">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
-        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(50)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(50);}">
+        <div class="pkg-card" onclick="startQuiz(50)">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Simulasi Penuh</h3>
           <div class="pkg-badge">50 SOAL</div>
         </div>
@@ -1320,11 +1320,19 @@
   <div id="updateModal" class="update-modal-backdrop hidden" onclick="if(event.target===this) closeUpdateModal()">
     <div class="update-modal-card">
       <div class="update-modal-banner">
-        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v2.6 ALPHA</span>
+        <span class="update-ver-pill" id="updateModalBadge">PEMBARUAN v3 GAMMA</span>
         <h3>Apa yang Baru di Versi Ini?</h3>
       </div>
       <div class="update-modal-body">
         <ul class="update-list">
+          <li>
+            <strong>1. Aktivasi Penuh Mata Pelajaran Wajib Seni Budaya (v3 Gamma)</strong>
+            Menu <strong>Seni Budaya</strong> pada kategori <em>Mata Pelajaran Wajib</em> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (rangkuman materi terstruktur Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater) serta <strong>2. Latihan Soal Tryout</strong>.
+          </li>
+          <li>
+            <strong>2. Slot Bank Soal Eksternal Seni Budaya</strong>
+            Menyiapkan slot pemuatan otomatis untuk file bank soal eksternal <code>data-senibudaya.js</code> beserta papan peringkat, riwayat nilai, dan simpan otomatis sesi ujian.
+          </li>
           <li>
             <strong>1. Aktivasi Penuh Mata Pelajaran Kejuruan TKJ</strong>
             Menu <strong>Teknik Komputer dan Jaringan (TKJ)</strong> kini aktif dengan struktur <strong>1. Kisi-Kisi Resmi Ujian</strong> dan <strong>2. Latihan Soal Tryout</strong>.
@@ -1353,7 +1361,7 @@
 
   <!-- Versi di pojok kanan bawah seperti game -->
   <div class="ver-badge-corner" onclick="showUpdateModal()" title="Lihat Info Pembaruan">
-    v2.6 Alpha
+    v3 Gamma
   </div>
 
   <script type="module">
@@ -1388,6 +1396,7 @@
       geografi: [],
       kewirausahaan: [],
       bahasajawa: [],
+      senibudaya: [],
       tkj_rbj: [],
       tkj_asj: [],
       tkj_pkkwu: []
@@ -1406,44 +1415,11 @@
       { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] },
       { key: "kewirausahaan", path: "./data-kewirausahaan.js", exportKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan", "default"], windowKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan"] },
       { key: "bahasajawa", path: "./data-bahasajawa.js", exportKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa", "default"], windowKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa"] },
+      { key: "senibudaya", path: "./data-senibudaya.js", exportKeys: ["FULL_BANK_SENIBUDAYA", "bankSoalSeniBudayaXII", "bankSoalSeniBudaya", "bankSoalSenbud", "default"], windowKeys: ["FULL_BANK_SENIBUDAYA", "bankSoalSeniBudayaXII", "bankSoalSeniBudaya", "bankSoalSenbud"] },
       { key: "tkj_rbj", path: "./data-tkj-rbj.js", exportKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ", "default"], windowKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ"] },
       { key: "tkj_asj", path: "./data-tkj-server.js", exportKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer", "default"], windowKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer"] },
       { key: "tkj_pkkwu", path: "./data-tkj-pkkwu.js", exportKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU", "default"], windowKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU"] }
     ];
-
-    function extractQuestionArrayFromExport(exportedVal) {
-      if (!exportedVal) return null;
-      if (Array.isArray(exportedVal)) {
-        const validItems = exportedVal.filter(x => x && typeof x === "object");
-        return validItems.length > 0 ? validItems : null;
-      }
-      if (typeof exportedVal === "object") {
-        // Cek properti pembungkus umum (questions, data, soal, bank, items)
-        const wrapperKeys = ["questions", "data", "soal", "bank", "bankSoal", "items", "list"];
-        for (const wk of wrapperKeys) {
-          if (Array.isArray(exportedVal[wk]) && exportedVal[wk].length > 0) {
-            return exportedVal[wk].filter(x => x && typeof x === "object");
-          }
-        }
-        // Cek jika bank soal dikelompokkan berdasarkan tingkat kesulitan atau bab
-        const diffGroupKeys = ["mudah", "menengah", "sedang", "sulit", "easy", "medium", "hard", "hots"];
-        const hasDiffGroup = diffGroupKeys.some(k => Array.isArray(exportedVal[k]));
-        if (hasDiffGroup) {
-          const merged = [];
-          for (const [k, val] of Object.entries(exportedVal)) {
-            if (Array.isArray(val)) {
-              val.forEach(item => {
-                if (item && typeof item === "object") {
-                  merged.push({ difficulty: item.difficulty || item.level || k, ...item });
-                }
-              });
-            }
-          }
-          if (merged.length > 0) return merged;
-        }
-      }
-      return null;
-    }
 
     async function loadBankModulesSafely() {
       await Promise.allSettled(
@@ -1451,17 +1427,8 @@
           try {
             const mod = await import(src.path);
             for (const expKey of src.exportKeys) {
-              const extracted = extractQuestionArrayFromExport(mod[expKey]);
-              if (extracted && extracted.length > 0) {
-                LOADED_BANKS[src.key] = extracted;
-                return;
-              }
-            }
-            // Fallback jika nama export berbeda dari daftar exportKeys
-            for (const val of Object.values(mod)) {
-              const extracted = extractQuestionArrayFromExport(val);
-              if (extracted && extracted.length > 0) {
-                LOADED_BANKS[src.key] = extracted;
+              if (Array.isArray(mod[expKey]) && mod[expKey].length > 0) {
+                LOADED_BANKS[src.key] = mod[expKey];
                 return;
               }
             }
@@ -1471,9 +1438,8 @@
 
           if (Array.isArray(src.windowKeys)) {
             for (const winKey of src.windowKeys) {
-              const extractedWin = extractQuestionArrayFromExport(window[winKey]);
-              if (extractedWin && extractedWin.length > 0) {
-                LOADED_BANKS[src.key] = extractedWin;
+              if (Array.isArray(window[winKey]) && window[winKey].length > 0) {
+                LOADED_BANKS[src.key] = window[winKey];
                 return;
               }
             }
@@ -1554,7 +1520,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "senibudaya", "tkj"]);
     let activeTkjKisiTab = "rbj";
     let activeTkjQuizTrack = "tkj_konsentrasi"; // 'tkj_konsentrasi' | 'tkj_pkkwu'
 
@@ -1746,66 +1712,17 @@
       }
     };
 
-    const APP_VERSION = "2.6 Alpha";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v26_alpha_ekonomi_bahasajawa";
+    const APP_VERSION = "3 Gamma";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v3_gamma";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
     const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101b";
     const LS_FLOAT_POS_KEY = "sas_bing_float_settings_state_v233";
 
-    function safeJsonParse(raw, fallback) {
-      try {
-        return raw ? JSON.parse(raw) : fallback;
-      } catch (e) {
-        return fallback;
-      }
-    }
-
-    function safeSetLocalStorage(key, value) {
-      try {
-        localStorage.setItem(key, value);
-        return true;
-      } catch (err) {
-        console.warn("Kuota localStorage penuh saat menyimpan:", key, err);
-        if (key === LS_SESSION_KEY) {
-          try {
-            // Kompres cache riwayat dengan menghapus detail butir soal lama (skor & questionIds tetap utuh)
-            const compactedScores = {};
-            Object.entries(allScores || {}).forEach(([k, att]) => {
-              if (att && typeof att === "object") {
-                const { items, ...lightAtt } = att;
-                compactedScores[k] = lightAtt;
-              }
-            });
-            localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(compactedScores));
-            localStorage.setItem(key, value);
-            return true;
-          } catch (retryErr1) {
-            try {
-              // Hapus sementara cache foto Base64 profil lain agar sesi kuis tetap tersimpan
-              const lightUsers = {};
-              Object.entries(allUsers || {}).forEach(([uid, uObj]) => {
-                if (uObj && typeof uObj === "object") {
-                  const { photo, ...restUser } = uObj;
-                  lightUsers[uid] = restUser;
-                }
-              });
-              localStorage.setItem(LS_USERS_CACHE, JSON.stringify(lightUsers));
-              localStorage.setItem(key, value);
-              return true;
-            } catch (retryErr2) {
-              return false;
-            }
-          }
-        }
-        return false;
-      }
-    }
-
-    let activeUser = safeJsonParse(localStorage.getItem(LS_USER_KEY), null);
-    let allUsers = safeJsonParse(localStorage.getItem(LS_USERS_CACHE), {});
-    let allScores = safeJsonParse(localStorage.getItem(LS_SCORES_CACHE), {});
+    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
+    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
+    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
     let pendingActionAfterAuth = "home";
     let selectedLoginUserId = null;
     let currentRankTab = "all"; // 'all' (Data Murid), 30, 40, atau 50
@@ -1843,13 +1760,13 @@
     onValue(ref(db, "students"), (snapshot) => {
       if (snapshot.exists()) {
         allUsers = snapshot.val();
-        safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
 
         // Sinkronisasi nama & foto terbaru jika profil aktif diperbarui
         if (activeUser && allUsers[activeUser.id]) {
           activeUser.name = allUsers[activeUser.id].name || activeUser.name;
           activeUser.photo = allUsers[activeUser.id].photo || "";
-          safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+          localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
           updateHeaderUI();
           if (!document.getElementById("viewSettings").classList.contains("hidden")) {
             renderSettingsView();
@@ -1866,7 +1783,7 @@
 
     onValue(ref(db, "attempts"), (snapshot) => {
       allScores = snapshot.exists() ? snapshot.val() : {};
-      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
       if (!document.getElementById("viewRanking").classList.contains("hidden")) {
         renderPodiumTop10();
         renderRankingContent();
@@ -2651,6 +2568,52 @@
       }
     ];
 
+    const KISI_SENIBUDAYA_DATA = [
+      {
+        title: "1. Seni Rupa Modern & Kontemporer",
+        badge: "Bidang 1",
+        overview: "Menganalisis tahapan kritik karya seni rupa, perkembangan aliran modern hingga postmodern, teknik berkarya campuran/kriya, serta manajemen kuratorial pameran.",
+        subpoints: [
+          "<strong>Kritik Karya Seni Rupa (Model Edmund Burke Feldman):</strong> Meliputi tahap <em>Deskripsi</em> (pengamatan visual objektif tanpa tafsiran), <em>Analisis Formal</em> (hubungan unsur rupa &amp; prinsip desain seperti keseimbangan, irama, dan kontras), <em>Interpretasi</em> (penafsiran makna dan simbol), serta <em>Evaluasi</em> (penilaian kualitas estetis karya).",
+          "<strong>Cabang &amp; Aliran Seni Rupa Modern&ndash;Postmodern:</strong> <em>Abstraksionisme</em> (komposisi murni garis, bidang, warna non-representasional), <em>Seni Instalasi</em> (karya 3D yang merespons ruang secara langsung), <em>Patung Kinetik</em> (karya trimatra bergerak dengan energi mekanis/alam), dan <em>Seni Rupa Postmodern</em> (peleburan batas <em>high art</em> dan budaya populer/<em>low art</em>).",
+          "<strong>Teknik Berkarya &amp; Kriya Kontemporer:</strong> Penerapan <em>Teknik Campuran (Mixed Media)</em> dengan memadukan berbagai medium (cetak saring, kolase, cat akrilik) serta inovasi kriya tekstil melalui <em>stilasi</em>, <em>dekonstruksi</em>, dan pewarnaan alami ramah lingkungan.",
+          "<strong>Kurasi, Manajemen &amp; Publikasi Pameran:</strong> Peran <em>kurator</em> (perumusan tema, seleksi karya, tata ruang, dan narasi kuratorial), pengelolaan teknis pameran <em>New Media</em>/multisensori (kalibrasi sensor, pencahayaan, arus pengunjung), serta strategi publikasi visual pameran."
+        ]
+      },
+      {
+        title: "2. Seni Musik Kontemporer & Manajemen Pertunjukan",
+        badge: "Bidang 2",
+        overview: "Memahami eksplorasi sumber bunyi non-konvensional, unsur ekspresi dan notasi modern, teknik aransemen lintas tangga nada, serta tata suara dan manajemen panggung.",
+        subpoints: [
+          "<strong>Konsep &amp; Sumber Bunyi Musik Kontemporer:</strong> Karakteristik inovatif dan kolaborasi lintas budaya, pemanfaatan benda sehari-hari untuk menghasilkan warna bunyi (<em>timbre</em>) unik, klasifikasi sumber bunyi (<em>kordofon</em>, <em>elektrofon</em>), serta teknik <em>live looping</em>.",
+          "<strong>Unsur Ekspresi &amp; Sistem Notasi Musik:</strong> Pengaturan <em>dinamika</em> (<em>crescendo</em>, <em>decrescendo</em>) dan perubahan <em>tempo</em> (<em>ritardando</em>) dalam musik programatis, serta penggunaan <em>notasi grafis</em> (simbol visual/garis abstrak) yang memberi ruang improvisasi.",
+          "<strong>Teknik Aransemen Vokal &amp; Lintas Tangga Nada:</strong> Pembagian peran pada aransemen vokal <em>acapella</em> &amp; <em>beatbox</em> (bas sebagai fondasi harmoni, melodi utama, dan perkusi vokal), serta penyelarasan tangga nada <em>pentatonis</em> dan <em>diatonis</em> melalui nada bersama (<em>common tones</em>).",
+          "<strong>Tata Suara, Kritik &amp; Manajemen Pertunjukan:</strong> Teknik penyeimbangan audio (<em>audio balancing</em> &amp; <em>equalizer</em>) agar frekuensi rendah tidak menutupi vokal, penilaian objektif kritik musik, serta tugas <em>Stage Manager</em> dalam mengendalikan <em>rundown</em> dan pergantian panggung (<em>stage changeover</em>)."
+        ]
+      },
+      {
+        title: "3. Seni Tari Kreasi Baru & Kontemporer",
+        badge: "Bidang 3",
+        overview: "Menguasai tahapan penciptaan koreografi, teknik pengolahan gerak tradisi, unsur pendukung ruang-waktu-tenaga dan iringan kontrapung, hingga tata pentas pertunjukan.",
+        subpoints: [
+          "<strong>Proses Penciptaan Karya Tari (Alma Hawkins):</strong> Dimulai dari tahap <em>Eksplorasi</em> (penjajakan dan pengamatan langsung objek/aktivitas untuk menemukan ide gerak), dilanjutkan <em>Improvisasi</em>, <em>Evaluasi</em> (seleksi motif gerak), hingga <em>Komposisi (Forming)</em>.",
+          "<strong>Pengolahan Gerak &amp; Tari Kreasi Baru:</strong> Perbedaan <em>stilasi</em> (penghalusan gerak tradisi) dan <em>distorsi</em> (perombakan bentuk gerak tradisi untuk ekspresi kontras), serta penciptaan tari kreasi baru berpolakan tradisi yang mengabstraksi energi kesenian rakyat setempat.",
+          "<strong>Unsur Koreografi &amp; Struktur Dramatik:</strong> Pengolahan <em>ruang, waktu, tenaga</em>, dan kontras dinamika; fungsi dramatik <em>pola lantai</em> (garis lurus/diagonal tegas vs lengkung/lingkaran magis); <em>musik iringan kontrapung</em> (ritme kontras dengan gerak); serta alur struktur dramatik menuju <em>klimaks</em>.",
+          "<strong>Tata Pentas, Rias-Busana &amp; Produksi Tari:</strong> Konsep <em>tari site-specific</em> yang menyatu dengan arsitektur lokasi non-teater, penggunaan <em>tata rias &amp; busana simbolis</em> sesuai tema konseptual, serta pelaksanaan <em>gladi bersih (dress rehearsal)</em> menyeluruh sebelum pementasan."
+        ]
+      },
+      {
+        title: "4. Seni Teater Modern & Manajemen Produksi",
+        badge: "Bidang 4",
+        overview: "Menerapkan teknik pemeranan dan penyutradaraan, memahami aliran teater modern dan alur dramatik, serta mengelola tata artistik dan organisasi produksi teater.",
+        subpoints: [
+          "<strong>Teknik Dasar Pemeranan &amp; Penyutradaraan:</strong> Metode <em>Stanislavski (Emotion Memory)</em> untuk penghayatan emosi jujur, olah vokal berbasis <em>pernapasan diafragma &amp; proyeksi suara</em>, tahap <em>reading</em> (bedah naskah dan karakter), serta pengaturan <em>blocking</em> pemain di atas panggung.",
+          "<strong>Aliran Teater Modern &amp; Struktur Dramatik:</strong> Ciri <em>Teater Absurd</em> (alur non-linear dan dialog simbolis), <em>Teater Interaktif / Teater Forum</em> (keterlibatan langsung penonton/<em>spect-actor</em>), teknik <em>breaking the fourth wall</em>, serta <em>Struktur Dramatik Freytag</em> (Eksposisi, Komplikasi/<em>Rising Action</em>, Klimaks, Resolusi, Konklusi).",
+          "<strong>Tata Artistik, Cahaya &amp; Manajemen Produksi:</strong> Perancangan <em>skenografi</em> (tata panggung atmosferik), fungsi psikologis lampu sorot (<em>spotlight</em>), pencegahan <em>anakronisme historis</em> pada properti/kostum, serta pembagian wewenang antara <em>Pimpinan Produksi</em> (manajerial &amp; logistik) dan <em>Sutradara</em> (artistik &amp; kreatif)."
+        ]
+      }
+    ];
+
     const KISI_BAHASAJAWA_DATA = [
       {
         title: "1. Aksara Jawa (Nulis Jawa)",
@@ -2793,6 +2756,9 @@
       } else if (currentSubject === "bahasajawa") {
         titleEl.textContent = "KISI-KISI RESMI UJIAN • BAHASA JAWA";
         renderGroupedKisi(listEl, KISI_BAHASAJAWA_DATA, false);
+      } else if (currentSubject === "senibudaya") {
+        titleEl.textContent = "KISI-KISI & MATERI UJIAN • SENI BUDAYA";
+        renderGroupedKisi(listEl, KISI_SENIBUDAYA_DATA, false);
       } else if (currentSubject === "kewirausahaan") {
         titleEl.textContent = "KISI-KISI BERDASARKAN BUKU PKWU XII";
         renderGroupedKisi(listEl, KISI_KEWIRAUSAHAAN_DATA, false);
@@ -3272,8 +3238,8 @@
         allUsers[uid].photo = dataUrl;
         activeUser.photo = dataUrl;
 
-        safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
-        safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
 
         updateHeaderUI();
         renderSettingsView();
@@ -3320,8 +3286,8 @@
       if (allUsers[uid]) delete allUsers[uid].photo;
       activeUser.photo = "";
 
-      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
-      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
 
       updateHeaderUI();
       renderSettingsView();
@@ -3352,8 +3318,8 @@
       }
       activeUser.name = newName;
 
-      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
-      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
 
       updateHeaderUI();
       renderSettingsView();
@@ -3395,7 +3361,7 @@
       } else {
         allUsers[uid].pin = newPin;
       }
-      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
 
       ["settingsOldPinInput", "settingsNewPinInput", "settingsConfirmPinInput"].forEach(id => {
         const el = document.getElementById(id);
@@ -3506,7 +3472,7 @@
         return;
       }
       activeUser = { id: selectedLoginUserId, name: targetUser.name, photo: targetUser.photo || "" };
-      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       proceedAfterAuth();
     };
@@ -3519,9 +3485,9 @@
       const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
       const userPayload = { name, pin, photo: "", createdAt: Date.now() };
       allUsers[uid] = userPayload;
-      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
       activeUser = { id: uid, name, photo: "" };
-      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
 
       try { await set(ref(db, "students/" + uid), userPayload); } catch (e) { console.warn("Sync pending:", e); }
@@ -3557,96 +3523,74 @@
     // Registry terpusat untuk semua mata pelajaran
     function getBankBySubject(subjectKey) {
       let rawBank = LOADED_BANKS[subjectKey];
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi") {
-        const extracted = extractQuestionArrayFromExport(window.bankSoalSosiologiXII || window.FULL_BANK_SOSIOLOGI);
-        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi" && Array.isArray(window.bankSoalSosiologiXII)) {
+        rawBank = window.bankSoalSosiologiXII;
+        LOADED_BANKS[subjectKey] = rawBank;
       }
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi") {
-        const extracted = extractQuestionArrayFromExport(window.bankSoalEkonomiXII || window.FULL_BANK_EKONOMI || window.bankSoalEkonomi);
-        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi" && Array.isArray(window.bankSoalEkonomiXII)) {
+        rawBank = window.bankSoalEkonomiXII;
+        LOADED_BANKS[subjectKey] = rawBank;
       }
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa") {
-        const extracted = extractQuestionArrayFromExport(window.bankSoalBahasaJawaXII || window.FULL_BANK_BAHASAJAWA);
-        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa" && Array.isArray(window.bankSoalBahasaJawaXII)) {
+        rawBank = window.bankSoalBahasaJawaXII;
+        LOADED_BANKS[subjectKey] = rawBank;
+      }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "senibudaya") {
+        rawBank = window.FULL_BANK_SENIBUDAYA || window.bankSoalSeniBudayaXII || window.bankSoalSeniBudaya || window.bankSoalSenbud;
+        if (Array.isArray(rawBank)) LOADED_BANKS[subjectKey] = rawBank;
       }
       if (!Array.isArray(rawBank)) return null;
 
       const letters = ["A", "B", "C", "D", "E"];
 
-      return rawBank
-        .filter(item => item && typeof item === "object")
-        .map(item => {
-          const rawOpts = item.opts || item.options || item.opsi || item.pilihan || item.choices || [];
-          let normalizedOpts = [];
-          let optionKeys = letters;
+      return rawBank.map(item => {
+        const rawOpts = item.opts || item.options || item.opsi || item.pilihan || [];
+        let normalizedOpts = [];
+        let optionKeys = letters;
 
-          if (Array.isArray(rawOpts)) {
-            normalizedOpts = rawOpts.map(opt => {
-              if (opt && typeof opt === "object") {
-                return String(opt.text ?? opt.label ?? opt.opsi ?? opt.pilihan ?? opt.value ?? "");
-              }
-              return String(opt ?? "");
-            });
-          } else if (rawOpts && typeof rawOpts === "object") {
-            optionKeys = Object.keys(rawOpts);
-            normalizedOpts = optionKeys.map(k => {
-              const val = rawOpts[k];
-              if (val && typeof val === "object") {
-                return String(val.text ?? val.label ?? val.opsi ?? val.value ?? "");
-              }
-              return String(val ?? "");
-            });
+        if (Array.isArray(rawOpts)) {
+          normalizedOpts = rawOpts;
+        } else if (rawOpts && typeof rawOpts === "object") {
+          optionKeys = Object.keys(rawOpts);
+          normalizedOpts = optionKeys.map(k => rawOpts[k]);
+        }
+
+        const rawAns = item.ans !== undefined
+          ? item.ans
+          : (item.answerIndex !== undefined
+            ? item.answerIndex
+            : (item.answer !== undefined
+              ? item.answer
+              : (item.jawaban_benar !== undefined ? item.jawaban_benar : item.jawaban)));
+        let normalizedAns = 0;
+        if (typeof rawAns === "number") {
+          normalizedAns = rawAns;
+        } else if (typeof rawAns === "string") {
+          const upper = rawAns.trim().toUpperCase();
+          const idxByKey = optionKeys.findIndex(k => k.toUpperCase() === upper);
+          if (idxByKey !== -1) {
+            normalizedAns = idxByKey;
+          } else {
+            const idxAlpha = letters.indexOf(upper);
+            normalizedAns = idxAlpha !== -1 ? idxAlpha : 0;
           }
+        }
 
-          const rawAns = item.ans !== undefined
-            ? item.ans
-            : (item.answerIndex !== undefined
-              ? item.answerIndex
-              : (item.answer !== undefined
-                ? item.answer
-                : (item.jawaban_benar !== undefined
-                  ? item.jawaban_benar
-                  : (item.kunci_jawaban !== undefined
-                    ? item.kunci_jawaban
-                    : (item.kunci !== undefined ? item.kunci : item.jawaban)))));
-          let normalizedAns = 0;
-          if (typeof rawAns === "number" && !Number.isNaN(rawAns)) {
-            normalizedAns = rawAns;
-          } else if (typeof rawAns === "string") {
-            const trimmedAns = rawAns.trim();
-            const upper = trimmedAns.toUpperCase().replace(/[^A-Z0-9]/g, "");
-            const idxByKey = optionKeys.findIndex(k => k.toUpperCase().replace(/[^A-Z0-9]/g, "") === upper);
-            if (idxByKey !== -1) {
-              normalizedAns = idxByKey;
-            } else {
-              const idxAlpha = letters.indexOf(upper);
-              if (idxAlpha !== -1) {
-                normalizedAns = idxAlpha;
-              } else {
-                const idxByText = normalizedOpts.findIndex(o => o.trim().toLowerCase() === trimmedAns.toLowerCase());
-                normalizedAns = idxByText !== -1 ? idxByText : 0;
-              }
-            }
-          }
+        const combinedTopic = item.topic
+          || (item.bab && item.topik ? `${item.bab} • ${item.topik}` : (item.topik || item.bab || item.chapter || "MATERI UJIAN"));
 
-          const combinedTopic = item.topic
-            || (item.bab && item.topik ? `${item.bab} • ${item.topik}` : (item.topik || item.bab || item.chapter || item.materi || "MATERI UJIAN"));
-
-          const questionText = item.q || item.question || item.soal || item.pertanyaan || item.teks_soal || item.questionText || "";
-
-          return {
-            ...item,
-            topic: String(combinedTopic || "MATERI UJIAN"),
-            difficulty: normalizeDifficulty(item.difficulty || item.level || item.tingkat || item.tingkat_kesulitan),
-            passage: String(item.passage || item.narasi || item.wacana || item.bacaan || item.stimulus || ""),
-            q: String(questionText || ""),
-            opts: normalizedOpts,
-            ans: normalizedAns,
-            whyRight: String(item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia."),
-            wrongDiag: item.wrongDiag || {}
-          };
-        })
-        .filter(item => item.q.trim() !== "" && Array.isArray(item.opts) && item.opts.length > 0);
+        return {
+          ...item,
+          topic: combinedTopic,
+          difficulty: normalizeDifficulty(item.difficulty || item.level || item.tingkat || item.tingkat_kesulitan),
+          passage: item.passage || item.narasi || item.wacana || item.bacaan || "",
+          q: item.q || item.question || item.soal || item.pertanyaan || "",
+          opts: normalizedOpts,
+          ans: normalizedAns,
+          whyRight: item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia.",
+          wrongDiag: item.wrongDiag || {}
+        };
+      });
     }
 
     function normalizeQuestionSignature(item) {
@@ -3774,97 +3718,89 @@
       return selected;
     }
 
-    window.startQuiz = async function(count) {
-      try {
-        if (!activeUser) { openAuthModal("modeSelect"); return; }
+    window.startQuiz = function(count) {
+      if (!activeUser) { openAuthModal("modeSelect"); return; }
 
-        await bankModulesReadyPromise;
+      const effectiveSubjectKey = currentSubject === "tkj" ? activeTkjQuizTrack : currentSubject;
 
-        const effectiveSubjectKey = currentSubject === "tkj" ? activeTkjQuizTrack : currentSubject;
-
-        const seenHistoryIds = new Set();
-        Object.values(allScores || {}).forEach(att => {
-          if (att && att.userId === activeUser.id && (att.subject || "bing") === effectiveSubjectKey && Array.isArray(att.questionIds)) {
-            att.questionIds.forEach(qid => {
-              const cleanId = String(qid).replace(/_0\.\d+$/, "");
-              seenHistoryIds.add(cleanId);
-            });
-          }
-        });
-
-        let selected = [];
-
-        if (effectiveSubjectKey === "tkj_konsentrasi") {
-          const rawRbj = getBankBySubject("tkj_rbj") || [];
-          const rawAsj = getBankBySubject("tkj_asj") || [];
-
-          if (rawRbj.length === 0 && rawAsj.length === 0) {
-            alert("Bank Soal Konsentrasi Keahlian TKJ belum tersedia (membutuhkan file data-tkj-rbj.js atau data-tkj-server.js).");
-            return;
-          }
-
-          const poolRbj = rawRbj.length > 0 ? buildDeduplicatedPool(rawRbj, "RBJ").map(q => ({
-            ...q,
-            topic: q.topic && !q.topic.startsWith("RBJ") ? `RBJ • ${q.topic}` : (q.topic || "RBJ")
-          })) : [];
-          const poolAsj = rawAsj.length > 0 ? buildDeduplicatedPool(rawAsj, "ASJ").map(q => ({
-            ...q,
-            topic: q.topic && !q.topic.startsWith("ASJ") ? `ASJ • ${q.topic}` : (q.topic || "ASJ")
-          })) : [];
-
-          if (poolRbj.length > 0 && poolAsj.length > 0) {
-            const halfCount = Math.floor(count / 2);
-            const pickedRbj = pickBalancedQuestionsFromPool(poolRbj, halfCount, seenHistoryIds);
-            const pickedAsj = pickBalancedQuestionsFromPool(poolAsj, count - halfCount, seenHistoryIds);
-            selected = shuffle([...pickedRbj, ...pickedAsj]);
-          } else if (poolRbj.length > 0) {
-            selected = shuffle(pickBalancedQuestionsFromPool(poolRbj, count, seenHistoryIds));
-          } else {
-            selected = shuffle(pickBalancedQuestionsFromPool(poolAsj, count, seenHistoryIds));
-          }
-        } else {
-          const activeSourceBank = getBankBySubject(effectiveSubjectKey);
-
-          if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
-            alert("Bank Soal belum tersedia atau format soal belum terbaca.");
-            return;
-          }
-
-          const uniqueBank = buildDeduplicatedPool(activeSourceBank, effectiveSubjectKey.toUpperCase());
-          selected = shuffle(pickBalancedQuestionsFromPool(uniqueBank, count, seenHistoryIds));
+      const seenHistoryIds = new Set();
+      Object.values(allScores || {}).forEach(att => {
+        if (att.userId === activeUser.id && (att.subject || "bing") === effectiveSubjectKey && Array.isArray(att.questionIds)) {
+          att.questionIds.forEach(qid => {
+            const cleanId = String(qid).replace(/_0\.\d+$/, "");
+            seenHistoryIds.add(cleanId);
+          });
         }
+      });
 
-        if (!Array.isArray(selected) || selected.length === 0) {
-          alert("Soal tidak dapat dimuat karena format data bank soal tidak terbaca.");
+      let selected = [];
+
+      if (effectiveSubjectKey === "tkj_konsentrasi") {
+        const rawRbj = getBankBySubject("tkj_rbj") || [];
+        const rawAsj = getBankBySubject("tkj_asj") || [];
+
+        if (rawRbj.length === 0 && rawAsj.length === 0) {
+          alert("Bank Soal Konsentrasi Keahlian TKJ belum tersedia (membutuhkan file data-tkj-rbj.js atau data-tkj-server.js).");
           return;
         }
 
-        activeQuiz = {
-          userId: activeUser.id,
-          userName: activeUser.name,
-          subject: effectiveSubjectKey,
-          packageSize: selected.length,
-          questions: selected,
-          answers: {},
-          flags: {},
-          currentIndex: 0,
-          elapsedSeconds: 0,
-          startedAt: Date.now()
-        };
+        const poolRbj = rawRbj.length > 0 ? buildDeduplicatedPool(rawRbj, "RBJ").map(q => ({
+          ...q,
+          topic: q.topic && !q.topic.startsWith("RBJ") ? `RBJ • ${q.topic}` : (q.topic || "RBJ")
+        })) : [];
+        const poolAsj = rawAsj.length > 0 ? buildDeduplicatedPool(rawAsj, "ASJ").map(q => ({
+          ...q,
+          topic: q.topic && !q.topic.startsWith("ASJ") ? `ASJ • ${q.topic}` : (q.topic || "ASJ")
+        })) : [];
 
-        saveAutosave();
-        startTimer();
-        renderQuizQuestion();
-        showView("viewQuiz");
-      } catch (err) {
-        console.error("Gagal memulai paket soal:", err);
-        alert("Terjadi kendala saat membuka paket soal: " + (err && err.message ? err.message : "Error tidak diketahui"));
+        if (poolRbj.length > 0 && poolAsj.length > 0) {
+          const halfCount = Math.floor(count / 2);
+          const pickedRbj = pickBalancedQuestionsFromPool(poolRbj, halfCount, seenHistoryIds);
+          const pickedAsj = pickBalancedQuestionsFromPool(poolAsj, count - halfCount, seenHistoryIds);
+          selected = shuffle([...pickedRbj, ...pickedAsj]);
+        } else if (poolRbj.length > 0) {
+          selected = shuffle(pickBalancedQuestionsFromPool(poolRbj, count, seenHistoryIds));
+        } else {
+          selected = shuffle(pickBalancedQuestionsFromPool(poolAsj, count, seenHistoryIds));
+        }
+      } else {
+        const activeSourceBank = getBankBySubject(effectiveSubjectKey);
+
+        if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
+          alert("Bank Soal belum tersedia");
+          return;
+        }
+
+        const uniqueBank = buildDeduplicatedPool(activeSourceBank, effectiveSubjectKey.toUpperCase());
+        selected = shuffle(pickBalancedQuestionsFromPool(uniqueBank, count, seenHistoryIds));
       }
+
+      if (selected.length === 0) {
+        alert("Soal tidak dapat dimuat karena format data bank soal tidak terbaca.");
+        return;
+      }
+
+      activeQuiz = {
+        userId: activeUser.id,
+        userName: activeUser.name,
+        subject: effectiveSubjectKey,
+        packageSize: selected.length,
+        questions: selected,
+        answers: {},
+        flags: {},
+        currentIndex: 0,
+        elapsedSeconds: 0,
+        startedAt: Date.now()
+      };
+
+      saveAutosave();
+      startTimer();
+      renderQuizQuestion();
+      showView("viewQuiz");
     };
 
     function saveAutosave() {
-      if (!activeQuiz) return;
-      safeSetLocalStorage(LS_SESSION_KEY, JSON.stringify(activeQuiz));
+      if (activeQuiz) localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
     }
 
     function checkAutosaveBanner() {
@@ -3894,7 +3830,7 @@
       }
       const existingPhoto = (allUsers[activeQuiz.userId] && allUsers[activeQuiz.userId].photo) || "";
       activeUser = { id: activeQuiz.userId, name: activeQuiz.userName, photo: existingPhoto };
-      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
+      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       startTimer();
       renderQuizQuestion();
@@ -4038,7 +3974,7 @@
       };
 
       allScores[attemptId] = attemptRecord;
-      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
       localStorage.removeItem(LS_SESSION_KEY);
       lastCompletedAttempt = attemptRecord;
       activeQuiz = null;
@@ -4150,7 +4086,7 @@
       if (!confirm("Hapus riwayat pengerjaan ini dari profil " + activeUser.name + "?")) return;
 
       delete allScores[attemptId];
-      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
       renderHistory();
 
       try {
@@ -4170,7 +4106,7 @@
       if (!confirm(`Hapus semua (${myIds.length}) riwayat pengerjaan milik ${activeUser.name}? Tindakan ini tidak dapat dibatalkan.`)) return;
 
       myIds.forEach(id => { delete allScores[id]; });
-      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
+      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
       renderHistory();
 
       for (const id of myIds) {
