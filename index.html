@@ -97,8 +97,8 @@
     .avatar-circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
     
     .pkg-grid { display: flex; flex-direction: column; gap: 12px; }
-    .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; }
-    .pkg-card:hover { border-color: var(--primary); background: #fffbeb; }
+    .pkg-card { border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: all 0.15s ease; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; }
+    .pkg-card:hover, .pkg-card:active { border-color: var(--primary); background: #fffbeb; }
     .pkg-badge { background: var(--primary); color: #fff; font-weight: 900; font-size: 13.5px; padding: 8px 14px; border-radius: 10px; }
     
     .quiz-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--surface); padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 12px; font-size: 13px; font-weight: 700; color: var(--text); }
@@ -1184,15 +1184,15 @@
       </div>
 
       <div class="pkg-grid">
-        <div class="pkg-card" onclick="startQuiz(30)">
+        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(30)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(30);}">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Dasar</h3>
           <div class="pkg-badge">30 SOAL</div>
         </div>
-        <div class="pkg-card" onclick="startQuiz(40)">
+        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(40)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(40);}">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Evaluasi Menengah</h3>
           <div class="pkg-badge">40 SOAL</div>
         </div>
-        <div class="pkg-card" onclick="startQuiz(50)">
+        <div class="pkg-card" role="button" tabindex="0" onclick="startQuiz(50)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startQuiz(50);}">
           <h3 style="font-size:16.5px; font-weight:800;">Paket Simulasi Penuh</h3>
           <div class="pkg-badge">50 SOAL</div>
         </div>
@@ -1411,14 +1411,57 @@
       { key: "tkj_pkkwu", path: "./data-tkj-pkkwu.js", exportKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU", "default"], windowKeys: ["FULL_BANK_TKJ_PKKWU", "bankSoalTKJ_PKKWU", "bankSoalPKKWU"] }
     ];
 
+    function extractQuestionArrayFromExport(exportedVal) {
+      if (!exportedVal) return null;
+      if (Array.isArray(exportedVal)) {
+        const validItems = exportedVal.filter(x => x && typeof x === "object");
+        return validItems.length > 0 ? validItems : null;
+      }
+      if (typeof exportedVal === "object") {
+        // Cek properti pembungkus umum (questions, data, soal, bank, items)
+        const wrapperKeys = ["questions", "data", "soal", "bank", "bankSoal", "items", "list"];
+        for (const wk of wrapperKeys) {
+          if (Array.isArray(exportedVal[wk]) && exportedVal[wk].length > 0) {
+            return exportedVal[wk].filter(x => x && typeof x === "object");
+          }
+        }
+        // Cek jika bank soal dikelompokkan berdasarkan tingkat kesulitan atau bab
+        const diffGroupKeys = ["mudah", "menengah", "sedang", "sulit", "easy", "medium", "hard", "hots"];
+        const hasDiffGroup = diffGroupKeys.some(k => Array.isArray(exportedVal[k]));
+        if (hasDiffGroup) {
+          const merged = [];
+          for (const [k, val] of Object.entries(exportedVal)) {
+            if (Array.isArray(val)) {
+              val.forEach(item => {
+                if (item && typeof item === "object") {
+                  merged.push({ difficulty: item.difficulty || item.level || k, ...item });
+                }
+              });
+            }
+          }
+          if (merged.length > 0) return merged;
+        }
+      }
+      return null;
+    }
+
     async function loadBankModulesSafely() {
       await Promise.allSettled(
         MODULE_SOURCES.map(async (src) => {
           try {
             const mod = await import(src.path);
             for (const expKey of src.exportKeys) {
-              if (Array.isArray(mod[expKey]) && mod[expKey].length > 0) {
-                LOADED_BANKS[src.key] = mod[expKey];
+              const extracted = extractQuestionArrayFromExport(mod[expKey]);
+              if (extracted && extracted.length > 0) {
+                LOADED_BANKS[src.key] = extracted;
+                return;
+              }
+            }
+            // Fallback jika nama export berbeda dari daftar exportKeys
+            for (const val of Object.values(mod)) {
+              const extracted = extractQuestionArrayFromExport(val);
+              if (extracted && extracted.length > 0) {
+                LOADED_BANKS[src.key] = extracted;
                 return;
               }
             }
@@ -1428,8 +1471,9 @@
 
           if (Array.isArray(src.windowKeys)) {
             for (const winKey of src.windowKeys) {
-              if (Array.isArray(window[winKey]) && window[winKey].length > 0) {
-                LOADED_BANKS[src.key] = window[winKey];
+              const extractedWin = extractQuestionArrayFromExport(window[winKey]);
+              if (extractedWin && extractedWin.length > 0) {
+                LOADED_BANKS[src.key] = extractedWin;
                 return;
               }
             }
@@ -1710,9 +1754,58 @@
     const LS_SCORES_CACHE = "sas_bing_scores_cache_v1101b";
     const LS_FLOAT_POS_KEY = "sas_bing_float_settings_state_v233";
 
-    let activeUser = JSON.parse(localStorage.getItem(LS_USER_KEY) || "null");
-    let allUsers = JSON.parse(localStorage.getItem(LS_USERS_CACHE) || "{}");
-    let allScores = JSON.parse(localStorage.getItem(LS_SCORES_CACHE) || "{}");
+    function safeJsonParse(raw, fallback) {
+      try {
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSetLocalStorage(key, value) {
+      try {
+        localStorage.setItem(key, value);
+        return true;
+      } catch (err) {
+        console.warn("Kuota localStorage penuh saat menyimpan:", key, err);
+        if (key === LS_SESSION_KEY) {
+          try {
+            // Kompres cache riwayat dengan menghapus detail butir soal lama (skor & questionIds tetap utuh)
+            const compactedScores = {};
+            Object.entries(allScores || {}).forEach(([k, att]) => {
+              if (att && typeof att === "object") {
+                const { items, ...lightAtt } = att;
+                compactedScores[k] = lightAtt;
+              }
+            });
+            localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(compactedScores));
+            localStorage.setItem(key, value);
+            return true;
+          } catch (retryErr1) {
+            try {
+              // Hapus sementara cache foto Base64 profil lain agar sesi kuis tetap tersimpan
+              const lightUsers = {};
+              Object.entries(allUsers || {}).forEach(([uid, uObj]) => {
+                if (uObj && typeof uObj === "object") {
+                  const { photo, ...restUser } = uObj;
+                  lightUsers[uid] = restUser;
+                }
+              });
+              localStorage.setItem(LS_USERS_CACHE, JSON.stringify(lightUsers));
+              localStorage.setItem(key, value);
+              return true;
+            } catch (retryErr2) {
+              return false;
+            }
+          }
+        }
+        return false;
+      }
+    }
+
+    let activeUser = safeJsonParse(localStorage.getItem(LS_USER_KEY), null);
+    let allUsers = safeJsonParse(localStorage.getItem(LS_USERS_CACHE), {});
+    let allScores = safeJsonParse(localStorage.getItem(LS_SCORES_CACHE), {});
     let pendingActionAfterAuth = "home";
     let selectedLoginUserId = null;
     let currentRankTab = "all"; // 'all' (Data Murid), 30, 40, atau 50
@@ -1750,13 +1843,13 @@
     onValue(ref(db, "students"), (snapshot) => {
       if (snapshot.exists()) {
         allUsers = snapshot.val();
-        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+        safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
 
         // Sinkronisasi nama & foto terbaru jika profil aktif diperbarui
         if (activeUser && allUsers[activeUser.id]) {
           activeUser.name = allUsers[activeUser.id].name || activeUser.name;
           activeUser.photo = allUsers[activeUser.id].photo || "";
-          localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+          safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
           updateHeaderUI();
           if (!document.getElementById("viewSettings").classList.contains("hidden")) {
             renderSettingsView();
@@ -1773,7 +1866,7 @@
 
     onValue(ref(db, "attempts"), (snapshot) => {
       allScores = snapshot.exists() ? snapshot.val() : {};
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
       if (!document.getElementById("viewRanking").classList.contains("hidden")) {
         renderPodiumTop10();
         renderRankingContent();
@@ -3179,8 +3272,8 @@
         allUsers[uid].photo = dataUrl;
         activeUser.photo = dataUrl;
 
-        localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-        localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+        safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+        safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
 
         updateHeaderUI();
         renderSettingsView();
@@ -3227,8 +3320,8 @@
       if (allUsers[uid]) delete allUsers[uid].photo;
       activeUser.photo = "";
 
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
 
       updateHeaderUI();
       renderSettingsView();
@@ -3259,8 +3352,8 @@
       }
       activeUser.name = newName;
 
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
+      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
 
       updateHeaderUI();
       renderSettingsView();
@@ -3302,7 +3395,7 @@
       } else {
         allUsers[uid].pin = newPin;
       }
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
 
       ["settingsOldPinInput", "settingsNewPinInput", "settingsConfirmPinInput"].forEach(id => {
         const el = document.getElementById(id);
@@ -3413,7 +3506,7 @@
         return;
       }
       activeUser = { id: selectedLoginUserId, name: targetUser.name, photo: targetUser.photo || "" };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       proceedAfterAuth();
     };
@@ -3426,9 +3519,9 @@
       const uid = "stu_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
       const userPayload = { name, pin, photo: "", createdAt: Date.now() };
       allUsers[uid] = userPayload;
-      localStorage.setItem(LS_USERS_CACHE, JSON.stringify(allUsers));
+      safeSetLocalStorage(LS_USERS_CACHE, JSON.stringify(allUsers));
       activeUser = { id: uid, name, photo: "" };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
 
       try { await set(ref(db, "students/" + uid), userPayload); } catch (e) { console.warn("Sync pending:", e); }
@@ -3464,70 +3557,96 @@
     // Registry terpusat untuk semua mata pelajaran
     function getBankBySubject(subjectKey) {
       let rawBank = LOADED_BANKS[subjectKey];
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi" && Array.isArray(window.bankSoalSosiologiXII)) {
-        rawBank = window.bankSoalSosiologiXII;
-        LOADED_BANKS[subjectKey] = rawBank;
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "sosiologi") {
+        const extracted = extractQuestionArrayFromExport(window.bankSoalSosiologiXII || window.FULL_BANK_SOSIOLOGI);
+        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
       }
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi" && Array.isArray(window.bankSoalEkonomiXII)) {
-        rawBank = window.bankSoalEkonomiXII;
-        LOADED_BANKS[subjectKey] = rawBank;
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "ekonomi") {
+        const extracted = extractQuestionArrayFromExport(window.bankSoalEkonomiXII || window.FULL_BANK_EKONOMI || window.bankSoalEkonomi);
+        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
       }
-      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa" && Array.isArray(window.bankSoalBahasaJawaXII)) {
-        rawBank = window.bankSoalBahasaJawaXII;
-        LOADED_BANKS[subjectKey] = rawBank;
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa") {
+        const extracted = extractQuestionArrayFromExport(window.bankSoalBahasaJawaXII || window.FULL_BANK_BAHASAJAWA);
+        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
       }
       if (!Array.isArray(rawBank)) return null;
 
       const letters = ["A", "B", "C", "D", "E"];
 
-      return rawBank.map(item => {
-        const rawOpts = item.opts || item.options || item.opsi || item.pilihan || [];
-        let normalizedOpts = [];
-        let optionKeys = letters;
+      return rawBank
+        .filter(item => item && typeof item === "object")
+        .map(item => {
+          const rawOpts = item.opts || item.options || item.opsi || item.pilihan || item.choices || [];
+          let normalizedOpts = [];
+          let optionKeys = letters;
 
-        if (Array.isArray(rawOpts)) {
-          normalizedOpts = rawOpts;
-        } else if (rawOpts && typeof rawOpts === "object") {
-          optionKeys = Object.keys(rawOpts);
-          normalizedOpts = optionKeys.map(k => rawOpts[k]);
-        }
-
-        const rawAns = item.ans !== undefined
-          ? item.ans
-          : (item.answerIndex !== undefined
-            ? item.answerIndex
-            : (item.answer !== undefined
-              ? item.answer
-              : (item.jawaban_benar !== undefined ? item.jawaban_benar : item.jawaban)));
-        let normalizedAns = 0;
-        if (typeof rawAns === "number") {
-          normalizedAns = rawAns;
-        } else if (typeof rawAns === "string") {
-          const upper = rawAns.trim().toUpperCase();
-          const idxByKey = optionKeys.findIndex(k => k.toUpperCase() === upper);
-          if (idxByKey !== -1) {
-            normalizedAns = idxByKey;
-          } else {
-            const idxAlpha = letters.indexOf(upper);
-            normalizedAns = idxAlpha !== -1 ? idxAlpha : 0;
+          if (Array.isArray(rawOpts)) {
+            normalizedOpts = rawOpts.map(opt => {
+              if (opt && typeof opt === "object") {
+                return String(opt.text ?? opt.label ?? opt.opsi ?? opt.pilihan ?? opt.value ?? "");
+              }
+              return String(opt ?? "");
+            });
+          } else if (rawOpts && typeof rawOpts === "object") {
+            optionKeys = Object.keys(rawOpts);
+            normalizedOpts = optionKeys.map(k => {
+              const val = rawOpts[k];
+              if (val && typeof val === "object") {
+                return String(val.text ?? val.label ?? val.opsi ?? val.value ?? "");
+              }
+              return String(val ?? "");
+            });
           }
-        }
 
-        const combinedTopic = item.topic
-          || (item.bab && item.topik ? `${item.bab} • ${item.topik}` : (item.topik || item.bab || item.chapter || "MATERI UJIAN"));
+          const rawAns = item.ans !== undefined
+            ? item.ans
+            : (item.answerIndex !== undefined
+              ? item.answerIndex
+              : (item.answer !== undefined
+                ? item.answer
+                : (item.jawaban_benar !== undefined
+                  ? item.jawaban_benar
+                  : (item.kunci_jawaban !== undefined
+                    ? item.kunci_jawaban
+                    : (item.kunci !== undefined ? item.kunci : item.jawaban)))));
+          let normalizedAns = 0;
+          if (typeof rawAns === "number" && !Number.isNaN(rawAns)) {
+            normalizedAns = rawAns;
+          } else if (typeof rawAns === "string") {
+            const trimmedAns = rawAns.trim();
+            const upper = trimmedAns.toUpperCase().replace(/[^A-Z0-9]/g, "");
+            const idxByKey = optionKeys.findIndex(k => k.toUpperCase().replace(/[^A-Z0-9]/g, "") === upper);
+            if (idxByKey !== -1) {
+              normalizedAns = idxByKey;
+            } else {
+              const idxAlpha = letters.indexOf(upper);
+              if (idxAlpha !== -1) {
+                normalizedAns = idxAlpha;
+              } else {
+                const idxByText = normalizedOpts.findIndex(o => o.trim().toLowerCase() === trimmedAns.toLowerCase());
+                normalizedAns = idxByText !== -1 ? idxByText : 0;
+              }
+            }
+          }
 
-        return {
-          ...item,
-          topic: combinedTopic,
-          difficulty: normalizeDifficulty(item.difficulty || item.level || item.tingkat || item.tingkat_kesulitan),
-          passage: item.passage || item.narasi || item.wacana || item.bacaan || "",
-          q: item.q || item.question || item.soal || item.pertanyaan || "",
-          opts: normalizedOpts,
-          ans: normalizedAns,
-          whyRight: item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia.",
-          wrongDiag: item.wrongDiag || {}
-        };
-      });
+          const combinedTopic = item.topic
+            || (item.bab && item.topik ? `${item.bab} • ${item.topik}` : (item.topik || item.bab || item.chapter || item.materi || "MATERI UJIAN"));
+
+          const questionText = item.q || item.question || item.soal || item.pertanyaan || item.teks_soal || item.questionText || "";
+
+          return {
+            ...item,
+            topic: String(combinedTopic || "MATERI UJIAN"),
+            difficulty: normalizeDifficulty(item.difficulty || item.level || item.tingkat || item.tingkat_kesulitan),
+            passage: String(item.passage || item.narasi || item.wacana || item.bacaan || item.stimulus || ""),
+            q: String(questionText || ""),
+            opts: normalizedOpts,
+            ans: normalizedAns,
+            whyRight: String(item.whyRight || item.explanation || item.pembahasan || "Pembahasan belum tersedia."),
+            wrongDiag: item.wrongDiag || {}
+          };
+        })
+        .filter(item => item.q.trim() !== "" && Array.isArray(item.opts) && item.opts.length > 0);
     }
 
     function normalizeQuestionSignature(item) {
@@ -3655,89 +3774,97 @@
       return selected;
     }
 
-    window.startQuiz = function(count) {
-      if (!activeUser) { openAuthModal("modeSelect"); return; }
+    window.startQuiz = async function(count) {
+      try {
+        if (!activeUser) { openAuthModal("modeSelect"); return; }
 
-      const effectiveSubjectKey = currentSubject === "tkj" ? activeTkjQuizTrack : currentSubject;
+        await bankModulesReadyPromise;
 
-      const seenHistoryIds = new Set();
-      Object.values(allScores || {}).forEach(att => {
-        if (att.userId === activeUser.id && (att.subject || "bing") === effectiveSubjectKey && Array.isArray(att.questionIds)) {
-          att.questionIds.forEach(qid => {
-            const cleanId = String(qid).replace(/_0\.\d+$/, "");
-            seenHistoryIds.add(cleanId);
-          });
-        }
-      });
+        const effectiveSubjectKey = currentSubject === "tkj" ? activeTkjQuizTrack : currentSubject;
 
-      let selected = [];
+        const seenHistoryIds = new Set();
+        Object.values(allScores || {}).forEach(att => {
+          if (att && att.userId === activeUser.id && (att.subject || "bing") === effectiveSubjectKey && Array.isArray(att.questionIds)) {
+            att.questionIds.forEach(qid => {
+              const cleanId = String(qid).replace(/_0\.\d+$/, "");
+              seenHistoryIds.add(cleanId);
+            });
+          }
+        });
 
-      if (effectiveSubjectKey === "tkj_konsentrasi") {
-        const rawRbj = getBankBySubject("tkj_rbj") || [];
-        const rawAsj = getBankBySubject("tkj_asj") || [];
+        let selected = [];
 
-        if (rawRbj.length === 0 && rawAsj.length === 0) {
-          alert("Bank Soal Konsentrasi Keahlian TKJ belum tersedia (membutuhkan file data-tkj-rbj.js atau data-tkj-server.js).");
-          return;
-        }
+        if (effectiveSubjectKey === "tkj_konsentrasi") {
+          const rawRbj = getBankBySubject("tkj_rbj") || [];
+          const rawAsj = getBankBySubject("tkj_asj") || [];
 
-        const poolRbj = rawRbj.length > 0 ? buildDeduplicatedPool(rawRbj, "RBJ").map(q => ({
-          ...q,
-          topic: q.topic && !q.topic.startsWith("RBJ") ? `RBJ • ${q.topic}` : (q.topic || "RBJ")
-        })) : [];
-        const poolAsj = rawAsj.length > 0 ? buildDeduplicatedPool(rawAsj, "ASJ").map(q => ({
-          ...q,
-          topic: q.topic && !q.topic.startsWith("ASJ") ? `ASJ • ${q.topic}` : (q.topic || "ASJ")
-        })) : [];
+          if (rawRbj.length === 0 && rawAsj.length === 0) {
+            alert("Bank Soal Konsentrasi Keahlian TKJ belum tersedia (membutuhkan file data-tkj-rbj.js atau data-tkj-server.js).");
+            return;
+          }
 
-        if (poolRbj.length > 0 && poolAsj.length > 0) {
-          const halfCount = Math.floor(count / 2);
-          const pickedRbj = pickBalancedQuestionsFromPool(poolRbj, halfCount, seenHistoryIds);
-          const pickedAsj = pickBalancedQuestionsFromPool(poolAsj, count - halfCount, seenHistoryIds);
-          selected = shuffle([...pickedRbj, ...pickedAsj]);
-        } else if (poolRbj.length > 0) {
-          selected = shuffle(pickBalancedQuestionsFromPool(poolRbj, count, seenHistoryIds));
+          const poolRbj = rawRbj.length > 0 ? buildDeduplicatedPool(rawRbj, "RBJ").map(q => ({
+            ...q,
+            topic: q.topic && !q.topic.startsWith("RBJ") ? `RBJ • ${q.topic}` : (q.topic || "RBJ")
+          })) : [];
+          const poolAsj = rawAsj.length > 0 ? buildDeduplicatedPool(rawAsj, "ASJ").map(q => ({
+            ...q,
+            topic: q.topic && !q.topic.startsWith("ASJ") ? `ASJ • ${q.topic}` : (q.topic || "ASJ")
+          })) : [];
+
+          if (poolRbj.length > 0 && poolAsj.length > 0) {
+            const halfCount = Math.floor(count / 2);
+            const pickedRbj = pickBalancedQuestionsFromPool(poolRbj, halfCount, seenHistoryIds);
+            const pickedAsj = pickBalancedQuestionsFromPool(poolAsj, count - halfCount, seenHistoryIds);
+            selected = shuffle([...pickedRbj, ...pickedAsj]);
+          } else if (poolRbj.length > 0) {
+            selected = shuffle(pickBalancedQuestionsFromPool(poolRbj, count, seenHistoryIds));
+          } else {
+            selected = shuffle(pickBalancedQuestionsFromPool(poolAsj, count, seenHistoryIds));
+          }
         } else {
-          selected = shuffle(pickBalancedQuestionsFromPool(poolAsj, count, seenHistoryIds));
-        }
-      } else {
-        const activeSourceBank = getBankBySubject(effectiveSubjectKey);
+          const activeSourceBank = getBankBySubject(effectiveSubjectKey);
 
-        if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
-          alert("Bank Soal belum tersedia");
+          if (!activeSourceBank || !Array.isArray(activeSourceBank) || activeSourceBank.length === 0) {
+            alert("Bank Soal belum tersedia atau format soal belum terbaca.");
+            return;
+          }
+
+          const uniqueBank = buildDeduplicatedPool(activeSourceBank, effectiveSubjectKey.toUpperCase());
+          selected = shuffle(pickBalancedQuestionsFromPool(uniqueBank, count, seenHistoryIds));
+        }
+
+        if (!Array.isArray(selected) || selected.length === 0) {
+          alert("Soal tidak dapat dimuat karena format data bank soal tidak terbaca.");
           return;
         }
 
-        const uniqueBank = buildDeduplicatedPool(activeSourceBank, effectiveSubjectKey.toUpperCase());
-        selected = shuffle(pickBalancedQuestionsFromPool(uniqueBank, count, seenHistoryIds));
+        activeQuiz = {
+          userId: activeUser.id,
+          userName: activeUser.name,
+          subject: effectiveSubjectKey,
+          packageSize: selected.length,
+          questions: selected,
+          answers: {},
+          flags: {},
+          currentIndex: 0,
+          elapsedSeconds: 0,
+          startedAt: Date.now()
+        };
+
+        saveAutosave();
+        startTimer();
+        renderQuizQuestion();
+        showView("viewQuiz");
+      } catch (err) {
+        console.error("Gagal memulai paket soal:", err);
+        alert("Terjadi kendala saat membuka paket soal: " + (err && err.message ? err.message : "Error tidak diketahui"));
       }
-
-      if (selected.length === 0) {
-        alert("Soal tidak dapat dimuat karena format data bank soal tidak terbaca.");
-        return;
-      }
-
-      activeQuiz = {
-        userId: activeUser.id,
-        userName: activeUser.name,
-        subject: effectiveSubjectKey,
-        packageSize: selected.length,
-        questions: selected,
-        answers: {},
-        flags: {},
-        currentIndex: 0,
-        elapsedSeconds: 0,
-        startedAt: Date.now()
-      };
-
-      saveAutosave();
-      startTimer();
-      renderQuizQuestion();
-      showView("viewQuiz");
     };
 
     function saveAutosave() {
-      if (activeQuiz) localStorage.setItem(LS_SESSION_KEY, JSON.stringify(activeQuiz));
+      if (!activeQuiz) return;
+      safeSetLocalStorage(LS_SESSION_KEY, JSON.stringify(activeQuiz));
     }
 
     function checkAutosaveBanner() {
@@ -3767,7 +3894,7 @@
       }
       const existingPhoto = (allUsers[activeQuiz.userId] && allUsers[activeQuiz.userId].photo) || "";
       activeUser = { id: activeQuiz.userId, name: activeQuiz.userName, photo: existingPhoto };
-      localStorage.setItem(LS_USER_KEY, JSON.stringify(activeUser));
+      safeSetLocalStorage(LS_USER_KEY, JSON.stringify(activeUser));
       updateHeaderUI();
       startTimer();
       renderQuizQuestion();
@@ -3911,7 +4038,7 @@
       };
 
       allScores[attemptId] = attemptRecord;
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
       localStorage.removeItem(LS_SESSION_KEY);
       lastCompletedAttempt = attemptRecord;
       activeQuiz = null;
@@ -4023,7 +4150,7 @@
       if (!confirm("Hapus riwayat pengerjaan ini dari profil " + activeUser.name + "?")) return;
 
       delete allScores[attemptId];
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
       renderHistory();
 
       try {
@@ -4043,7 +4170,7 @@
       if (!confirm(`Hapus semua (${myIds.length}) riwayat pengerjaan milik ${activeUser.name}? Tindakan ini tidak dapat dibatalkan.`)) return;
 
       myIds.forEach(id => { delete allScores[id]; });
-      localStorage.setItem(LS_SCORES_CACHE, JSON.stringify(allScores));
+      safeSetLocalStorage(LS_SCORES_CACHE, JSON.stringify(allScores));
       renderHistory();
 
       for (const id of myIds) {
