@@ -19,7 +19,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Identifikasi, klasifikasi, dekonstruksi, dan komparasi karya",
       "Deskripsi, analisis formal, interpretasi, dan evaluasi/penilaian"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Menurut Edmund Burke Feldman (1967), kritik seni rupa dilakukan melalui empat tahapan sistematis: (1) Deskripsi (menguraikan apa yang tampak), (2) Analisis Formal (mengkaji penataan unsur dan prinsip rupa), (3) Interpretasi (menafsirkan makna/pesan), dan (4) Evaluasi/Penilaian (menetapkan kualitas karya).",
     "wrongDiag": {}
   },
@@ -36,7 +36,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Gelap terang (value)",
       "Tekstur (texture)"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Garis merupakan unsur rupa fundamental hasil hubungan titik-titik yang memanjang, berfungsi membentuk kontur, batas bidang, serta menyarankan kesan dinamika dan arah.",
     "wrongDiag": {}
   },
@@ -53,7 +53,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Romantisisme",
       "Hiperrealisme"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Abstraksionisme menolak representasi figuratif alam dan menonjolkan kekuatan ekspresi melalui susunan unsur-unsur visual murni seperti garis, bentuk geometris/organis, dan warna.",
     "wrongDiag": {}
   },
@@ -70,7 +70,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seni instalasi (installation art)",
       "Seni lukis miniatur klasik"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Seni instalasi adalah penyusunan berbagai objek dan medium tiga dimensi yang terintegrasi dengan arsitektur ruang sehingga pengunjung dapat merasakan pengalaman keruangan secara menyeluruh.",
     "wrongDiag": {}
   },
@@ -87,7 +87,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Teknik plakat monokrom",
       "Teknik campuran (mixed media)"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Mixed media (teknik campuran) adalah teknik berkarya yang mengombinasikan dua atau lebih medium/bahan berbeda dalam satu kesatuan karya visual.",
     "wrongDiag": {}
   },
@@ -104,7 +104,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Bendahara produksi",
       "Koreografer pentas"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Kurator pameran memegang otoritas konseptual dan artistik dalam pameran, mulai dari pemilihan tema, kurasi/seleksi karya, penyusunan narasi kuratorial, hingga penataan alur display.",
     "wrongDiag": {}
   },
@@ -121,7 +121,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Arca batu monolitik",
       "Relief tinggi (haut-relief)"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Patung kinetik memanfaatkan energi alam atau mekanis sehingga bagian-bagian patung dapat bergerak, berputar, dan menciptakan dinamika ruang serta bunyi.",
     "wrongDiag": {}
   },
@@ -138,7 +138,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mencatat dan menguraikan secara objektif seluruh elemen visual yang terlihat pada karya",
       "Menentukan layak atau tidaknya karya tersebut memenangkan penghargaan nasional"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Tahap deskripsi bersifat objektif dan inventarisatif: menyebutkan judul, ukuran, medium, objek yang tergambar, serta warna-warna yang tampak tanpa penafsiran subjektif.",
     "wrongDiag": {}
   },
@@ -155,7 +155,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Komersialisasi galeri",
       "Plagiarisme visual"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Apresiasi seni adalah proses pengamatan, penghayatan, dan penghargaan terhadap kualitas estetis serta pesan konseptual yang terkandung dalam karya seni.",
     "wrongDiag": {}
   },
@@ -172,7 +172,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penekanan (emphasis)",
       "Keseimbangan (balance)"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Keseimbangan (balance) adalah pembagian bobot visual yang harmonis pada bidang karya, baik secara simetris, asimetris, maupun radial.",
     "wrongDiag": {}
   },
@@ -189,7 +189,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Stilasi",
       "Cetakan litografi"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Stilasi merupakan teknik penggayaan bentuk objek alam menjadi motif ornamen yang lebih indah dan dekoratif, sangat umum digunakan pada desain batik nusantara.",
     "wrongDiag": {}
   },
@@ -206,7 +206,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Larangan mengangkat isu sosial, lingkungan, dan identitas budaya lokal dalam lukisan",
       "Meleburnya batas antara seni tinggi (high art) dan seni populer (low art) serta pemanfaatan budaya massa"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Seni rupa postmodern meruntuhkan sekat hierarki antara seni adiluhung (high art) dan budaya pop (low art), merayakan keberagaman budaya, parodi, serta keterlibatan ruang publik.",
     "wrongDiag": {}
   },
@@ -223,7 +223,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pameran insidental",
       "Pameran keliling tunggal"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Pameran periodik diadakan secara rutin pada jadwal waktu yang telah ditetapkan secara berkala, berbeda dengan pameran insidental (momentum tertentu) atau permanen (tetap).",
     "wrongDiag": {}
   },
@@ -240,7 +240,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Meningkatkan daya tarik estetis, identitas merek, dan nilai jual produk di pasar",
       "Mengurangi biaya tenaga kerja pembatikan melalui penghapusan proses pewarnaan"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Kemasan modern berperan strategis membangun citra visual, mengomunikasikan cerita budaya produk kriya, serta mengangkat nilai ekonomisnya.",
     "wrongDiag": {}
   },
@@ -257,7 +257,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seni media baru (new media art)",
       "Seni kriya logam tradisional"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "New media art mencakup praktik seni yang menggunakan teknologi berbasis komputer, proyeksi cahaya digital, dan interaksi real-time dengan penonton.",
     "wrongDiag": {}
   },
@@ -274,7 +274,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tersier netral",
       "Akromatik"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Warna komplementer adalah dua warna yang berseberangan di lingkaran warna (seperti merah-hijau, biru-oranye, kuning-ungu) yang saling menguatkan intensitas visualnya.",
     "wrongDiag": {}
   },
@@ -291,7 +291,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Katalog apresiasi",
       "Label identitas karya"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Proposal pameran menjadi acuan resmi pelaksanaan kegiatan sekaligus instrumen pengajuan izin dan dukungan pendanaan kepada pemangku kepentingan.",
     "wrongDiag": {}
   },
@@ -308,7 +308,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Relatif emosional",
       "Mistis tradisional"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Nilai estetis objektif memandang keindahan melekat langsung pada struktur visual dan keteraturan unsur-unsur rupa di dalam karya itu sendiri.",
     "wrongDiag": {}
   },
@@ -325,7 +325,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kurasi pameran, karena menentukan harga jual lukisan berdasarkan ukuran kanvasnya",
       "Interpretasi simbolis, karena menafsirkan penderitaan ekonomi nelayan akibat cuaca buruk"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Analisis formal berfokus pada bagaimana seniman mengorganisasikan unsur-unsur visual (garis horizontal, kontras warna hangat-dingin, komposisi latar depan) untuk membangun kualitas estetis karya.",
     "wrongDiag": {
       "2": "Evaluasi berisi penilaian mutu karya secara menyeluruh, bukan sekadar membedah hubungan garis dan warna.",
@@ -345,7 +345,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Eksplorasi keindahan pantulan cahaya lampu LED biru pada bahan polimer sintetis di ruang tertutup",
       "Promosi efisiensi industri daur ulang botol minuman kemasan untuk meningkatkan ekspor plastik nasional"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Jaring dari limbah botol plastik yang membayangi kerang laut memutih (bleaching) secara simbolis mengkritik krisis sampah plastik yang menjerat dan merusak kehidupan ekosistem laut.",
     "wrongDiag": {}
   },
@@ -362,7 +362,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghapus seluruh pakem filosofis batik tradisional agar dapat diproduksi massal menggunakan mesin cetak pabrik",
       "Menjembatani identitas kearifan lokal agar tetap relevan dengan selera generasi muda sekaligus ramah lingkungan"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Kombinasi stilasi motif lokal (walet & ombak), komposisi kontemporer, dan pewarna alam menjaga akar identitas budaya sekaligus memperluas daya terima pasar modern secara berkelanjutan.",
     "wrongDiag": {}
   },
@@ -379,7 +379,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Meminta seluruh seniman mengganti karya media baru mereka menjadi lukisan cat minyak di atas kanvas",
       "Menyerahkan seluruh keputusan seleksi karya kepada petugas keamanan dan bagian ticketing galeri"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kurator bertanggung jawab menjaga koherensi konseptual pameran. Kecanggihan medium harus selaras dengan kedalaman gagasan dan tema kuratorial yang diusung.",
     "wrongDiag": {}
   },
@@ -396,7 +396,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kepatuhan mutlak pada aturan perspektif tunggal akademis tanpa unsur parodi atau kutipan visual",
       "Penolakan terhadap segala bentuk narasi sosial dan keterlibatan masyarakat dalam proses penciptaan karya"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Postmodernisme dalam seni rupa kerap memadukan kutipan sejarah seni tinggi dengan budaya populer (pastiche/eklektik) dan membawanya keluar dari galeri eksklusif ke ruang publik.",
     "wrongDiag": {}
   },
@@ -413,7 +413,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menciptakan kekayaan tekstur visual dan lapisan makna historis yang tidak dapat dicapai oleh satu medium tunggal",
       "Membuat karya menjadi tiga dimensi penuh sehingga tidak dapat dipajang pada panel dinding pameran"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Mixed media memadukan keunggulan masing-masing medium (ketajaman foto sablon, autentisitas teks koran, dan atmosfer cat akrilik) untuk memperkaya tekstur dan kedalaman narasi.",
     "wrongDiag": {}
   },
@@ -430,7 +430,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menyadari bahwa keindahan karya kontemporer bertumpu pada kedalaman konsep, pengalaman ruang, dan nilai simbolis",
       "Mengabaikan seluruh elemen visual karya dan hanya memercayai harga yang tertera pada katalog pameran"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Seni kontemporer menggeser paradigma estetika dari sekadar 'keindahan rupa kasatmata' menuju 'kekuatan gagasan, konteks, dan pengalaman simbolis'.",
     "wrongDiag": {}
   },
@@ -447,7 +447,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Memisahkan pengunjung berdasarkan tingkat pendidikan agar tidak berkerumun di depan karya tiga dimensi",
       "Menyembunyikan karya dua dimensi di balik patung besar agar pengunjung hanya fokus pada satu titik"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Tata display yang ergonomis menempatkan karya 2D pada eye level (±150 cm dari lantai) dan memberi ruang sirkulasi memadai di sekitar karya 3D agar dapat diapresiasi dari berbagai sudut.",
     "wrongDiag": {}
   },
@@ -464,7 +464,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Analisis formal murni, karena hanya menghitung jumlah garis lengkung pada bidang cetakan",
       "Evaluasi/penilaian, karena menetapkan kualitas keberhasilan artistik dan gagasan karya secara menyeluruh"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Tahap evaluasi merupakan puncak kritik seni di mana kritikus menimbang keselarasan antara gagasan, penguasaan medium/teknik, dan orisinalitas untuk merumuskan penilaian mutu karya.",
     "wrongDiag": {}
   },
@@ -481,7 +481,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menggantikan seluruh karya fisik lukisan dengan layar ponsel sehingga panitia tidak perlu menyiapkan panel",
       "Membangun keterlibatan multisensori dan dialog aktif antara gagasan seniman dengan pengalaman pengunjung"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Pameran interaktif memperkaya pengalaman estetis melalui stimulasi audio-visual dan partisipasi aktif penonton, sehingga pesan karya lebih mudah dipahami dan dihayati.",
     "wrongDiag": {}
   },
@@ -498,7 +498,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penggunaan perangkat lunak pengolah angka untuk menghitung biaya tiket masuk gedung pertunjukan",
       "Penggabungan teknik cetak tinggi (cukil lino) dengan seni tari tradisional berbasis pola lantai melingkar"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Karya tersebut melintasi batas disiplin seni murni dengan mengintegrasikan rupa tiga dimensi (patung), gerak mekanis-alami (kinetik), dan akustik bunyi dalam satu kesatuan pengalaman.",
     "wrongDiag": {}
   },
@@ -515,7 +515,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Karena menggantikan peran sambutan kepala sekolah dan pembukaan resmi pada hari pertama pameran",
       "Karena membangkitkan rasa ingin tahu emosional dan memberikan konteks pemahaman awal sebelum pengunjung melihat karya"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Publikasi yang menampilkan cerita di balik karya (storytelling) dan proses kreatif menciptakan koneksi emosional dan edukatif, sehingga mendorong masyarakat hadir mengapresiasi langsung.",
     "wrongDiag": {}
   },
@@ -532,7 +532,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pointilisme",
       "Kolase datar"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Chiaroscuro adalah teknik pengolahan kontras gelap-terang yang tajam untuk menghadirkan kesan kedalaman ruang, volume plastis, dan dramatisasi atmosfer.",
     "wrongDiag": {}
   },
@@ -549,7 +549,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seni murni mengutamakan kebebasan ekspresi personal seniman, sedangkan desain terikat pada pemecahan masalah komunikasi klien/audiens",
       "Seni murni hanya berkembang pada masa prasejarah, sedangkan desain baru muncul setelah ditemukannya internet"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Seni rupa murni berangkat dari dorongan ekspresi estetik personal seniman, sementara desain berorientasi pada fungsi praktis dan ketepatan penyampaian pesan kepada target audiens.",
     "wrongDiag": {}
   },
@@ -566,7 +566,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Reproduksi identik",
       "Konservasi museum"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Dekonstruksi membongkar tatanan atau struktur bentuk konvensional yang mapan lalu merakitnya kembali menjadi komposisi baru yang segar dan kritis.",
     "wrongDiag": {}
   },
@@ -583,7 +583,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Ilmiah akademis ketat",
       "Kuratorial balai lelang"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kritik pedagogik bertujuan mendidik dan mengembangkan potensi artistik peserta didik melalui umpan balik yang membangun dan mudah dipahami.",
     "wrongDiag": {}
   },
@@ -600,7 +600,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuat warna cat pada lukisan cepat memudar sehingga karya terlihat seperti artefak kuno berusia ratusan tahun",
       "Menciptakan bayangan bingkai kayu yang menutupi setengah bagian atas permukaan kanvas"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Sudut 30 derajat adalah standar ergonomis pencahayaan galeri untuk menerangi karya secara merata tanpa menimbulkan silau pantulan kaca/pernis maupun bayangan pemirsa.",
     "wrongDiag": {}
   },
@@ -617,7 +617,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Karya ini hanya layak diapresiasi dari segi ukuran kanvasnya yang monumental dan ketelitian anatomi wajah petani, sedangkan tempelan struk belanja sebaiknya dihilangkan agar terlihat rapi",
       "Karya ini gagal menyampaikan pesan sosial karena tidak mencantumkan data statistik luas penyusutan lahan pertanian secara tertulis di bagian tengah bidang lukisan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Evaluasi kritik seni yang mendalam menilai bagaimana pilihan medium dan teknik (struk belanja sebagai tanah retak + realisme sosok petani) saling memperkuat makna simbolis mengenai krisis agraria dan konsumerisme.",
     "wrongDiag": {
       "1": "Dalam seni rupa modern dan kontemporer, penggabungan beragam medium (mixed media) justru sah dan menjadi kekuatan ekspresif, bukan pelanggaran aturan."
@@ -636,7 +636,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menyerahkan tanggung jawab hukum sepenuhnya kepada pengunjung pameran apabila terjadi protes dari warga pemilik foto",
       "Tetap memamerkan karya tersebut tanpa pemberitahuan karena kebebasan berekspresi seniman berada di atas hak privasi masyarakat"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Kurasi profesional tidak hanya menilai estetika visual, tetapi juga menjamin integritas etis dan perlindungan hak subjek/pemilik arsip agar pameran tidak melanggar privasi maupun hak cipta.",
     "wrongDiag": {}
   },
@@ -653,7 +653,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengembalikan fungsi wayang kulit semata-mata sebagai ritual sakral yang tertutup dari perkembangan teknologi informasi",
       "Membuktikan bahwa seni rupa tradisional lebih rendah kualitas estetisnya dibandingkan desain iklan komersial modern"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Apropriasi postmodern berfungsi sebagai kritik kultural—mempertemukan simbol tradisi dengan realitas konsumerisme digital untuk memicu refleksi kritis penonton atas pergeseran nilai budaya.",
     "wrongDiag": {}
   },
@@ -670,7 +670,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mewajibkan seluruh pengunjung menutup mata saat memasuki ruang pamer agar merasakan kesetaraan pengalaman tanpa melihat karya",
       "Membatasi jadwal kunjungan penyandang disabilitas hanya setelah pameran resmi ditutup dan sebagian karya telah diturunkan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Aksesibilitas estetis dalam pameran inklusif diwujudkan melalui pendekatan multisensori (taktil/sentuhan, auditori/audio description, dan teks Braille) sehingga makna visual dapat diterjemahkan secara utuh.",
     "wrongDiag": {}
   },
@@ -687,7 +687,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghentikan proses pengeringan bahan baku di bawah sinar matahari agar serat pandan tetap basah dan mudah dilipat",
       "Melakukan diversifikasi desain produk fungsional-estetis (seperti kap lampu dan tas kontemporer) berbasis stilasi motif lokal disertai standardisasi pengeringan bahan dan kontrol kualitas (QC)"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Keberhasilan kriya lokal menembus pasar modern menuntut dua hal simultan: pembaruan desain/fungsi yang relevan (stilasi & diversifikasi) dan peningkatan mutu teknis produksi (pengeringan anti-jamur & presisi ukuran).",
     "wrongDiag": {}
   },
@@ -704,7 +704,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Jejak telapak tangan berfungsi sebagai logo merek cat akrilik, sedangkan timbangan miring berfungsi sebagai tanda batas ukuran kanvas",
       "Kedua elemen tersebut semata-mata berfungsi sebagai unsur dekoratif garis tanpa mengandung relasi tanda maupun makna kultural"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Jejak fisik telapak tangan yang menyentuh langsung kanvas merupakan indeks (jejak eksistensial), sedangkan timbangan miring adalah simbol konvensional yang merepresentasikan ketimpangan keadilan.",
     "wrongDiag": {}
   },
@@ -721,7 +721,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengamplas permukaan lukisan yang retak lalu mengecat ulang seluruh bagian gambar dengan cat tembok akrilik baru",
       "Menutup permukaan lukisan dengan lembaran plastik kedap udara yang direkatkan langsung ke lapisan cat minyak"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Fluktuasi kelembapan ekstrem dan radiasi ultraviolet (UV) merupakan penyebab utama kerusakan pigmen dan kanvas. Kontrol mikroklimat (suhu & RH) serta pencahayaan rendah UV adalah standar konservasi preventif.",
     "wrongDiag": {}
   },
@@ -738,7 +738,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pengulangan ritmis monoton, di mana bentuk lingkaran merah digandakan dalam ukuran dan jarak yang identik di seluruh kanvas",
       "Dominasi proporsi klasik, di mana ukuran objek utama wajib mencakup minimal delapan puluh persen dari luas bidang"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Dalam keseimbangan asimetris, bobot visual tidak ditentukan oleh kesamaan ukuran geometris, melainkan oleh kontras warna, intensitas (merah pekat vs abu-abu lembut), dan posisi ruang.",
     "wrongDiag": {}
   },
@@ -755,7 +755,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seniman beralih profesi sepenuhnya menjadi pengusaha katering komersial yang meninggalkan seluruh wacana seni rupa",
       "Karya seni rupa kembali pada tradisi pembuatan arca batu monumental untuk menghormati tokoh penguasa kerajaan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Estetika relasional menempatkan relasi sosial, perjumpaan, dan dialog antarmanusia sebagai medium dan wujud utama karya seni kontemporer.",
     "wrongDiag": {}
   },
@@ -772,7 +772,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuat ekspresi wajah patung terlihat santai, ceria, dan ramah seperti pencahayaan siang hari di taman bermain",
       "Mengurangi kontras gelap-terang pada lekukan pahatan sehingga detail tekstur patung tidak dapat diamati dari jarak dekat"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Uplighting membalik pola bayangan normal (yang biasanya jatuh dari atas), mempertegas relief tekstur, dan membangkitkan aura dramatis serta heroik/misterius.",
     "wrongDiag": {}
   },
@@ -789,7 +789,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Hak kebebasan berkarya di ruang publik serta hak pinjam koleksi galeri daerah",
       "Hak moral (pencantuman nama pencipta dan keutuhan karya) serta hak ekonomi (izin penggandaan dan pemanfaatan komersial)"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Dalam hukum hak cipta, pencipta memiliki hak moral (melekat abadi untuk dicantumkan namanya dan menjaga keutuhan karya) serta hak ekonomi (hak eksklusif atas penggandaan dan keuntungan finansial).",
     "wrongDiag": {}
   },
@@ -806,7 +806,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Memperluas dimensi seni grafis dari karya datar berbingkai menjadi instalasi keruangan yang dapat dimasuki dan dilihat tembus pandang oleh penonton",
       "Menghapus proses pembuatan acuan cetak (matriks) sehingga setiap lembar kain dilukis secara manual menggunakan kuas air"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Dengan mengganti kertas buram menjadi kain transparan gantung, pegrafis kontemporer menghadirkan pengalaman keruangan (spatial printmaking) dan interaksi cahaya berlapis.",
     "wrongDiag": {}
   },
@@ -823,7 +823,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tulisan pertama merupakan kritik pedagogik untuk siswa SD, sedangkan tulisan kedua merupakan katalog lelang barang antik",
       "Kedua tulisan tersebut sama-sama tidak memerlukan proses pengamatan langsung terhadap karya yang dipamerkan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kritik jurnalistik bertujuan menginformasikan dan mengedukasi publik luas secara cepat melalui media massa, sedangkan kritik ilmiah mengkaji karya secara mendalam berbasis teori dan metodologi akademis.",
     "wrongDiag": {}
   },
@@ -840,7 +840,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menyembunyikan karya-karya terbaru seniman agar pengunjung hanya mengingat masa lalunya",
       "Membandingkan kualitas karya maestro tersebut dengan karya-karya siswa sekolah menengah untuk menentukan pemenang lomba"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Pameran retrospektif meninjau kembali perjalanan panjang seorang seniman secara kronologis atau tematik untuk memetakan transformasi estetis dan intelektualnya.",
     "wrongDiag": {}
   },
@@ -857,7 +857,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengambil karya seniman lain tanpa izin untuk dijadikan bahan latihan perangkat lunak komersial pribadi",
       "Menolak penggunaan seluruh perangkat komputer dan kembali melarang pameran seni rupa digital di lingkungan pendidikan"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Teknologi digital/AI dapat memperluas horizon eksplorasi visual, namun esensi karya seni tetap bertumpu pada intensi konseptual manusia, kepekaan rasa, dan integritas etis.",
     "wrongDiag": {}
   },
@@ -874,7 +874,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Ketergantungan penuh pada partitur notasi balok abad ke-17 tanpa ruang improvisasi",
       "Penggunaan birama 4/4 secara tetap dari awal hingga akhir komposisi tanpa perubahan tempo"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Musik kontemporer menekankan kebebasan berekspresi, perluasan konsep bunyi (termasuk benda sehari-hari), dan pengutamaan eksplorasi timbre.",
     "wrongDiag": {}
   },
@@ -891,7 +891,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Aerofon (aerophone)",
       "Membranofon (membranophone)"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kordofon menghasilkan bunyi melalui getaran senar/dawai yang direntangkan (contoh: sasando, kecapi, gitar, biola, siter).",
     "wrongDiag": {}
   },
@@ -908,7 +908,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membranofon kulit",
       "Aerofon bambu"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Elektrofon mengandalkan tenaga dan sirkuit listrik untuk menghasilkan maupun memanipulasi gelombang bunyi.",
     "wrongDiag": {}
   },
@@ -925,7 +925,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Interval harmonis",
       "Tangga nada"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Dinamika mengatur intensitas keras-lembutnya suara (seperti pianissimo/pp hingga fortissimo/ff) guna menghidupkan ekspresi emosional karya musik.",
     "wrongDiag": {}
   },
@@ -942,7 +942,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menaikkan nada dasar satu oktaf lebih tinggi dan memainkan nada secara terputus-putus",
       "Mempertahankan kecepatan ketukan secara konstan tanpa perubahan keras-lembut suara"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Ritardando berarti berangsur-angsur melambat, sedangkan decrescendo berarti berangsur-angsur melembut.",
     "wrongDiag": {}
   },
@@ -959,7 +959,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Amplitudo gelombang",
       "Metronom dasar"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Timbre dipengaruhi oleh bentuk resonator, bahan instrumen, serta spektrum nada harmonik atas (overtones) yang menyertai nada dasar.",
     "wrongDiag": {}
   },
@@ -976,7 +976,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Notasi grafis (graphic notation)",
       "Notasi angka kepatihan"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Notasi grafis dikembangkan oleh komposer kontemporer (seperti John Cage dan Krzysztof Penderecki) untuk merepresentasikan tekstur bunyi bebas dan membuka ruang interpretasi pemain.",
     "wrongDiag": {}
   },
@@ -993,7 +993,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Konserto solo",
       "Ansambel gamelan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Acapella mengandalkan paduan suara manusia murni untuk mengisi peran melodi utama, harmoni pengiring, garis bas, maupun ritme perkusi vokal.",
     "wrongDiag": {}
   },
@@ -1010,7 +1010,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penentu perubahan tangga nada dari pentatonis pelog menjadi diatonis minor",
       "Penjaga stabilitas tempo, pola ritmis, dan penguat dinamika tanpa memerlukan alat perkusi fisik"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Beatbox menghadirkan tiruan suara drum dan perkusi melalui organ bicara manusia sehingga menjaga ketukan (groove) dan ketepatan tempo ansambel acapella.",
     "wrongDiag": {}
   },
@@ -1027,7 +1027,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pentatonis hanya boleh dimainkan dengan alat musik listrik, sedangkan diatonis khusus alat musik bambu",
       "Pentatonis wajib memakai tanda mula enam mol, sedangkan diatonis tidak memiliki jarak interval"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Secara etimologis, penta berarti lima (5 nada pokok per oktaf) dan diatonis memiliki tujuh nada pokok dalam satu oktaf dengan jarak interval beraturan.",
     "wrongDiag": {}
   },
@@ -1044,7 +1044,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Musik absolut murni",
       "Latihan tangga nada etude"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Musik programatis memiliki narasi atau tema ekstramusikal (misalnya suasana badai, aliran sungai, atau kisah kepahlawanan) yang diterjemahkan ke dalam bunyi.",
     "wrongDiag": {}
   },
@@ -1061,7 +1061,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Desainer poster publikasi",
       "Kritikus musik media"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Stage manager mengoordinasikan seluruh operasional teknis dan perpindahan penampil di area panggung agar pertunjukan berjalan tepat waktu dan lancar.",
     "wrongDiag": {}
   },
@@ -1078,7 +1078,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Rekaman mentah lapangan",
       "Aransemen musik"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Aransemen memperkaya harmoni, ritme, dan instrumentasi sebuah komposisi dengan tetap mempertahankan identitas melodi utamanya.",
     "wrongDiag": {}
   },
@@ -1095,7 +1095,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Getaran badan alat musik itu sendiri ketika dipukul, digoyangkan, atau digesek",
       "Tiupan udara bertekanan tinggi ke dalam tabung resonator berlubang"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Idiofon berasal dari kata 'idio' (sendiri) dan 'phone' (bunyi), artinya tubuh instrumen itu sendiri yang bergetar menghasilkan suara.",
     "wrongDiag": {}
   },
@@ -1112,7 +1112,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Unisono monofonik",
       "Ostinato tunggal"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kontrapung menyandingkan alur-alur melodi berbeda yang saling berdialog secara horizontal sekaligus harmonis secara vertikal.",
     "wrongDiag": {}
   },
@@ -1129,7 +1129,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Curatorial tour",
       "Casting pemain"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Soundcheck memastikan kejernihan akustik, mencegah feedback, dan menyeimbangkan volume antar-instrumen sebelum konser dimulai.",
     "wrongDiag": {}
   },
@@ -1146,7 +1146,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tempo bersifat tetap sepanjang sejarah musik, sedangkan ritme tidak pernah memiliki pola berulang",
       "Tempo hanya terdapat pada musik vokal, sedangkan ritme hanya digunakan dalam orkestra simfoni"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Tempo bertindak sebagai denyut kecepatan dasar (BPM), sementara ritme menyusun variasi durasi nada dan tanda diam di atas denyut tersebut.",
     "wrongDiag": {}
   },
@@ -1163,7 +1163,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Musik kreasi lintas budaya / kolaborasi kontemporer",
       "Musik akustik solo tanpa iringan harmoni"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Perpaduan instrumen tradisi dan modern menciptakan warna bunyi baru (fusi musikal) yang memadukan akar budaya lokal dengan estetika kontemporer.",
     "wrongDiag": {}
   },
@@ -1180,7 +1180,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kordofon gesek akustik, aerofon organ pipa gereja, dan perkusi marimba kayu",
       "Idiofon logam klasik, aerofon tiup logam orkestra, dan membranofon timpani simfoni"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Galon dan wajan dimanfaatkan sebagai sumber bunyi idiofon non-konvensional, gitar elektrik memadukan prinsip kordofon dan elektrofon, serta live looping memproses sinyal secara elektronik.",
     "wrongDiag": {}
   },
@@ -1197,7 +1197,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Karena komposer belum menguasai aturan penulisan tanda kunci G dan tanda birama pecahan sederhana",
       "Membuka ruang kebebasan interpretasi bagi pemain untuk mengeksplorasi tekstur dan warna bunyi yang sulit dituliskan dengan notasi nada tetap"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Notasi grafis sangat efektif merepresentasikan bunyi non-nada (noise, gesekan, klaster bunyi) dan menjadikan pemain musik sebagai rekan kreatif yang aktif menafsirkan simbol visual.",
     "wrongDiag": {}
   },
@@ -1214,7 +1214,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pertandingan olahraga cepat yang berlangsung konstan sejak detik pertama hingga peluit akhir",
       "Ketenangan malam yang perlahan diterangi cahaya matahari terbit hingga memuncak pada kemegahan deburan ombak pagi"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Peningkatan dinamika secara bertahap (crescendo dari pp ke ff) dan penambahan lapisan timbre (harpa -> suling -> orkestra penuh) melukiskan transisi fajar dari sunyi menuju terang dan megah.",
     "wrongDiag": {}
   },
@@ -1231,7 +1231,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuktikan bahwa pola ritmis tradisional tidak dapat dimainkan menggunakan instrumen perkusi modern",
       "Menggantikan seluruh fungsi tarian rakyat dengan konser musik instrumen tunggal tanpa ekspresi gerak"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Transkripsi kreatif memindahkan esensi pola ritmik tradisi ke medium instrumen baru sehingga warisan musikal daerah tetap hidup dan bertransformasi.",
     "wrongDiag": {}
   },
@@ -1248,7 +1248,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Melarang pemain keyboard menekan tuts putih dan hanya membolehkan penggunaan efek suara tepuk tangan",
       "Memainkan gamelan dan gitar secara bergantian di ruangan terpisah agar bunyinya tidak pernah bertemu"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Sistem interval pelog memiliki perbedaan frekuensi (cent) dibandingkan sistem equal temperament diatonis, sehingga diperlukan penyelarasan tuning serta pemilihan nada/akor irisan yang konsonan.",
     "wrongDiag": {}
   },
@@ -1265,7 +1265,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mematikan seluruh saluran mikrofon vokal dan seruling agar penonton hanya mendengarkan permainan band",
       "Memindahkan posisi pemain drum ke belakang layar tertutup di luar gedung pertunjukan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Audio balancing menuntut pengendalian dinamika sumber bunyi keras (drum/gitar elektrik) sekaligus penguatan sensitivitas mikrofon pada instrumen akustik lembut (seruling/vokal).",
     "wrongDiag": {}
   },
@@ -1282,7 +1282,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penggunaan tangga nada diatonis mayor yang memang tidak pernah bisa menyampaikan pesan haru",
       "Ketepatan tempo para pemain yang terlalu stabil mengikuti ketukan metronom dari awal hingga akhir lagu"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Teknik yang presisi tanpa kontur dinamika (naik-turun intensitas), artikulasi frasa (phrasing), dan komunikasi rasa antarmusisi akan membuat musik terdengar mekanis.",
     "wrongDiag": {}
   },
@@ -1299,7 +1299,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kontrapung polifonik, karena memadukan dua karakter gerak melodi yang berbeda secara mandiri namun harmonis",
       "Atonalitas serial, karena menghilangkan seluruh pusat nada dasar dan akor pengiring"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Perbedaan gerak ritmis dan kontur melodi yang saling melengkapi antara sopran dan suara pria/alto merupakan ciri khas teknik kontrapung.",
     "wrongDiag": {}
   },
@@ -1316,7 +1316,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menutupi kesalahan pemain drum yang lupa pola ketukan transisi menuju bagian reffrain",
       "Menciptakan efek kejutan dan ketegangan antisipatif sehingga ledakan dinamika pada bagian reffrain terasa jauh lebih kuat"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Tanda diam (rest/silence) merupakan elemen musik yang aktif; jeda sejenak sebelum klimaks melipatgandakan dampak emosional masuknya bagian utama.",
     "wrongDiag": {}
   },
@@ -1333,7 +1333,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menukar urutan tampil sementara dengan penampil berikutnya yang sudah siap sambil memberi waktu teknisi mengganti senar dan melakukan tuning di belakang panggung",
       "Meminta penampil tersebut tetap naik ke panggung dan bernyanyi tanpa gitar meskipun ia belum siap"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Stage manager harus sigap melakukan penyesuaian urutan (re-routing rundown) secara mulus agar alur pertunjukan tetap terjaga tanpa jeda kosong yang mengganggu.",
     "wrongDiag": {}
   },
@@ -1350,7 +1350,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tone cluster (klaster nada)",
       "Kadens autentik"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Tone cluster (dipopulerkan oleh Henry Cowell) menyusun nada-nada berjarak sekon mayor/minor secara serentak untuk menciptakan efek warna bunyi perkusif dan atmosferik.",
     "wrongDiag": {}
   },
@@ -1367,7 +1367,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghubungkan fondasi ritmis dari perkusi/drum dengan kerangka progresi akor harmonis dari instrumen pengiring",
       "Selalu memainkan melodi utama di wilayah nada paling tinggi di atas suara penyanyi sopran"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Bas mengunci ketukan bersama drum (fungsi ritmis) sekaligus menegaskan nada dasar (root) setiap perpindahan akor (fungsi harmonis).",
     "wrongDiag": {}
   },
@@ -1384,7 +1384,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Musik minimalis",
       "Musik romantik heroik"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Musik minimalis membangun efek hipnotis dan transformasi warna bunyi melalui repetisi sel-sel motif sederhana yang bergeser fase secara perlahan.",
     "wrongDiag": {}
   },
@@ -1401,7 +1401,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Memiliki durasi penampilan paling lama di antara seluruh kelompok peserta ujian praktik",
       "Menggunakan alat musik impor paling mahal meskipun susunan akor dan melodinya menyalin persis lagu yang sedang viral"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Orisinalitas dalam musik kreasi diukur dari kebaruan ide penggarapan elemen musikal (melodi, ritme, timbre, dan bentuk), bukan dari mahalnya instrumen.",
     "wrongDiag": {}
   },
@@ -1418,7 +1418,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Legato berarti menaikkan nada setengah laras, sedangkan staccato berarti menurunkan nada satu oktaf",
       "Legato dimainkan mengalir bersambung halus antarnada, sedangkan staccato dimainkan pendek-pendek dan terputus tegas"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Artikulasi mengatur cara membunyikan tiap nada: legato menyambungkan nada secara mulus (lyrical), sementara staccato memisahkan nada secara singkat dan tajam.",
     "wrongDiag": {}
   },
@@ -1435,7 +1435,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuka seluruh kaca jendela yang menghadap ke jalan raya agar suara kendaraan masuk ke ruangan",
       "Menaikkan frekuensi treble pada mixer hingga batas maksimum agar pantulan suara semakin nyaring"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Permukaan keras memantulkan gelombang bunyi; material lunak dan berpori (tirai kain, karpet, panel akustik) berfungsi sebagai absorber untuk mengendalikan waktu dengung.",
     "wrongDiag": {}
   },
@@ -1452,7 +1452,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Oktaf murni",
       "Konsonan sempurna"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Ketegangan harmonis (disonansi) yang diselesaikan menuju kestabilan (konsonansi) merupakan penggerak utama alur dramatik dalam harmoni musik.",
     "wrongDiag": {}
   },
@@ -1469,7 +1469,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Perbedaan birama 3/4 dan 4/4 membuktikan bahwa musik tradisional Indonesia tidak memiliki sistem perhitungan ketukan yang teratur",
       "Komposer mengalami kegagalan dalam menyamakan ketukan dasar sehingga pemain gamelan dan kuartet gesek berjalan sendiri-sendiri tanpa struktur waktu"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Memadukan dua meter berbeda secara simultan (poliritme/polimeter) serta menjembatani warna bunyi melalui teknik permainan (pizzicato menyerupai petikan) merupakan strategi komposisi kontemporer tingkat lanjut.",
     "wrongDiag": {}
   },
@@ -1486,7 +1486,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Progresi akor yang kacau pada Grup A merupakan bukti penguasaan teknik atonalitas modern yang jauh melampaui kemampuan Grup B",
       "Tata panggung yang sederhana pada Grup B menunjukkan kurangnya persiapan teknis dalam memadukan melodi dan ritme lagu"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Dalam kritik pertunjukan musik, elemen visual hanyalah pendukung; kualitas inti tetap diukur dari organisasi bunyi (harmoni, ritme, tekstur, dinamika, dan koherensi bentuk).",
     "wrongDiag": {}
   },
@@ -1503,7 +1503,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Terjadi penumpukan energi pada spektrum frekuensi rendah-menengah (200–500 Hz) akibat rekaman berulang; solusinya adalah membatasi kepadatan ritme tiap lapisan, membagi register nada (rendah-tengah-tinggi), dan menerapkan pemangkasan frekuensi rendah (high-pass filter)",
       "Perangkat live looping hanya dirancang untuk merekam suara manusia dan tidak mampu memproses getaran akustik yang berasal dari petikan senar kecapi"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Dalam aransemen berlapis (layering), kejernihan bunyi dijaga melalui pemisahan register frekuensi (orchestration) dan filtering agar lapisan-lapisan bunyi tidak saling bertabrakan.",
     "wrongDiag": {}
   },
@@ -1520,7 +1520,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Instrumen piano akustik telah kehilangan seluruh fungsi musikalnya sejak ditemukannya alat musik elektronik",
       "Penonton harus dilarang bernapas atau bergerak sedikit pun selama berada di dalam gedung pertunjukan seni"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Karya 4'33\" mendefinisikan ulang musik sebagai seni mendengarkan secara sadar (attentive listening), di mana bunyi-bunyi lingkungan yang tidak disengaja menjadi materi utama komposisi.",
     "wrongDiag": {}
   },
@@ -1537,7 +1537,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menurunkan ketegangan pendengar agar suasana lagu berubah menjadi murung, lamban, dan penuh keraguan",
       "Menyamarkan ketidaksesuaian nada antara penyanyi utama dengan pemain bas yang salah menyetem senarnya"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Modulasi naik (upward modulation) di bagian klimaks meningkatkan tegangan frekuensi secara kolektif sehingga membangkitkan gelora emosi pendengar.",
     "wrongDiag": {}
   },
@@ -1554,7 +1554,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menciptakan kontras ironi yang menusuk secara emosional sehingga tragedi kemanusiaan terasa jauh lebih menggugah daripada sekadar memakai musik dentuman keras",
       "Mengubah suasana adegan perang menjadi komedi ringan yang mengundang tawa penonton di seluruh ruangan"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Musik kontrapung (counterpoint to the visual) menolak ilustrasi klise dan justru memicu ketegangan ironis yang memperdalam refleksi batin penonton.",
     "wrongDiag": {}
   },
@@ -1571,7 +1571,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengganti seluruh komposisi musik kontemporer dengan rekaman musik pemutar otomatis agar waktunya pasti",
       "Mematikan seluruh proyeksi visual dan lampu panggung agar musisi dapat bermain dalam kegelapan total"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Cue sheet terintegrasi yang memetakan titik masuk (cue in/out) pada partitur atau timecode menjadi standar profesional dalam produksi pertunjukan multimedia.",
     "wrongDiag": {}
   },
@@ -1588,7 +1588,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Gamelan memang sengaja dibuat sumbang agar tidak dapat dimainkan bersamaan dengan suara nyanyian sinden",
       "Alat musik tradisional dibuat dari logam berkualitas rendah sehingga nadanya selalu berubah setiap kali dipukul oleh pemain"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Setiap tradisi musik memiliki sistem penalaan (tuning system) sendiri. Embat dalam gamelan merupakan karakter estetika terukur, bukan kesalahan laras.",
     "wrongDiag": {}
   },
@@ -1605,7 +1605,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Homofoni akordik paralel, di mana keempat jenis suara bergerak serentak pada ritme yang identik",
       "Improvisasi bebas tanpa tema, di mana setiap penyanyi menciptakan syair dan nada yang tidak berhubungan"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Imitasi adalah pengulangan motif melodi oleh suara lain secara bersahutan; teknik ini secara efektif melukiskan efek gema (echo) dan pertumbuhan energi musikal.",
     "wrongDiag": {}
   },
@@ -1622,7 +1622,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Lagu daerah sama sekali tidak boleh diaransemen menggunakan instrumen elektronik apa pun dalam kegiatan pembelajaran seni",
       "Penggunaan tempo cepat dalam musik modern selalu menghasilkan karya yang lebih bermutu dibandingkan tempo lambat tradisional"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Inovasi aransemen lintas genre menuntut keseimbangan antara kebebasan kreativitas musikal dan penghormatan terhadap integritas makna kultural karya sumber.",
     "wrongDiag": {}
   },
@@ -1639,7 +1639,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Terjadi 'distorsi harmonik total'; solusinya adalah menghapus seluruh trek vokal utama agar piano dan gitar terdengar jelas",
       "Terjadi 'keterlambatan kecepatan rambat bunyi di udara'; solusinya adalah mempercepat tempo rekaman sebesar lima puluh persen"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Frequency masking terjadi ketika dua instrumen mendominasi rentang frekuensi yang sama secara bersamaan; panning dan subtractive EQ menciptakan ruang bagi tiap instrumen dan vokal.",
     "wrongDiag": {}
   },
@@ -1656,7 +1656,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengubah seluruh lirik lagu rakyat menjadi rumus matematika aljabar tanpa menghasilkan bunyi apa pun",
       "Menyusun komposisi khusus untuk alat musik tiup logam kerajaan yang dimainkan saat upacara penobatan"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Musique Concrète berangkat dari materi bunyi konkret dunia nyata yang direkam dan diolah di studio sebagai bahan dasar komposisi elektroakustik.",
     "wrongDiag": {}
   },
@@ -1673,7 +1673,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghilangkan identitas tema utama sehingga pendengar tidak dapat mengingat melodi pokok komposisi",
       "Menjadikan bagian Coda sebagai pengantar pembuka sebelum tema A dimainkan untuk pertama kali"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Bentuk A–B–A' memenuhi prinsip estetika 'unity in variety': bagian B memberi kontras menyegarkan, sementara A' menghadirkan kepulangan tematik yang diperkaya.",
     "wrongDiag": {}
   },
@@ -1690,7 +1690,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membelakangi seluruh pemain musik dan hanya menghadap ke arah penonton sambil ikut bernyanyi solo",
       "Menghentikan ansambel di tengah pertunjukan setiap kali terjadi perubahan tanda birama dari 5/8 ke 7/8"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Pada karya bermeter kompleks dan aleatorik, konduktor bertindak sebagai navigator waktu dan arsitek dinamika yang mengoordinasikan masuknya tiap lapis bunyi secara presisi.",
     "wrongDiag": {}
   },
@@ -1707,7 +1707,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Alat musik gesek seperti selo tidak dapat bergetar sama sekali apabila dimainkan di luar ruangan tertutup",
       "Embusan angin kencang akan memperkeras suara petikan gitar akustik hingga tiga kali lipat sehingga volume mixer harus dimatikan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Tanpa batas dinding pemantul (reverberation), suara instrumen akustik cepat melemah di ruang terbuka, sehingga amplifikasi terkontrol dan windscreen mikrofon mutlak diperlukan.",
     "wrongDiag": {}
   },
@@ -1724,7 +1724,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Komposisi baku",
       "Eksplorasi"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Eksplorasi merupakan langkah pertama koreografi berupa pengalaman langsung mengamati stimulus (alam, aktivitas manusia, benda) untuk menggali perbendaharaan gerak.",
     "wrongDiag": {}
   },
@@ -1741,7 +1741,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Ruang, waktu, dan tenaga",
       "Kanvas, kuas, dan pigmen warna"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Setiap gerak tari selalu berlangsung dalam ruang (volume/arah/level), membutuhkan waktu (tempo/durasi/ritme), dan digerakkan oleh tenaga (intensitas/aksen).",
     "wrongDiag": {}
   },
@@ -1758,7 +1758,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Improvisasi acak",
       "Transkripsi notasi"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Stilasi memperindah dan menghaluskan gerak alamiah atau gerak keseharian sehingga tampil lebih anggun dan artistik.",
     "wrongDiag": {}
   },
@@ -1775,7 +1775,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Imitasi pasif",
       "Konservasi pakem"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Distorsi merombak proporsi, arah, atau tenaga gerak asli untuk mencapai ekspresi dramatik atau simbolis tertentu.",
     "wrongDiag": {}
   },
@@ -1792,7 +1792,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tari kreasi baru berpolakan tradisi",
       "Senam irama massal"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Tari kreasi berpolakan tradisi berpijak pada kekayaan motif gerak tradisi daerah namun mengembangkannya secara kreatif dalam komposisi, dinamika, dan tema.",
     "wrongDiag": {}
   },
@@ -1809,7 +1809,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tinggi",
       "Melayang vertikal"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Level rendah mencakup gerak-gerak yang dilakukan dekat atau menyentuh permukaan lantai, level sedang sejajar posisi berdiri/jongkok setengah, dan level tinggi meliputi lompatan atau angkatan.",
     "wrongDiag": {}
   },
@@ -1826,7 +1826,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pola lantai (floor design)",
       "Sinopsis cerita"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Pola lantai mengatur perpindahan posisi dan komposisi visual penari di panggung (garis lurus, diagonal, zig-zag, melingkar, spiral).",
     "wrongDiag": {}
   },
@@ -1843,7 +1843,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Casting pemilihan penari",
       "Tahap eksplorasi awal"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Gladi bersih (dress rehearsal) menyimulasikan kondisi pementasan sesungguhnya untuk menguji kesiapan seluruh elemen artistik dan teknis.",
     "wrongDiag": {}
   },
@@ -1860,7 +1860,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Tari proscenium klasik",
       "Tari kamar istana"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Tari site-specific menjadikan arsitektur, sejarah, dan atmosfer lokasi pertunjukan sebagai bagian tak terpisahkan dari koreografi.",
     "wrongDiag": {}
   },
@@ -1877,7 +1877,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Elektronik synthesizer",
       "Internal"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Musik internal dihasilkan oleh tubuh penari itu sendiri (contoh: Tari Saman dan Tari Kecak), sedangkan musik eksternal berasal dari instrumen atau pemusik di luar penari.",
     "wrongDiag": {}
   },
@@ -1894,7 +1894,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Selang-seling (alternate)",
       "Berlawanan arah (counter)"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Unison menampilkan keseragaman gerak dan waktu secara serentak oleh seluruh penari untuk membangun kesan kekompakan dan kekuatan kolektif.",
     "wrongDiag": {}
   },
@@ -1911,7 +1911,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menyembunyikan wajah penari agar penonton tidak mengetahui jumlah penari di panggung",
       "Menggantikan seluruh kebutuhan latihan kelenturan tubuh dan keseimbangan gerak"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Tata rias panggung mempertajam kontur wajah agar tidak tampak pucat terkena lampu sorot sekaligus mentransformasi karakter penari sesuai tema karya.",
     "wrongDiag": {}
   },
@@ -1928,7 +1928,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Properti tari (dance props)",
       "Setting latar panggung"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Properti tari menjadi perpanjangan ekspresi gerak penari dan memperkuat identitas tema maupun karakter tarian.",
     "wrongDiag": {}
   },
@@ -1945,7 +1945,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Improvisasi",
       "Publikasi media"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Improvisasi memberi ruang spontanitas bagi tubuh untuk menemukan alur transisi dan kejutan gerak sebelum diseleksi pada tahap evaluasi dan komposisi.",
     "wrongDiag": {}
   },
@@ -1962,7 +1962,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Gerak maknawi hanya ada pada tari balet Barat, sedangkan gerak murni hanya ada pada tari klasik Jawa",
       "Gerak maknawi hanya dilakukan oleh penari pria, sedangkan gerak murni khusus untuk penari wanita"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Gerak maknawi memiliki pesan/referensi makna (misalnya gerak menabur benih atau menghalau musuh), sedangkan gerak murni berorientasi pada keindahan plastis gerak itu sendiri.",
     "wrongDiag": {}
   },
@@ -1979,7 +1979,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Dinamika tari",
       "Sinopsis naskah"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Dinamika menjaga pertunjukan tari tetap hidup, tidak monoton, dan mampu menggerakkan emosi penonton.",
     "wrongDiag": {}
   },
@@ -1996,7 +1996,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penata rias karakter",
       "Pimpinan produksi"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Pimpinan produksi memimpin jalannya organisasi manajerial dan logistik pendukung agar koreografer dan penari dapat fokus berkarya secara artistik.",
     "wrongDiag": {}
   },
@@ -2013,7 +2013,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Gladi bersih, karena sudah memadukan seluruh kostum nelayan dengan tata cahaya panggung",
       "Manajemen produksi, karena menghitung biaya sewa perahu dan pembelian tiket pertunjukan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Pengamatan langsung ke lapangan untuk menyerap ritme kerja, berat tubuh, dan karakter gerak objek merupakan tahap eksplorasi yang autentik dalam penciptaan tari.",
     "wrongDiag": {}
   },
@@ -2030,7 +2030,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghapus seluruh ingatan masyarakat terhadap keberadaan burung walet sebagai ikon daerah Kebumen",
       "Mengubah Tari Lawet menjadi tarian komedi hiburan untuk menyambut tamu wisata di pantai"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Distorsi gerak (kepakan patah-patah dan jatuh menyempit) mentransformasikan simbol keanggunan alam menjadi ekspresi luka dan krisis lingkungan.",
     "wrongDiag": {}
   },
@@ -2047,7 +2047,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menyamarkan ketidaksiapan penari yang lupa urutan pola lantai berikutnya di atas panggung",
       "Menggantikan fungsi tata rias dan busana agar penari tidak perlu mengenakan kostum panggung"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Perubahan kontras dari lambat-rendah-tertahan menuju cepat-tinggi-eksplosif menciptakan aksen dramatik yang sangat kuat dalam koreografi.",
     "wrongDiag": {}
   },
@@ -2064,7 +2064,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Keterbatasan ukuran panggung sekolah yang memaksa seluruh penari berdiri berdesakan di titik tengah",
       "Penolakan terhadap seluruh bentuk kerja sama kelompok dalam menyelesaikan persoalan bersama"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Pola lantai memiliki bahasa simbolis ruang: garis terpisah melambangkan jarak/konflik, sedangkan lingkaran terpusat melambangkan keutuhan, siklus bersama, dan harmoni.",
     "wrongDiag": {}
   },
@@ -2081,7 +2081,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Suara musik iringan dapat diputar dengan volume tak terbatas tanpa memperhatikan gema bangunan bata",
       "Memori historis, tekstur material, dan atmosfer autentik lokasi bersejarah langsung memperkuat makna dramaturgi karya tanpa perlu dekorasi tiruan"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Pada tari site-specific, situs sejarah (seperti pabrik genteng Sokka) bertindak sebagai 'mitra dramaturgi' yang menghadirkan aura historis dan tekstur ruang nyata.",
     "wrongDiag": {}
   },
@@ -2098,7 +2098,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghemat biaya produksi musik karena hanya menggunakan satu rekaman lagu sederhana",
       "Memperlambat gerakan penari secara paksa agar mengikuti tempo lagu ninabobo yang sangat lambat"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Musik kontrapung menolak keselarasan ilustrasi klise dan justru memicu lapisan makna baru melalui benturan emosi antara gerak dan bunyi.",
     "wrongDiag": {}
   },
@@ -2115,7 +2115,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membatasi ruang gerak tangan dan kaki penari sehingga penari hanya dapat berdiri diam di tempat",
       "Mengalihkan perhatian penonton dari gerak tari agar hanya mengamati merek kain yang dipakai"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Rias dan busana tari kontemporer tidak hanya bersifat dekoratif, melainkan berfungsi sebagai tanda visual yang mempertegas konsep dan tetap ergonomis bagi tubuh penari.",
     "wrongDiag": {}
   },
@@ -2132,7 +2132,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Terlalu banyaknya jeda diam total sehingga penari lebih sering berdiri mematung daripada bergerak",
       "Penggunaan pola lantai lingkaran yang membuat seluruh penari selalu menghadap ke belakang panggung"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Koreografi yang bergerak pada intensitas tinggi terus-menerus tanpa kontur pembangunan klimaks dan jeda dinamika akan terasa monoton dan melelahkan secara visual.",
     "wrongDiag": {}
   },
@@ -2149,7 +2149,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Reproduksi murni tarian tradisional untuk kepentingan upacara ritual penyembuhan masyarakat desa",
       "Parodi komedi yang bertujuan merendahkan nilai-nilai spiritual kesenian rakyat daerah"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Abstraksi tradisi mengambil 'roh' atau kualitas energi kinestetik kesenian tradisional dan menerjemahkannya ke dalam bentuk visual modern yang baru.",
     "wrongDiag": {}
   },
@@ -2166,7 +2166,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Desain tunggal terisolasi",
       "Desain simetris statis"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Canon menyusun kemunculan motif gerak yang sama secara susul-menyusul berdasarkan selisih hitungan waktu untuk menghasilkan efek gelombang visual.",
     "wrongDiag": {}
   },
@@ -2183,7 +2183,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pengulangan motif tanpa batas agar durasi pertunjukan dapat diperpanjang sesuai keinginan",
       "Keseragaman mutlak (monotoni) agar mata penonton tidak dapat membedakan peran setiap penari"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Focus mengarahkan mata penonton pada titik dramatik utama dengan menciptakan kontras yang jelas antara subjek utama dan kelompok pendukung.",
     "wrongDiag": {}
   },
@@ -2200,7 +2200,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mempercepat detak jantung penari agar segera kelelahan sebelum bagian klimaks tarian dimulai",
       "Membuat gerakan penari tampak kaku dan terputus-putus seperti robot mekanis"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Pernapasan adalah motor penggerak internal dalam tari; napas yang terkelola mencegah ketegangan otot berlebih dan memberi jiwa pada setiap frasa gerak.",
     "wrongDiag": {}
   },
@@ -2217,7 +2217,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Memaksa penari untuk mengucapkan seluruh isi sinopsis dengan suara lantang sambil menari",
       "Membatasi kebebasan penonton dalam merasakan emosi selama menyaksikan pertunjukan tari"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Karena bahasa gerak tari kontemporer sering bersifat simbolis dan non-literal, sinopsis berfungsi sebagai jembatan komunikasi awal antara koreografer dan apresiator.",
     "wrongDiag": {}
   },
@@ -2234,7 +2234,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghapus seluruh adegan berputar dan melompat 10 menit sebelum penonton masuk ke dalam ruangan",
       "Tetap membiarkan lantai licin apa adanya karena penari yang jatuh di atas panggung akan menambah kesan dramatis"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Keselamatan fisik penari (K3 panggung) adalah prioritas utama dalam gladi bersih; penanganan permukaan lantai dan pengujian pijakan wajib diselesaikan sebelum pertunjukan.",
     "wrongDiag": {}
   },
@@ -2251,7 +2251,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kinestetik",
       "Auditif vokal"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Rangsang kinestetik berangkat dari kesadaran sensasi gerak fisik (tarikan, ayunan, tekanan, pantulan) sebagai sumber inspirasi motif tari.",
     "wrongDiag": {}
   },
@@ -2268,7 +2268,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penari tunggal tidak memerlukan tata cahaya maupun perancangan kostum yang mendukung karakter karya",
       "Penari tunggal selalu mendapatkan durasi waktu tampil lebih lama dibandingkan pergelaran sendratari kolosal"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Tanpa dukungan formasi penari lain, solis memikul beban penuh untuk menghidupkan seluruh ruang panggung melalui karisma gerak dan kendali energi.",
     "wrongDiag": {}
   },
@@ -2285,7 +2285,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Sudut pengambilan kamera, pergerakan lensa, dan teknik penyuntingan (editing) dirancang menyatu sebagai bagian dari koreografi itu sendiri",
       "Video tari hanya boleh direkam di dalam studio gedung teater proscenium dengan tirai merah"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Pada screendance, kamera menjadi 'penari kedua'—pembingkaian gambar (framing), ritme cut, dan perspektif lensa ikut membentuk pengalaman koreografis.",
     "wrongDiag": {}
   },
@@ -2302,7 +2302,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pengosongan titik fokus sehingga penonton kebingungan menentukan arah pandangan di atas panggung",
       "Penumpukan seluruh penari pada satu garis lurus horizontal di bibir panggung depan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Keseimbangan asimetris dalam ruang tari mempertemukan kepadatan kelompok dengan kekuatan isolasi ruang/cahaya untuk menciptakan ketegangan visual yang memikat.",
     "wrongDiag": {}
   },
@@ -2319,7 +2319,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Ketidakmampuan penari dalam menjaga kerapian busana sehingga kostum terlepas secara tidak sengaja akibat gerakan akrobatik",
       "Bukti bahwa gerakan akrobatik kontemporer tidak pernah bisa dipadukan dengan iringan musik elektronik"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Dalam dramaturgi tari kontemporer, transformasi kostum di atas panggung (costume shedding) merupakan tindakan simbolis yang menandai pergeseran identitas, pelepasan peran sosial, dan keterbukaan eksistensial.",
     "wrongDiag": {}
   },
@@ -2336,7 +2336,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kontras ekstrem antara kecepatan kolektif yang meledak dengan keheningan beku dan gerak super-lambat menciptakan distorsi persepsi waktu (time dilation) yang memusatkan seluruh empati penonton pada tokoh tunggal",
       "Penggunaan gerak super-lambat bertujuan memperpanjang durasi pertunjukan agar memenuhi syarat minimal waktu ujian praktik sekolah"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Kontras dinamis antara ledakan energi kolektif dan kesunyian gerak super-lambat memperluas pengalaman psikologis waktu bagi penonton serta mempertajam fokus dramatik.",
     "wrongDiag": {}
   },
@@ -2353,7 +2353,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kedua penonton sama-sama keliru karena karya tari kontemporer bertema sosial tidak boleh dianalisis dari pola lantai maupun iringan musiknya",
       "Penonton pertama terjebak pada standar selera subjektif yang sempit dan mengharapkan bentuk konvensional, sedangkan penonton kedua melakukan pembacaan formal dan simbolis sesuai intensi karya kontemporer"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Kritik tari yang konstruktif menilai karya berdasarkan kerangka konseptual dan bahasa ekspresif yang dibangun karya itu sendiri, bukan memaksakan konvensi genre lain.",
     "wrongDiag": {}
   },
@@ -2370,7 +2370,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menunda pembelian bahan kostum hingga pagi hari menjelang pementasan agar ukuran tubuh penari tidak berubah",
       "Menggabungkan seluruh 45 penari dan pemusik di aula setiap hari tanpa jadwal sehingga masing-masing kelompok berebut ruang latihan"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Manajemen produksi seni pertunjukan bertumpu pada penjadwalan terstruktur (time-blocking) dan pengendalian linimasa artistik-logistik agar seluruh elemen siap menyatu saat gladi kotor dan bersih.",
     "wrongDiag": {}
   },
@@ -2387,7 +2387,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Karya tari hanya boleh diciptakan oleh penari yang berusia di atas enam puluh tahun",
       "Seluruh karya tari baru harus menggunakan naskah pidato tertulis untuk menjelaskan silsilah keluarga setiap penari"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Konsep tubuh sebagai arsip mendorong penciptaan koreografi yang berakar pada pengalaman tubuh dan memori kultural penari, bukan sekadar imitasi bentuk luar.",
     "wrongDiag": {}
   },
@@ -2404,7 +2404,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penghapusan seluruh unsur ruang pribadi penari melalui kontak fisik akrobatik yang terus-menerus",
       "Pengolahan ruang negatif (negative space) atau ruang antara antartubuh sebagai medan energi dramatik yang aktif"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Dalam koreografi, ruang kosong di antara tubuh para penari (negative space) bukan kekosongan pasif, melainkan ruang bermuatan tegangan hubungan antarindividu.",
     "wrongDiag": {}
   },
@@ -2421,7 +2421,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengurangi biaya penyewaan perlengkapan listrik karena lampu samping tidak memerlukan kabel daya",
       "Menyilaukan pandangan penonton di barisan depan agar tidak dapat melihat kesalahan pola lantai penari"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Side lighting adalah standar emas pencahayaan tari karena menonjolkan plastisitas bentuk tubuh bergerak (sculpting the body) sekaligus menjaga kenyamanan penglihatan penari.",
     "wrongDiag": {}
   },
@@ -2438,7 +2438,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seluruh gerakan tarian dirancang menggunakan teknik akrobatik berbahaya yang hanya dapat dilakukan oleh atlet profesional",
       "Pertunjukan tersebut melarang kehadiran masyarakat desa dan hanya mengundang kritikus seni dari luar negeri"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Community dance memberdayakan warga non-penari untuk mengekspresikan narasi sosial mereka melalui bahasa tubuh yang akrab dengan keseharian mereka.",
     "wrongDiag": {}
   },
@@ -2455,7 +2455,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menunjukkan bahwa pemusik pengiring terlambat datang ke gedung pertunjukan sehingga penari terpaksa bertepuk tangan",
       "Membangun keintiman organik yang bertumpu pada kesadaran ritmik tubuh manusia terlebih dahulu sebelum diperluas menjadi kemegahan lanskap bunyi kolektif"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Transisi dari bunyi tubuh intim (internal) menuju amplifikasi instrumen (eksternal) menciptakan eskalasi energi yang sangat efektif dari mikro ke makro.",
     "wrongDiag": {}
   },
@@ -2472,7 +2472,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menghapus seluruh lembaga pendidikan seni tari karena semua orang sudah bisa berjalan dan duduk sejak kecil",
       "Mendemokratisasi seni tari dengan membuktikan bahwa setiap gerak tubuh manusia yang jujur dan fungsional memiliki nilai estetis tanpa harus selalu terikat virtuositas akrobatik"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Tari postmodern menantang elitisme teknik virtuosik dengan mengangkat keindahan alami dari fisikalitas keseharian manusia (pedestrian movement).",
     "wrongDiag": {}
   },
@@ -2489,7 +2489,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuat gerakan penari menjadi terlalu lentur dan melayang sehingga melampaui batas ketinggian panggung",
       "Menghilangkan kebutuhan akan konsumsi air mineral dan asupan nutrisi selama masa latihan produksi"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Warm-up meningkatkan aliran darah ke otot dan pelumasan sendi untuk mencegah cedera, sedangkan cool-down membantu pemulihan otot pasca-latihan intensif.",
     "wrongDiag": {}
   },
@@ -2506,7 +2506,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Bertransformasi menjadi metafora visual yang dinamis dan multi-makna—sekaligus menjadi penopang identitas sekaligus beban sejarah yang membatasi gerak",
       "Dekorasi latar belakang statis yang diletakkan di sudut panggung tanpa pernah disentuh penari"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Dalam koreografi kontemporer, properti tidak bersifat statis melainkan menjadi mitra dialog fisik yang maknanya terus berubah melalui cara penari memperlakukannya.",
     "wrongDiag": {}
   },
@@ -2523,7 +2523,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Koreografi tersebut sudah mencapai tingkat artistik tertinggi karena setiap kata dalam lagu berhasil diterjemahkan secara literal",
       "Kesalahan utama terletak pada durasi lagu pop yang terlalu pendek untuk digunakan dalam pergelaran tari"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Gerak tari yang hanya meniru literal kata per kata lirik (pantomim ilustratif berlebih) kehilangan kekuatan puitis dan abstraksi bahasa tubuh.",
     "wrongDiag": {}
   },
@@ -2540,7 +2540,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menampilkan tulisan besar berbunyi 'SEKARANG MUSIM HUJAN' di tengah panggung tanpa ada perubahan gerak maupun cahaya",
       "Membongkar atap gedung pertunjukan agar air hujan alami masuk membasahi seluruh kabel listrik panggung"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Sinergi cahaya gobo/proyeksi, desain suara atmosferik, dan kualitas gerak tubuh mampu membangun ilusi lingkungan yang meyakinkan sekaligus aman bagi teknis panggung.",
     "wrongDiag": {}
   },
@@ -2557,7 +2557,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Hanya menyimpan foto selfie para penari di ruang ganti tanpa merekam jalannya pertunjukan di atas panggung",
       "Menyimpan kostum pementasan di gudang lembap tanpa disertai catatan sinopsis maupun kredit tim kreatif"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Kombinasi rekaman wide-shot (merekam komposisi ruang/pola lantai) dan detail ekspresi, disertai catatan koreografis serta musik, menjaga keutuhan arsip karya seni pertunjukan.",
     "wrongDiag": {}
   },
@@ -2574,7 +2574,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Improvisasi vokal acak",
       "Anakronisme historis"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Emotion memory (ingatan emosi) membantu aktor menghubungkan pengalaman batin pribadinya dengan situasi emosional tokoh yang diperankan.",
     "wrongDiag": {}
   },
@@ -2591,7 +2591,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Prolog pengantar panggung",
       "Resolusi / penyelesaian akhir"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Rising action (komplikasi) mengembangkan benih konflik dari eksposisi menjadi rangkaian ketegangan yang menanjak menuju klimaks.",
     "wrongDiag": {}
   },
@@ -2608,7 +2608,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Casting karakter",
       "Proyeksi suara (vocal projection)"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Proyeksi suara bertumpu pada dukungan pernapasan diafragma, resonansi rongga tubuh, dan kejelasan artikulasi.",
     "wrongDiag": {}
   },
@@ -2625,7 +2625,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Setting tata lampu",
       "Evaluasi pasca-pentas"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Tahap reading membangun kesatuan visi interpretasi naskah, subteks dialog, dan relasi antartokoh sebelum memasuki latihan gerak di panggung.",
     "wrongDiag": {}
   },
@@ -2642,7 +2642,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Artikulasi",
       "Prolog"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Blocking mengatur lalu lintas dan kedudukan fisik pemain di ruang pentas untuk memperjelas hubungan dramatik dan estetika visual.",
     "wrongDiag": {}
   },
@@ -2659,7 +2659,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Teater Realis Konvensional",
       "Teater Bangsawan Klasik"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Teater Absurd (seperti karya Samuel Beckett dan Eugène Ionesco) menolak logika alur konvensional untuk mencerminkan absurditas kondisi manusia modern.",
     "wrongDiag": {}
   },
@@ -2676,7 +2676,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Teater Forum (Theater of the Oppressed)",
       "Opera Simfoni Klasik"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Teater Forum mengubah penonton menjadi 'spect-actor' (penonton sekaligus aktor) yang aktif mencari alternatif penyelesaian masalah sosial.",
     "wrongDiag": {}
   },
@@ -2693,7 +2693,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Breaking the fourth wall (memecahkan dinding keempat)",
       "Backstage management"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Breaking the fourth wall meruntuhkan batas ilusi panggung realis untuk mengajak penonton terlibat langsung secara kritis maupun emosional.",
     "wrongDiag": {}
   },
@@ -2710,7 +2710,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Dramaturgi naskah",
       "Akuntansi produksi"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Skenografi menciptakan lingkungan visual dan keruangan yang mendukung jalannya peristiwa dramatik di atas pentas.",
     "wrongDiag": {}
   },
@@ -2727,7 +2727,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Antagonisme",
       "Improvisasi"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Anakronisme adalah ketidaksesuaian kronologis antara unsur visual/properti/bahasa pementasan dengan periode sejarah latar cerita.",
     "wrongDiag": {}
   },
@@ -2744,7 +2744,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pimpinan Produksi menentukan gerakan blocking aktor, sedangkan Sutradara menghitung pajak penyelenggaraan acara",
       "Pimpinan Produksi menulis seluruh naskah drama, sedangkan Sutradara bertugas membersihkan ruang ganti pemain"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Pemisahan tegas antara jalur manajerial-finansial (Pimpinan Produksi) dan jalur kreatif-artistik (Sutradara) menjaga efektivitas produksi teater.",
     "wrongDiag": {}
   },
@@ -2761,7 +2761,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Arena melingkar penuh",
       "Keliling arak-arakan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Panggung proscenium memisahkan ruang penonton dan ruang aktor secara tegas melalui bingkai proscenium dan dinding keempat imajiner.",
     "wrongDiag": {}
   },
@@ -2778,7 +2778,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Prompter naskah",
       "Figuran latar"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Protagonis adalah pusat penggerak alur cerita yang berkonflik dengan antagonis (kekuatan penghambat utama).",
     "wrongDiag": {}
   },
@@ -2795,7 +2795,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Dada atas dangkal",
       "Tenggorokan tegang"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Pernapasan diafragma memaksimalkan kapasitas paru-paru bagian bawah dan memberi kontrol tekanan udara yang stabil tanpa menegangkan otot leher dan pita suara.",
     "wrongDiag": {}
   },
@@ -2812,7 +2812,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Fantasi abstrak",
       "Korektif sehari-hari"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Tata rias karakter memodifikasi struktur bayangan dan garis wajah aktor untuk menciptakan identitas visual tokoh sesuai tuntutan naskah.",
     "wrongDiag": {}
   },
@@ -2829,7 +2829,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Klimaks puncak",
       "Koda musikal"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Eksposisi memberikan informasi dasar kepada penonton agar memahami konteks hubungan antartokoh dan dunia cerita.",
     "wrongDiag": {}
   },
@@ -2846,7 +2846,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Blocking panggung",
       "Intonasi nada"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Artikulasi melatih kelenturan organ bicara (bibir, lidah, rahang) agar diksi naskah tersampaikan secara presisi.",
     "wrongDiag": {}
   },
@@ -2863,7 +2863,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Alienasi epik Brechtian agar aktor menjaga jarak emosional dan tidak menghayati tokoh",
       "The Magic If (andaikan ajaib) untuk menjembatani imajinasi aktor dengan realitas psikologis tokoh"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "'The Magic If' mendorong aktor memproyeksikan dirinya secara jujur ke dalam situasi terberi (given circumstances) tokoh sehingga reaksi emosionalnya lahir secara alami.",
     "wrongDiag": {}
   },
@@ -2880,7 +2880,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menciptakan suasana pesta rakyat yang meriah, hangat, dan penuh kegembiraan bersama seluruh warga",
       "Memperlihatkan secara jelas seluruh detail properti dekorasi latar belakang di sudut kiri dan kanan panggung"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Spotlight tunggal dari atas (top/down lighting) mengisolasi subjek dari ruang sekitarnya, memperkuat nuansa keterjepitan, kesendirian, dan perenungan batin tokoh.",
     "wrongDiag": {}
   },
@@ -2897,7 +2897,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Prolog pengantar, karena belum ada satu pun tokoh yang terlibat dalam interaksi konflik",
       "Resolusi / penyelesaian, karena seluruh permasalahan desa telah menemukan jalan keluar yang damai"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Masuknya kepentingan yang bertentangan dan terbelahnya sikap tokoh-tokoh menandai fase rising action yang menggerakkan konflik menuju klimaks.",
     "wrongDiag": {}
   },
@@ -2914,7 +2914,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Meminta aktor utama berteriak lebih keras dari balik punggung ketiga aktor lainnya tanpa mengubah posisi",
       "Mengatur ulang posisi ketiga aktor membentuk formasi diagonal terbuka (cheating out) dengan variasi level berdiri dan duduk sehingga arah pandang dan suara terbuka ke penonton"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Blocking yang baik menghindari formasi garis lurus datar dan posisi membelakangi penonton (upstaging/blocking view), menggunakan formasi diagonal dan variasi level untuk menjaga kejelasan visual.",
     "wrongDiag": {}
   },
@@ -2931,7 +2931,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Masalah tersebut dapat diatasi hanya dengan memperkeras volume musik gamelan pengiring selama adegan berlangsung",
       "Drama sejarah memang tidak memerlukan riset periode waktu karena semua benda modern boleh digunakan secara bebas"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Konsistensi historis dalam properti dan diksi dialog wajib dijaga pada drama realis berlatar sejarah agar ilusi periode zaman tidak runtuh oleh anakronisme.",
     "wrongDiag": {}
   },
@@ -2948,7 +2948,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menunjukkan bahwa aktor utama kelompok teater sekolah tidak mampu menghafal naskah bagian akhir pertunjukan",
       "Mengubah pementasan teater menjadi ajang kompetisi adu akting untuk mencari pemeran terbaik di sekolah"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Teater Forum menjadikan panggung sebagai 'laboratorium sosial' di mana publik berlatih mengambil sikap kritis dan empatik menghadapi ketimpangan nyata.",
     "wrongDiag": {}
   },
@@ -2965,7 +2965,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengusik kenyamanan pasif penonton dan memicu kesadaran kritis bahwa persoalan moral di panggung juga terjadi dalam realitas sosial mereka",
       "Menghilangkan karakter antagonis sang pejabat agar penonton merasa simpati terhadap tindakan suap tersebut"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Pemecahan dinding keempat (sejalan dengan efek alienasi/Verfremdungseffekt Bertolt Brecht) mencegah penonton hanyut pasif dan menuntut sikap kritis mereka.",
     "wrongDiag": {}
   },
@@ -2982,7 +2982,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menutupi seluruh pergerakan aktor sehingga penonton tidak dapat melihat ekspresi wajah pemain dari kursi depan",
       "Menghemat seluruh anggaran produksi karena pintu dan tumpukan kertas raksasa tidak memerlukan perhitungan konstruksi keselamatan"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Skenografi modern tidak sekadar meniru ruangan fisik (ilusi realis), melainkan memvisualisasikan jiwa dan tema abstrak naskah menjadi arsitektur dramatik.",
     "wrongDiag": {}
   },
@@ -2999,7 +2999,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pimpinan Produksi untuk urusan perizinan gedung dan tiket; Sutradara untuk perbaikan tempo dialog dan intensitas akting",
       "Stage Manager untuk penulisan ulang naskah drama; Bendahara untuk pengaturan blocking di atas panggung"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Pimpinan Produksi menangani seluruh aspek manajerial-administratif eksternal, sementara Sutradara memegang kendali penuh atas kualitas artistik pertunjukan.",
     "wrongDiag": {}
   },
@@ -3016,7 +3016,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Artikulasi konsonan",
       "Sinopsis alur"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Subteks adalah pikiran, emosi, atau maksud batin yang tersembunyi di balik kata-kata tertulis (teks) dan dihidupkan oleh aktor melalui nada suara serta bahasa tubuh.",
     "wrongDiag": {}
   },
@@ -3033,7 +3033,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kepatuhan mutlak tokoh terhadap aturan adat istiadat kerajaan yang berlaku secara turun-temurun",
       "Keberhasilan komunikasi modern dalam menyelesaikan seluruh konflik antarmanusia secara cepat dan logis"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Teater Absurd menampilkan bahasa yang kehilangan daya komunikasinya untuk mencerminkan kebuntuan eksistensial manusia pasca-tragedi perang dunia.",
     "wrongDiag": {}
   },
@@ -3050,7 +3050,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Berhenti berakting, menoleh ke pinggir panggung, dan berteriak meminta petugas pembisik membacakan halaman naskah",
       "Langsung berjalan keluar meninggalkan panggung dan menutup tirai pertunjukan meskipun adegan belum selesai"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Aktor terlatih menjaga konsentrasi 'in-character' dan menggunakan improvisasi kontekstual sebagai jembatan penyelamat menuju titik naskah berikutnya.",
     "wrongDiag": {}
   },
@@ -3067,7 +3067,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Blocking",
       "Anakronisme"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Katarsis merupakan dampak psikologis dan moral tertinggi dari tragedi drama yang membawa penonton pada empati kemanusiaan dan pencerahan batin.",
     "wrongDiag": {}
   },
@@ -3084,7 +3084,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penonton di sisi belakang dilarang melihat ekspresi wajah aktor selama seluruh durasi pertunjukan",
       "Seluruh dekorasi dinding tinggi dan tirai beludru tebal wajib dipasang di keempat sisi panggung untuk memisahkan aktor dari penonton"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Panggung arena menghadirkan keintiman tinggi namun menuntut penataan set rendah dan rotasi blocking 360 derajat agar seluruh sisi penonton mendapat pandangan adil.",
     "wrongDiag": {}
   },
@@ -3101,7 +3101,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kesamaan tinggi badan dan warna pakaian sehari-hari seluruh calon pemeran di luar jam latihan teater",
       "Keinginan pemeran untuk mengubah seluruh alur cerita naskah sesuai selera pribadinya masing-masing"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Casting mempertemukan potensi instrumen tubuh-vokal-psikologis aktor dengan kebutuhan karakter dan dinamika ensembel lakon.",
     "wrongDiag": {}
   },
@@ -3118,7 +3118,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengagetkan penonton setiap lima detik dengan suara peluit kapal bervolume maksimal",
       "Menutupi suara aktor yang tidak menguasai teknik pernapasan diafragma dan proyeksi vokal"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Soundscape memperluas dimensi ruang imajiner panggung secara halus sementara dialog tetap menjadi fokus utama komunikasi dramatik.",
     "wrongDiag": {}
   },
@@ -3135,7 +3135,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Menggantikan peran sutradara dalam menentukan posisi blocking dan mengatur jadwal gladi bersih panggung",
       "Menyediakan landasan riset kontekstual, sosial, dan historis yang mendalam agar tafsir penyutradaraan, akting, dan artistik berpijak pada realitas yang autentik"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Dramaturg menjembatani teks naskah dengan konteks sejarah, sosial, dan gagasan artistik melalui riset dan pendampingan konseptual.",
     "wrongDiag": {}
   },
@@ -3152,7 +3152,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Monolog dilakukan oleh sepuluh orang secara serempak, sedangkan solilokui dilakukan tanpa mengeluarkan suara",
       "Monolog adalah pidato panjang seorang tokoh yang dapat ditujukan kepada tokoh lain maupun penonton, sedangkan solilokui adalah pengungkapan isi pikiran batin tokoh seorang diri seolah berbicara kepada dirinya sendiri"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Solilokui membuka akses langsung bagi penonton ke dalam konflik batin terdalam tokoh saat ia sendirian, sedangkan monolog memiliki jangkauan komunikasi yang lebih luas.",
     "wrongDiag": {}
   },
@@ -3169,7 +3169,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Sutradara X menguasai teknik penyutradaraan modern secara utuh, sedangkan Sutradara Y mengalami kegagalan teknis karena lupa menyembunyikan lampu sorot dan lupa menghapus nyanyian",
       "Sutradara X menerapkan Realisme Psikologis Stanislavski yang membangun ilusi empati penuh, sedangkan Sutradara Y menerapkan Teater Epik Bertolt Brecht (efek alienasi) agar penonton menjaga jarak emosional dan berpikir kritis atas akar masalah sosial"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Realisme Stanislavski mengajak penonton larut dalam empati emosional ('seolah nyata'), sedangkan Teater Epik Brechtian menggunakan Verfremdungseffekt (efek keterasingan) agar penonton tetap sadar bahwa mereka sedang menonton teater dan tergerak menganalisis struktur sosial secara kritis.",
     "wrongDiag": {}
   },
@@ -3186,7 +3186,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penggunaan suara detak jam yang membesar bertujuan menutupi kelemahan aktor utama yang tidak mampu mengucapkan dialog dengan artikulasi jelas",
       "Panggung miring dibuat semata-mata untuk menguji keseimbangan fisik aktor agar tidak terpeleset, sedangkan cahaya merah digunakan untuk menghemat daya listrik gedung"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Skenografi (raked stage + papan catur), lighting (bayangan distorsi dari samping), dan sound design (detak jam) bersinergi sebagai tanda visual-auditif yang memperlihatkan kondisi batin tokoh secara langsung.",
     "wrongDiag": {}
   },
@@ -3203,7 +3203,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Meminta penonton yang duduk di barisan paling depan untuk naik ke panggung membacakan naskah menggantikan tokoh antagonis secara spontan",
       "Menampilkan pertunjukan tanpa tokoh antagonis sama sekali dan membiarkan tokoh protagonis berbicara sendirian menjawab pertanyaan kosong"
     ],
-    "ans": 0,
+    "ans": "A",
     "whyRight": "Solusi 'split-role' (memisahkan ekspresi tubuh fisik aktor di panggung dengan pengisian suara dari luar panggung) melindungi kesehatan aktor sekaligus mempertahankan keutuhan blok dan dramaturgi pertunjukan.",
     "wrongDiag": {}
   },
@@ -3220,7 +3220,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membuktikan universalitas konflik kemanusiaan dalam naskah klasik sekaligus menghidupkannya kembali secara relevan melalui kearifan lokal dan bahasa estetika masyarakat setempat",
       "Mengubah tragedi kemanusiaan menjadi pertunjukan lawakan ringan tanpa mempertahankan dilema moral antara hukum dan nurani"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Adaptasi lintas budaya menjembatani dilema moral universal karya klasik dengan konteks historis dan kultural lokal sehingga resonansi pesannya terasa dekat dengan penonton masa kini.",
     "wrongDiag": {}
   },
@@ -3237,7 +3237,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Terjadi 'breaking the fourth wall'; solusinya adalah mengajak penonton naik ke panggung untuk memisahkan kedua aktor",
       "Terjadi 'anakronisme kostum'; solusinya adalah mengganti pakaian kedua aktor dengan warna yang identik"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Upstaging adalah pergeseran posisi ke area upstage (belakang) yang memaksa lawan main membelakangi penonton. Disiplin blocking dan spike marks menjaga keadilan komposisi visual.",
     "wrongDiag": {}
   },
@@ -3254,7 +3254,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Seni teater kembali pada tradisi pembacaan naskah puisi di radio tanpa melibatkan kehadiran tubuh aktor maupun ruang visual",
       "Teks naskah tidak lagi menjadi penguasa tunggal yang harus diilustrasikan, melainkan sejajar dengan unsur ruang, cahaya, tubuh, dan bunyi dalam membangun pengalaman reflektif penonton"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Teater pasca-dramatik meruntuhkan hierarki teks atas elemen performatif lainnya, menghadirkan lanskap pengalaman multisensori yang terbuka bagi penafsiran penonton.",
     "wrongDiag": {}
   },
@@ -3271,7 +3271,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Babak kedua seharusnya ditiadakan dalam setiap naskah drama agar cerita langsung melompat dari pembuka ke penutup",
       "Kejelasan artikulasi konsonan selalu membuat durasi pementasan drama bertambah dua kali lebih lama dari naskah"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Tempo dramatik bukan sekadar berbicara cepat, melainkan ketepatan 'picking up cues' (menyambar umpan dialog secara organik sesuai dorongan pikiran tokoh) dan variasi jeda bermakna.",
     "wrongDiag": {}
   },
@@ -3288,7 +3288,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Aktor terbebas dari kewajiban menjaga konsentrasi dan stamina karena penonton tidak dapat melihat mereka dari jarak dekat",
       "Pementasan teater berubah menjadi upacara formal yang melarang penonton menolehkan kepala ke kiri atau ke kanan"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Environmental theatre menciptakan pengalaman imersif di mana ruang menjadi satu kesatuan ekologis bersama antara pemain dan penonton.",
     "wrongDiag": {}
   },
@@ -3305,7 +3305,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mempersingkat waktu jeda antarbabak dengan membiarkan aktor mengenakan pakaian yang sobek selama pertunjukan",
       "Membuktikan bahwa aktor tersebut tidak mampu mengekspresikan kesedihan melalui olah vokal dan gestur tubuh"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Kostum dan tata rias yang berkembang selaras dengan busur perubahan tokoh (character arc) bertindak sebagai penanda visual atas perjalanan batin karakter.",
     "wrongDiag": {}
   },
@@ -3322,7 +3322,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Kritik teater yang objektif wajib selalu memuji seluruh aspek pertunjukan tanpa menyebutkan kelemahan artistik sedikit pun",
       "Keberhasilan pertunjukan teater diukur semata-mata dari besarnya jumlah dana sponsor yang berhasil dikumpulkan panitia"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Teater adalah seni sintesis kolektif; kualitas utuhnya lahir dari koherensi seluruh unsur visual, auditif, spasial, dan pemeranan di bawah visi penyutradaraan.",
     "wrongDiag": {}
   },
@@ -3339,7 +3339,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Mengendalikan intensitas lumen proyektor, memperlambat ritme visual latar, serta memfokuskan pencahayaan khusus (key light) pada aktor agar multimedia mendukung—bukan menenggelamkan—kehadiran hidup pemain",
       "Mengganti naskah drama menjadi pembacaan takarir (subtitle) yang muncul di layar proyektor"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Esensi teater adalah kehadiran hidup manusia (liveness). Multimedia harus dikalibrasi secara pencahayaan dan ritme agar memperkaya ruang dramatik tanpa mencuri fokus dari aktor.",
     "wrongDiag": {}
   },
@@ -3356,7 +3356,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Meminta izin lisensi pementasan secara resmi kepada penulis naskah atau ahli warisnya (termasuk kesepakatan royalti dan persetujuan atas perubahan akhir cerita)",
       "Menganggap seluruh naskah drama yang pernah diterbitkan dalam bentuk buku otomatis bebas diubah dan dikomersialkan tanpa izin"
     ],
-    "ans": 3,
+    "ans": "D",
     "whyRight": "Naskah drama dilindungi undang-undang hak cipta; izin pementasan komersial dan persetujuan atas modifikasi alur cerita merupakan kewajiban hukum dan etika profesional.",
     "wrongDiag": {}
   },
@@ -3373,7 +3373,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Pemeranan di atas panggung harus meniru gerakan keseharian yang lamban dan tidak teratur tanpa disiplin tubuh",
       "Panggung teater harus selalu berbentuk ruangan sempit seperti kamar tidur tanpa ruang gerak fisik"
     ],
-    "ans": 1,
+    "ans": "B",
     "whyRight": "Biomekanika memandang tubuh aktor sebagai instrumen mekanis-artistik yang terukur; presisi gerak fisik (otkaz, posyl, tochka) memicu kondisi psikologis secara organik.",
     "wrongDiag": {}
   },
@@ -3390,7 +3390,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Penggunaan tata cahaya, musik pengiring, dan properti panggung selalu merusak kemurnian seni teater",
       "Sekolah tidak perlu lagi mengajarkan teknik keaktoran, olah suara, maupun penyutradaraan karena berjalan melintasi ruangan sudah cukup"
     ],
-    "ans": 2,
+    "ans": "C",
     "whyRight": "Konsep 'The Empty Space' membebaskan kreator teater dari ketergantungan pada kemewahan teknologi panggung, menegaskan bahwa daya imajinasi aktor dan penonton adalah inti teater.",
     "wrongDiag": {}
   },
@@ -3407,7 +3407,7 @@ export const FULL_BANK_SENIBUDAYA = [
       "Membatalkan pembayaran honorarium atau penggantian biaya operasional panitia yang bertugas di balik panggung",
       "Menganalisis capaian artistik, kendala teknis lapangan, laporan pertanggungjawaban keuangan, serta merumuskan rekomendasi perbaikan sistem kerja untuk produksi berikutnya"
     ],
-    "ans": 4,
+    "ans": "E",
     "whyRight": "Evaluasi pasca-pertunjukan menutup siklus manajemen produksi secara akuntabel, mengubah pengalaman lapangan menjadi pembelajaran kelembagaan bagi proyek selanjutnya.",
     "wrongDiag": {}
   }
@@ -3421,4 +3421,4 @@ if (typeof window !== "undefined") {
   window.FULL_BANK_SENIBUDAYA = FULL_BANK_SENIBUDAYA;
   window.bankSoalSeniBudayaXII = FULL_BANK_SENIBUDAYA;
   window.bankSoalSeniBudaya = FULL_BANK_SENIBUDAYA;
-  }
+      }
