@@ -1,3417 +1,3424 @@
 /**
- * Bank Soal Eksternal: Seni Budaya Kelas XII (Kurikulum Merdeka - Fase F)
- * Cakupan: ASAS Ganjil 2026 (Seni Rupa, Seni Musik, Seni Tari, Seni Teater)
- * Total: 200 Butir Soal Unik (70 Mudah [L1], 70 Menengah [L2], 60 Sulit [L3])
- * Distribusi Kunci Jawaban: Seimbang A, B, C, D, E (masing-masing 40 soal / 20%)
- * Status: Tervalidasi & Siap Integrasi dengan index.html (MODULE_SOURCES: ./data-senibudaya.js)
+ * Bank Soal Seni Budaya Kelas XII (Kurikulum Merdeka - Fase F)
+ * Terintegrasi penuh dengan LATIHAN SOAL UJIAN (index_v3gamma_2.html)
+ * Total: 200 Soal (70 Mudah, 70 Menengah, 60 Sulit)
+ * Cakupan: Seni Rupa (50), Seni Musik (50), Seni Tari (50), Seni Teater (50)
  */
 
 export const FULL_BANK_SENIBUDAYA = [
   {
-    "id": "SB-XII-001",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kritik Seni Rupa (Edmund Burke Feldman)",
-    "soal": "Dalam metode kritik seni rupa menurut Edmund Burke Feldman, tahapan pertama yang dilakukan apresiator untuk mencatat secara objektif segala sesuatu yang tampak secara kasat mata pada karya—seperti ukuran, media, objek figuratif, dan warna dominan—disebut tahap ....",
-    "opsi": [
-      "kontemplasi emosional untuk menyatukan perasaan pengamat dengan lukisan",
-      "evaluasi kelayakan kualitas artistik karya dibandingkan karya sejenis",
-      "deskripsi visual terhadap unsur-unsur fisik karya secara apa adanya",
-      "analisis formal mengenai hubungan prinsip estetika antarobjek karya",
-      "interpretasi makna simbolis dan pesan filosofis dari seniman pembuatnya"
-    ],
-    "kunci": 2,
-    "pembahasan": "Tahap deskripsi dalam kritik seni Feldman adalah langkah awal berupa inventarisasi fakta visual yang terlihat secara langsung tanpa memberikan penilaian atau penafsiran subjektif. Analisis formal membahas prinsip desain, interpretasi menafsirkan makna, evaluasi menilai mutu, sedangkan kontemplasi adalah perenungan batin."
-  },
-  {
-    "id": "SB-XII-002",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa Kontemporer & Instalasi",
-    "soal": "Karya seni rupa tiga dimensi yang dirancang secara khusus untuk merespons dan menyatu dengan ruang arsitektural tertentu sehingga pengunjung dapat masuk ke dalam lingkungan karya tersebut dikenal sebagai ....",
-    "opsi": [
-      "seni kriya terapan fungsional untuk dekorasi interior gedung",
-      "seni instalasi yang memadukan objek, ruang, dan pengalaman penonton",
-      "seni patung monumen luar ruang berbahan perunggu",
-      "seni lukis mural dua dimensi pada dinding fasilitas umum",
-      "seni grafis cetak saring dengan edisi terbatas pada bidang datar"
-    ],
-    "kunci": 1,
-    "pembahasan": "Seni instalasi (installation art) adalah karya tiga dimensi yang berinteraksi langsung dengan ruang tempat karya itu dipajang, mengubah persepsi ruang dan mengajak audiens berada di dalam karya. Pilihan lain merupakan cabang seni rupa konvensional atau dua dimensi."
-  },
-  {
-    "id": "SB-XII-003",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Seni Kinetik",
-    "soal": "Aliran seni rupa modern hingga kontemporer yang menjadikan unsur gerak nyata—baik yang digerakkan oleh angin, air, motor listrik, maupun sentuhan audiens—sebagai elemen estetika utama disebut ....",
-    "opsi": [
-      "seni minimalis",
-      "seni optik (op-art)",
-      "seni kinetik (kinetic art)",
-      "seni konseptual",
-      "seni hiperrealisme"
-    ],
-    "kunci": 2,
-    "pembahasan": "Seni kinetik (kinetic art) berasal dari kata Yunani 'kinesis' yang berarti gerak, yaitu karya seni yang memiliki bagian bergerak secara fisik. Op-art hanya menciptakan ilusi gerak melalui pola geometris statis."
-  },
-  {
-    "id": "SB-XII-004",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Teknik Mixed Media",
-    "soal": "Seorang perupa menggabungkan potongan kayu bekas kapal, lembaran seng berkarat, cat akrilik, dan rajutan benang wol di atas satu bidang kanvas untuk menyampaikan pesan kerusakan ekosistem pesisir. Teknik berkarya yang memadukan berbagai jenis material berbeda dalam satu karya tersebut dinamakan ....",
-    "opsi": [
-      "teknik mixed media (media campuran)",
-      "teknik aquarel transparan",
-      "teknik plakat tebal",
-      "teknik arsir silang (cross-hatching)",
-      "teknik pointilis titik warna"
-    ],
-    "kunci": 0,
-    "pembahasan": "Mixed media (media campuran) merupakan pendekatan penciptaan karya seni rupa yang menggabungkan lebih dari satu jenis medium atau material berbeda dalam satu kesatuan karya."
-  },
-  {
-    "id": "SB-XII-005",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Manajemen Pameran Seni Rupa",
-    "soal": "Dalam kepanitiaan pameran seni rupa di sekolah, pihak yang bertugas menyeleksi kelayakan karya, merumuskan tema kuratorial, serta menyusun tata letak (display) dan narasi pengantar pameran adalah ....",
-    "opsi": [
-      "bendahara panitia pameran",
-      "kurator pameran",
-      "pemandu pengunjung (guide)",
-      "seksi perlengkapan dan keamanan",
-      "seksi dokumentasi dan publikasi"
-    ],
-    "kunci": 1,
-    "pembahasan": "Kurator pameran bertanggung jawab atas konsep intelektual pameran, seleksi karya berdasarkan kesesuaian tema dan kualitas artistik, penataan ruang pamer, serta penulisan teks kuratorial."
-  },
-  {
-    "id": "SB-XII-006",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kriya Tekstil & Kearifan Lokal",
-    "soal": "Batik khas Kabupaten Kebumen memiliki kekhasan motif yang terinspirasi dari flora, fauna, dan legenda setempat dengan dominasi warna sogan, biru indigo, serta merah mengkudu. Salah satu motif klasik Kebumen yang melambangkan keteguhan dan keagungan adalah ....",
-    "opsi": [
-      "motif Jagatan, Beras Wutah, dan Gringsing khas pesisir selatan",
-      "motif Mega Mendung dengan gradasi tujuh lapisan warna biru",
-      "motif Parang Rusak Barong khusus lingkungan keraton Mataram",
-      "motif Ulap Doyo yang ditenun dari serat daun pandan hutan",
-      "motif Tifa Honai yang menggambarkan budaya pegunungan tengah"
-    ],
-    "kunci": 0,
-    "pembahasan": "Motif Jagatan, Beras Wutah, Gringsing, hingga motif kontemporer seperti Walet dan Geopark Karangsambung merupakan identitas batik Kebumen. Mega Mendung berasal dari Cirebon, Ulap Doyo dari Kalimantan Timur, dan Parang Rusak Barong dari Surakarta/Yogyakarta."
-  },
+    "id": "SB_001",
+    "topic": "Seni Rupa • Tahapan Kritik Seni",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Urutan empat tahapan kritik seni rupa yang dikemukakan oleh Edmund Burke Feldman secara runtut dan tepat adalah ....",
+    "opts": [
+      "Observasi, rekonstruksi, apresiasi, dan publikasi pameran",
+      "Eksplorasi, improvisasi, komposisi, dan pergelaran",
+      "Persepsi, kontemplasi, artikulasi, dan kurasi galeri",
+      "Identifikasi, klasifikasi, dekonstruksi, dan komparasi karya",
+      "Deskripsi, analisis formal, interpretasi, dan evaluasi/penilaian"
+    ],
+    "ans": 4,
+    "whyRight": "Menurut Edmund Burke Feldman (1967), kritik seni rupa dilakukan melalui empat tahapan sistematis: (1) Deskripsi (menguraikan apa yang tampak), (2) Analisis Formal (mengkaji penataan unsur dan prinsip rupa), (3) Interpretasi (menafsirkan makna/pesan), dan (4) Evaluasi/Penilaian (menetapkan kualitas karya).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_002",
+    "topic": "Seni Rupa • Unsur Dasar Visual",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Unsur fisik paling dasar dalam karya seni rupa yang terbentuk dari goresan alat gambar dan mampu membangun kesan arah, gerak, serta batas bidang disebut ....",
+    "opts": [
+      "Garis (line)",
+      "Proporsi (proportion)",
+      "Ruang (space)",
+      "Gelap terang (value)",
+      "Tekstur (texture)"
+    ],
+    "ans": 0,
+    "whyRight": "Garis merupakan unsur rupa fundamental hasil hubungan titik-titik yang memanjang, berfungsi membentuk kontur, batas bidang, serta menyarankan kesan dinamika dan arah.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_003",
+    "topic": "Seni Rupa • Aliran Seni Rupa Modern",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Aliran seni rupa modern yang membebaskan seniman dari keharusan meniru bentuk objek alam secara realistis dan berfokus pada komposisi garis, bidang, serta warna murni dikenal sebagai ....",
+    "opts": [
+      "Naturalisme",
+      "Realisme sosialis",
+      "Abstraksionisme",
+      "Romantisisme",
+      "Hiperrealisme"
+    ],
+    "ans": 2,
+    "whyRight": "Abstraksionisme menolak representasi figuratif alam dan menonjolkan kekuatan ekspresi melalui susunan unsur-unsur visual murni seperti garis, bentuk geometris/organis, dan warna.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_004",
+    "topic": "Seni Rupa • Seni Instalasi",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Karya seni rupa tiga dimensi yang dirancang secara khusus untuk menyatu, merespons, dan berinteraksi langsung dengan ruang pamer tempat karya tersebut dipajang disebut ....",
+    "opts": [
+      "Seni kriya terapan fungsional",
+      "Seni grafis cukil kayu (woodcut)",
+      "Seni ilustrasi editorial cetak",
+      "Seni instalasi (installation art)",
+      "Seni lukis miniatur klasik"
+    ],
+    "ans": 3,
+    "whyRight": "Seni instalasi adalah penyusunan berbagai objek dan medium tiga dimensi yang terintegrasi dengan arsitektur ruang sehingga pengunjung dapat merasakan pengalaman keruangan secara menyeluruh.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_005",
+    "topic": "Seni Rupa • Teknik Campuran",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pendekatan penciptaan karya seni rupa dua dimensi yang memadukan beberapa medium dan teknik sekaligus dalam satu bidang—seperti cetak saring, potongan kolase kertas, dan sapuan cat akrilik—disebut ....",
+    "opts": [
+      "Teknik pointilis murni",
+      "Teknik aquarel transparan",
+      "Teknik dusel arsir halus",
+      "Teknik plakat monokrom",
+      "Teknik campuran (mixed media)"
+    ],
+    "ans": 4,
+    "whyRight": "Mixed media (teknik campuran) adalah teknik berkarya yang mengombinasikan dua atau lebih medium/bahan berbeda dalam satu kesatuan karya visual.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_006",
+    "topic": "Seni Rupa • Manajemen Pameran",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pihak yang bertugas merumuskan tema konseptual, menyeleksi kelayakan karya seniman, menulis pengantar katalog, dan merancang tata letak ruang dalam penyelenggaraan pameran seni rupa adalah ....",
+    "opts": [
+      "Kurator pameran",
+      "Operator tata suara",
+      "Penata rias panggung",
+      "Bendahara produksi",
+      "Koreografer pentas"
+    ],
+    "ans": 0,
+    "whyRight": "Kurator pameran memegang otoritas konseptual dan artistik dalam pameran, mulai dari pemilihan tema, kurasi/seleksi karya, penyusunan narasi kuratorial, hingga penataan alur display.",
+    "wrongDiag": {}
+  },
   {
-    "id": "SB-XII-007",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Unsur & Prinsip Seni Rupa",
-    "soal": "Ketika seorang kritikus menelaah bagaimana perupa mengatur keseimbangan asimetris, irama pengulangan garis lengkung, serta pusat perhatian (focal point) pada sebuah lukisan, ia sedang berada pada tahapan kritik seni ....",
-    "opsi": [
-      "analisis formal prinsip pengorganisasian rupa",
-      "deskripsi inventarisasi objek",
-      "evaluasi komparatif harga jual karya seni",
-      "apresiator pasif tanpa kajian visual",
-      "interpretasi psikologis latar belakang seniman"
-    ],
-    "kunci": 0,
-    "pembahasan": "Analisis formal (formal analysis) berfokus pada cara unsur-unsur rupa (garis, warna, bentuk, tekstur) disusun menggunakan prinsip-prinsip desain (keseimbangan, irama, kesatuan, penekanan/focal point)."
-  },
-  {
-    "id": "SB-XII-008",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa Postmodern",
-    "soal": "Ciri utama seni rupa postmodern yang membedakannya dari seni rupa modern adalah kecenderungannya untuk ....",
-    "opsi": [
-      "meleburkan batas antara seni tinggi (high art) dan budaya populer (low art)",
-      "membatasi media berkarya hanya pada cat minyak di atas kanvas",
-      "menolak seluruh unsur budaya populer dan komik dalam karya seni",
-      "mengharuskan setiap karya mematuhi kaidah anatomi realis klasik",
-      "menghilangkan unsur parodi, ironi, serta kutipan sejarah masa lalu"
-    ],
-    "kunci": 0,
-    "pembahasan": "Seni rupa postmodern meruntuhkan sekat kaku antara seni tinggi (high art) dan seni populer/sehari-hari (low art), sering memakai parodi, pastiche, eklektisisme, dan kritik sosial."
-  },
-  {
-    "id": "SB-XII-009",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Jenis Kritik Seni",
-    "soal": "Jenis kritik seni yang ditulis oleh para jurnalis seni di surat kabar, majalah, atau media daring dengan bahasa yang komunikatif dan ringkas untuk memperkenalkan pameran kepada masyarakat luas disebut ....",
-    "opsi": [
-      "kritik jurnalistik (journalistic criticism)",
-      "kritik ikonografis historis",
-      "kritik formalistik murni",
-      "kritik akademik (scholarly criticism)",
-      "kritik pedagogik (pedagogical criticism)"
-    ],
-    "kunci": 0,
-    "pembahasan": "Kritik jurnalistik bertujuan menyampaikan informasi dan ulasan cepat mengenai peristiwa seni/pameran kepada pembaca media massa secara lugas."
-  },
-  {
-    "id": "SB-XII-010",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Seni Publik & Mural",
-    "soal": "Fungsi utama mural yang dilukis secara legal dan terencana di dinding ruang terbuka perkotaan sebagai bagian dari seni publik (public art) adalah ....",
-    "opsi": [
-      "menjadi media komunikasi visual, edukasi sosial, dan estetika kota",
-      "menggantikan seluruh fungsi rambu lalu lintas di jalan raya",
-      "menyembunyikan kerusakan struktur bangunan agar tidak terlihat",
-      "meningkatkan nilai jual eksklusif bagi kolektor pribadi",
-      "membatasi akses masyarakat umum untuk melihat karya seni"
-    ],
-    "kunci": 0,
-    "pembahasan": "Mural sebagai seni publik bertujuan memperindah ruang kota sekaligus menyampaikan pesan moral, budaya, atau sosial yang dapat diakses gratis oleh seluruh lapisan masyarakat."
-  },
-  {
-    "id": "SB-XII-011",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Tata Cahaya Pameran",
-    "soal": "Dalam menata ruang pameran seni rupa tiga dimensi seperti patung atau instalasi, penggunaan lampu sorot terarah (spotlight) dari sudut tertentu sangat penting untuk ....",
-    "opsi": [
-      "menghilangkan seluruh bayangan agar karya tampak datar dua dimensi",
-      "mengubah warna asli pigmen karya menjadi monokromatik",
-      "membuat pengunjung silau sehingga tidak mendekati area karya",
-      "menghemat daya listrik dengan mematikan lampu di area lukisan",
-      "mempertegas dimensi volume, tekstur permukaan, dan dramatisasi karya"
-    ],
-    "kunci": 4,
-    "pembahasan": "Pencahayaan terarah (spotlight) pada karya tiga dimensi menonjolkan kontur, tekstur, volume, dan menciptakan bayangan dramatis yang memperkuat kehadiran karya di ruang pamer."
-  },
-  {
-    "id": "SB-XII-012",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kritik Pedagogik",
-    "soal": "Seorang guru seni rupa memberikan masukan membangun terhadap proses eksplorasi sketsa dan teknik pewarnaan siswa di kelas agar kemampuan berkarya siswa berkembang optimal. Pendekatan ini termasuk dalam kategori ....",
-    "opsi": [
-      "kritik komersial",
-      "kritik kuratorial",
-      "kritik populer",
-      "kritik pedagogik",
-      "kritik jurnalistik"
-    ],
-    "kunci": 3,
-    "pembahasan": "Kritik pedagogik diterapkan dalam lingkungan pendidikan seni oleh guru kepada siswa dengan tujuan utama membimbing, memotivasi, dan meningkatkan kematangan artistik peserta didik."
-  },
-  {
-    "id": "SB-XII-013",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa Digital & Media Baru",
-    "soal": "Pemanfaatan teknologi proyeksi cahaya terkomputerisasi yang memetakan animasi visual secara presisi mengikuti kontur fasad bangunan bersejarah dalam sebuah festival seni dikenal sebagai ....",
-    "opsi": [
-      "video mapping (projection mapping)",
-      "seni fotografi lubang jarum",
-      "seni grafis cukil kayu (woodcut)",
-      "seni mozaik keramik kaca",
-      "seni diorama miniatur statis"
-    ],
-    "kunci": 0,
-    "pembahasan": "Video mapping adalah teknik proyeksi visual berbasis komputer yang menyesuaikan tampilan gambar/animasi dengan bentuk fisik objek tiga dimensi seperti gedung atau panggung."
-  },
-  {
-    "id": "SB-XII-014",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Karya Kriya Kontemporer",
-    "soal": "Inovasi pada kriya anyaman bambu tradisional menjadi produk lampu gantung modern dengan desain ergonomis dan pencahayaan hangat menunjukkan adanya transformasi fungsi dari ....",
-    "opsi": [
-      "produk ekspor bernilai tinggi menjadi barang konsumsi harian",
-      "kerajinan sekali pakai menjadi limbah anorganik yang sulit terurai",
-      "karya seni murni tanpa fungsi menjadi bahan baku industri berat",
-      "benda sakral upacara adat menjadi artefak museum tertutup",
-      "peralatan rumah tangga konvensional menjadi elemen estetika interior modern"
-    ],
-    "kunci": 4,
-    "pembahasan": "Pengembangan kriya kontemporer tetap mempertahankan keterampilan tradisi (anyaman bambu) namun mengadaptasi desain dan fungsinya untuk kebutuhan interior modern (lampu gantung artistik)."
-  },
-  {
-    "id": "SB-XII-015",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Tahap Interpretasi Kritik Seni",
-    "soal": "Pada tahap interpretasi dalam kritik seni rupa, kegiatan utama yang dilakukan oleh seorang kritikus adalah ....",
-    "opsi": [
-      "menentukan peringkat juara pertama hingga ketiga dalam lomba melukis",
-      "menghitung jumlah pengunjung yang berfoto di depan instalasi",
-      "menafsirkan makna simbolik, ide, dan perasaan yang tersirat di balik simbol visual",
-      "mengukur panjang dan lebar bingkai kanvas menggunakan meteran",
-      "mencatat tahun pembuatan dan jenis cat yang tertera pada label karya"
-    ],
-    "kunci": 2,
-    "pembahasan": "Interpretasi merupakan tahap menafsirkan pesan, simbol, metafora, dan gagasan emosional atau intelektual yang terkandung di dalam karya seni berdasarkan data deskripsi dan analisis formal."
-  },
-  {
-    "id": "SB-XII-016",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Proposal Pameran Seni Rupa",
-    "soal": "Komponen dalam proposal pameran seni rupa sekolah yang menjelaskan urgensi penyelenggaraan kegiatan, manfaat edukatif bagi siswa, serta kaitan pameran dengan tema budaya lokal terdapat pada bagian ....",
-    "opsi": [
-      "denah sirkulasi pengunjung",
-      "susunan kepanitiaan inti",
-      "rincian anggaran belanja",
-      "jadwal piket keamanan",
-      "latar belakang kegiatan"
-    ],
-    "kunci": 4,
-    "pembahasan": "Latar belakang dalam proposal memuat dasar pemikiran, alasan pentingnya pameran diselenggarakan, serta relevansi tema kegiatan."
-  },
-  {
-    "id": "SB-XII-017",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Aliran Seni Rupa",
-    "soal": "Aliran seni rupa yang berusaha menampilkan objek dengan ketelitian detail ekstrem menyerupai hasil jepretan kamera fotografi beresolusi tinggi disebut ....",
-    "opsi": [
-      "dadaisme",
-      "surealisme",
-      "ekspresionisme",
-      "kubisme",
-      "hiperrealisme (fotorealisme)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Hiperrealisme atau fotorealisme adalah gaya melukis/mematung yang mereproduksi realitas dengan detail sangat tajam melampaui penglihatan mata biasa, menyerupai foto resolusi tinggi."
-  },
-  {
-    "id": "SB-XII-018",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Label Karya Pameran",
-    "soal": "Informasi standar yang wajib dicantumkan pada label karya (caption) di samping lukisan atau instalasi saat pameran berlangsung meliputi ....",
-    "opsi": [
-      "nama seniman, judul karya, tahun pembuatan, media, dan ukuran karya",
-      "daftar harga bahan baku cat, nama toko penyedia, dan biaya transportasi",
-      "riwayat pendidikan seniman, nomor telepon pribadi, dan alamat rumah",
-      "nama ketua panitia pameran, tanggal rapat, dan nomor surat izin",
-      "komentar para pengunjung sebelumnya dan nilai rapor mata pelajaran"
-    ],
-    "kunci": 0,
-    "pembahasan": "Label karya pameran secara profesional memuat identitas esensial karya: nama perupa, judul, tahun dibuat, medium/teknik, dan dimensi ukuran."
-  },
-  {
-    "id": "SB-XII-019",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Aplikasi Kritik Seni Feldman",
-    "soal": "Perhatikan kutipan ulasan karya seni rupa berikut:\n\"Lukisan berukuran 150 x 200 cm ini menampilkan figur manusia tanpa wajah yang berdiri di tengah hamparan tunggul pohon terbakar. Penggunaan sapuan kuas kasar berwarna abu-abu pekat mendominasi latar, sementara figur utama dilukis dengan garis vertikal kaku. Komposisi ini menciptakan tekanan visual yang sunyi dan terasing.\"\nBerdasarkan tahapan kritik seni Feldman, kalimat terakhir pada kutipan tersebut menunjukkan peralihan dari tahap analisis formal menuju tahap ....",
-    "opsi": [
-      "deskripsi objektif karena menyebutkan ukuran kanvas secara rinci",
-      "interpretasi makna karena mulai menafsirkan suasana psikologis keterasingan",
-      "inventarisasi teknis karena merinci jenis kuas dan merek cat akrilik",
-      "klasifikasi sejarah karena mengelompokkan karya ke dalam periode tertentu",
-      "evaluasi mutlak karena memutuskan lukisan tersebut layak memenangkan penghargaan"
-    ],
-    "kunci": 1,
-    "pembahasan": "Dua kalimat pertama memuat deskripsi (ukuran, objek figur dan tunggul pohon) dan analisis formal (sapuan kuas kasar, garis vertikal kaku). Kalimat terakhir ('menciptakan tekanan visual yang sunyi dan terasing') menafsirkan suasana dan makna batin karya, yang merupakan inti tahap interpretasi."
-  },
-  {
-    "id": "SB-XII-020",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Perancangan Pameran Interaktif",
-    "soal": "Panitia pameran seni rupa kelas XII ingin menyelenggarakan pameran bertema 'Jejak Ekologi Pesisir' yang bersifat interaktif. Selain memajang karya instalasi dari limbah jaring nelayan, strategi kuratorial yang paling tepat diterapkan agar pengunjung terlibat aktif secara fisik dan konseptual adalah ....",
-    "opsi": [
-      "memutar rekaman pidato akademik berdurasi dua jam tanpa disertai pencahayaan karya",
-      "mengganti seluruh karya instalasi tiga dimensi dengan katalog cetak hitam putih",
-      "menyediakan zona partisipatif tempat pengunjung merangkai pesan komitmen lingkungan pada instalasi",
-      "memasang garis pembatas berjarak tiga meter di sekeliling ruang pamer tanpa teks",
-      "melarang pengunjung mendiskusikan makna karya selama berada di dalam galeri"
-    ],
-    "kunci": 2,
-    "pembahasan": "Pameran interaktif menuntut keterlibatan aktif audiens sebagai bagian dari pengalaman estetika. Menyediakan zona partisipatif memungkinkan pengunjung berinteraksi langsung dengan karya dan memperkaya makna pameran."
-  },
-  {
-    "id": "SB-XII-021",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Inovasi Batik Kontemporer",
-    "soal": "Sebuah kelompok perajin muda di Kebumen mengembangkan motif batik kontemporer yang terinspirasi dari formasi batuan purba di kawasan Geopark Kebumen. Agar karya batik tersebut memiliki nilai kebaruan tanpa kehilangan jati diri tradisi, langkah kreatif yang paling tepat dilakukan adalah ....",
-    "opsi": [
-      "mencetak motif batuan menggunakan mesin sablon plastik di atas kain poliester",
-      "meniru persis motif batik daerah lain lalu mengganti namanya menjadi motif Geopark",
-      "meninggalkan media kain sepenuhnya dan hanya menggambar motif di atas kertas karton",
-      "mengolah struktur garis patahan batuan menjadi motif baru menggunakan teknik canting tulis dan pewarna alam",
-      "menghapus seluruh isen-isen tradisional seperti cecek dan sawut agar pengerjaan lebih cepat"
-    ],
-    "kunci": 3,
-    "pembahasan": "Inovasi kriya batik yang otentik memadukan gagasan motif baru (formasi geologi lokal) dengan teknik tradisional batik (canting tulis, isen-isen, dan pewarnaan alam/khas) sehingga tradisi tetap lestari sekaligus berkembang."
-  },
-  {
-    "id": "SB-XII-022",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Sirkulasi Ruang Pameran",
-    "soal": "Ruang aula sekolah yang akan digunakan untuk pameran seni rupa berbentuk persegi panjang dengan satu pintu masuk di sisi selatan dan satu pintu keluar di sisi utara. Jika panitia memajang lukisan dua dimensi sekaligus karya instalasi berdimensi besar di tengah ruangan, penataan sirkulasi pengunjung yang paling efektif adalah ....",
-    "opsi": [
-      "menumpuk seluruh karya instalasi tepat di depan pintu masuk agar langsung terlihat",
-      "menempatkan karya lukisan saling membelakangi tanpa jarak pandang bagi apresiator",
-      "membiarkan pengunjung bebas berjalan tanpa petunjuk arah sehingga berisiko menyenggol karya",
-      "menutup pintu keluar utara dan memaksa pengunjung kembali melewati pintu masuk yang sempit",
-      "menerapkan pola alur satu arah (one-way flow) dengan partisi pemandu agar tidak terjadi penumpukan"
-    ],
-    "kunci": 4,
-    "pembahasan": "Pola alur satu arah (one-way flow) dari pintu masuk selatan menuju pintu keluar utara dengan partisi ruang yang terukur mencegah kemacetan arus pengunjung, menjaga jarak aman karya instalasi, dan memastikan seluruh karya diapresiasi berurutan."
-  },
-  {
-    "id": "SB-XII-023",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Estetika Seni Kinetik",
-    "soal": "Seorang siswa merancang karya seni kinetik gantung (mobile sculpture) dari lempengan kuningan tipis dan kayu ringan yang digantung seimbang pada poros kawat baja. Ketika terkena embusan angin lembut, lempengan tersebut berputar perlahan dan memantulkan cahaya ke dinding. Elemen estetika utama yang dihasilkan dari dinamika karya tersebut adalah ....",
-    "opsi": [
-      "penonjolan tekstur kasar cat minyak yang menumpuk pada bidang datar",
-      "perubahan komposisi ruang, ritme gerak, dan permainan bayangan secara real-time",
-      "keseragaman warna monokrom yang menyerap seluruh cahaya ruangan",
-      "ilusi perspektif satu titik hilang seperti pada lukisan pemandangan klasik",
-      "ketegangan simetri statis yang tidak pernah berubah sudut pandangnya"
-    ],
-    "kunci": 1,
-    "pembahasan": "Karya kinetik gantung menciptakan estetika yang dinamis dan tidak pernah identik dari detik ke detik melalui perubahan posisi bentuk di ruang, ritme perputaran, serta pantulan cahaya dan bayangan."
-  },
-  {
-    "id": "SB-XII-024",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Penerapan Konsep Seni Postmodern",
-    "soal": "Dalam sebuah pameran seni rupa kontemporer, seorang seniman menampilkan lukisan bergaya potret klasik Eropa abad ke-17, tetapi sosok bangsawan di dalam lukisan tersebut digambarkan sedang memegang gawai pintar dan mengenakan jaket ojek daring. Strategi estetika postmodern yang digunakan seniman tersebut adalah ....",
-    "opsi": [
-      "konstruktivisme geometris yang berfokus pada fungsi arsitektur industri",
-      "naturalisme murni yang menyalin keindahan alam tanpa campur tangan imajinasi",
-      "impresionisme yang menangkap efek perubahan cahaya matahari di luar ruangan",
-      "pastiche dan parodi dengan memadukan kode visual masa lalu dan realitas masa kini",
-      "purisme abstrak yang menolak segala bentuk figurasi manusia"
-    ],
-    "kunci": 3,
-    "pembahasan": "Meminjam gaya visual masa lalu (potret klasik) lalu menyisipkan elemen budaya populer/kontemporer (gawai dan atribut ojek daring) merupakan ciri khas pastiche dan parodi dalam seni rupa postmodern untuk menyindir atau merefleksikan perubahan zaman."
-  },
-  {
-    "id": "SB-XII-025",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Evaluasi Karya Seni Rupa",
-    "soal": "Ketika melakukan tahap evaluasi dalam kritik seni terhadap dua karya seni grafis bertema lingkungan, seorang kritikus menyimpulkan bahwa Karya A lebih berhasil daripada Karya B. Dasar penilaian yang paling objektif dan dapat dipertanggungjawabkan secara akademik adalah ....",
-    "opsi": [
-      "Karya A menggunakan bingkai kayu jati ukir yang harganya jauh lebih mahal daripada Karya B",
-      "Karya A menggunakan warna-warna cerah yang kebetulan merupakan warna favorit kritikus",
-      "Karya A memiliki ukuran fisik dua kali lebih besar sehingga lebih mendominasi dinding galeri",
-      "Karya A menunjukkan keselarasan antara penguasaan teknik cetak, kekuatan komposisi visual, dan kedalaman pesan",
-      "Karya A dibuat oleh seniman yang memiliki jumlah pengikut media sosial lebih banyak"
-    ],
-    "kunci": 3,
-    "pembahasan": "Evaluasi seni yang objektif didasarkan pada koherensi antara gagasan/konsep, penguasaan teknik/medium, organisasi prinsip estetika, serta daya gugah karya, bukan faktor non-artistik seperti popularitas atau harga bingkai."
-  },
-  {
-    "id": "SB-XII-026",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Konservasi & Pengamanan Karya",
-    "soal": "Pada pameran karya seni rupa berbahan kertas seperti lukisan cat air (aquarel) dan gambar arang (charcoal), panitia wajib memasang kaca pelindung berfilter UV serta menjaga kelembapan ruang pamer. Tujuan teknis dari prosedur kuratorial tersebut adalah ....",
-    "opsi": [
-      "membuat permukaan lukisan tampak mengilap seperti lukisan cat minyak",
-      "menyamarkan kesalahan goresan sketsa yang belum sempat dihapus seniman",
-      "menambah berat fisik karya agar tidak mudah dipindahkan oleh kurator",
-      "mencegah pemudaran pigmen warna dan kerusakan serat kertas akibat radiasi cahaya serta jamur",
-      "mengurangi pantulan cahaya lampu sorot agar ruangan terasa lebih gelap"
-    ],
-    "kunci": 3,
-    "pembahasan": "Karya berbasis kertas dan pigmen organik sangat rentan terhadap oksidasi cahaya UV (yang memudarkan warna) dan kelembapan tinggi (yang memicu jamur dan pelapukan kertas)."
-  },
-  {
-    "id": "SB-XII-027",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Simbolisme Warna & Bentuk",
-    "soal": "Dalam merancang poster kampanye kemanusiaan yang bertujuan membangkitkan empati sekaligus urgensi tindakan cepat, kombinasi elemen visual yang paling efektif diterapkan oleh desainer adalah ....",
-    "opsi": [
-      "gradasi warna hijau monokromatik dengan ilustrasi pemandangan alam yang tenang",
-      "kontras warna merah-hitam yang kuat dengan tipografi sans-serif tegas dan komposisi diagonal dinamis",
-      "warna pastel lembut dengan tipografi dekoratif melengkung yang rumit dibaca",
-      "pola geometris berulang berwarna biru muda yang memberikan efek relaksasi",
-      "latar belakang putih polos dengan teks paragraf panjang berukuran kecil tanpa ilustrasi"
-    ],
-    "kunci": 1,
-    "pembahasan": "Kontras tinggi merah-hitam secara psikologis memicu kewaspadaan dan urgensi, garis diagonal menciptakan dinamika ketegangan, dan huruf sans-serif tegas menjamin keterbacaan pesan secara cepat."
-  },
-  {
-    "id": "SB-XII-028",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Seni Instalasi Site-Specific",
-    "soal": "Seorang perupa menciptakan karya instalasi menggunakan ribuan botol plastik transparan berisi air hujan yang digantung membentuk awan di atas halaman bekas pabrik tekstil yang terbengkalai. Jika karya tersebut dipindahkan ke dalam ruang mal komersial yang mewah, dampak utama yang terjadi pada karya adalah ....",
-    "opsi": [
-      "kualitas fisik botol plastik secara otomatis berubah menjadi kaca kristal",
-      "fungsi utama karya berubah menjadi sarana penampungan air bersih bagi pengunjung mal",
-      "karya menjadi lebih mudah dipahami karena pengunjung mal adalah pengamat seni profesional",
-      "tidak terjadi perubahan pemaknaan sama sekali karena bentuk fisiknya tetap sama",
-      "makna kontekstual dan dialog kritis karya terhadap sejarah ruang industrial menjadi berkurang drastis"
-    ],
-    "kunci": 4,
-    "pembahasan": "Karya instalasi site-specific dirancang berdialog dengan sejarah, arsitektur, dan konteks sosial lokasi asalnya (bekas pabrik). Memindahkannya ke ruang lain menghilangkan relasi kontekstual tersebut."
-  },
-  {
-    "id": "SB-XII-029",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kriya Fungsional & Ergonomi",
-    "soal": "Dalam proses perancangan kriya keramik berupa cangkir minum kontemporer yang terinspirasi bentuk kelopak bunga teratai, aspek utama yang harus diseimbangkan perajin agar karya tidak kehilangan nilai gunanya adalah ....",
-    "opsi": [
-      "membuat dasar cangkir berbentuk runcing sehingga memerlukan penyangga khusus setiap diletakkan",
-      "membuat bibir cangkir sangat tipis dan tajam agar menyerupai kelopak asli",
-      "menyelaraskan keindahan bentuk organik kelopak dengan kenyamanan pegangan dan keamanan bibir cangkir saat digunakan",
-      "menggunakan glasir berbahan timbal tinggi agar warna kelopak tampak sangat mengilap",
-      "melapisi seluruh permukaan luar cangkir dengan duri keramik sebagai simbol pertahanan diri"
-    ],
-    "kunci": 2,
-    "pembahasan": "Seni kriya terapan (fungsional) menuntut harmoni antara estetika bentuk (keindahan kelopak teratai) dan prinsip ergonomi serta keamanan pakai (nyaman digenggam, aman di bibir, stabil diletakkan)."
-  },
-  {
-    "id": "SB-XII-030",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kurasi & Pengelompokan Karya",
-    "soal": "Seorang kurator pameran menerima 60 karya seni rupa dari berbagai siswa dengan beragam aliran, mulai dari lukisan realis, patung abstrak, hingga seni digital. Agar pameran memiliki alur cerita yang koheren dan tidak membingungkan pengunjung, langkah kuratorial yang tepat adalah ....",
-    "opsi": [
-      "mengelompokkan karya ke dalam beberapa sub-tema narasi yang saling terhubung dalam satu payung tema besar",
-      "memajang seluruh karya secara acak berdasarkan urutan abjad nama pembuatnya",
-      "memisahkan karya berdasarkan harga bahan baku termahal hingga termurah",
-      "menempatkan seluruh 60 karya pada satu dinding utama secara berhimpitan tanpa jarak",
-      "hanya memajang karya lukisan realis dan menyimpan seluruh karya digital di gudang"
-    ],
-    "kunci": 0,
-    "pembahasan": "Pengelompokan karya ke dalam sub-tema (klaster narasi) membantu pengunjung memahami benang merah gagasan pameran meskipun medium dan gaya visual karyanya beragam."
-  },
-  {
-    "id": "SB-XII-031",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Eksplorasi Tekstur dalam Lukisan",
-    "soal": "Untuk menggambarkan permukaan kulit pohon tua yang retak dan kasar pada lukisan akrilik tanpa menempelkan kulit pohon asli (tekstur semu ke tekstur nyata), teknik melukis yang dapat diterapkan oleh seniman adalah ....",
-    "opsi": [
-      "teknik cetak tinggi menggunakan pelat logam yang diamplas licin",
-      "teknik impasto menggunakan pisau palet dengan pasta tekstur atau cat tebal",
-      "teknik sapuan basah di atas basah (wet-on-wet) menggunakan kuas halus berbulu lembut",
-      "teknik glazing berlapis tipis dengan medium pengencer berlebih",
-      "teknik semprot airbrush merata pada seluruh permukaan bidang kanvas"
-    ],
-    "kunci": 1,
-    "pembahasan": "Teknik impasto adalah teknik melukis dengan menorehkan cat atau pasta bertekstur secara tebal menggunakan pisau palet sehingga menghasilkan permukaan timbul (tekstur nyata) pada kanvas."
-  },
-  {
-    "id": "SB-XII-032",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Hak Cipta & Etika Berkarya",
-    "soal": "Seorang ilustrator muda membuat karya seni digital dengan mengambil secara utuh ilustrasi milik seniman lain dari internet, lalu hanya mengubah warna latar belakangnya dan menjualnya sebagai karya orisinal. Tindakan tersebut melanggar etika dan hukum seni rupa karena termasuk ....",
-    "opsi": [
-      "apresiasi kreatif berbasis riset visual",
-      "penerapan metode kritik seni komparatif",
-      "plagiarisme dan pelanggaran hak cipta atas karya intelektual orang lain",
-      "reproduksi karya domain publik abad ke-18",
-      "kolaborasi lintas disiplin yang sah secara artistik"
-    ],
-    "kunci": 2,
-    "pembahasan": "Mengambil karya orang lain yang masih dilindungi hak cipta tanpa izin dan tanpa transformasi kreatif yang sah lalu mengklaimnya sebagai karya pribadi merupakan plagiarisme."
-  },
-  {
-    "id": "SB-XII-033",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa Konseptual",
-    "soal": "Dalam aliran seni rupa konseptual (conceptual art), kedudukan gagasan atau ide filosofis seniman dibandingkan dengan keterampilan teknis pembuatan objek fisik adalah ....",
-    "opsi": [
-      "seniman konseptual wajib meniru gaya lukisan akademis abad ke-19",
-      "keterampilan teknis melukis realis jauh lebih penting daripada ide di balik karya",
-      "nilai seni konseptual semata-mata diukur dari kemewahan material emas dan marmer",
-      "karya seni konseptual dilarang memiliki wujud visual maupun teks tertulis sama sekali",
-      "ide atau konsep merupakan aspek utama yang menggerakkan karya, sedangkan bentuk fisik hanya sarana penyampai"
-    ],
-    "kunci": 4,
-    "pembahasan": "Dalam conceptual art, gagasan/konsep (idea) menjadi mesin pencipta karya seni; eksekusi visual atau objek fisik bersifat sekunder sebagai medium artikulasi konsep tersebut."
-  },
-  {
-    "id": "SB-XII-034",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Komposisi & Keseimbangan",
-    "soal": "Sebuah karya desain poster menempatkan satu ilustrasi pohon besar berwarna gelap di sisi kiri bawah, sementara di sisi kanan atas ditempatkan beberapa burung kecil terbang dengan ruang kosong (negative space) yang luas. Prinsip komposisi yang berhasil dibangun desainer adalah ....",
-    "opsi": [
-      "irama repetisi kaku yang membagi bidang menjadi empat kotak sama besar",
-      "kesatuan monoton yang menghilangkan titik fokus utama pada bidang gambar",
-      "keseimbangan simetris formal yang identik antara sisi kiri dan kanan",
-      "proporsi distorsi ekstrem yang merusak keterbacaan objek utama",
-      "keseimbangan asimetris dinamis yang tetap terasa harmonis melalui bobot visual dan ruang kosong"
-    ],
-    "kunci": 4,
-    "pembahasan": "Keseimbangan asimetris tercapai ketika dua sisi bidang gambar tidak identik secara bentuk maupun ukuran, namun bobot visual objek besar di satu sisi diimbangi oleh sebaran elemen kecil dan ruang kosong di sisi berlawanan."
-  },
-  {
-    "id": "SB-XII-035",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Evaluasi Pameran Seni Rupa",
-    "soal": "Setelah pameran seni rupa berakhir, panitia mengadakan rapat evaluasi menyeluruh dengan menganalisis buku pesan pengunjung, tingkat kehadiran, kendala teknis pencahayaan, serta laporan keuangan. Manfaat utama kegiatan pascapameran ini bagi penyelenggaraan berikutnya adalah ....",
-    "opsi": [
-      "menjadi tolok ukur perbaikan tata kelola kuratorial, teknis ruang, dan strategi komunikasi audiens di masa mendatang",
-      "menghapus seluruh arsip dokumentasi pameran agar tidak ditiru angkatan berikutnya",
-      "mengganti seluruh konsep pameran seni menjadi kegiatan olahraga",
-      "menentukan harga jual paksa bagi seluruh karya siswa yang belum terjual",
-      "mencari kesalahan individu panitia agar mendapat sanksi akademik"
-    ],
-    "kunci": 0,
-    "pembahasan": "Evaluasi pascapameran berfungsi sebagai umpan balik komprehensif untuk mengukur ketercapaian tujuan kuratorial, efisiensi manajemen, serta memperbaiki kelemahan teknis pada penyelenggaraan selanjutnya."
-  },
-  {
-    "id": "SB-XII-036",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Analisis Kritik Seni Mendalam",
-    "soal": "Perhatikan wacana kritik seni berikut:\n\"Dalam instalasi berjudul 'Monumen Plastik Nusantara', perupa menyusun 5.000 kemasan saset plastik bekas membentuk replika candi megah setinggi empat meter yang diterangi lampu neon ungu dari bagian dalam. Secara formal, susunan modul saset menciptakan tekstur ritmis menyerupai relief batu andesit, namun kilau plastik yang artifisial segera meruntuhkan kesan sakral candi tersebut. Karya ini mengajukan paradoks tajam: kita memuja kemajuan konsumsi modern seolah-olah sebuah peradaban agung, padahal fondasinya adalah limbah yang mengancam masa depan ekologis.\"\nAnalisislah struktur argumentasi kritikus pada wacana tersebut! Mengapa kritikus membandingkan tekstur susunan saset plastik dengan relief batu andesit?",
-    "opsi": [
-      "Untuk menyarankan agar pemugaran candi-candi kuno di Indonesia mulai menggunakan bahan daur ulang saset plastik",
-      "Untuk menunjukkan bagaimana seniman memanfaatkan kemiripan pola visual (analisis formal) guna membangun ironi simbolik (interpretasi) antara kemegahan sejarah dan krisis limbah modern",
-      "Untuk mengkritik kelemahan teknis seniman yang gagal memahat batu andesit asli sehingga terpaksa memakai plastik",
-      "Untuk membuktikan bahwa bahan plastik lebih kuat dan tahan lama dibandingkan batu andesit dalam konstruksi bangunan",
-      "Untuk mendeskripsikan secara netral biaya produksi instalasi tanpa menghubungkannya dengan isu lingkungan hidup"
-    ],
-    "kunci": 1,
-    "pembahasan": "Kritikus menghubungkan aspek formal (pola ritmis saset mirip relief batu) dengan tahap interpretasi (ironi/paradoks antara kemegahan monumen peradaban dan kerapuhan ekologis akibat budaya konsumsi sekali pakai)."
-  },
-  {
-    "id": "SB-XII-037",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Evaluasi Kuratorial Pameran Kontemporer",
-    "soal": "Sebuah pameran seni rupa kontemporer di ruang publik mengangkat tema 'Memori Kolektif Masyarakat Agraris'. Kurator memajang lukisan cat minyak bergaya realis romantis tentang panen raya yang indah berdampingan langsung dengan instalasi video dokumenter mengenai alih fungsi lahan sawah menjadi kawasan industri dan konflik agraria. Jika dilihat dari sudut pandang strategi kuratorial dialektis, dampak estetika dan intelektual yang muncul dari penjajaran (juxtaposition) dua karya kontras tersebut adalah ....",
-    "opsi": [
-      "menciptakan dialog kritis yang mempertanyakan nostalgia romantisme masa lalu dengan realitas krisis agraria masa kini",
-      "menurunkan nilai artistik lukisan realis karena dianggap tidak mampu bersaing dengan teknologi proyektor video",
-      "membuktikan bahwa seni lukis konvensional sudah tidak relevan lagi untuk membahas isu-isu sosial kemasyarakatan",
-      "mengacaukan fokus pengunjung sehingga pameran dianggap gagal menentukan satu aliran seni yang seragam",
-      "menghilangkan fungsi edukatif pameran karena pengunjung dipaksa memilih salah satu media seni saja"
-    ],
-    "kunci": 0,
-    "pembahasan": "Strategi penjajaran (juxtaposition) dalam kurasi kontemporer sengaja mempertemukan dua narasi visual yang kontras (nostalgia panen raya vs realitas hilangnya lahan) untuk memicu kesadaran kritis dan refleksi mendalam pada audiens."
-  },
-  {
-    "id": "SB-XII-038",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Deformasi & Simbolisme Seni Modern",
-    "soal": "Dalam sejarah seni rupa modern Indonesia, perupa seperti Sudjojono dan Hendra Gunawan kerap menolak gaya lukisan 'Mooi Indie' (Hindia Molek) yang hanya menonjolkan pemandangan alam eksotis dan serba indah. Jika dikaitkan dengan fungsi sosial seni rupa, alasan mendasar penolakan tersebut adalah ....",
-    "opsi": [
-      "pemerintah kolonial melarang pelukis pribumi menggambar objek pemandangan alam terbuka",
-      "gaya Mooi Indie dianggap menutupi realitas penderitaan rakyat di bawah kolonialisme dan menjadikan seni sekadar komoditas turisme",
-      "para perupa modern Indonesia tidak memiliki kemampuan teknis untuk melukis perspektif alam secara realistis",
-      "aliran abstrak murni telah menggantikan seluruh bentuk seni figuratif di Indonesia sejak awal abad ke-20",
-      "cat minyak dan kanvas impor pada masa itu terlalu mahal untuk melukis pemandangan gunung dan sawah"
-    ],
-    "kunci": 1,
-    "pembahasan": "Sudjojono melalui PERSAGI mengkritik Mooi Indie karena melanggengkan citra palsu negeri jajahan yang selalu damai dan indah bagi turis asing, sementara seni seharusnya berpihak pada kebenaran realitas dan jiwa rakyat ('jiwa ketok')."
-  },
-  {
-    "id": "SB-XII-039",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Perancangan Proyek Seni Kinetik Interaktif",
-    "soal": "Sebuah tim siswa kelas XII merancang instalasi seni kinetik berbasis sensor ultrasonik. Ketika pengunjung mendekat dalam jarak satu meter, bilah-bilah kayu menyerupai terumbu karang yang semula bergerak harmonis tiba-tiba bergetar cepat dan meredupkan cahaya birunya menjadi merah pucat. Rancangan ini dinilai sangat berhasil dalam menyatukan teknologi dan pesan ekologis karena ....",
-    "opsi": [
-      "sensor ultrasonik berfungsi menggantikan peran kurator dalam menjelaskan rincian biaya pembuatan instalasi",
-      "respons fisik karya secara langsung mensimulasikan kerentanan ekosistem terumbu karang akibat intervensi manusia yang tidak terkendali",
-      "pengunjung dapat membawa pulang bilah kayu terumbu karang sebagai cenderamata pameran",
-      "perubahan warna merah membuktikan bahwa ekosistem laut mampu memulihkan dirinya sendiri tanpa bantuan manusia",
-      "karya tersebut sepenuhnya mengandalkan kecanggihan mesin tanpa memerlukan pertimbangan komposisi bentuk"
-    ],
-    "kunci": 1,
-    "pembahasan": "Keberhasilan karya media baru/kinetik interaktif terletak pada integrasi konsep dan mekanisme: kehadiran fisik pengunjung memicu perubahan gerak dan cahaya yang menjadi metafora langsung rusaknya terumbu karang akibat aktivitas manusia."
-  },
-  {
-    "id": "SB-XII-040",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Transformasi Kriya & Ekonomi Kreatif",
-    "soal": "Perajin anyaman pandan di wilayah pesisir menghadapi tantangan menurunnya minat generasi muda terhadap produk tikar tradisional. Sebuah studio desain mengajak perajin berkolaborasi menciptakan tas laptop modular dan panel akustik peredam suara ruangan berbahan anyaman pandan dengan sistem pewarnaan alami yang terstandarisasi. Analisis yang paling tepat mengenai dampak kolaborasi tersebut bagi keberlanjutan seni kriya adalah ....",
-    "opsi": [
-      "menurunkan kualitas estetika anyaman karena panel akustik hanya mengutamakan fungsi teknis peredam suara",
-      "memperluas relevansi pasar dan nilai ekonomi kriya tanpa memutus rantai pengetahuan teknik menganyam tradisional",
-      "mengubah status perajin lokal menjadi buruh pabrik yang tidak lagi memahami filosofi motif anyaman",
-      "menghilangkan identitas budaya lokal karena fungsi tikar tradisional digantikan oleh produk teknologi modern",
-      "menyebabkan bahan baku daun pandan punah akibat eksploitasi industri skala besar"
-    ],
-    "kunci": 1,
-    "pembahasan": "Diversifikasi fungsi kriya (dari tikar ke tas laptop dan panel akustik) dengan tetap mempertahankan teknik anyaman tangan dan pewarna alami menjaga keberlanjutan ekonomi perajin sekaligus mewariskan keterampilan tradisi."
-  },
-  {
-    "id": "SB-XII-041",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Semiotika Visual dalam Seni Kontemporer",
-    "soal": "Perhatikan deskripsi karya seni rupa berikut:\nSebuah lukisan hiperrealis menggambarkan meja makan mewah penuh hidangan pesta yang mengilap, namun di bawah taplak meja sutra tersebut tampak kaki-kaki meja terbuat dari tumpukan buku pelajaran yang terikat rantai besi. Dalam kajian semiotika visual, kontras antara hidangan pesta dan kaki meja berantai tersebut berfungsi sebagai ....",
-    "opsi": [
-      "metafora visual yang mengkritik ketimpangan sosial ketika kemewahan dibangun di atas terbelenggunya akses pendidikan",
-      "denotasi literal bahwa kayu pembuat meja sedang mengalami kelangkaan di pasaran",
-      "ilustrasi dekoratif untuk mempromosikan restoran mewah dan penerbit buku pelajaran",
-      "studi anatomi benda mati (still life) yang berfokus pada pantulan cahaya pada logam rantai",
-      "penerapan prinsip keseimbangan simetris antara bagian atas dan bagian bawah kanvas"
-    ],
-    "kunci": 0,
-    "pembahasan": "Dalam semiotika visual, objek konkret (hidangan mewah = kemakmuran/konsumsi; buku dirantai sebagai penopang = pendidikan yang dikekang demi menopang kemewahan segelintir pihak) membangun makna konotatif/metafora kritik sosial."
-  },
-  {
-    "id": "SB-XII-042",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kritik Seni & Konteks Budaya",
-    "soal": "Dua orang kritikus menilai sebuah karya seni instalasi yang menggunakan simbol-simbol ritual adat setempat. Kritikus Pertama menilai karya tersebut sangat inovatif dari segi komposisi ruang dan pencahayaan (pendekatan formalistik), sedangkan Kritikus Kedua mengkritik penggunaan simbol sakral yang dilepaskan dari konteks spiritual masyarakat adatnya (pendekatan kontekstual/etis). Sintesis evaluasi terbaik yang dapat diambil oleh kurator pameran adalah ....",
-    "opsi": [
-      "menutup pameran secara permanen dan memusnahkan karya instalasi tersebut tanpa diskusi",
-      "melarang seluruh seniman muda mengangkat tema budaya lokal dalam karya seni rupa kontemporer",
-      "mendorong dialog antara seniman dan pemangku adat agar eksplorasi estetika tetap menghormati sensitivitas nilai sakral komunitas asal",
-      "mengabaikan seluruh kritik karena kebebasan berekspresi seniman tidak boleh dibatasi oleh norma budaya mana pun",
-      "hanya menerima penilaian Kritikus Pertama karena analisis formal adalah satu-satunya ukuran mutu seni"
-    ],
-    "kunci": 2,
-    "pembahasan": "Kurasi kontemporer yang etis menyeimbangkan kebebasan eksplorasi artistik (formalistik) dengan tanggung jawab kultural (kontekstual) melalui dialog partisipatif bersama komunitas pemilik tradisi."
-  },
-  {
-    "id": "SB-XII-043",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa Postmodern & Budaya Digital",
-    "soal": "Fenomena seni rupa berbasis kecerdasan buatan (AI-generated art) memicu perdebatan sengit di kalangan kritikus seni rupa kontemporer. Argumen filosofis paling mendasar yang sering diajukan oleh kritikus untuk membedakan karya ciptaan manusia dengan hasil generasi algoritma AI adalah ....",
-    "opsi": [
-      "karya seni manusia lahir dari kesadaran eksistensial, pengalaman hidup, serta intensi emosional, bukan sekadar rekombinasi probabilistik data",
-      "seluruh seniman rupa tradisional tidak pernah menggunakan alat bantu teknologi dalam proses berkarya",
-      "algoritma komputer tidak mampu menghasilkan gradasi warna dan perspektif geometris yang presisi",
-      "karya digital tidak dapat dicetak di atas media fisik sehingga mustahil dipamerkan di galeri seni",
-      "hasil generasi AI selalu berbentuk gambar hitam putih yang tidak memiliki nilai estetika"
-    ],
-    "kunci": 0,
-    "pembahasan": "Secara estetika dan filsafat seni, nilai otentik karya manusia berakar pada kesadaran subjektif, penghayatan emosional, dan refleksi eksistensial seniman, sedangkan AI bekerja melalui kalkulasi pola statistik data latih."
-  },
-  {
-    "id": "SB-XII-044",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Analisis Ruang & Perspektif Psikologis",
-    "soal": "Seorang pelukis menggambarkan interior sebuah kamar sempit menggunakan perspektif sudut pandang mata burung (bird's-eye view) yang sangat ekstrem dengan garis-garis dinding yang melengkung tajam menuju pusat lantai tempat seorang anak duduk meringkuk. Pilihan sudut pandang dan distorsi garis tersebut secara psikologis bertujuan untuk ....",
-    "opsi": [
-      "menciptakan efek visual yang menghimpit dan mengisolasi subjek sehingga penonton merasakan kerentanan psikologis si anak",
-      "memberikan kesan ceria dan kebebasan bergerak bagi figur yang berada di tengah ruangan",
-      "memperluas kesan ruang kamar agar tampak megah seperti aula istana kerajaan",
-      "menyamarkan ketidakmampuan pelukis dalam menggambar proporsi tubuh manusia secara normal",
-      "menunjukkan keahlian pelukis dalam menerapkan rumus perspektif arsitektur bangunan bertingkat"
-    ],
-    "kunci": 0,
-    "pembahasan": "Sudut pandang tinggi ekstrem (bird's-eye view) mengecilkan posisi subjek, sementara garis melengkung yang menekan ke pusat memperkuat sensasi terjebak, kesepian, dan tekanan psikologis."
-  },
-  {
-    "id": "SB-XII-045",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Manajemen Krisis Pameran Seni Publik",
-    "soal": "Dalam sebuah pameran seni instalasi ruang terbuka di alun-alun kota, terjadi hujan deras disertai angin kencang yang merusak sebagian elemen instalasi berbahan kertas bubur (papier-mache) yang dibuat oleh seniman. Sikap profesional dan kuratorial yang paling tepat dilakukan seniman bersama tim kurator adalah ....",
-    "opsi": [
-      "menutup akses alun-alun kota selama satu bulan penuh hingga cuaca kembali cerah",
-      "menutupi seluruh area instalasi dengan terpal plastik biru tanpa memberikan penjelasan apa pun kepada publik",
-      "mengganti karya instalasi tersebut secara diam-diam dengan poster cetak promosi sponsor",
-      "mendokumentasikan proses pelapukan alami akibat cuaca tersebut sebagai bagian dari narasi kefanaan karya dan menyertakan catatan kuratorial baru",
-      "menyalahkan panitia keamanan dan segera membatalkan seluruh rangkaian festival seni kota"
-    ],
-    "kunci": 3,
-    "pembahasan": "Dalam seni instalasi ruang terbuka dan seni proses (process art), interaksi karya dengan alam/cuaca sering direspons secara kreatif sebagai transformasi organik karya yang memperkaya pemaknaan kuratorial."
-  },
-  {
-    "id": "SB-XII-046",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Kritik Formalistik vs Ekspresivistik",
-    "soal": "Perhatikan dua pernyataan kritikus mengenai sebuah lukisan abstrak ekspresionis:\n- Kritikus X: 'Kekuatan utama lukisan ini terletak pada ketegangan antara bidang merah kadmium yang luas dengan garis hitam diagonal yang membelah kanvas secara asimetris.'\n- Kritikus Y: 'Goresan kuas yang liar dan percikan cat yang tidak terkendali pada kanvas ini merupakan luapan langsung dari gejolak duka dan kemarahan batin pelukisnya.'\nPerbedaan paradigma estetika yang mendasari analisis kedua kritikus tersebut adalah ....",
-    "opsi": [
-      "Kritikus X berfokus pada nilai ekonomi karya, sedangkan Kritikus Y berfokus pada biografi kolektor lukisan",
-      "Kedua kritikus sama-sama menilai karya berdasarkan kemiripannya dengan objek alam nyata",
-      "Kritikus X menggunakan pendekatan formalistik yang berfokus pada struktur visual internal, sedangkan Kritikus Y menggunakan pendekatan ekspresivistik yang berfokus pada emosi seniman",
-      "Kritikus X menolak keberadaan unsur warna, sedangkan Kritikus Y menolak keberadaan garis dalam lukisan",
-      "Kritikus X menggunakan pendekatan instrumentalistik, sedangkan Kritikus Y menggunakan pendekatan mimetik"
-    ],
-    "kunci": 2,
-    "pembahasan": "Teori formalistik (Clive Bell/Roger Fry) menilai karya dari relasi bentuk dan warna di dalam karya itu sendiri (Kritikus X), sedangkan teori ekspresivistik (Leo Tolstoy/Croce) melihat karya sebagai pancaran emosi dan pengalaman batin seniman (Kritikus Y)."
-  },
-  {
-    "id": "SB-XII-047",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Desain Komunikasi Visual & Semiotika",
-    "soal": "Sebuah kampanye pelestarian bahasa daerah merancang serial poster yang menampilkan aksara Jawa kuno yang perlahan memudar dan berubah menjadi piksel-piksel digital yang beterbangan tertiup angin. Komposisi visual ini secara konseptual mengomunikasikan pesan bahwa ....",
-    "opsi": [
-      "aksara daerah hanya layak disimpan di dalam arsip museum tanpa perlu digunakan generasi muda",
-      "teknologi digital merupakan musuh utama yang harus dilarang penggunaannya dalam pembelajaran bahasa daerah",
-      "aksara Jawa kuno memiliki resolusi gambar yang rendah sehingga sulit dibaca di layar ponsel",
-      "perubahan bentuk huruf menjadi piksel menandakan bahwa bahasa daerah sudah sepenuhnya punah",
-      "warisan literasi tradisional terancam tergerus oleh arus digitalisasi apabila tidak diadaptasi dan dirawat secara sadar"
-    ],
-    "kunci": 4,
-    "pembahasan": "Metamorfosis aksara tradisional menjadi piksel yang terurai tertiup angin melambangkan kerentanan warisan budaya di era digital sekaligus urgensi revitalisasi agar tetap hidup."
-  },
-  {
-    "id": "SB-XII-048",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Evaluasi Kelayakan Karya Pameran",
-    "soal": "Panitia pameran akhir tahun kelas XII menetapkan tema 'Resiliensi Generasi Muda'. Seorang siswa mengajukan karya berupa tumpukan tiga buah kursi plastik bekas yang diikat tali rafia tanpa adanya pengolahan bentuk, narasi konseptual, maupun penataan ruang yang jelas, dengan alasan 'semua benda sehari-hari adalah seni readymade'. Keputusan kuratorial yang paling mendidik dan objektif adalah ....",
-    "opsi": [
-      "meminta siswa tersebut membayar biaya tambahan agar karyanya tetap dapat dipajang di ruang VIP",
-      "mengganti nama siswa pada label karya dengan nama ketua panitia pameran",
-      "mengajak siswa berdiskusi untuk memperdalam konsep, mengolah komposisi visual/material, dan menulis pertanggungjawaban konseptual sebelum karya dinyatakan lolos seleksi",
-      "langsung menerima karya tersebut dan menempatkannya di tengah ruang utama agar tidak menyinggung perasaan siswa",
-      "membuang karya tersebut ke tempat sampah tanpa memberikan umpan balik apa pun kepada pembuatnya"
-    ],
-    "kunci": 2,
-    "pembahasan": "Seni readymade (seperti gagasan Marcel Duchamp) menuntut kekuatan konsep, rekontekstualisasi makna, dan kesadaran kuratorial, bukan sekadar menaruh barang bekas tanpa gagasan. Bimbingan kuratorial mendorong siswa mempertanggungjawabkan karyanya secara artistik dan konseptual."
-  },
-  {
-    "id": "SB-XII-049",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Perbandingan Estetika Timur & Barat",
-    "soal": "Dalam seni lukis pemandangan tradisional Asia Timur (seperti lukisan tinta Cina/Jepang), ruang kosong (void/ma) yang tidak diisi sapuan kuas sering kali menempati lebih dari separuh bidang kertas. Jika dibandingkan dengan lukisan pemandangan akademik Eropa abad ke-18 yang memenuhi seluruh bidang kanvas dengan detail, fungsi ruang kosong dalam estetika Timur tersebut adalah ....",
-    "opsi": [
-      "menghemat penggunaan tinta hitam dan mempercepat waktu penyelesaian lukisan",
-      "menjadi elemen aktif yang melambangkan kabut, ketakterbatasan alam, serta ruang kontemplasi bagi imajinasi pengamat",
-      "menandakan bahwa pelukis belum menguasai teknik perspektif atmosferik dan anatomi pepohonan",
-      "berfungsi sebagai tempat menulis daftar harga lukisan dan stempel pajak kerajaan",
-      "menghindari timbulnya bayangan gelap ketika lukisan dipajang di bawah sinar matahari"
-    ],
-    "kunci": 1,
-    "pembahasan": "Dalam estetika seni lukis Timur, ruang kosong (void) bukanlah kekosongan pasif, melainkan unsur positif yang menyiratkan kabut, air, keluasan semesta, dan ruang bernapas bagi pikiran apresiator."
-  },
-  {
-    "id": "SB-XII-050",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Rupa",
-    "topik": "Seni Rupa — Seni Partisipatoris & Komunitas",
-    "soal": "Seorang perupa kontemporer mengadakan proyek seni di sebuah desa pesisir dengan mengajak warga mengumpulkan jaring rusak, menenunnya bersama-sama menjadi layar perahu raksasa, dan melukis kisah sejarah keluarga nelayan di atasnya. Dalam wacana seni rupa kontemporer, pergeseran peran seniman pada proyek semacam ini adalah ....",
-    "opsi": [
-      "dari pelukis pemandangan menjadi fotografer dokumenter yang bekerja tanpa melibatkan masyarakat",
-      "dari pengamat budaya menjadi kolektor barang antik yang membeli jaring warga dengan harga murah",
-      "dari pencipta individual yang terisolasi di studio menjadi fasilitator sosial yang membangun dialog dan agensi kolektif warga",
-      "dari pekerja seni kreatif menjadi kontraktor bangunan yang mengejar keuntungan proyek pemerintah",
-      "dari kritikus seni menjadi juri lomba kebersihan lingkungan tingkat kecamatan"
-    ],
-    "kunci": 2,
-    "pembahasan": "Dalam seni partisipatoris (socially engaged art), seniman bergeser dari ego pencipta tunggal menjadi fasilitator kolaborasi yang memberdayakan memori, pengalaman, dan partisipasi aktif komunitas."
-  },
-  {
-    "id": "SB-XII-051",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Karakteristik Musik Kontemporer",
-    "soal": "Ciri khas utama musik kontemporer dalam memperlakukan sumber bunyi dan struktur komposisi dibandingkan musik klasik konvensional adalah ....",
-    "opsi": [
-      "membatasi instrumen hanya pada kelompok alat musik gesek simfoni",
-      "mengutamakan pengulangan melodi sederhana yang mudah dinyanyikan secara massal",
-      "membebaskan eksplorasi sumber bunyi non-konvensional serta struktur ritme dan harmoni yang tidak terikat aturan tonal baku",
-      "melarang penggunaan teknologi elektronik dan instrumen musik tradisional daerah",
-      "mewajibkan seluruh komposisi menggunakan tangga nada mayor dengan birama 4/4"
-    ],
-    "kunci": 2,
-    "pembahasan": "Musik kontemporer ditandai oleh kebebasan bereksperimen dengan berbagai sumber bunyi (benda sehari-hari, elektronik, instrumen tradisi) serta pembebasan dari aturan harmoni tonal dan birama simetris konvensional."
-  },
-  {
-    "id": "SB-XII-052",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Aransemen Vokal Acapella",
-    "soal": "Dalam penyajian musik vokal tanpa iringan alat musik (acapella) modern, peran vokalis yang memproduksi bunyi perkusi seperti tendangan drum bass, snare, dan hi-hat menggunakan rongga mulut, bibir, serta lidah disebut ....",
-    "opsi": [
-      "ostinato melodi",
-      "cadenza solo",
-      "vocal percussion atau beatbox",
-      "falsetto lirik",
-      "soprano koloratura"
-    ],
-    "kunci": 2,
-    "pembahasan": "Beatbox (vocal percussion) berfungsi menggantikan peran instrumen perkusi/drum dalam ansambel acapella untuk menjaga kestabilan tempo dan alur ritmis."
-  },
-  {
-    "id": "SB-XII-053",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Musik Programatis",
-    "soal": "Komposisi musik instrumental yang diciptakan untuk menggambarkan suatu cerita, lukisan, puisi, atau suasana alam tertentu—seperti suara gemuruh badai atau aliran sungai—dikenal dengan istilah ....",
-    "opsi": [
-      "musik dodekafoni dua belas nada",
-      "musik programatis (program music)",
-      "musik absolut (absolute music)",
-      "musik liturgi gereja abad pertengahan",
-      "musik serialisme matematis"
-    ],
-    "kunci": 1,
-    "pembahasan": "Musik programatis adalah karya musik instrumental yang membawa narasi atau gambaran ekstra-musikal (cerita, pemandangan alam, peristiwa), berbeda dari musik absolut yang murni berdiri di atas struktur bunyi."
-  },
-  {
-    "id": "SB-XII-054",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Notasi Musik Tradisional",
-    "soal": "Sistem notasi angka yang digunakan untuk menuliskan gending-gending karawitan Jawa menggunakan simbol angka 1 (ji), 2 (ro), 3 (lu), 5 (ma), 6 (nem), dan 7 (pi) disebut ....",
-    "opsi": [
-      "notasi daminatila Sunda",
-      "notasi balok paranada",
-      "notasi neuma Gregorian",
-      "notasi dingdong Bali",
-      "notasi kepatihan"
-    ],
-    "kunci": 4,
-    "pembahasan": "Notasi kepatihan merupakan sistem notasi angka baku untuk karawitan Jawa (laras slendro dan pelog), sedangkan daminatila digunakan pada karawitan Sunda dan dingdong pada gamelan Bali."
-  },
-  {
-    "id": "SB-XII-055",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Notasi Grafis Musik Kontemporer",
-    "soal": "Banyak komponis musik kontemporer meninggalkan notasi balok konvensional dan beralih menggunakan garis gelombang, titik-titik, bentuk geometris, atau simbol visual bebas untuk menuliskan karyanya. Sistem penulisan tersebut dinamakan ....",
-    "opsi": [
-      "notasi grafis (graphic notation)",
-      "notasi partitur orkestra simfoni",
-      "notasi solmisasi tetap",
-      "notasi tablatur gitar",
-      "notasi angka kepatihan"
-    ],
-    "kunci": 0,
-    "pembahasan": "Notasi grafis menggunakan simbol-simbol visual non-tradisional untuk merepresentasikan bunyi, tekstur, atau instruksi improvisasi dalam musik kontemporer."
-  },
-  {
-    "id": "SB-XII-056",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Teknik Live Looping",
-    "soal": "Teknik pertunjukan musik modern di mana seorang musisi merekam pola ritme atau melodi secara langsung di atas panggung lalu memutarnya berulang-ulang sebagai lapisan iringan bagi permainan instrumen berikutnya disebut ....",
-    "opsi": [
-      "lip-syncing",
-      "pitch shifting statis",
-      "live looping",
-      "analog vinyl cutting",
-      "acoustic mastering"
-    ],
-    "kunci": 2,
-    "pembahasan": "Live looping memungkinkan musisi tunggal membangun aransemen berlapis secara langsung (real-time) dengan merekam dan mengulang frasa bunyi menggunakan perangkat looper."
-  },
-  {
-    "id": "SB-XII-057",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Manajemen Pertunjukan Musik",
-    "soal": "Dalam produksi konser musik, personel yang bertugas memimpin jalannya pertunjukan di area panggung, memberi aba-aba masuknya penampil, serta mengoordinasikan kru teknis lampu dan tata suara selama acara berlangsung adalah ....",
-    "opsi": [
-      "petugas tiket masuk",
-      "desainer poster publikasi",
-      "penata rias dan busana",
-      "arranger musik",
-      "stage manager (manajer panggung)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Stage manager memegang kendali operasional di atas dan di balik panggung saat gladi bersih hingga pertunjukan berlangsung agar rundown berjalan presisi."
-  },
-  {
-    "id": "SB-XII-058",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Elemen Dinamika Musik",
-    "soal": "Perubahan keras lembutnya volume bunyi secara bertahap dari lembut menjadi semakin keras dalam sebuah komposisi musik ditandai dengan istilah dinamika ....",
-    "opsi": [
-      "legato",
-      "ritardando",
-      "decrescendo",
-      "staccato",
-      "crescendo"
-    ],
-    "kunci": 4,
-    "pembahasan": "Crescendo berarti volume suara mengeras secara bertahap; decrescendo berarti melembut secara bertahap; staccato adalah teknik bermain terputus-putus; legato menyambung halus; ritardando melambat."
-  },
-  {
-    "id": "SB-XII-059",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Klasifikasi Alat Musik",
-    "soal": "Alat musik tradisional sasando dari Nusa Tenggara Timur dan kecapi Sunda menghasilkan bunyi melalui getaran dawai yang dipetik, sehingga dalam klasifikasi Hornbostel-Sachs keduanya termasuk kelompok ....",
-    "opsi": [
-      "elektrofon",
-      "aerofon",
-      "kordofon",
-      "membranofon",
-      "idiofon"
-    ],
-    "kunci": 2,
-    "pembahasan": "Kordofon (chordophone) adalah kelompok alat musik yang sumber bunyinya berasal dari getaran senar atau dawai yang dibentangkan."
-  },
-  {
-    "id": "SB-XII-060",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Tangga Nada Pentatonis",
-    "soal": "Tangga nada tradisional Nusantara yang terdiri atas lima nada pokok dalam satu oktaf seperti pada sistem laras slendro dan pelog disebut tangga nada ....",
-    "opsi": [
-      "kromatis dua belas nada",
-      "whole-tone enam nada",
-      "blues heksatonis",
-      "pentatonis",
-      "diatonis minor harmonis"
-    ],
-    "kunci": 3,
-    "pembahasan": "Pentatonis (penta = lima, tone = nada) adalah sistem tangga nada yang menggunakan lima nada dalam satu oktaf, umum dijumpai pada musik tradisional Indonesia dan Asia."
-  },
-  {
-    "id": "SB-XII-061",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Timbre (Warna Bunyi)",
-    "soal": "Meskipun seruling bambu dan biola memainkan nada yang sama persis pada frekuensi dan kekerasan yang identik, telinga manusia tetap dapat membedakan kedua instrumen tersebut karena adanya perbedaan ....",
-    "opsi": [
-      "durasi ketukan penuh",
-      "tempo ketukan",
-      "tangga nada dasar",
-      "timbre atau warna bunyi",
-      "tanda birama lagu"
-    ],
-    "kunci": 3,
-    "pembahasan": "Timbre (warna suara/bunyi) adalah kualitas unik karakteristik bunyi tiap instrumen atau vokal yang dipengaruhi oleh bentuk fisik, bahan, dan harmonik atasannya."
-  },
-  {
-    "id": "SB-XII-062",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Tata Suara (Sound System)",
-    "soal": "Proses pengecekan dan penyeimbangan tingkat volume, frekuensi (equalizer), serta kejernihan suara setiap instrumen dan mikrofon sebelum konser musik dimulai dikenal sebagai ....",
-    "opsi": [
-      "improvisasi bebas",
-      "modulasi akor",
-      "sight-reading",
-      "soundcheck",
-      "transposisi nada"
-    ],
-    "kunci": 3,
-    "pembahasan": "Soundcheck adalah tahap uji coba teknis sistem tata suara (FOH dan monitor panggung) sebelum pertunjukan guna memastikan keseimbangan (balancing) suara optimal."
-  },
-  {
-    "id": "SB-XII-063",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Eksplorasi Sumber Bunyi",
-    "soal": "Komponis Indonesia Slamet Abdul Sjukur dikenal luas dengan konsep 'minimaks', yaitu menciptakan komposisi musik kontemporer yang kaya ekspresi dengan memanfaatkan ....",
-    "opsi": [
-      "nyanyian seriosa dengan iringan lengkap korps musik militer",
-      "rekaman suara mesin pabrik berat yang diputar dengan volume maksimal",
-      "ratusan instrumen orkestra simfoni mewah dari Eropa",
-      "sumber bunyi sederhana dan terbatas di sekitar kita seperti gesekan batu, tiupan daun, atau tepukan tubuh",
-      "hanya alat musik piano grand elektrik berteknologi mutakhir"
-    ],
-    "kunci": 3,
-    "pembahasan": "Slamet Abdul Sjukur mengusung gagasan 'minimaks' (sarana minimal, hasil ekspresi maksimal) dengan mengeksplorasi bunyi-bunyi sederhana seperti batu, air, bambu, dan vokal manusia."
-  },
-  {
-    "id": "SB-XII-064",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Istilah Tempo Musik",
-    "soal": "Dalam partitur musik, tanda tempo 'Allegro' menginstruksikan musisi untuk memainkan komposisi dengan kecepatan yang ....",
-    "opsi": [
-      "terhenti sejenak tanpa ketukan",
-      "semakin lama semakin melambat",
-      "cepat, hidup, dan riang",
-      "sedang seperti orang berjalan santai",
-      "sangat lambat dan khidmat"
-    ],
-    "kunci": 2,
-    "pembahasan": "Allegro adalah istilah tempo cepat dan bersemangat (sekitar 120–156 BPM), sedangkan Largo/Adagio sangat lambat dan Andante sedang."
-  },
-  {
-    "id": "SB-XII-065",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Tekstur Musik",
-    "soal": "Tekstur musik yang terjadi apabila dua atau lebih jalur melodi yang berbeda dan mandiri dinyanyikan atau dimainkan secara bersamaan sehingga saling menjalin harmoni disebut ....",
-    "opsi": [
-      "monofoni",
-      "staccato ritmis",
-      "unisono tunggal",
-      "polifoni (kontrapung)",
-      "akustik kering"
-    ],
-    "kunci": 3,
-    "pembahasan": "Polifoni (polyphony) adalah tekstur musik yang terdiri dari beberapa alur melodi independen yang bergerak bersamaan dan saling melengkapi."
-  },
-  {
-    "id": "SB-XII-066",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Aransemen Musik",
-    "soal": "Kegiatan menggubah kembali sebuah lagu yang sudah ada—dengan menyesuaikan susunan instrumen, harmoni, ritme, maupun pembagian suara vokal tanpa menghilangkan melodi pokok aslinya—disebut ....",
-    "opsi": [
-      "orkestrasi tunggal",
-      "aransemen musik",
-      "kritik musikologis",
-      "akustika ruang",
-      "transkripsi literal"
-    ],
-    "kunci": 1,
-    "pembahasan": "Aransemen adalah penataan ulang komposisi musik (harmoni, irama, timbre instrumen) untuk format penyajian tertentu dengan tetap mempertahankan identitas melodi utamanya."
-  },
-  {
-    "id": "SB-XII-067",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Kritik Pertunjukan Musik",
-    "soal": "Aspek utama yang harus dinilai secara objektif oleh seorang kritikus ketika mengulas pertunjukan ansambel musik adalah ....",
-    "opsi": [
-      "merek pakaian dan harga sepatu yang dikenakan para pemain musik",
-      "jumlah kursi kosong di barisan paling belakang gedung pertunjukan",
-      "warna lampu latar yang digunakan pada baliho di luar gedung",
-      "ketepatan intonasi, kekompakan ritmis, keseimbangan dinamika, serta penjiwaan musikal",
-      "lamanya durasi pidato pembukaan dari panitia penyelenggara acara"
-    ],
-    "kunci": 3,
-    "pembahasan": "Kritik pertunjukan musik mengevaluasi kualitas musikal dan teknis penyajian, meliputi intonasi (ketepatan nada), ritme/tempo, keseimbangan suara antar-instrumen, dinamika, dan ekspresi."
-  },
-  {
-    "id": "SB-XII-068",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Fungsi Musik dalam Pertunjukan",
-    "soal": "Dalam sebuah pementasan teater atau tari, musik yang dimainkan secara tiba-tiba dengan dinamika fortissimo (sangat keras) tepat pada saat tokoh utama mengalami keterkejutan berfungsi sebagai ....",
-    "opsi": [
-      "penanda dimulainya sesi tanya jawab dengan sutradara",
-      "pengisi jeda pergantian latar panggung",
-      "pengantar penonton meninggalkan gedung pertunjukan",
-      "penyelaras tempo gerakan kaki penari latar yang statis",
-      "aksentuasi dramatik yang memperkuat ketegangan emosi adegan"
-    ],
-    "kunci": 4,
-    "pembahasan": "Aksentuasi dramatik melalui lonjakan dinamika musik mempertegas titik klimaks atau kejutan psikologis dalam adegan teater maupun tari."
-  },
-  {
-    "id": "SB-XII-069",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Aransemen Acapella & Fungsi Suara",
-    "soal": "Sebuah grup vokal acapella beranggotakan lima orang mengaransemen lagu daerah bernuansa riang. Penyanyi 1 membawakan melodi utama (lead), Penyanyi 2 dan 3 mengisi paduan harmoni akor, Penyanyi 4 melakukan beatbox perkusi, sementara Penyanyi 5 menyanyikan pola nada rendah berulang. Apabila Penyanyi 5 tiba-tiba berhenti bernyanyi di tengah bagian klimaks lagu, dampak musikal yang langsung terasa adalah ....",
-    "opsi": [
-      "warna suara penyanyi sopran berubah menjadi bariton secara akustik",
-      "melodi utama lagu tidak dapat dikenali lagi oleh penonton karena kehilangan lirik",
-      "tangga nada lagu otomatis berubah dari mayor menjadi pentatonis slendro",
-      "tempo lagu menjadi tidak terkendali karena ketukan drum menghilang sepenuhnya",
-      "fondasi harmonik rendah (bassline) dan bobot kedalaman frekuensi bawah lagu menjadi kosong dan terasa ringan"
-    ],
-    "kunci": 4,
-    "pembahasan": "Dalam ansambel acapella, suara bass (Penyanyi 5) berfungsi sebagai jangkar harmonik nada dasar (root) dan memberikan bobot frekuensi rendah. Jika berhenti, aransemen kehilangan pijakan harmoni bawahnya."
-  },
-  {
-    "id": "SB-XII-070",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Komposisi Musik Programatis",
-    "soal": "Seorang siswa diminta menciptakan komposisi musik programatis bertajuk 'Fajar di Pesisir Selatan' menggunakan instrumen akustik. Urutan pengolahan elemen musik yang paling logis untuk menggambarkan peralihan suasana dari malam sunyi menuju matahari terbit yang megah adalah ....",
-    "opsi": [
-      "memainkan pukulan perkusi logam bertempo cepat dan konstan dari awal hingga akhir tanpa variasi melodi",
-      "mempertahankan satu nada tunggal pada frekuensi rendah selama lima menit tanpa perubahan tempo",
-      "memulai dengan tempo presto dan dinamika fortissimo, lalu diakhiri dengan keheningan mendadak",
-      "menggunakan akor disonan berjarak setengah nada secara terus-menerus dengan dinamika maksimal",
-      "diawali timbre lembut bernada panjang dengan dinamika pianissimo, lalu berkembang melalui crescendo dan lapisan instrumen menuju harmoni cerah"
-    ],
-    "kunci": 4,
-    "pembahasan": "Suasana fajar bergerak dari ketenangan/kegelapan (pianissimo, timbre lembut, tekstur tipis) menuju terang dan hangatnya matahari terbit (crescendo bertahap, penambahan lapisan instrumen, harmoni mayor yang cerah)."
-  },
-  {
-    "id": "SB-XII-071",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Evaluasi Teknis Tata Suara (Balancing)",
-    "soal": "Saat menyaksikan konser band sekolah, seorang penata suara menyadari bahwa suara vokal penyanyi utama terdengar tenggelam tertutup oleh dentuman gitar bas dan simbal drum yang terlalu dominan. Langkah teknis paling tepat yang harus dilakukan operator sound system pada konsol mixer adalah ....",
-    "opsi": [
-      "menambahkan efek gema (reverb) berlebih pada saluran vokal agar terdengar lebih jauh",
-      "meminta vokalis bernyanyi sambil menjauhkan mikrofon sejauh setengah meter dari mulut",
-      "menaikkan seluruh fader volume instrumen drum dan bas hingga batas maksimal",
-      "menurunkan level volume instrumen bas/drum serta mengatur equalizer (memangkas frekuensi yang bertabrakan dengan rentang vokal)",
-      "mematikan seluruh speaker utama (FOH) dan hanya mengandalkan suara akustik dari atas panggung"
-    ],
-    "kunci": 3,
-    "pembahasan": "Balancing dalam tata suara dilakukan dengan menurunkan level instrumen yang terlalu dominan dan melakukan pemangkasan frekuensi (EQ cut) pada area frekuensi menengah tempat vokal berada agar vokal terdengar jernih tanpa menaikkan volume secara berlebihan."
-  },
-  {
-    "id": "SB-XII-072",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Interpretasi Notasi Grafis",
-    "soal": "Dalam sebuah partitur musik kontemporer berformat notasi grafis, tergambar garis tebal bergerigi tajam yang menanjak tinggi dari kiri ke kanan, diikuti oleh puluhan titik kecil tersebar acak di bagian bawah lembar. Interpretasi musikal yang paling sesuai untuk mewujudkan simbol visual tersebut adalah ....",
-    "opsi": [
-      "berhenti memainkan seluruh instrumen selama sepuluh birama penuh dalam keheningan total",
-      "memainkan glissando menanjak dengan intensitas kasar dan mengeras, diikuti bunyi-bunyi staccato pendek yang terpisah-pisah",
-      "menyanyikan syair puisi dengan intonasi datar tanpa iringan instrumen perkusi",
-      "mengulang refrain lagu daerah dengan iringan akor balok konvensional secara berurutan",
-      "memainkan tangga nada mayor secara halus dengan teknik legato dan tempo lambat"
-    ],
-    "kunci": 1,
-    "pembahasan": "Garis tebal bergerigi yang menanjak merepresentasikan nada yang bergerak naik secara tajam/kasar (glissando dengan crescendo), sedangkan titik-titik acak menggambarkan bunyi-bunyi pendek terputus (staccato/pointilistik)."
-  },
-  {
-    "id": "SB-XII-073",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Adaptasi Ritmis Tradisi ke Modern",
-    "soal": "Sebuah grup musik kontemporer mengadaptasi pola ritme tabuhan kendang Jawa dan saron pada gamelan ke dalam format ansambel gitar elektrik, bas, dan drum set. Agar karakter ritmis tradisi tetap terasa kental meskipun instrumennya modern, strategi aransemen yang paling tepat adalah ....",
-    "opsi": [
-      "mempercepat tempo hingga dua kali lipat agar pola tabuhan tradisional tidak lagi dikenali",
-      "memainkan melodi lagu Barat secara utuh sambil menaruh gamelan sebagai pajangan di panggung",
-      "mengganti seluruh pola ketukan tradisi menjadi ketukan pop standar 4/4 yang seragam",
-      "menghilangkan seluruh unsur ritme dan hanya memainkan akor panjang menggunakan synthesizer",
-      "menerapkan teknik permainan saling sahut (interlocking/imbal) antar-gitar dan perkusi mengikuti struktur ketukan kenong dan gong"
-    ],
-    "kunci": 4,
-    "pembahasan": "Esensi ritmis karawitan/gamelan terletak pada permainan saling mengisi (interlocking/imbal-imbalan) dan siklus kolotomik (kempul, kenong, gong). Menerapkan pola ini pada gitar dan drum mempertahankan jiwa tradisi dalam medium modern."
-  },
-  {
-    "id": "SB-XII-074",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Aransemen Lintas Tangga Nada",
-    "soal": "Ketika seorang arranger menggabungkan melodi lagu daerah bertangga nada pentatonis pelog dengan iringan ansambel musik diatonis Barat (piano dan kuartet gesek), tantangan harmonik utama yang harus dipecahkan adalah ....",
-    "opsi": [
-      "lagu daerah tidak diperbolehkan dimainkan bersamaan dengan alat musik gesek",
-      "perbedaan sistem jarak interval (laras) sehingga beberapa nada pelog tidak memiliki padanan persis pada sistem 12-nada temperamen rata Barat",
-      "piano akustik hanya dapat digunakan untuk mengiringi lagu bertempo cepat",
-      "instrumen gesek tidak memiliki kemampuan untuk memainkan nada panjang",
-      "tangga nada pentatonis memiliki jumlah nada lebih banyak daripada tangga nada kromatis"
-    ],
-    "kunci": 1,
-    "pembahasan": "Laras pelog dan slendro memiliki sistem pelarasan (tuning/interval) non-temperamen rata yang berbeda dengan sistem diatonis Barat, sehingga arranger perlu menyesuaikan akor pendukung atau teknik permainan agar tidak terdengar sumbang secara tidak sengaja."
-  },
-  {
-    "id": "SB-XII-075",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Eksplorasi Sumber Bunyi Benda Harian",
-    "soal": "Dalam proyek musik kontemporer di kelas, siswa memanfaatkan galon air mineral kosong, sendok logam, botol kaca berisi air dengan ketinggian berbeda, serta gesekan kertas karton. Agar menghasilkan komposisi yang terstruktur dan bukan sekadar kebisingan acak, langkah awal yang harus disusun kelompok adalah ....",
-    "opsi": [
-      "mengelompokkan benda berdasarkan karakter tinggi-rendah nada (pitch) dan warna bunyi (timbre), lalu menyusun pola ritme serta dinamikanya",
-      "menyembunyikan seluruh benda tersebut di balik tirai agar penonton mengira bunyi berasal dari orkestra",
-      "membatasi durasi penampilan hanya lima detik agar tidak terjadi kesalahan ketukan",
-      "memukul seluruh benda sekeras mungkin secara bersamaan tanpa pembagian peran",
-      "mengganti seluruh benda harian tersebut dengan rekaman musik MP3 dari ponsel"
-    ],
-    "kunci": 0,
-    "pembahasan": "Eksplorasi bunyi non-konvensional tetap memerlukan pengorganisasian musikal: mengklasifikasikan karakter timbre dan pitch tiap objek (misalnya botol air sebagai melodi/nada, galon sebagai bas perkusi) lalu menyusun struktur ritme dan dinamika."
-  },
-  {
-    "id": "SB-XII-076",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Penerapan Live Looping dalam Pertunjukan",
-    "soal": "Seorang musisi solo menggunakan pedal live looping di atas panggung dengan urutan: (1) merekam ketukan perkusi badan selama 4 birama, (2) merekam pola petikan bas, (3) merekam akor gitar ritmis, lalu (4) memainkan solo melodi seruling di atasnya. Prinsip musikal utama yang wajib dikuasai musisi tersebut agar lapisan bunyi tidak berantakan adalah ....",
-    "opsi": [
-      "ketepatan presisi tempo (timing) saat menekan pedal mulai dan berhenti merekam pada setiap siklus birama",
-      "penggunaan volume mikrofon maksimal pada setiap lapisan rekaman tanpa variasi dinamika",
-      "penghapusan seluruh rekaman latar setiap kali instrumen melodi mulai dimainkan",
-      "kemampuan menyanyikan lirik dalam empat bahasa asing secara bergantian",
-      "penggantian tangga nada dasar di setiap birama secara acak tanpa perencanaan"
-    ],
-    "kunci": 0,
-    "pembahasan": "Keberhasilan live looping bergantung pada akurasi ketukan (timing) saat menginjak tombol record/overdub tepat pada ketukan pertama birama; sedikit pergeseran waktu akan menyebabkan loop bergeser (out of sync)."
-  },
-  {
-    "id": "SB-XII-077",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Pembacaan Notasi Kepatihan",
-    "soal": "Dalam penulisan notasi angka kepatihan gamelan Jawa, tanda titik yang diletakkan tepat di atas angka nada (contoh: $\\dot{1}$ atau $\\dot{2}$) memiliki arti bahwa nada tersebut dimainkan pada wilayah ....",
-    "opsi": [
-      "oktaf tinggi (gembyang dhuwur)",
-      "oktaf rendah (gembyang ngisor)",
-      "ketukan istirahat atau berhenti (pin)",
-      "dinamika paling lembut (pianissimo)",
-      "teknik pukulan dipendekkan (staccato)"
-    ],
-    "kunci": 0,
-    "pembahasan": "Pada notasi kepatihan, titik di atas angka menandakan oktaf tinggi, titik di bawah angka menandakan oktaf rendah, sedangkan tanda titik tanpa angka di dalam ketukan berarti tanda diam/pin."
-  },
-  {
-    "id": "SB-XII-078",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Akustika Ruang Pertunjukan",
-    "soal": "Sebuah pertunjukan musik kamar (chamber music) akustik tanpa pengeras suara diselenggarakan di aula berdinding kaca dan lantai keramik polos yang memantulkan suara secara berlebihan (gaung panjang). Dampak akustik yang akan dialami penonton adalah ....",
-    "opsi": [
-      "frekuensi nada rendah menghilang sepenuhnya sehingga hanya terdengar suara tinggi",
-      "suara instrumen terdengar sangat kering dan tidak sampai ke barisan kursi tengah",
-      "pantulan gema yang tumpang-tindih mengaburkan kejernihan artikulasi melodi dan detail ritme cepat",
-      "tempo permainan musisi secara otomatis melambat akibat tekanan udara ruangan",
-      "seluruh instrumen akustik berubah timbre menjadi seperti instrumen synthesizer elektronik"
-    ],
-    "kunci": 2,
-    "pembahasan": "Permukaan keras seperti kaca dan keramik memantulkan gelombang suara dengan waktu dengung (reverberation time) yang terlalu panjang, sehingga bunyi antarnada bertabrakan dan mengaburkan kejernihan artikulasi."
-  },
-  {
-    "id": "SB-XII-079",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Struktur Bentuk Lagu (Song Form)",
-    "soal": "Dalam analisis bentuk lagu populer maupun kontemporer, bagian komposisi yang hadir di tengah atau menjelang akhir lagu dengan progresi akor, melodi, serta sudut pandang lirik yang kontras untuk memberikan penyegaran sebelum kembali ke bagian refrain utama disebut ....",
-    "opsi": [
-      "coda (penutup akhir)",
-      "bridge (jembatan musikal)",
-      "ostinato bas",
-      "unisono pembuka",
-      "introduksi (intro)"
-    ],
-    "kunci": 1,
-    "pembahasan": "Bridge berfungsi membangun kontras harmonik dan melodis setelah pengulangan verse dan chorus/refrain agar pendengar tidak mengalami kejenuhan sebelum klimaks akhir."
-  },
-  {
-    "id": "SB-XII-080",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Koordinasi Stage Manager Konser",
-    "soal": "Lima menit sebelum penampilan ansambel musik perkusi dimulai, stage manager mendapati salah satu mikrofon kondensor di panggung mengeluarkan dengung listrik (hum) akibat kabel yang longgar. Langkah prioritas yang harus dilakukan stage manager adalah ....",
-    "opsi": [
-      "segera berkoordinasi dengan teknisi tata suara untuk membisukan (mute) saluran tersebut di mixer dan mengganti kabel sebelum tirai dibuka",
-      "meminta seluruh pemain perkusi membatalkan penampilan dan pulang ke rumah",
-      "membiarkan dengung tersebut tetap berbunyi selama pertunjukan agar jadwal tidak mundur",
-      "mengumumkan kerusakan teknis tersebut melalui pengeras suara kepada seluruh penonton",
-      "mematikan seluruh aliran listrik gedung pertunjukan secara mendadak"
-    ],
-    "kunci": 0,
-    "pembahasan": "Stage manager harus bertindak cepat dan tenang: berkoordinasi dengan kru tata suara untuk melakukan mute pada channel bermasalah dan mengganti kabel secara senyap sebelum penampil masuk panggung."
-  },
-  {
-    "id": "SB-XII-081",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Fungsi Harmoni & Modulasi",
-    "soal": "Pada bagian refrain terakhir sebuah lagu bertema perjuangan, arranger menaikkan nada dasar komposisi sebesar setengah atau satu laras lebih tinggi (modulasi naik / overtone). Efek psikologis dan musikal yang ingin dicapai melalui teknik tersebut adalah ....",
-    "opsi": [
-      "menyamarkan ketidakmampuan penyanyi dalam menjangkau nada-nada rendah",
-      "mengubah tempo lagu yang cepat menjadi sangat lambat dan mendayu",
-      "menghilangkan kebutuhan akan iringan instrumen perkusi pada akhir lagu",
-      "memberikan kesan kelelahan dan penurunan semangat menjelang lagu berakhir",
-      "menciptakan lonjakan energi emosional, ketegangan dramatik, dan klimaks yang megah"
-    ],
-    "kunci": 4,
-    "pembahasan": "Modulasi naik (menaikkan pusat tonalitas) secara psikologis meningkatkan intensitas ketegangan vokal/instrumen sehingga menghasilkan dorongan energi dan klimaks emosional."
-  },
-  {
-    "id": "SB-XII-082",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Kritik Musik Komparatif",
-    "soal": "Seorang kritikus membandingkan dua pementasan musik tradisional: Kelompok A menyajikan gending klasik sesuai pakem keraton dengan ketenangan mendalam, sedangkan Kelompok B menggarap ulang gending tersebut dengan tambahan rap dan beat elektronik. Pendekatan evaluasi yang paling adil bagi kedua kelompok adalah ....",
-    "opsi": [
-      "menyatakan Kelompok A pasti lebih unggul karena musik tradisi tidak boleh disentuh inovasi",
-      "menyatakan Kelompok B lebih baik semata-mata karena penonton remaja bersorak lebih keras",
-      "menilai kualitas pertunjukan hanya dari kemewahan kostum yang dikenakan pemain",
-      "menilai masing-masing pertunjukan berdasarkan konsistensi konsep, kedalaman penguasaan teknis, dan keberhasilan penyampaian pesan artistiknya",
-      "memberikan nilai nol pada kedua kelompok karena tidak menggunakan orkestra simfoni Barat"
-    ],
-    "kunci": 3,
-    "pembahasan": "Kritik musik yang objektif menilai karya sesuai dengan tujuan dan bingkai estetika masing-masing (konservasi pakem vs eksplorasi kontemporer) berdasarkan mutu eksekusi dan koherensi artistiknya."
-  },
-  {
-    "id": "SB-XII-083",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Teknik Artikulasi Instrumen",
-    "soal": "Dalam sebuah partitur ansambel gesek, terdapat tanda lengkung (slur) yang menghubungkan empat not berbeda tingginya secara berurutan. Instruksi teknik permainan yang harus dilakukan pemain biola adalah ....",
-    "opsi": [
-      "memainkan keempat not tersebut dalam satu tarikan atau dorongan gesekan busur (bow) secara halus menyambung",
-      "berhenti menggesek selama empat ketukan penuh sebelum melanjutkan melodi",
-      "memukul badan biola dengan bagian kayu busur sebanyak empat kali",
-      "memetik keempat senar menggunakan jari telunjuk secara terputus",
-      "memainkan keempat nada tersebut secara bersamaan sebagai satu akor"
-    ],
-    "kunci": 0,
-    "pembahasan": "Tanda slur pada instrumen gesek menginstruksikan pemain untuk menyambungkan beberapa nada berbeda dalam satu gerakan busur (one bow stroke) secara legato."
-  },
-  {
-    "id": "SB-XII-084",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Musik & Identitas Budaya",
-    "soal": "Musik Angklung Buhun di masyarakat Kanekes (Baduy) memiliki fungsi yang berbeda dengan musik angklung orkestra modern di panggung hiburan. Perbedaan mendasar tersebut terletak pada ....",
-    "opsi": [
-      "Angklung Buhun menggunakan tangga nada kromatis Barat, sedangkan angklung modern menggunakan laras pelog",
-      "Angklung Buhun terbuat dari logam perunggu, sedangkan angklung modern terbuat dari bambu",
-      "Angklung Buhun dimainkan secara elektronik dengan MIDI, sedangkan angklung modern tanpa listrik",
-      "Angklung Buhun hanya boleh dimainkan oleh wisatawan asing yang berkunjung ke desa adat",
-      "Angklung Buhun terikat erat dengan ritual agraris dan spiritual adat, sedangkan angklung modern berfungsi sebagai seni pertunjukan dan edukasi umum"
-    ],
-    "kunci": 4,
-    "pembahasan": "Dalam masyarakat tradisional seperti Baduy, musik berfungsi sebagai bagian integral upacara sakral (seperti ritual menanam padi), sedangkan pada konteks modern berkembang menjadi seni pertunjukan sekuler."
-  },
-  {
-    "id": "SB-XII-085",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Pengelolaan Gladi Bersih Konser",
-    "soal": "Pada saat gladi bersih (dress rehearsal) konser musik sekolah, seluruh penampil diwajibkan mengenakan kostum pertunjukan lengkap dan mengikuti alur waktu sesuai rundown acara sesungguhnya. Tujuan utama dari simulasi penuh ini adalah ....",
-    "opsi": [
-      "menggantikan pertunjukan utama apabila penonton yang membeli tiket berjumlah sedikit",
-      "melatih para pemain untuk mengubah aransemen lagu secara mendadak di atas panggung",
-      "menghemat biaya penyewaan lampu panggung dengan mematikan pencahayaan utama",
-      "menguji kenyamanan gerak pemain dengan kostum, ketepatan transisi antarpenampil, serta kesiapan teknis sebelum penonton hadir",
-      "menguras tenaga para musisi agar tidak terlalu bersemangat saat hari pertunjukan"
-    ],
-    "kunci": 3,
-    "pembahasan": "Dress rehearsal menyimulasikan kondisi riil pertunjukan untuk mendeteksi potensi kendala kostum terhadap permainan instrumen, durasi pergantian set panggung, dan sinkronisasi teknis."
-  },
-  {
-    "id": "SB-XII-086",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Analisis Komposisi Kontemporer",
-    "soal": "Perhatikan deskripsi karya musik kontemporer berikut:\nKomponis John Cage menciptakan karya berjudul '4'33\"' (Empat Menit Tiga Puluh Tiga Detik). Dalam pementasannya, seorang pianis duduk di depan piano, membuka tutup tuts sebagai penanda awal gerakan pertama, duduk diam tanpa menekan satu pun tuts piano selama durasi yang ditentukan pada partitur, lalu menutup tuts kembali. Selama kurun waktu tersebut, penonton justru mulai menyadari bunyi embusan pendingin ruangan, gesekan pakaian, napas pengunjung lain, dan suara burung di luar gedung.\nMakna filosofis dan estetika paling mendasar yang ingin dibuktikan oleh komponis melalui karya tersebut adalah ....",
-    "opsi": [
-      "mendekonstruksi batas antara 'musik' dan 'kebisingan' dengan menunjukkan bahwa keheningan mutlak tidak pernah ada dan seluruh bunyi lingkungan di sekitar kita adalah materi musikal",
-      "membuktikan bahwa seorang pianis profesional tidak perlu berlatih membaca partitur untuk tampil di gedung konser",
-      "menguji kesabaran penonton agar meninggalkan gedung pertunjukan sebelum acara resmi ditutup",
-      "menunjukkan bahwa teknologi rekaman studio jauh lebih unggul dibandingkan pertunjukan musik langsung",
-      "mengkritik mahalnya harga instrumen piano akustik sehingga musisi sebaiknya berhenti membeli alat musik"
-    ],
-    "kunci": 0,
-    "pembahasan": "Karya ikonik 4'33\" karya John Cage bertujuan membuka kesadaran pendengar bahwa 'silence' (keheningan) sesungguhnya penuh dengan bunyi-bunyi organik lingkungan yang selama ini diabaikan dalam tradisi konser formal."
-  },
-  {
-    "id": "SB-XII-087",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Evaluasi Aransemen Lintas Budaya",
-    "soal": "Sebuah kelompok musik mahasiswa menggabungkan tembang macapat Jawa (berlaras pelog) dengan iringan kuartet musik jazz (piano, kontrabas, saksofon, dan drum). Pada bagian awal, piano jazz memainkan progresi akor disonan yang sangat rapat dengan volume keras sehingga melodi tembang macapat terdengar tertekan dan kehilangan keluwesan cengkoknya. Evaluasi dan solusi aransemen terbaik untuk memperbaiki keseimbangan artistik karya tersebut adalah ....",
-    "opsi": [
-      "menghapus bagian tembang macapat seluruhnya dan menggantinya dengan solo saksofon berdurasi sepuluh menit",
-      "mematikan mikrofon penyanyi tembang dan menyuruhnya bernyanyi di belakang panggung",
-      "menaikkan tempo drum menjadi sangat cepat agar tembang macapat dinyanyikan seperti lagu rap",
-      "menerapkan ruang akustik terbuka (sparse voicing) pada piano dan kontrabas saat vokal tembang masuk agar cengkok laras pelog tetap leluasa bernapas sebelum masuk ke bagian improvisasi jazz",
-      "meminta penyanyi tembang macapat mengubah seluruh cengkok tradisionalnya menjadi teknik nyanyian seriosa Eropa"
-    ],
-    "kunci": 3,
-    "pembahasan": "Kolaborasi lintas budaya (cross-cultural fusion) menuntut kepekaan ruang: memberi ruang harmonik yang lega (sparse voicing) saat vokal tradisi berornamen (cengkok) menjaga integritas tradisi sebelum berdialog dalam segmen improvisasi jazz."
-  },
-  {
-    "id": "SB-XII-088",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Analisis Akustik & Tata Suara Konser",
-    "soal": "Dalam sebuah konser ansambel akustik campuran yang terdiri atas sasando, seruling bambu, cajon, dan vokal sopran di dalam gedung tertutup, tiba-tiba muncul suara dengkingan melengking tajam (acoustic feedback) setiap kali pemain seruling bergerak mendekati speaker monitor panggung. Analisis fisika akustik dan tindakan teknis paling tepat untuk mengatasi masalah tersebut adalah ....",
-    "opsi": [
-      "feedback terjadi karena baterai mikrofon habis; solusinya adalah menaikkan gain input pada mixer secara maksimal",
-      "feedback terjadi akibat putaran sinyal berulang antara gelombang suara speaker monitor yang masuk kembali ke mikrofon; solusinya menjauhkan/mengarahkan ulang sudut mikrofon terhadap monitor dan memangkas frekuensi puncak (notch filter) pada EQ",
-      "feedback disebabkan oleh ketukan cajon yang terlalu lambat; solusinya mempercepat tempo permainan seluruh pemusik",
-      "feedback terjadi karena suhu ruangan terlalu dingin; solusinya mematikan pendingin ruangan dan membuka seluruh jendela gedung",
-      "feedback merupakan efek harmonik alami yang memperindah suara seruling sehingga harus dipertahankan hingga konser selesai"
-    ],
-    "kunci": 1,
-    "pembahasan": "Acoustic feedback muncul ketika bunyi dari speaker tertangkap kembali oleh mikrofon dan diperkuat berulang-ulang pada frekuensi resonansi tertentu. Mengubah sudut arah mikrofon (polar pattern rejection) dan memotong frekuensi bermasalah via EQ menghentikannya."
-  },
-  {
-    "id": "SB-XII-089",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Dekonstruksi Struktur Ritme (Poliritme)",
-    "soal": "Dalam sebuah komposisi musik kontemporer, kelompok perkusi A memainkan pola ketukan berulang dalam siklus 3 ketukan (birama 3/4), sementara kelompok perkusi B secara bersamaan memainkan pola ketukan dalam siklus 4 ketukan (birama 4/4) pada tempo dasar yang sama. Fenomena penggabungan dua kerangka ritme yang berbeda secara simultan tersebut dikenal sebagai ....",
-    "opsi": [
-      "rubato bebas di mana setiap pemain mengubah tempo secara individual tanpa aturan",
-      "modulasi metrik yang menghentikan seluruh ketukan pada setiap akhir birama",
-      "poliritme (polyrhythm) yang menciptakan ketegangan dan titik temu siklus setiap 12 ketukan",
-      "monofoni ritmis yang menyatukan seluruh pemain pada satu ketukan tunggal",
-      "unisono perkusif yang menghilangkan perbedaan karakter bunyi antar-instrumen"
-    ],
-    "kunci": 2,
-    "pembahasan": "Poliritme (3 melawan 4) memadukan dua siklus birama berbeda secara bersamaan; keduanya akan bertemu kembali pada ketukan pertama setelah kelipatan persekutuan terkecilnya (3 x 4 = 12 ketukan)."
-  },
-  {
-    "id": "SB-XII-090",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Kritik Musikologis & Komodifikasi",
-    "soal": "Banyak lagu daerah Nusantara kini diaransemen ulang menjadi musik latar video pendek media sosial dengan tempo yang dipercepat secara ekstrem (sped-up) dan pemotongan lirik yang menghilangkan konteks cerita aslinya demi mengejar viralitas algoritma. Dari sudut pandang kritik seni musik yang berimbang, sikap analitis yang paling proporsional terhadap fenomena ini adalah ....",
-    "opsi": [
-      "melarang total penggunaan lagu daerah di seluruh platform digital agar tetap murni dan tidak dikenal generasi muda",
-      "mengapresiasi meningkatnya jangkauan pendengar muda sekaligus mendorong edukasi kontekstual agar eksplorasi kreatif tidak mengaburkan nilai filosofis dan keutuhan karya aslinya",
-      "menganggap versi sped-up algoritma sebagai bentuk seni tertinggi yang harus menggantikan pelajaran karawitan di sekolah",
-      "menyatakan bahwa musik daerah hanya layak didengarkan oleh masyarakat lanjut usia di pedesaan",
-      "menghapus seluruh hak cipta pencipta lagu daerah agar dapat dimodifikasi secara bebas tanpa batas etika"
-    ],
-    "kunci": 1,
-    "pembahasan": "Analisis kritis melihat dua sisi: media sosial efektif memopulerkan melodi daerah ke generasi muda, namun literasi musik tetap diperlukan agar publik mengenal keutuhan struktur, lirik, dan nilai budaya aslinya."
-  },
-  {
-    "id": "SB-XII-091",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Analisis Musik Programatis & Harmoni",
-    "soal": "Untuk menggambarkan suasana kecemasan dan konflik batin seorang tokoh dalam sebuah komposisi musik programatis tanpa lirik, komponis menghindari penyelesaian akor tonika (akar nada) yang stabil dan terus-menerus menggunakan interval tritone (augmented fourth) serta perpindahan dinamika subito piano (mendadak lembut setelah keras). Pemilihan elemen musikal tersebut bekerja secara psikologis karena ....",
-    "opsi": [
-      "subito piano membuat pendengar merasa bahwa komposisi musik telah selesai sepenuhnya",
-      "interval tritone memiliki resonansi disonan yang menimbulkan rasa ketidakstabilan dan penantian akan resolusi yang tak kunjung tiba",
-      "penghindaran akor tonika bertujuan mempermudah penyanyi pemula menghafal melodi utama",
-      "interval tritone merupakan interval paling konsonan yang memberikan ketenangan mendalam seperti lagu pengantar tidur",
-      "penggunaan interval disonan merupakan syarat mutlak dalam seluruh lagu anak-anak tradisional"
-    ],
-    "kunci": 1,
-    "pembahasan": "Secara akustik dan psikologi persepsi musik, interval tritone (6 setengah nada) menciptakan ketegangan disonan kuat; menahan resolusi ke akor tonika mempertahankan ketegangan psikologis pendengar."
-  },
-  {
-    "id": "SB-XII-092",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Eksplorasi Timbre (Extended Techniques)",
-    "soal": "Seorang pemain selo (cello) dalam ansambel musik kontemporer diminta memainkan instrumennya dengan cara menggesek bagian bawah jembatan (sul ponticello), mengetuk badan kayu selo dengan buku jari, serta menggesek senar di balik pasak penyetel. Pendekatan teknis ini dalam musik kontemporer disebut sebagai ....",
-    "opsi": [
-      "prosedur pemanasan fisik sebelum memainkan konserto klasik abad ke-18",
-      "extended techniques (teknik perluasan permainan instrumen) untuk menggali spektrum timbre baru di luar cara konvensional",
-      "teknik transposisi otomatis untuk mengubah selo menjadi instrumen tiup logam",
-      "upaya merusak instrumen di atas panggung sebagai bagian dari seni lukis aksi",
-      "kesalahan posisi memegang busur akibat kurangnya latihan dasar tangga nada"
-    ],
-    "kunci": 1,
-    "pembahasan": "Extended techniques adalah metode memainkan alat musik secara tidak konvensional (seperti sul ponticello, col legno, perkusi badan instrumen) guna memperkaya palet warna bunyi (timbre) dalam komposisi kontemporer."
-  },
-  {
-    "id": "SB-XII-093",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Manajemen Produksi Konser & Tata Letak Panggung",
-    "soal": "Dalam merancang tata letak panggung (stage plot) untuk pertunjukan kolaborasi antara gamelan perunggu (bonang, saron, gong) dengan ansambel vokal akustik dan gitar klasik, kesalahan penempatan paling fatal yang harus dihindari oleh penata panggung dan penata suara adalah ....",
-    "opsi": [
-      "menyusun jalur kabel audio secara rapi di tepi panggung agar tidak mengganggu mobilitas pemain",
-      "memberikan monitor panggung terpisah bagi vokalis agar intonasi nada tetap terjaga",
-      "melakukan pengecekan keseimbangan volume antarkelompok instrumen saat gladi bersih",
-      "menempatkan instrumen gamelan perunggu bervolume tinggi tepat di belakang mikrofon kondensor vokal dan gitar akustik yang sensitif",
-      "memisahkan posisi kelompok gamelan di sisi kiri panggung dan kelompok akustik di sisi kanan dengan penyekat akustik transparan"
-    ],
-    "kunci": 3,
-    "pembahasan": "Instrumen logam/perunggu memiliki tingkat tekanan suara (SPL) yang sangat tinggi; menempatkannya tepat di belakang mikrofon kondensor yang sensitif akan menyebabkan kebocoran suara (bleeding) parah sehingga vokal dan gitar klasik tidak dapat diatur secara independen."
-  },
-  {
-    "id": "SB-XII-094",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Filosofi Ruang & Waktu dalam Karawitan",
-    "soal": "Dalam struktur musikal karawitan Jawa, pukulan Gong Ageng di akhir satu siklus gending tidak sekadar berfungsi sebagai penutup fisik bunyi, melainkan menjadi titik orientasi struktural tempat seluruh instrumen melodi dan ritme bermuara sekaligus titik lahirnya siklus baru. Jika dibandingkan dengan konsep birama dalam musik Barat, perbedaan mendasarnya terletak pada ....",
-    "opsi": [
-      "musik Barat melarang penggunaan instrumen perkusi sebagai penanda pergantian bagian komposisi",
-      "Gong Ageng hanya boleh dipukul satu kali dalam setahun pada upacara pembukaan keraton",
-      "karawitan Jawa tidak mengenal keteraturan tempo sama sekali sehingga setiap pemain bebas berhenti kapan saja",
-      "struktur gending karawitan selalu mempercepat tempo hingga berhenti secara mendadak di tengah kalimat",
-      "musik Barat menekankan ketukan berat (downbeat) di awal birama sebagai dorongan maju linear, sedangkan struktur gong menekankan siklus melingkar (siklikal) dengan puncak bobot di akhir kalimat"
-    ],
-    "kunci": 4,
-    "pembahasan": "Teori musikologi (seperti kajian Judith Becker) menjelaskan perbedaan orientasi waktu: metrik Barat bertumpu pada aksen awal birama (linear), sedangkan struktur kolotomik gamelan bersifat siklikal dengan titik tumpu bobot terbesar pada gong di akhir gatra."
-  },
-  {
-    "id": "SB-XII-095",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Analisis Komposisi Elektroakustik",
-    "soal": "Sebuah karya musik elektroakustik (musique concrete) disusun dengan merekam suara tetesan air di gua karst, langkah kaki di atas daun kering, dan dengung angin pesisir, kemudian mengolahnya di studio melalui pemotongan pita, pembalikan arah putar (reverse), dan perubahan kecepatan (pitch-time manipulation). Karakteristik utama pendekatan penciptaan musik ini adalah ....",
-    "opsi": [
-      "menggunakan teknologi komputer hanya untuk mencetak lirik lagu di layar proyektor",
-      "mengandalkan kemampuan improvisasi spontan pemain piano solo di ruang konser tanpa listrik",
-      "meniru persis struktur simfoni klasik empat bagian dengan instrumen tiup kayu",
-      "menghapus seluruh elemen ritme dan dinamika agar bunyi terdengar datar seperti derau putih",
-      "menjadikan rekaman bunyi konkret dari dunia nyata sebagai bahan baku komposisi tanpa bergantung pada notasi balok konvensional"
-    ],
-    "kunci": 4,
-    "pembahasan": "Musique concrete (dipelopori Pierre Schaeffer) menggunakan rekaman bunyi alami/lingkungan sebagai objek suara mentah yang dimanipulasi secara elektroakustik menjadi struktur komposisi."
-  },
-  {
-    "id": "SB-XII-096",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Evaluasi Kualitas Vokal Ansambel",
-    "soal": "Sebuah paduan suara SMA membawakan lagu polifonik empat suara (SATB). Secara individual, setiap anggota memiliki suara yang merdu dan bertenaga, namun saat bernyanyi bersama terdengar suara yang tidak menyatu karena beberapa penyanyi menonjolkan vibrato lebar dan warna vokal yang berbeda-beda. Rekomendasi pelatih paduan suara yang paling tepat untuk mencapai penyatuan bunyi (blending) adalah ....",
-    "opsi": [
-      "menambahkan efek distorsi pada mikrofon paduan suara agar perbedaan warna suara tersamarkan",
-      "menyeragamkan pembentukan huruf vokal (vowel unification), mengendalikan amplitudo vibrato, dan melatih kepekaan mendengarkan suara di sekitarnya",
-      "meminta seluruh penyanyi bernyanyi dengan volume sekecil mungkin sehingga lirik tidak terdengar",
-      "memisahkan posisi berdiri penyanyi sopran dan bas ke luar ruangan pertunjukan",
-      "mengganti seluruh repertoar lagu polifonik menjadi nyanyian unisono satu suara saja"
-    ],
-    "kunci": 1,
-    "pembahasan": "Blending dalam paduan suara dicapai melalui keseragaman bentuk rongga mulut/huruf vokal (vowel shape), kontrol vibrato agar tidak merusak intonasi akor, serta keseimbangan mendengarkan antarseksi."
-  },
-  {
-    "id": "SB-XII-097",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Perbandingan Sistem Notasi Dunia",
-    "soal": "Perhatikan perbandingan berikut:\nNotasi balok Barat sangat presisi dalam mencatat tinggi nada absolut dan pembagian durasi matematis, namun kurang mampu merekam nuansa mikro-ornamen vokal (seperti cengkok atau gregel) secara utuh. Sebaliknya, notasi tradisi seperti kepatihan atau daminatila hanya mencatat kerangka balungan nada pokok sehingga pemain memiliki ruang interpretasi isian (garap). Kesimpulan analitis yang tepat dari perbandingan tersebut adalah ....",
-    "opsi": [
-      "pemain karawitan tidak memerlukan latihan teknis karena seluruh isian melodi bebas dimainkan tanpa aturan",
-      "notasi balok Barat harus menggantikan seluruh sistem notasi karawitan agar musik daerah dapat dipahami dunia",
-      "notasi tradisi bersifat primitif karena tidak mampu menuliskan rincian ketukan seperseratus detik",
-      "notasi grafis kontemporer hanya dapat dibaca oleh musisi yang menguasai notasi kepatihan",
-      "setiap sistem notasi berkembang sesuai paradigma estetika budayanya: tradisi Barat menekankan presisi reproduksi teks partitur, sedangkan tradisi Nusantara menekankan kepekaan rasa kolektif dan ingatan oral"
-    ],
-    "kunci": 4,
-    "pembahasan": "Sistem notasi mencerminkan filosofi musik masing-masing budaya: partitur Barat menuntut eksekusi presisi sesuai teks komponis, sedangkan notasi balungan Nusantara berfungsi sebagai peta ingatan yang dihidupkan lewat kepekaan garap dan rasa bersama."
-  },
-  {
-    "id": "SB-XII-098",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Psikoakustik & Persepsi Tempo",
-    "soal": "Dua buah komposisi musik dimainkan pada kecepatan metronom yang sama persis, yaitu 100 BPM. Namun, Komposisi X dipenuhi subdivisi not seperenambelas dengan aksen sinkopasi cepat, sedangkan Komposisi Y didominasi not penuh (4 ketuk) dengan harmoni bergerak lambat. Secara psikoakustik, pendengar akan mempersepsikan bahwa ....",
-    "opsi": [
-      "Komposisi Y terasa berjalan jauh lebih cepat dan tergesa-gesa dibandingkan Komposisi X",
-      "Komposisi X mengalami penurunan frekuensi nada dasar akibat banyaknya ketukan sinkopasi",
-      "Komposisi X terasa memiliki energi gerak lebih cepat dan padat akibat tingginya kepadatan peristiwa bunyi (event density) per satuan waktu",
-      "Komposisi Y tidak memiliki denyut ketukan dasar karena didominasi oleh nilai not penuh",
-      "kedua komposisi terdengar identik dari segi kepadatan ritmis maupun ketegangan emosional"
-    ],
-    "kunci": 2,
-    "pembahasan": "Persepsi subjektif terhadap kecepatan musik dipengaruhi oleh kepadatan peristiwa bunyi (event density) dan laju perubahan harmoni, bukan semata-mata angka BPM metronom."
-  },
-  {
-    "id": "SB-XII-099",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Perancangan Pertunjukan Musik Site-Specific",
-    "soal": "Sebuah komunitas musik kontemporer merancang pertunjukan akustik di dalam kawasan Gua Jatijajar yang memiliki stalaktit, aliran air bawah tanah, serta resonansi alami yang panjang. Agar pertunjukan menyatu dengan karakter alam gua tanpa merusak ekosistem maupun struktur batuannya, keputusan kuratorial dan musikal yang paling tepat adalah ....",
-    "opsi": [
-      "memasang perangkat speaker subwoofer berdaya puluhan ribu watt di mulut gua agar suaranya menggetarkan dinding batu",
-      "membangun panggung beton permanen di tengah aliran sungai bawah tanah gua",
-      "memanfaatkan instrumen akustik lembut (seperti seruling, kecapi, dan vokal) dengan tempo tenang yang berdialog langsung dengan gema alami dan bunyi air gua",
-      "mengetuk-ngetuk formasi stalaktit gua menggunakan palu besi untuk menghasilkan tangga nada kromatis",
-      "memutar musik elektronik bertempo cepat dengan lampu sorot laser berkekuatan tinggi ke arah kelelawar gua"
-    ],
-    "kunci": 2,
-    "pembahasan": "Pertunjukan site-specific di lingkungan alam sensitif (gua karst) menghormati ekologi dan akustik ruang: instrumen akustik berdinamika terkendali membiarkan gema alami gua menjadi bagian organik dari komposisi tanpa merusak lingkungan."
-  },
-  {
-    "id": "SB-XII-100",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Musik",
-    "topik": "Seni Musik — Kritik Estetika Musik & Makna",
-    "soal": "Dalam sebuah diskusi kritik seni musik, seorang peserta menyatakan bahwa musik instrumental tanpa lirik tidak mungkin menyampaikan pesan kritik sosial karena tidak memiliki kata-kata yang eksplisit. Sanggahan estetika paling kuat terhadap pendapat tersebut adalah ....",
-    "opsi": [
-      "musik instrumental dapat mengartikulasikan kritik sosial melalui judul programatis, kutipan motif lagu tertentu (musical quotation), serta kontras struktur bunyi yang menyindir kondisi zaman",
-      "musik instrumental selalu disertai teks terjemahan yang wajib dibaca penonton sebelum konser",
-      "musik tanpa lirik hanya diciptakan sebagai pengiring latihan senam pagi di sekolah",
-      "seluruh komponis musik instrumental pada dasarnya tidak pernah peduli pada persoalan sosial di masyarakat",
-      "kata-kata dalam lirik lagu selalu lebih lemah pengaruh emosionalnya dibandingkan suara alat musik perkusi"
-    ],
-    "kunci": 0,
-    "pembahasan": "Musik instrumental memiliki perangkat semiotik sendiri: judul programatis, kutipan motif musikal yang sudah dikenal publik (misalnya lagu kebangsaan yang didistorsi), dan ketegangan harmoni/dinamika untuk menyampaikan komentar sosial."
-  },
-  {
-    "id": "SB-XII-101",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tahapan Koreografi",
-    "soal": "Tahap awal dalam proses penciptaan karya tari (koreografi) di mana penari melakukan penjajakan, pencarian, dan percobaan berbagai kemungkinan gerak tubuh berdasarkan rangsang gagasan disebut tahap ....",
-    "opsi": [
-      "tata rias karakter",
-      "evaluasi panggung",
-      "gladi bersih",
-      "publikasi pergelaran",
-      "eksplorasi gerak"
-    ],
-    "kunci": 4,
-    "pembahasan": "Tahapan penciptaan tari secara berurutan meliputi: eksplorasi (penjajakan gerak), improvisasi (pengembangan spontan), seleksi/stilisasi (penyusunan/penghalusan gerak), dan komposisi (pengorganisasian utuh)."
-  },
-  {
-    "id": "SB-XII-102",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Elemen Dasar Tari (Ruang, Waktu, Tenaga)",
-    "soal": "Perbedaan kualitas gerak antara tendangan kaki yang dilakukan secara kuat, tajam, dan terhenti tiba-tiba dibandingkan dengan ayunan lengan yang lembut, ringan, dan mengalir berkaitan erat dengan pengolahan elemen dasar tari berupa ....",
-    "opsi": [
-      "tata busana",
-      "properti panggung",
-      "desain lantai",
-      "durasi pertunjukan",
-      "tenaga (dinamika/energi)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Elemen tenaga dalam tari mencakup intensitas (kuat-lemah), aksen/tekanan (tajam-halus), dan kualitas aliran gerak (tegang-kendur)."
-  },
-  {
-    "id": "SB-XII-103",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tari Kontemporer",
-    "soal": "Karakteristik utama tari kontemporer yang membedakannya dari tari tradisional klasik adalah ....",
-    "opsi": [
-      "kewajiban mengikuti seluruh aturan baku gerak dan urutan ragam gerak warisan leluhur",
-      "kebebasan mengeksplorasi bahasa gerak baru, tema aktual masa kini, serta lintas disiplin seni tanpa terikat pakem tradisi tertentu",
-      "pembatasan ruang pentas hanya di dalam pendopo berarsitektur tradisional",
-      "larangan menggunakan tubuh manusia sebagai medium utama ekspresi estetika",
-      "keharusan memakai kostum kebesaran keraton dalam setiap tema pertunjukan"
-    ],
-    "kunci": 1,
-    "pembahasan": "Tari kontemporer berorientasi pada kekinian, kebebasan eksplorasi tubuh sebagai medium ekspresi personal maupun kritik sosial, serta keterbukaan terhadap kolaborasi lintas media."
-  },
-  {
-    "id": "SB-XII-104",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tari Inspirasi Kearifan Lokal",
-    "soal": "Tari Lawet yang berasal dari Kabupaten Kebumen terinspirasi dari kehidupan burung walet di tebing karang pesisir selatan dan gerak para pengunduh sarang burung walet. Proses pengubahan gerak alamiah burung dan aktivitas manusia tersebut menjadi gerak tari yang estetis disebut ....",
-    "opsi": [
-      "reduksi fungsi tubuh penari",
-      "monolog teatrikal statis",
-      "imitasi mekanis tanpa penghayatan",
-      "improvisasi acak tanpa pola",
-      "stilisasi dan distorsi gerak"
-    ],
-    "kunci": 4,
-    "pembahasan": "Gerak tari kreasi maupun tradisi lahir dari pengolahan gerak sehari-hari atau alam melalui stilisasi (penghalusan) dan distorsi (perombakan) sehingga bernilai estetis."
-  },
-  {
-    "id": "SB-XII-105",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Pola Lantai Tari",
-    "soal": "Garis-garis imajiner di atas lantai pentas yang dilalui oleh penari tunggal maupun garis formasi yang dibentuk oleh kelompok penari selama pertunjukan disebut ....",
-    "opsi": [
-      "tempo iringan",
-      "level gerak",
-      "pola lantai (floor pattern)",
-      "tata cahaya",
-      "ekspresi mimik"
-    ],
-    "kunci": 2,
-    "pembahasan": "Pola lantai adalah lintasan gerak atau formasi penempatan posisi penari di atas area pentas (garis lurus, lengkung, diagonal, lingkaran, dll.)."
-  },
-  {
-    "id": "SB-XII-106",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Level Gerak dalam Tari",
-    "soal": "Ketika sekelompok penari melakukan gerak berguling di permukaan lantai, lalu sebagian penari berlutut, dan beberapa penari lainnya melompat tinggi secara bersamaan, koreografer sedang memanfaatkan variasi ....",
-    "opsi": [
-      "desain backdrop panggung",
-      "tata rias korektif",
-      "iringan musik internal",
-      "level gerak (rendah, sedang, dan tinggi)",
-      "durasi babak pertunjukan"
-    ],
-    "kunci": 3,
-    "pembahasan": "Level gerak terbagi menjadi level rendah (menyentuh lantai/berguling), level sedang (berlutut, membungkuk, berdiri tegak), dan level tinggi (meloncat, diangkat)."
-  },
-  {
-    "id": "SB-XII-107",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Musik Iringan Tari",
-    "soal": "Bunyi-bunyian yang dihasilkan langsung oleh tubuh penari sendiri—seperti tepukan tangan, hentakan kaki, petikan jari, atau seruan vokal—untuk mengiringi gerakan tari disebut ....",
-    "opsi": [
-      "musik internal (iringan internal)",
-      "musik latar elektronik",
-      "musik eksternal rekaman",
-      "musik overture pembuka",
-      "musik orkestra simfoni"
-    ],
-    "kunci": 0,
-    "pembahasan": "Musik internal bersumber dari tubuh penari itu sendiri (contoh terkenal: Tari Saman dan Tari Kecak), sedangkan musik eksternal berasal dari luar tubuh penari (alat musik atau rekaman)."
-  },
-  {
-    "id": "SB-XII-108",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Properti Tari",
-    "soal": "Benda atau perlengkapan yang dipegang, digerakkan, dan menjadi bagian integral dari ragam gerak penari di atas panggung—seperti selendang, kipas, tombak, atau anyaman kuda kepang pada Tari Ebeg—disebut ....",
-    "opsi": [
-      "tata lampu sorot",
-      "setting dekorasi panggung",
-      "kostum dasar penari",
-      "aksesori rias wajah",
-      "properti tari (dance property)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Properti tari (handprop) adalah alat yang dimainkan secara langsung oleh penari sebagai bagian dari koreografi, berbeda dari stage prop/setting yang menjadi latar tempat."
-  },
-  {
-    "id": "SB-XII-109",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tari Site-Specific",
-    "soal": "Pertunjukan tari kontemporer yang diciptakan dan dipentaskan khusus di luar gedung teater konvensional—seperti di tepi pantai, situs bersejarah, atau pasar tradisional—dengan menjadikan lingkungan fisik tersebut sebagai bagian dari koreografi disebut ....",
-    "opsi": [
-      "tari site-specific (tari berbasis ruang spesifik)",
-      "tari salon berpasangan",
-      "tari balet klasik istana",
-      "tari proscenium tertutup",
-      "tari animasi layar datar"
-    ],
-    "kunci": 0,
-    "pembahasan": "Tari site-specific dirancang merespons arsitektur, lanskap, sejarah, dan atmosfer lokasi tertentu di luar panggung konvensional."
-  },
-  {
-    "id": "SB-XII-110",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Desain Dramatik Tari",
-    "soal": "Dalam penyusunan struktur koreografi yang utuh, titik puncak ketegangan gerak, emosi, dan dinamika yang menjadi pusat perhatian utama sebelum pertunjukan bergerak menuju penyelesaian disebut ....",
-    "opsi": [
-      "transisi masuk",
-      "klimaks",
-      "eksposisi awal",
-      "pemanasan tubuh",
-      "resolusi penutup"
-    ],
-    "kunci": 1,
-    "pembahasan": "Klimaks adalah puncak ketegangan dramatik dan koreografis dalam sebuah karya tari."
-  },
-  {
-    "id": "SB-XII-111",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Komposisi Kelompok Tari",
-    "soal": "Teknik komposisi tari kelompok di mana para penari melakukan motif gerak yang sama secara bergantian susul-menyusul seperti gelombang ombak dikenal dengan istilah ....",
-    "opsi": [
-      "broken (terpecah acak)",
-      "canon (susul-menyusul / bergantian)",
-      "alternate (berlawanan arah)",
-      "unison (serempak)",
-      "statis (diam membeku)"
-    ],
-    "kunci": 1,
-    "pembahasan": "Canon adalah desain komposisi kelompok di mana satu motif gerak dilakukan secara berurutan susul-menyusul antarpenari pada hitungan yang berbeda."
-  },
-  {
-    "id": "SB-XII-112",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tata Rias & Busana Tari",
-    "soal": "Fungsi utama tata rias panggung pada penari selain memperjelas garis-garis wajah dari jarak jauh di bawah sorotan lampu yang terang adalah ....",
-    "opsi": [
-      "menggantikan fungsi gerakan tubuh dalam menyampaikan alur cerita",
-      "menyamarkan identitas seluruh penari agar tampak tidak memiliki ekspresi",
-      "memperkuat karakter tokoh, tema, dan suasana dramatik tarian yang dibawakan",
-      "mengurangi pantulan cahaya lampu sorot agar wajah penari tampak gelap",
-      "membatasi kelenturan otot wajah penari saat berekspresi"
-    ],
-    "kunci": 2,
-    "pembahasan": "Tata rias tari berfungsi mengoreksi/mempertegas fitur wajah terhadap pencahayaan panggung sekaligus membangun karakter dan nuansa tema karya."
-  },
-  {
-    "id": "SB-XII-113",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Rangsang Penciptaan Tari",
-    "soal": "Ketika seorang koreografer memulai proses eksplorasi gerak setelah mendengarkan suara gemuruh ombak pantai dan ritme pukulan kentongan bambu, rangsang penciptaan yang digunakannya adalah ....",
-    "opsi": [
-      "rangsang peraba (taktil)",
-      "rangsang visual",
-      "rangsang kinestetik",
-      "rangsang gagasan tertulis",
-      "rangsang auditif (dengar)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Rangsang auditif berasal dari pengalaman mendengarkan bunyi, musik, suara alam, maupun puisi yang dibacakan."
-  },
-  {
-    "id": "SB-XII-114",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Aspek Wiraga, Wirama, Wirasa",
-    "soal": "Kemampuan seorang penari untuk menghayati karakter, menjiwai suasana batin, dan menyampaikan rasa emosional tarian kepada penonton dalam estetika tari Nusantara dikenal dengan konsep ....",
-    "opsi": [
-      "wicara",
-      "wirama",
-      "wirasa",
-      "wiraga",
-      "wirupa"
-    ],
-    "kunci": 2,
-    "pembahasan": "Wiraga adalah keterampilan fisik/gerak tubuh, wirama adalah ketepatan irama/tempo, sedangkan wirasa adalah penghayatan ekspresi dan jiwa tarian."
-  },
-  {
-    "id": "SB-XII-115",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Stage Manager Pergelaran Tari",
-    "soal": "Dalam pergelaran tari di gedung pertunjukan, pihak yang bertanggung jawab mengatur tata letak penanda posisi lantai (spiking), memastikan permukaan panggung aman tidak licin, dan memberi aba-aba masuk penari adalah ....",
-    "opsi": [
-      "desainer buku program",
-      "stage manager dan kru panggung",
-      "kurator pameran lukisan",
-      "penulis naskah drama",
-      "bendahara tiket penonton"
-    ],
-    "kunci": 1,
-    "pembahasan": "Stage manager memastikan kelayakan teknis permukaan lantai pentas (penting untuk keselamatan penari) dan mengendalikan alur keluar-masuk penari sesuai urutan acara."
-  },
-  {
-    "id": "SB-XII-116",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Notasi Tari (Labanotation)",
-    "soal": "Sistem pencatatan gerak tari secara tertulis menggunakan simbol-simbol grafis yang merekam arah gerak, bagian tubuh, level, dan durasi waktu dinamakan ....",
-    "opsi": [
-      "notasi daminatila",
-      "notasi Laban (Labanotation)",
-      "notasi solmisasi",
-      "notasi kepatihan",
-      "notasi balok paranada"
-    ],
-    "kunci": 1,
-    "pembahasan": "Labanotation (dikembangkan Rudolf von Laban) adalah sistem notasi tari standar internasional untuk mendokumentasikan analisis gerak tubuh."
-  },
-  {
-    "id": "SB-XII-117",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tari Tradisi Kerakyatan",
-    "soal": "Kesenian tari rakyat Ebeg dari wilayah Banyumas dan Kebumen memiliki ciri khas berupa penggunaan properti kuda kepang serta iringan gamelan bendhe yang menciptakan suasana ....",
-    "opsi": [
-      "hening, lambat, dan sangat tertutup di dalam istana",
-      "abstrak, minimalis, dan menggunakan proyeksi layar digital",
-      "melankolis, sedih, dan diiringi instrumen gesek kamar",
-      "dinamis, enerjik, merakyat, dan penuh semangat kebersamaan",
-      "formal, kaku, dan hanya ditarikan secara tunggal tanpa musik"
-    ],
-    "kunci": 3,
-    "pembahasan": "Tari Ebeg merupakan kesenian kerakyatan yang dinamis, berenergi tinggi, dan dekat dengan ekspresi kolektif masyarakat."
-  },
-  {
-    "id": "SB-XII-118",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Eksplorasi & Distorsi Gerak Keseharian",
-    "soal": "Seorang koreografer siswa mengamati aktivitas para nelayan yang menarik jaring berat di tepi pantai. Untuk mentransformasikan gerakan menarik jaring tersebut menjadi motif gerak tari kontemporer yang artistik dan tidak sekadar meniru realitas (pantomim), langkah pengolahan yang paling tepat dilakukan adalah ....",
-    "opsi": [
-      "meminta penari membawa jaring sungguhan dan menariknya secara persis seperti nelayan bekerja sehari-hari",
-      "mengganti seluruh gerakan tangan dengan lambaian ceria sambil tersenyum lebar ke arah penonton",
-      "menghilangkan seluruh gerak tubuh dan hanya menayangkan video dokumenter nelayan di layar belakang",
-      "melakukan stilisasi dan distorsi dengan memperlambat tempo tarikan (slow-motion), memperluas jangkauan ruang lengan, serta mematahkan sudut tubuh untuk menonjolkan beban perjuangan",
-      "meminta penari berdiri diam di tengah panggung sambil membacakan data statistik hasil tangkapan ikan"
-    ],
-    "kunci": 3,
-    "pembahasan": "Tari berbeda dari pantomim karena melalui proses stilisasi dan distorsi: memanipulasi waktu (slow-motion), ruang (jangkauan gerak diperbesar), dan tenaga (aksen tarikan berat) untuk menyarikan esensi emosional gerak kerja nelayan."
-  },
-  {
-    "id": "SB-XII-119",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Fungsi Dramatik Pola Lantai",
-    "soal": "Dalam sebuah karya tari bertema 'Perpecahan dan Rekonsiliasi', koreografer menyusun transisi pola lantai dari formasi lingkaran tertutup menjadi dua garis diagonal yang saling membelakangi di sudut berlawanan, lalu perlahan bertemu kembali membentuk pola huruf V yang menghadap ke depan. Pergeseran pola lantai tersebut secara dramatik menggambarkan ....",
-    "opsi": [
-      "penyesuaian posisi penari agar seluruh wajahnya terkena lampu sorot dari samping kiri",
-      "upaya panitia untuk menyembunyikan penari yang mengalami cedera kaki di sudut panggung",
-      "perjalanan konflik dari kesatuan awal, keterpisahan/ketegangan hubungan, hingga tercapainya keselarasan dan harapan baru bersama",
-      "kebingungan para penari dalam mengingat urutan hitungan musik iringan",
-      "perubahan jenis tarian dari tari tunggal menjadi tari berpasangan komersial"
-    ],
-    "kunci": 2,
-    "pembahasan": "Pola lantai memiliki bahasa dramatik: lingkaran melambangkan keutuhan, garis diagonal membelakangi menyimbolkan konflik/keterpisahan, dan bentuk V terbuka ke depan menyimbolkan penyatuan kembali serta optimisme."
-  },
-  {
-    "id": "SB-XII-120",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Musik Iringan Kontrapung dalam Tari",
-    "soal": "Pada sebuah adegan tari kontemporer, sekelompok penari melakukan gerakan tubuh yang sangat cepat, gelisah, dan patah-patah (staccato), sementara musik pengiringnya justru memainkan melodi piano tunggal yang sangat lambat, sunyi, dan mengalir lembut. Hubungan antara tari dan musik semacam ini (kontrapung) bertujuan untuk ....",
-    "opsi": [
-      "menciptakan ketegangan psikologis dan ironi dramatik antara gejolak batin yang kacau dengan ketenangan permukaan di luar",
-      "menghilangkan kebutuhan akan ekspresi wajah pada seluruh penari di atas panggung",
-      "membuat penonton tertidur sehingga tidak menyadari adanya kesalahan koreografi",
-      "mempermudah penari pemula menghitung ketukan langkah kaki secara serempak",
-      "menunjukkan bahwa operator pemutar musik salah memutar berkas lagu saat pertunjukan"
-    ],
-    "kunci": 0,
-    "pembahasan": "Iringan kontrapung (counterpoint) sengaja mempertentangkan karakter dinamika musik dan gerak tari untuk melahirkan ketegangan batin, ironi, dan kedalaman psikologis."
-  },
-  {
-    "id": "SB-XII-121",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Pengolahan Elemen Ruang, Waktu, Tenaga",
-    "soal": "Untuk menggambarkan suasana terperangkap di dalam ruang sempit yang penuh tekanan, kombinasi pengolahan elemen dasar tari (ruang, waktu, dan tenaga) yang paling efektif diterapkan oleh penari adalah ....",
-    "opsi": [
-      "ruang gerak statis menghadap penonton dengan senyuman santai dan tenaga minimal",
-      "ruang gerak luas terbuka, tempo cepat ringan, dan tenaga melayang bebas",
-      "ruang gerak melingkar mengelilingi panggung, tempo riang, dan tenaga sangat kendur",
-      "ruang gerak menyempit dekat pusat tubuh (volume kecil), tempo tertahan lambat, dan tenaga berintensitas tegang",
-      "ruang gerak tinggi dengan lompatan lebar, tempo bersemangat, dan tenaga ekspansif"
-    ],
-    "kunci": 3,
-    "pembahasan": "Perasaan terperangkap secara kinestetik diwujudkan melalui penyempitan ruang pribadi (kinesphere kecil), gerak yang tertahan, dan ketegangan otot (tenaga terikat/bound flow)."
-  },
-  {
-    "id": "SB-XII-122",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tata Busana Simbolis Kontemporer",
-    "soal": "Sebuah karya tari kontemporer mengangkat isu mengenai jeratan budaya konsumerisme pada remaja. Penata busana merancang kostum dasar berwarna putih polos yang dihubungkan satu sama lain menggunakan pita-pita elastis panjang berwarna merah menyala di antara para penari. Fungsi utama kostum simbolis tersebut dalam koreografi adalah ....",
-    "opsi": [
-      "menjadi bagian integral koreografi yang membatasi sekaligus menciptakan tarikan gerak saling memengaruhi antarpenari sebagai metafora keterikatan",
-      "menyamarkan perbedaan tinggi badan antarpenari dalam satu kelompok",
-      "menjadi hiasan dekoratif semata agar kostum terlihat lebih mahal dan mewah",
-      "mempermudah penari berganti pakaian di belakang panggung dalam waktu singkat",
-      "menggantikan fungsi tata lampu panggung yang sedang mengalami gangguan teknis"
-    ],
-    "kunci": 0,
-    "pembahasan": "Dalam tari kontemporer, kostum tidak hanya bersifat dekoratif, melainkan kerap berfungsi sebagai perpanjangan ruang tubuh dan alat dramatik yang memengaruhi dinamika fisik dan relasi antarpenari."
-  },
-  {
-    "id": "SB-XII-123",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Perancangan Tari Site-Specific",
-    "soal": "Kelompok tari kelas XII akan mementaskan karya tari site-specific di area halaman sekolah yang memiliki tangga batu bertingkat dan tiang-tiang pilar koridor. Strategi koreografis paling tepat untuk memaksimalkan potensi ruang tersebut adalah ....",
-    "opsi": [
-      "memindahkan pertunjukan ke dalam ruang kelas yang sempit agar tidak perlu mengatur variasi level",
-      "melarang penonton melihat ke arah pilar dan tangga selama pertunjukan berlangsung",
-      "menutupi seluruh tangga batu dan pilar menggunakan tirai hitam agar menyerupai panggung gedung tertutup",
-      "memanfaatkan perbedaan ketinggian anak tangga sebagai variasi level alami dan merancang gerak berinteraksi mengelilingi pilar",
-      "meminta seluruh penari hanya menari di area tanah datar seluas 2x2 meter di pojok halaman"
-    ],
-    "kunci": 3,
-    "pembahasan": "Esensi koreografi site-specific adalah berdialog dengan fitur arsitektur lokasi: tangga menyediakan level vertikal alami, sedangkan pilar menjadi titik fokus orientasi ruang dan interaksi tubuh."
-  },
-  {
-    "id": "SB-XII-124",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Evaluasi Struktur Dramatik Tari",
-    "soal": "Setelah menyaksikan latihan gabungan sebuah karya tari kelompok berdurasi tujuh menit, pembimbing memberikan evaluasi bahwa tarian terasa datar dan membosankan dari awal hingga akhir meskipun teknik gerak penarinya sangat baik. Penyebab utama kelemahan struktur koreografi tersebut adalah ....",
-    "opsi": [
-      "penari menggunakan kostum yang warnanya selaras dengan tema tarian",
-      "seluruh penari menghafal urutan gerak dengan kompak tanpa ada yang salah",
-      "durasi tujuh menit terlalu panjang untuk sebuah pertunjukan tari kelompok",
-      "tidak adanya variasi dinamika tenaga, tempo, dan pembangunan alur dramatik menuju klimaks",
-      "iringan musik menggunakan alat musik tradisional yang dimainkan secara langsung"
-    ],
-    "kunci": 3,
-    "pembahasan": "Penguasaan teknik gerak (wiraga) yang baik akan terasa monoton apabila koreografi tidak mengolah kontras dinamika (cepat-lambat, kuat-lembut, tinggi-rendah) serta kurva dramatik menuju klimaks."
-  },
-  {
-    "id": "SB-XII-125",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Pengembangan Tari Inspirasi Lawet",
-    "soal": "Dalam menciptakan tari kreasi baru yang berpijak pada Tari Lawet Kebumen, seorang siswa ingin menggambarkan ketangguhan masyarakat pesisir menghadapi gelombang laut selatan tanpa mengulang persis ragam gerak tari yang sudah ada. Langkah kreatif yang tepat dilakukan pada tahap eksplorasi adalah ....",
-    "opsi": [
-      "meminta penari duduk bersila selama lima menit tanpa melakukan perpindahan posisi",
-      "menghafal seluruh rekaman video Tari Lawet klasik lalu menampilkannya tanpa perubahan sedikit pun",
-      "menghilangkan unsur tema pesisir dan menggantinya dengan tema kehidupan perkotaan metropolitan",
-      "mengembangkan motif gerak sayap burung walet yang menukik lincah dan memadukannya dengan gerak keseimbangan tubuh menahan hempasan ombak",
-      "mengganti seluruh konsep gerak menjadi tarian hip-hop modern dengan latar musik rap berbahasa asing"
-    ],
-    "kunci": 3,
-    "pembahasan": "Pengembangan tari berpijak tradisi mengambil esensi motif dan filosofi budaya lokal (kelincahan burung walet dan ketangguhan masyarakat karang/pesisir) lalu mengolahnya menjadi kosakata gerak baru."
-  },
-  {
-    "id": "SB-XII-126",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Improvisasi Terstruktur dalam Tari",
-    "soal": "Dalam latihan tari kontemporer, koreografer memberikan instruksi improvisasi terstruktur: 'Setiap penari bergerak bebas merespons bunyi gong, tetapi setiap kali terdengar ketukan kendang tajam, seluruh penari harus membeku (freeze) pada level rendah dengan arah pandang ke sudut kanan depan.' Tujuan latihan ini adalah ....",
-    "opsi": [
-      "mempersiapkan penari untuk tampil tanpa iringan musik maupun tata cahaya",
-      "menguji kekuatan fisik penari agar tidak terjatuh saat melakukan lompatan tinggi",
-      "menghilangkan kemampuan penari dalam menghafal koreografi yang sudah ditetapkan",
-      "melatih spontanitas eksplorasi tubuh sekaligus menjaga kesadaran ruang kolektif dan kepekaan terhadap isyarat musik",
-      "membatasi kreativitas penari agar seluruh gerakannya seragam seperti robot"
-    ],
-    "kunci": 3,
-    "pembahasan": "Improvisasi terstruktur memadukan kebebasan eksplorasi personal dengan aturan/batas bersama (isyarat auditif, level, titik fokus) guna melatih responsivitas dan kekompakan ansambel."
-  },
-  {
-    "id": "SB-XII-127",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Penggunaan Properti Kain Panjang",
-    "soal": "Dalam koreografi kelompok, empat orang penari memegang ujung-ujung sehelai kain sutra biru selebar lima meter dan menggerakkannya secara bergelombang di atas kepala penari solo yang bergerak di bawahnya. Dalam komposisi ini, kain sutra tersebut bertransformasi menjadi ....",
-    "opsi": [
-      "elemen ruang dan metafora visual (seperti gelombang lautan atau beban langit) yang memperluas jangkauan ekspresi gerak tubuh",
-      "pengganti tata rias wajah dan busana penari kelompok",
-      "pembatas panggung agar penonton tidak mendekati area depan pentas",
-      "tirai penutup panggung yang menandakan pertunjukan telah berakhir",
-      "alat bantu untuk menyembunyikan penari solo yang lupa urutan gerakan"
-    ],
-    "kunci": 0,
-    "pembahasan": "Properti kain besar dalam koreografi berfungsi menciptakan ruang arsitektural dinamis sekaligus menjadi simbol metaforis (ombak, awan, pusaran) yang berinteraksi dengan penari utama."
-  },
-  {
-    "id": "SB-XII-128",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Kepekaan Kinestetik Antarpenari",
-    "soal": "Pada adegan tari berpasangan (duet) kontemporer yang menampilkan gerak saling menopang berat badan (counterbalance), syarat utama yang harus dibangun oleh kedua penari selama proses latihan adalah ....",
-    "opsi": [
-      "mempercepat tempo gerakan agar penonton tidak melihat proses penopangan tubuh",
-      "menghindari kontak mata dan sentuhan fisik selama berada di atas panggung",
-      "menggunakan sepatu berhak tinggi agar terlihat lebih jenjang dari kursi penonton",
-      "memiliki tinggi badan dan berat badan yang sama persis hingga satu gram",
-      "membangun kepercayaan, kesadaran titik pusat gravitasi tubuh (center of gravity), dan komunikasi napas yang sinkron"
-    ],
-    "kunci": 4,
-    "pembahasan": "Teknik partner work dan counterbalance menuntut pemahaman pusat gravitasi, distribusi beban yang aman, ritme pernapasan bersama, dan rasa saling percaya."
-  },
-  {
-    "id": "SB-XII-129",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Evaluasi Gladi Bersih Tari",
-    "soal": "Saat gladi bersih pergelaran tari di aula sekolah, kostum rok panjang milik salah seorang penari tersangkut pada lipatan karpet panggung saat melakukan gerakan berputar cepat (spin). Tindakan korektif yang paling tepat dilakukan sebelum pertunjukan resmi dimulai adalah ....",
-    "opsi": [
-      "mematikan lampu sorot panggung setiap kali penari tersebut melakukan gerakan berputar",
-      "membatalkan penampilan seluruh kelompok tari karena dianggap tidak siap tampil",
-      "meminta penari tersebut tetap memakai kostum yang sama sambil berjalan kaki saja tanpa menari",
-      "membiarkan kondisi tersebut karena dianggap sebagai bagian dari improvisasi spontan",
-      "merekatkan seluruh sambungan karpet panggung dengan lakban khusus secara rata dan menyesuaikan panjang/potongan bagian bawah rok penari"
-    ],
-    "kunci": 4,
-    "pembahasan": "Gladi bersih bertujuan mengidentifikasi hambatan teknis kostum dan lantai pentas; mengamankan permukaan lantai dan menyesuaikan kelonggaran kostum menjamin keselamatan serta kelancaran gerak."
-  },
-  {
-    "id": "SB-XII-130",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Transisi Antar-Adegan Tari",
-    "soal": "Dalam sebuah karya tari bertutur yang terdiri atas tiga babak suasana berbeda, kelemahan yang sering muncul pada koreografer pemula adalah pemadaman lampu total (blackout) yang terlalu lama di setiap pergantian babak. Cara alternatif yang lebih artistik untuk menyambungkan antar-adegan adalah ....",
-    "opsi": [
-      "menghentikan musik iringan selama tiga menit agar penonton dapat beristirahat sejenak",
-      "menyalakan lampu ruang penonton secara terang benderang setiap kali penari berganti posisi",
-      "merancang transisi gerak mengalir dan pergeseran pola lantai yang menyatu dengan perubahan warna pencahayaan secara bertahap (crossfade)",
-      "menyuruh penari berlari keluar panggung tanpa memperhatikan ekspresi karakter",
-      "meminta pembawa acara naik ke panggung untuk membacakan sinopsis di setiap jeda babak"
-    ],
-    "kunci": 2,
-    "pembahasan": "Transisi koreografis yang menyatu dengan pergeseran cahaya (crossfade) menjaga kontinuitas atmosfer dramatik tanpa memutus konsentrasi emosional penonton."
-  },
-  {
-    "id": "SB-XII-131",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Kritik Tari & Objektivitas Penilaian",
-    "soal": "Seorang kritikus tari mengulas pertunjukan tari kontemporer yang tidak memiliki alur cerita linear (non-naratif). Kritikus tersebut menyatakan pertunjukan gagal semata-mata karena ia tidak menemukan tokoh protagonis dan antagonis di dalamnya. Kelemahan perspektif kritikus tersebut adalah ....",
-    "opsi": [
-      "membandingkan karya tari dengan seni rupa instalasi di galeri",
-      "memberikan apresiasi terhadap keberanian koreografer dalam mengolah level gerak",
-      "terlalu memperhatikan ketepatan ritme dan kekompakan gerak para penari",
-      "menerapkan ukuran drama naratif konvensional pada karya tari abstrak/non-naratif yang berfokus pada eksplorasi komposisi gerak, ruang, dan sensasi atmosfer",
-      "menilai kualitas tata cahaya dan desain busana panggung secara terlalu rinci"
-    ],
-    "kunci": 3,
-    "pembahasan": "Tidak semua karya tari bersifat naratif/dramatik; tari abstrak atau murni (pure dance) berfokus pada estetika gerak, ruang, waktu, dan tenaga, sehingga harus dikritik sesuai paradigma bentuknya."
-  },
-  {
-    "id": "SB-XII-132",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Tata Cahaya & Suasana Tari",
-    "soal": "Untuk menciptakan kesan siluet misterius pada barisan penari yang berdiri di bagian belakang panggung (upstage) menjelang pembukaan tarian bertema legenda masa lalu, penataan cahaya yang paling tepat digunakan adalah ....",
-    "opsi": [
-      "lampu depan (front light) berwarna putih terang dengan intensitas penuh",
-      "lampu kilat strobo berkecepatan tinggi di seluruh sudut gedung",
-      "lampu ruang penonton yang dinyalakan bersamaan dengan lampu panggung",
-      "lampu belakang (backlight) yang menyorot dari arah belakang penari menuju ke depan dengan cahaya depan diredupkan",
-      "lampu sorot berwarna kuning cerah tepat ke arah wajah penari utama"
-    ],
-    "kunci": 3,
-    "pembahasan": "Backlight (cahaya dari belakang objek) dengan minimal front light membentuk efek siluet kontur tubuh yang kuat dan misterius."
-  },
-  {
-    "id": "SB-XII-133",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Keseimbangan Komposisi Panggung",
-    "soal": "Pada panggung proscenium, seorang penari solo berdiri diam dengan sikap tubuh penuh wibawa di titik pusat panggung (center stage), sementara tujuh penari kelompok lainnya bergerak rendah di sisi tepi belakang panggung. Meskipun jumlahnya hanya satu orang, penari solo tersebut tetap menjadi pusat perhatian utama karena ....",
-    "opsi": [
-      "warna lantai di tengah panggung lebih terang dibandingkan bagian pinggir",
-      "penari solo mengenakan properti yang ukurannya menutupi seluruh lebar panggung",
-      "posisi titik pusat panggung memiliki daya tarik visual terkuat dan dipertegas oleh kontras sikap diam di tengah gerak kelompok di sekitarnya",
-      "penonton hanya diarahkan untuk melihat ke bagian tengah panggung oleh panitia",
-      "ketujuh penari kelompok tidak diperbolehkan melakukan gerakan kepala maupun tangan"
-    ],
-    "kunci": 2,
-    "pembahasan": "Titik pusat panggung (center stage) adalah area paling kuat secara visual, dan kontras antara satu figur diam (stillness) di tengah kelompok yang bergerak menciptakan fokus perhatian yang tajam."
-  },
-  {
-    "id": "SB-XII-134",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Pelestarian & Inovasi Tari Tradisi",
-    "soal": "Upaya revitalisasi tari tradisional daerah agar diminati oleh generasi muda tanpa kehilangan nilai filosofisnya paling tepat diwujudkan melalui ....",
-    "opsi": [
-      "mengubah seluruh nama dan sejarah tarian daerah agar terdengar seperti tarian luar negeri",
-      "menyimpan seluruh dokumentasi tari tradisional di brankas tertutup agar tidak ditiru",
-      "mengemas penyajian panggung dengan tata artistik, pencahayaan, dan durasi yang lebih padat sambil mempertahankan esensi ragam gerak pokok dan nilai filosofisnya",
-      "melarang seniman muda mempelajari tari tradisional sebelum berusia empat puluh tahun",
-      "menghapus seluruh iringan musik gamelan dan menggantinya dengan lagu pop komersial"
-    ],
-    "kunci": 2,
-    "pembahasan": "Revitalisasi yang bijak memadukan pembaruan kemasan pertunjukan (dramaturgi durasi, tata cahaya, tata artistik) dengan penjagaan akar nilai filosofis dan kosakata gerak utama."
-  },
-  {
-    "id": "SB-XII-135",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Kesiapan Fisik & Olah Tubuh Penari",
-    "soal": "Sebelum melakukan latihan eksplorasi gerak tari kontemporer yang melibatkan banyak gerakan jatuh ke lantai (floorwork) dan lompatan dinamis, rangkaian pemanasan (warm-up) yang berfokus pada kelenturan tulang belakang, penguatan sendi pergelangan kaki, serta kontrol pernapasan sangat krusial untuk ....",
-    "opsi": [
-      "menyiapkan elastisitas otot, meningkatkan kesadaran kinestetik tubuh, dan mencegah risiko cedera serius saat eksekusi gerak ekstrem",
-      "menggantikan kebutuhan akan latihan penguasaan pola lantai kelompok",
-      "mempercepat berakhirnya sesi latihan agar penari dapat segera beristirahat",
-      "membuat seluruh penari memiliki kecepatan detak jantung yang lambat selama menari",
-      "mengurangi keluarnya keringat agar kostum pertunjukan tetap bersih dan kering"
-    ],
-    "kunci": 0,
-    "pembahasan": "Olah tubuh dan pemanasan terarah mempersiapkan sendi, tulang belakang, dan otot menghadapi beban fisik floorwork maupun lompatan, sekaligus membangun fokus tubuh."
-  },
-  {
-    "id": "SB-XII-136",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Analisis Dramaturgi Tari Kontemporer",
-    "soal": "Perhatikan wacana pertunjukan tari kontemporer berikut:\n\"Dalam karya berjudul 'Tubuh-Tubuh Plastik', delapan penari memulai pertunjukan dengan gerakan mekanis yang seragam, kaku, dan terputus-putus mengikuti bunyi detak jam elektronik. Di pertengahan karya, satu per satu penari membungkus bagian wajah dan lengan mereka dengan lembaran plastik transparan yang diulurkan dari atas panggung, membuat gerak mereka semakin tersengal, berat, dan kehilangan ruang napas. Pada bagian akhir, seluruh penari roboh membentuk tumpukan diam di tengah cahaya biru dingin, sementara detak jam terus berbunyi tanpa henti.\"\nAnalisislah struktur dramatik dan penggunaan simbol material dalam koreografi tersebut! Bagaimana keterkaitan antara pengolahan waktu, material plastik, dan akhir pertunjukan dalam membangun kritik sosial?",
-    "opsi": [
-      "Karya tersebut mempromosikan efisiensi industri plastik modern yang mampu mengatur ritme kerja manusia secara disiplin",
-      "Penggunaan plastik transparan bertujuan melindungi kostum penari dari debu panggung saat melakukan gerakan berguling di lantai",
-      "Kombinasi tempo mekanis yang konstan, material plastik yang membatasi gerak organik tubuh, dan akhir yang sunyi di tengah detak waktu membangun metafora tentang manusia modern yang teralienasi dan tercekik oleh produk peradabannya sendiri",
-      "Gerakan kaku di bagian awal menunjukkan bahwa para penari belum menguasai teknik kelenturan tubuh tari klasik",
-      "Detak jam elektronik yang terus berbunyi menandakan bahwa seluruh penari akan segera bangkit mengulang tarian dari awal"
-    ],
-    "kunci": 2,
-    "pembahasan": "Koreografi ini memadukan tiga elemen simbolik: ritme mekanis (rutinitas tanpa jiwa), plastik pembungkus (eksploitasi dan limbah yang mencekik kehidupan), serta tumpukan diam di tengah detak waktu (krisis eksistensial dan ekologis)."
-  },
-  {
-    "id": "SB-XII-137",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Evaluasi Koreografi Berbasis Tradisi",
-    "soal": "Sebuah kelompok tari menciptakan karya kontemporer yang terinspirasi dari fenomena kesurupan (trance) pada kesenian Ebeg. Dalam pementasannya, penari melakukan gerakan kejang-kejang secara tidak terkendali di tepi panggung hingga hampir menabrak peralatan lampu dan penonton di barisan depan, dengan alasan 'menghadirkan keaslian trance di atas panggung'. Evaluasi kritis paling tepat terhadap keputusan koreografis tersebut adalah ....",
-    "opsi": [
-      "penonton di barisan depan wajib mengenakan perlengkapan pelindung kepala saat menyaksikan tari tradisional",
-      "solusinya adalah mematikan seluruh musik iringan agar penari berhenti bergerak secara tiba-tiba",
-      "kesenian Ebeg seharusnya hanya boleh dipentaskan di dalam ruang studio tertutup tanpa kehadiran penonton",
-      "keputusan tersebut sangat brilian karena seni pertunjukan tidak memerlukan batasan keamanan ruang maupun kendali kesadaran penari",
-      "koreografi panggung menuntut pengolahan artistik dan kesadaran ruang (spasial awareness) yang terkendali; tanpa kesadaran koreografis dan jaminan keselamatan, gerak liar kehilangan nilai estetika seni pertunjukan dan membahayakan publik"
-    ],
-    "kunci": 4,
-    "pembahasan": "Dalam seni tari pertunjukan (performing arts), penghayatan ekspresi ekstrem tetap berada di bawah kendali kesadaran artistik, batas ruang panggung, dan standar keselamatan bagi penari maupun penonton."
-  },
-  {
-    "id": "SB-XII-138",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Analisis Tubuh sebagai Medium Kultural",
-    "soal": "Dalam tari klasik keraton Jawa (seperti Bedhaya), pusat gravitasi penari cenderung merendah (mendhak) dengan sikap tubuh tenang, pandangan mata tunduk lembut, dan aliran tenaga yang menyatu ke bumi. Sebaliknya, dalam tari balet klasik Eropa, penari kerap menjinjit (en pointe) dan melompat tinggi seolah melawan hukum gravitasi menuju langit. Perbedaan estetika tubuh kedua tradisi tari tersebut mencerminkan ....",
-    "opsi": [
-      "pengaruh iklim tropis yang membuat penari tidak mampu melakukan gerakan melompat tinggi",
-      "perbedaan pandangan filosofis budaya: estetika Jawa menekankan harmoni menyatu dengan alam/bumi dan pengendalian batin (semeleh), sedangkan estetika balet klasik mengekspresikan idealisme transendensi vertikal dan penaklukan ruang",
-      "perbedaan kualitas bahan lantai kayu yang digunakan di gedung pertunjukan Asia dan Eropa",
-      "keterbatasan kekuatan otot kaki penari tradisional dibandingkan penari balet profesional",
-      "aturan baku bahwa tari tradisi Asia dilarang menggunakan level tinggi dalam seluruh repertoarnya"
-    ],
-    "kunci": 1,
-    "pembahasan": "Bahasa tubuh dalam tari adalah cerminan kosmologi budaya: mendhak dan ketenangan Bedhaya berakar pada filosofi keseimbangan batin dan kedekatan dengan bumi, sementara balet klasik mengejar garis vertikal dan ilusi meringankan tubuh melawan gravitasi."
-  },
-  {
-    "id": "SB-XII-139",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Konsep Ruang Negatif dalam Koreografi",
-    "soal": "Sebuah karya tari kelompok yang melibatkan dua belas penari menempatkan sebelas penari membentuk barisan rapat di sisi paling kiri panggung (stage right), sementara satu orang penari berdiri seorang diri di sudut kanan jauh (upstage left) dengan hamparan ruang panggung kosong yang sangat luas di antara keduanya. Pemanfaatan ruang kosong (negative space) yang luas tersebut secara koreografis berfungsi untuk ....",
-    "opsi": [
-      "menyediakan tempat kosong bagi kru panggung untuk meletakkan peralatan sound system cadangan",
-      "mengurangi jarak pandang penonton yang duduk di sisi kanan gedung pertunjukan",
-      "menyamarkan kesalahan formasi kelompok yang lupa mengisi bagian tengah panggung",
-      "mempermudah penata lampu mematikan seluruh lampu di sisi tengah ruangan",
-      "menciptakan ketegangan visual yang kuat, menonjolkan keterasingan individu terhadap kerumunan mayoritas, serta memberi bobot dramatik pada penari tunggal"
-    ],
-    "kunci": 4,
-    "pembahasan": "Ruang kosong (negative space) di atas panggung bukanlah ruang mati; jarak spasial yang lebar antara kerumunan dan satu individu memvisualisasikan isolasi, jarak sosial, atau konfrontasi psikologis."
-  },
-  {
-    "id": "SB-XII-140",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Perancangan Kolaborasi Lintas Disiplin",
-    "soal": "Dalam sebuah produksi pertunjukan kolaboratif antara seni tari kontemporer dan seni rupa video mapping, proyeksi visual di layar latar dibuat sangat ramai dengan animasi warna-warni berkedip cepat sepanjang pertunjukan sehingga gerak detail tubuh penari menjadi kabur dan tenggelam. Evaluasi dan perbaikan desain kolaborasi yang paling tepat adalah ....",
-    "opsi": [
-      "mengatur kontras pencahayaan terpisah antara tubuh penari (sidelight/frontlight terfokus) dan layar proyeksi, serta menyusun jeda visual pada animasi agar tubuh penari tetap menjadi pusat ekspresi utama",
-      "menaikkan volume musik pengiring hingga batas maksimal agar penonton fokus pada suara",
-      "meminta penari mengenakan kostum dengan warna dan pola berkedip yang sama persis dengan layar video",
-      "memindahkan posisi penari ke belakang layar proyeksi sehingga hanya terlihat bayangannya saja",
-      "menghapus seluruh gerakan penari dan menjadikan pertunjukan sebagai pemutaran film animasi murni"
-    ],
-    "kunci": 0,
-    "pembahasan": "Dalam kolaborasi tari dan multimedia, visual latar tidak boleh menelan keberadaan tubuh penari. Penggunaan sidelight untuk memahat kontur tubuh penari serta pengendalian intensitas proyeksi menjaga keseimbangan artistik."
-  },
-  {
-    "id": "SB-XII-141",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Deformasi Gerak & Kritik Sosial",
-    "soal": "Koreografer kontemporer Indonesia seperti Sardono W. Kusumo sering mengangkat isu kerusakan hutan dan lingkungan melalui karya tari yang melibatkan lumpur, air, atau batang pohon nyata di atas panggung (seperti karya 'Meta Ekologi'). Pendekatan ini memperluas definisi seni tari karena ....",
-    "opsi": [
-      "menolak seluruh bentuk kerja sama dengan pemusik dan penata artistik panggung",
-      "membuktikan bahwa seni tari hanya dapat dipentaskan di kawasan hutan lindung di luar kota",
-      "mengutamakan keindahan kostum berbahan sutera mewah di tengah lingkungan berlumpur",
-      "menghilangkan peran tubuh manusia dan menggantinya sepenuhnya dengan instalasi benda mati",
-      "menjadikan interaksi langsung tubuh penari dengan material alam sebagai pengalaman fisik nyata (bukan sekadar simbol dekoratif) untuk menggugah kesadaran ekologis penonton"
-    ],
-    "kunci": 4,
-    "pembahasan": "Pendekatan Sardono W. Kusumo menghadirkan material alam (lumpur, air, kayu) sebagai partner gerak nyata yang menguji batas fisik tubuh penari sekaligus menyuarakan krisis ekologi secara viseral."
-  },
-  {
-    "id": "SB-XII-142",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Analisis Ritme Tubuh Tanpa Musik",
-    "soal": "Sebuah bagian dalam koreografi kontemporer berdurasi tiga menit dipentaskan dalam keheningan total tanpa iringan alat musik apa pun. Penonton tetap dapat merasakan ketegangan ritmis dan keteraturan tempo yang memukau. Secara koreografis, instrumen pengganti musik yang berhasil diolah oleh para penari adalah ....",
-    "opsi": [
-      "lampu sorot yang dinyalakan dan dimatikan secara acak oleh operator listrik",
-      "tepuk tangan penonton yang diarahkan oleh pembawa acara dari tepi panggung",
-      "perubahan warna kostum penari yang berganti setiap sepuluh detik",
-      "rekaman suara detak metronom yang diputar pelan melalui pengeras suara ruang tunggu",
-      "irama napas kolektif penari, bunyi gesekan telapak kaki dengan lantai, serta aksentuasi percepatan dan penghentian gerak (stillness) yang presisi"
-    ],
-    "kunci": 4,
-    "pembahasan": "Tanpa musik eksternal, musikalitas tari bertumpu pada ritme kinestetik: bunyi napas, hentakan/gesekan tubuh dengan lantai, serta pengaturan frasa gerak (akselerasi, deselerasi, dan jeda diam)."
-  },
-  {
-    "id": "SB-XII-143",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Etika Adaptasi Budaya dalam Koreografi",
-    "soal": "Seorang koreografer muda ingin mengadaptasi gerak tarian sakral upacara adat kematian dari suatu suku pedalaman menjadi tarian pembuka yang ceria dalam acara promosi pariwisata komersial. Berdasarkan etika penciptaan seni dan pelestarian budaya, pertimbangan kritis yang seharusnya diambil adalah ....",
-    "opsi": [
-      "mendaftarkan hak paten pribadi atas tarian upacara adat tersebut atas nama penyelenggara acara",
-      "meminta penari menari sambil tertawa terbahak-bahak sebagai bentuk kebebasan berekspresi",
-      "mengubah nama tarian adat tersebut menjadi bahasa asing agar tidak dikenali oleh masyarakat asalnya",
-      "menghormati sakralitas dan fungsi ritual tarian adat tersebut dengan tidak mencabutnya secara serampangan untuk hiburan komersial, serta berkonsultasi dengan pemangku adat setempat",
-      "langsung mementaskannya dengan kostum minim agar menarik minat wisatawan mancanegara"
-    ],
-    "kunci": 3,
-    "pembahasan": "Dalam etika budaya (cultural sensitivity), tari yang memiliki fungsi ritual sakral tidak boleh dieksploitasi menjadi hiburan komersial yang bertentangan dengan makna aslinya tanpa restu dan dialog bersama komunitas adat."
-  },
-  {
-    "id": "SB-XII-144",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Analisis Komposisi Simetris vs Asimetris",
-    "soal": "Dalam sebuah karya tari bertema 'Keteraturan Semu', koreografer menempatkan seluruh penari dalam komposisi simetris yang sangat rapi dan identik di bagian pembuka, namun secara bertahap satu per satu penari keluar dari barisan simetris tersebut menuju komposisi asimetris yang terpecah-pecah. Pergeseran desain komposisi ini secara semiotik menandakan ....",
-    "opsi": [
-      "upaya penata panggung untuk memperluas kapasitas tempat duduk penonton di sisi samping",
-      "perubahan tempo iringan gamelan dari irama lancar menjadi irama rangkep",
-      "kesalahan penempatan titik lampu sorot utama pada bagian tengah panggung",
-      "penurunan kedisiplinan penari dalam menghafal hitungan musik pengiring",
-      "runtuhnya keseragaman sistem yang memaksakan kepatuhan dan munculnya kesadaran serta agensi individual tiap subjek"
-    ],
-    "kunci": 4,
-    "pembahasan": "Komposisi simetris menyiratkan tatanan baku, stabilitas, atau konformitas kolektif; pergeseran menuju asimetri dan pemecahan formasi menyimbolkan retaknya sistem tersebut dan lahirnya dinamika individu."
-  },
-  {
-    "id": "SB-XII-145",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Kinestetik Empati (Kinesthetic Empathy)",
-    "soal": "Ketika menyaksikan penari melakukan gerak tubuh yang melengkung tajam dengan tarikan napas tertahan dan otot bergetar kuat, penonton sering kali ikut merasakan ketegangan fisik di tubuh mereka sendiri meskipun hanya duduk diam di kursi. Fenomena estetika dalam apresiasi tari ini dikenal dengan istilah ....",
-    "opsi": [
-      "hipnosis massal yang disebabkan oleh frekuensi rendah pengeras suara panggung",
-      "penularan sugesti verbal melalui teks naskah yang dibacakan oleh narator",
-      "empati kinestetik (kinesthetic empathy), yaitu resonansi sensasi gerak dan emosi tubuh penari ke dalam persepsi saraf dan batin penonton",
-      "ilusi optik dua dimensi akibat penggunaan kostum bermotif garis-garis hitam putih",
-      "kelelahan visual akibat durasi pertunjukan yang melebihi dua jam tanpa jeda"
-    ],
-    "kunci": 2,
-    "pembahasan": "Kinesthetic empathy (dikaji oleh John Martin dan ilmu saraf cermin/mirror neurons) menjelaskan bagaimana penonton secara internal ikut merasakan kualitas tenaga, ketegangan, dan gerak tubuh penari."
-  },
-  {
-    "id": "SB-XII-146",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Manajemen Produksi Pergelaran Tari Multi-Kelompok",
-    "soal": "Dalam festival tari antarkelas di sekolah yang menampilkan 10 kelompok secara berurutan, masalah teknis yang kerap memicu keterlambatan jadwal adalah perbedaan kebutuhan properti panggung dan waktu pembersihan lantai (seperti taburan kelopak bunga atau bedak). Solusi manajemen panggung (stage management) yang paling efektif adalah ....",
-    "opsi": [
-      "meminta penonton yang duduk di barisan depan ikut membersihkan lantai panggung setiap kali satu kelompok selesai menari",
-      "mengelompokkan urutan tampil berdasarkan kesamaan kebutuhan teknis panggung, membatasi penggunaan properti yang mengotori lantai pada slot akhir sesi, serta menyiapkan tim kru panggung terlatih untuk pergantian cepat",
-      "meniadakan sesi gladi bersih agar seluruh kelompok langsung tampil secara spontan",
-      "melarang seluruh kelompok menggunakan properti apa pun dan mematikan lampu selama 15 menit di setiap pergantian penampil",
-      "mengurangi durasi tampil setiap kelompok secara mendadak di atas panggung tanpa pemberitahuan sebelumnya"
-    ],
-    "kunci": 1,
-    "pembahasan": "Pengaturan urutan acara (rundown) berbasis efisiensi teknis (meletakkan penampil berproperti khusus di akhir sesi sebelum jeda) dan penugasan kru panggung khusus menjaga ketepatan waktu festival."
-  },
-  {
-    "id": "SB-XII-147",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Dekonstruksi Gerak Tradisi (Ebeg & Lawet)",
-    "soal": "Seorang koreografer muda menggabungkan gerak lincah penuh ketahanan fisik dari Tari Ebeg dengan keanggunan manuver melayang dari Tari Lawet untuk menciptakan karya tari bertema 'Ketangguhan Perempuan Pesisir'. Tantangan estetika terbesar dalam memadukan kedua sumber tradisi tersebut adalah ....",
-    "opsi": [
-      "mencari kostum yang harganya sangat mahal agar terlihat mewah di atas panggung nasional",
-      "memaksa seluruh penari laki-laki untuk tidak ikut serta dalam proses penciptaan karya",
-      "menyelaraskan perbedaan kualitas tenaga (energi): mengubah karakter tenaga Ebeg yang maskulin-eksplosif dan tenaga Lawet yang lincah-ringan menjadi satu kesatuan bahasa gerak yang organik tanpa terkesan tempelan",
-      "kedua tarian tersebut berasal dari benua yang berbeda sehingga tidak memiliki kesamaan sejarah",
-      "menghilangkan seluruh unsur musik pengiring agar kedua tarian dapat digabungkan dengan mudah"
-    ],
-    "kunci": 2,
-    "pembahasan": "Fusi dua tradisi gerak menuntut peleburan kualitas tenaga (tenaga maskulin-kerakyatan Ebeg dengan kelincahan ringan Lawet) menjadi kosakata gerak baru yang koheren, bukan sekadar menempelkan potongan ragam gerak secara bergantian."
-  },
-  {
-    "id": "SB-XII-148",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Peran Ruang Auditori & Proscenium",
-    "soal": "Dalam pertunjukan tari di panggung arena (penonton mengelilingi area pentas dari empat sisi), koreografer harus merancang orientasi hadap dan pola lantai yang sangat berbeda dibandingkan panggung proscenium (satu arah depan). Alasan koreografis mendasar dari perbedaan tersebut adalah ....",
-    "opsi": [
-      "panggung arena tidak mengizinkan penari melakukan gerakan berpindah tempat (lokomotor)",
-      "pada panggung arena, penari dilarang menggunakan level rendah karena tidak akan terlihat oleh penonton",
-      "panggung proscenium mewajibkan seluruh penari membelakangi penonton selama pertunjukan berlangsung",
-      "pada panggung arena tidak ada satu sisi depan mutlak, sehingga koreografer harus mendistribusikan arah hadap secara multi-sudut dan menjaga agar tubuh penari tidak saling menutupi garis pandang penonton dari berbagai sisi",
-      "panggung arena hanya boleh digunakan untuk pertunjukan tari tunggal berdurasi di bawah dua menit"
-    ],
-    "kunci": 3,
-    "pembahasan": "Panggung arena menuntut kesadaran 360 derajat: koreografi harus dinamis memutar arah hadap dan mengatur jarak antarpenari agar penonton di keempat sisi tetap mendapat komposisi visual yang utuh."
-  },
-  {
-    "id": "SB-XII-149",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Kritik Tari Berbasis Konteks Sosial",
-    "soal": "Sebuah karya tari kontemporer ditampilkan dengan teknik akrobatik yang luar biasa rumit, kostum berkilauan, dan pencahayaan spektakuler, namun setelah selesai penonton merasa hampa karena tidak menemukan gagasan maupun keutuhan pesan di balik pameran ketangkasan fisik tersebut. Dalam kritik tari, fenomena semacam ini dievaluasi sebagai ....",
-    "opsi": [
-      "keberhasilan mutlak karena tujuan tertinggi seni tari adalah memamerkan kekuatan fisik seperti sirkus",
-      "bukti bahwa tari kontemporer tidak memerlukan latihan olah tubuh sebelum pementasan",
-      "keunggulan tata busana yang mampu menutupi kelemahan komposisi ruang panggung",
-      "dominasi virtuositas teknis (wiraga) yang kosong dari kedalaman penghayatan (wirasa) dan koherensi gagasan artistik",
-      "kegagalan operator tata suara dalam memutar musik pengiring bervolume tinggi"
-    ],
-    "kunci": 3,
-    "pembahasan": "Seni tari bukan sekadar olahraga atau akrobat; virtuositas fisik (wiraga) harus tunduk pada kebutuhan ekspresi, kedalaman rasa (wirasa), dan struktur gagasan karya."
-  },
-  {
-    "id": "SB-XII-150",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Tari",
-    "topik": "Seni Tari — Konsep Waktu Non-Linear dalam Tari",
-    "soal": "Beberapa koreografer kontemporer menyusun adegan tari dengan alur waktu mundur (retrograde)—mengulang rangkaian gerakan penutup secara terbalik hingga kembali ke pose pembuka—untuk mengakhiri pertunjukan bertema 'Ingatan Masa Kecil'. Struktur waktu non-linear ini secara artistik bermakna ....",
-    "opsi": [
-      "penolakan koreografer terhadap penggunaan unsur tempo dan irama dalam seni tari",
-      "penari lupa urutan gerakan selanjutnya sehingga terpaksa mengulang gerakan dari belakang",
-      "kesalahan pemutaran rekaman video latar yang berjalan mundur secara tidak sengaja",
-      "perjalanan batin menelusuri kembali jejak memori masa lalu menuju akar asal-usul diri dengan perspektif kesadaran yang baru",
-      "upaya memperpanjang durasi pertunjukan agar memenuhi syarat minimal waktu festival"
-    ],
-    "kunci": 3,
-    "pembahasan": "Teknik komposisi retrograde (memutar balik urutan gerak) secara dramaturgis sangat efektif menyimbolkan kilas balik memori, penelusuran sejarah batin, atau refleksi terhadap asal-usul."
-  },
-  {
-    "id": "SB-XII-151",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Metode Pemeranan Stanislavski",
-    "soal": "Tokoh teater modern asal Rusia yang mengembangkan sistem pelatihan keaktoran realistis melalui teknik ingatan emosi (emotion memory), konsentrasi imajinasi, dan pendalaman psikologis tokoh adalah ....",
-    "opsi": [
-      "Antonin Artaud",
-      "Bertolt Brecht",
-      "Augusto Boal",
-      "Constantin Stanislavski",
-      "Eugene Ionesco"
-    ],
-    "kunci": 3,
-    "pembahasan": "Constantin Stanislavski adalah perumus metode akting realistis (Stanislavski System) yang berfokus pada kebenaran psikologis, 'magic if', dan ingatan emosi pemeran."
-  },
-  {
-    "id": "SB-XII-152",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Olah Tubuh, Olah Vokal, Olah Sukma",
-    "soal": "Latihan dasar pemeranan teater yang bertujuan melatih kepekaan konsentrasi, daya imajinasi, pengendalian emosi, serta penghayatan batin aktor terhadap karakter tokoh disebut ....",
-    "opsi": [
-      "bloking panggung",
-      "olah tubuh (fisik)",
-      "tata rias karakter",
-      "olah vokal (artikulasi)",
-      "olah sukma (rasa/batin)"
-    ],
-    "kunci": 4,
-    "pembahasan": "Olah sukma berfokus pada pengasahan kepekaan batin, imajinasi, konsentrasi, dan ingatan emosi aktor, melengkapi olah tubuh dan olah vokal."
-  },
-  {
-    "id": "SB-XII-153",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Aliran Teater Absurd",
-    "soal": "Aliran teater modern pasca-Perang Dunia II yang menampilkan situasi tidak masuk akal, dialog yang berulang tanpa logika komunikasi biasa, serta menggambarkan keterasingan eksistensial manusia disebut ....",
-    "opsi": [
-      "teater komedi situasi",
-      "teater absurd (theatre of the absurd)",
-      "teater bangsawan klasik",
-      "teater realisme konvensional",
-      "teater melodrama romantis"
-    ],
-    "kunci": 1,
-    "pembahasan": "Teater absurd (dipelopori Samuel Beckett, Eugene Ionesco, dll.) menyoroti ketiadaan makna, kebuntuan komunikasi, dan kondisi eksistensial manusia melalui struktur non-logis."
-  },
-  {
-    "id": "SB-XII-154",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Teater Interaktif / Teater Forum",
-    "soal": "Bentuk pertunjukan teater interaktif yang dikembangkan oleh Augusto Boal, di mana penonton tidak hanya menonton secara pasif melainkan diajak naik ke panggung untuk menggantikan tokoh dan mencari solusi atas konflik sosial dalam cerita, disebut ....",
-    "opsi": [
-      "Teater Pantomim Bisu",
+    "id": "SB_007",
+    "topic": "Seni Rupa • Seni Patung Kinetik",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Cabang seni patung kontemporer yang menggabungkan unsur rupa tiga dimensi dengan mekanisme gerak nyata—baik digerakkan oleh angin, motor listrik, maupun sentuhan penonton—disebut ....",
+    "opts": [
+      "Patung monumen statis",
+      "Patung kinetik (kinetic sculpture)",
+      "Patung torso klasik",
+      "Arca batu monolitik",
+      "Relief tinggi (haut-relief)"
+    ],
+    "ans": 1,
+    "whyRight": "Patung kinetik memanfaatkan energi alam atau mekanis sehingga bagian-bagian patung dapat bergerak, berputar, dan menciptakan dinamika ruang serta bunyi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_008",
+    "topic": "Seni Rupa • Kritik Seni Tahap Deskripsi",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pada tahap deskripsi dalam kritik seni rupa, kegiatan utama yang dilakukan oleh seorang kritikus adalah ....",
+    "opts": [
+      "Menafsirkan latar belakang trauma masa kecil seniman berdasarkan simbol warna",
+      "Membandingkan harga jual karya dengan karya seniman lain di balai lelang",
+      "Mengubah komposisi warna karya agar lebih sesuai dengan selera pasar galeri",
+      "Mencatat dan menguraikan secara objektif seluruh elemen visual yang terlihat pada karya",
+      "Menentukan layak atau tidaknya karya tersebut memenangkan penghargaan nasional"
+    ],
+    "ans": 3,
+    "whyRight": "Tahap deskripsi bersifat objektif dan inventarisatif: menyebutkan judul, ukuran, medium, objek yang tergambar, serta warna-warna yang tampak tanpa penafsiran subjektif.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_009",
+    "topic": "Seni Rupa • Apresiasi Seni",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Sikap menghargai, memahami, dan menikmati nilai keindahan serta gagasan di balik suatu karya seni rupa secara sadar dan mendalam disebut ....",
+    "opts": [
+      "Duplikasi mekanis",
+      "Eksploitasi karya",
+      "Apresiasi seni",
+      "Komersialisasi galeri",
+      "Plagiarisme visual"
+    ],
+    "ans": 2,
+    "whyRight": "Apresiasi seni adalah proses pengamatan, penghayatan, dan penghargaan terhadap kualitas estetis serta pesan konseptual yang terkandung dalam karya seni.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_010",
+    "topic": "Seni Rupa • Prinsip Komposisi Rupa",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Prinsip seni rupa yang mengatur susunan unsur-unsur visual agar tidak berat sebelah antara sisi kiri dan kanan atau atas dan bawah bidang gambar disebut ....",
+    "opts": [
+      "Gradasi (gradation)",
+      "Kesatuan (unity)",
+      "Irama (rhythm)",
+      "Penekanan (emphasis)",
+      "Keseimbangan (balance)"
+    ],
+    "ans": 4,
+    "whyRight": "Keseimbangan (balance) adalah pembagian bobot visual yang harmonis pada bidang karya, baik secara simetris, asimetris, maupun radial.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_011",
+    "topic": "Seni Rupa • Pengembangan Motif Batik",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Teknik menggayakan atau menyederhanakan bentuk objek alam (seperti flora dan fauna khas daerah) menjadi motif batik dekoratif tanpa menghilangkan ciri khas aslinya disebut ....",
+    "opts": [
+      "Corak abstrak murni",
+      "Fotografi makro",
+      "Distorsi ekstrim",
+      "Stilasi",
+      "Cetakan litografi"
+    ],
+    "ans": 3,
+    "whyRight": "Stilasi merupakan teknik penggayaan bentuk objek alam menjadi motif ornamen yang lebih indah dan dekoratif, sangat umum digunakan pada desain batik nusantara.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_012",
+    "topic": "Seni Rupa • Seni Rupa Postmodern",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Salah satu ciri utama perkembangan seni rupa postmodern dibandingkan seni rupa modern murni adalah ....",
+    "opts": [
+      "Pemisahan tegas antara karya seni rupa dua dimensi dengan ruang publik masyarakat",
+      "Penolakan mutlak terhadap segala bentuk teknologi digital dan media baru dalam berkarya",
+      "Kewajiban mengikuti standar akademis klasik Eropa abad ke-18 secara ketat",
+      "Larangan mengangkat isu sosial, lingkungan, dan identitas budaya lokal dalam lukisan",
+      "Meleburnya batas antara seni tinggi (high art) dan seni populer (low art) serta pemanfaatan budaya massa"
+    ],
+    "ans": 4,
+    "whyRight": "Seni rupa postmodern meruntuhkan sekat hierarki antara seni adiluhung (high art) dan budaya pop (low art), merayakan keberagaman budaya, parodi, serta keterlibatan ruang publik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_013",
+    "topic": "Seni Rupa • Jenis Pameran Berdasarkan Waktu",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pameran seni rupa yang diselenggarakan secara berkala dalam jangka waktu tertentu (misalnya setiap satu tahun sekali atau dua tahun sekali seperti Biennale) disebut ....",
+    "opts": [
+      "Pameran periodik",
+      "Pameran retrospektif dadakan",
+      "Pameran permanen",
+      "Pameran insidental",
+      "Pameran keliling tunggal"
+    ],
+    "ans": 0,
+    "whyRight": "Pameran periodik diadakan secara rutin pada jadwal waktu yang telah ditetapkan secara berkala, berbeda dengan pameran insidental (momentum tertentu) atau permanen (tetap).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_014",
+    "topic": "Seni Rupa • Fungsi Kemasan dalam Kriya",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam pengembangan produk kriya kontemporer berbasis kearifan lokal, selain melindungi produk dari kerusakan fisik, desain kemasan yang baik juga berfungsi untuk ....",
+    "opts": [
+      "Menggantikan sepenuhnya fungsi utama benda kriya di dalam rumah tangga",
+      "Menghilangkan ciri khas budaya daerah supaya terlihat seragam dengan produk pabrik",
+      "Menyembunyikan bahan baku alami agar tidak diketahui oleh konsumen",
+      "Meningkatkan daya tarik estetis, identitas merek, dan nilai jual produk di pasar",
+      "Mengurangi biaya tenaga kerja pembatikan melalui penghapusan proses pewarnaan"
+    ],
+    "ans": 3,
+    "whyRight": "Kemasan modern berperan strategis membangun citra visual, mengomunikasikan cerita budaya produk kriya, serta mengangkat nilai ekonomisnya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_015",
+    "topic": "Seni Rupa • Seni Media Baru",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Karya seni rupa kontemporer yang memanfaatkan teknologi digital interaktif, proyeksi video mapping, sensor gerak, atau kecerdasan buatan sebagai medium utamanya termasuk dalam kategori ....",
+    "opts": [
+      "Seni tenun ikat manual",
+      "Seni pahat batu cadas",
+      "Seni lukis fresko dinding kuno",
+      "Seni media baru (new media art)",
+      "Seni kriya logam tradisional"
+    ],
+    "ans": 3,
+    "whyRight": "New media art mencakup praktik seni yang menggunakan teknologi berbasis komputer, proyeksi cahaya digital, dan interaksi real-time dengan penonton.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_016",
+    "topic": "Seni Rupa • Warna Komplementer",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam lingkaran warna teori Brewster, pasangan warna yang letaknya saling berhadapan dan menghasilkan kontras paling kuat ketika disandingkan disebut warna ....",
+    "opts": [
+      "Monokromatik",
+      "Komplementer",
+      "Analogus",
+      "Tersier netral",
+      "Akromatik"
+    ],
+    "ans": 1,
+    "whyRight": "Warna komplementer adalah dua warna yang berseberangan di lingkaran warna (seperti merah-hijau, biru-oranye, kuning-ungu) yang saling menguatkan intensitas visualnya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_017",
+    "topic": "Seni Rupa • Proposal Pameran",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dokumen perencanaan tertulis yang disusun panitia pameran untuk menjelaskan latar belakang, tujuan, tema, jadwal, susunan panitia, serta rancangan anggaran biaya kepada pihak sekolah atau sponsor disebut ....",
+    "opts": [
+      "Buku tamu galeri",
+      "Sertifikat keaslian lukisan",
+      "Proposal pameran",
+      "Katalog apresiasi",
+      "Label identitas karya"
+    ],
+    "ans": 2,
+    "whyRight": "Proposal pameran menjadi acuan resmi pelaksanaan kegiatan sekaligus instrumen pengajuan izin dan dukungan pendanaan kepada pemangku kepentingan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_018",
+    "topic": "Seni Rupa • Nilai Estetis Objektif dan Subjektif",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pandangan yang menyatakan bahwa keindahan suatu karya seni rupa terletak pada kualitas fisik karya itu sendiri—seperti keharmonisan warna, proporsi bentuk, dan komposisi—merupakan pemahaman nilai estetis secara ....",
+    "opts": [
+      "Objektif",
+      "Subjektif",
+      "Ekonomis pragmatis",
+      "Relatif emosional",
+      "Mistis tradisional"
+    ],
+    "ans": 0,
+    "whyRight": "Nilai estetis objektif memandang keindahan melekat langsung pada struktur visual dan keteraturan unsur-unsur rupa di dalam karya itu sendiri.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_019",
+    "topic": "Seni Rupa • Analisis Formal Kritik Seni",
+    "difficulty": "menengah",
+    "passage": "Sebuah lukisan bertema 'Senja di Muara Luk Ulo' menampilkan garis-garis horizontal pada cakrawala laut dengan gradasi warna jingga hangat yang berpadu kontras dengan siluet perahu nelayan berwarna biru keunguan di bagian depan.",
+    "q": "Pernyataan analisis di atas termasuk dalam tahapan kritik seni rupa pada bagian ....",
+    "opts": [
+      "Analisis formal, karena mengkaji hubungan garis, gradasi warna hangat-dingin, dan penempatan objek",
+      "Deskripsi teknis, karena hanya menyebutkan merek cat minyak dan tahun pembuatan karya",
+      "Evaluasi akhir, karena menyimpulkan bahwa lukisan tersebut layak meraih juara pertama",
+      "Kurasi pameran, karena menentukan harga jual lukisan berdasarkan ukuran kanvasnya",
+      "Interpretasi simbolis, karena menafsirkan penderitaan ekonomi nelayan akibat cuaca buruk"
+    ],
+    "ans": 0,
+    "whyRight": "Analisis formal berfokus pada bagaimana seniman mengorganisasikan unsur-unsur visual (garis horizontal, kontras warna hangat-dingin, komposisi latar depan) untuk membangun kualitas estetis karya.",
+    "wrongDiag": {
+      "2": "Evaluasi berisi penilaian mutu karya secara menyeluruh, bukan sekadar membedah hubungan garis dan warna.",
+      "4": "Interpretasi menggali makna filosofis atau pesan di balik simbol visual, sedangkan kutipan masih membahas struktur visualnya."
+    }
+  },
+  {
+    "id": "SB_020",
+    "topic": "Seni Rupa • Interpretasi Karya Instalasi Ekologi",
+    "difficulty": "menengah",
+    "passage": "Di tengah ruang pamer yang remang, terpasang instalasi berbentuk jaring raksasa dari limbah botol plastik bening yang menggantung dari langit-langit, meneteskan cahaya biru ke lantai yang dipenuhi replika kerang laut yang memutih.",
+    "q": "Berdasarkan tahapan interpretasi kritik seni rupa, makna simbolis paling tepat yang ingin disampaikan perupa melalui instalasi tersebut adalah ....",
+    "opts": [
+      "Dokumentasi sejarah perkembangan alat tangkap ikan tradisional masyarakat nelayan pantai selatan",
+      "Peringatan kritis mengenai ancaman pencemaran sampah plastik terhadap kelestarian ekosistem pesisir dan biota laut",
+      "Perayaan kemajuan teknologi manufaktur kemasan modern yang ringan dan tahan terhadap air laut",
+      "Eksplorasi keindahan pantulan cahaya lampu LED biru pada bahan polimer sintetis di ruang tertutup",
+      "Promosi efisiensi industri daur ulang botol minuman kemasan untuk meningkatkan ekspor plastik nasional"
+    ],
+    "ans": 1,
+    "whyRight": "Jaring dari limbah botol plastik yang membayangi kerang laut memutih (bleaching) secara simbolis mengkritik krisis sampah plastik yang menjerat dan merusak kehidupan ekosistem laut.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_021",
+    "topic": "Seni Rupa • Inovasi Batik Lokal Kebumen",
+    "difficulty": "menengah",
+    "passage": "Perajin muda di Kebumen mengembangkan motif batik khas daerah seperti motif burung walet dan ombak pantai selatan. Ia menggayakan bentuk walet menjadi lebih dinamis (stilasi), memadukannya dengan pola geometris kontemporer, serta menggunakan pewarna alam dari kulit kayu tingi dan daun indigo.",
+    "q": "Dampak paling positif dari strategi inovasi kriya tekstil tersebut terhadap pelestarian budaya lokal adalah ....",
+    "opts": [
+      "Menghilangkan ciri khas daerah Kebumen agar motifnya tampak identik dengan batik pesisir utara Jawa",
+      "Membatasi penggunaan batik hanya untuk upacara adat keraton sehingga tidak dipakai dalam busana sehari-hari",
+      "Menggantikan peran pewarna alami dengan zat kimia sintetis demi mempercepat proses pengeringan kain",
+      "Menghapus seluruh pakem filosofis batik tradisional agar dapat diproduksi massal menggunakan mesin cetak pabrik",
+      "Menjembatani identitas kearifan lokal agar tetap relevan dengan selera generasi muda sekaligus ramah lingkungan"
+    ],
+    "ans": 4,
+    "whyRight": "Kombinasi stilasi motif lokal (walet & ombak), komposisi kontemporer, dan pewarna alam menjaga akar identitas budaya sekaligus memperluas daya terima pasar modern secara berkelanjutan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_022",
+    "topic": "Seni Rupa • Peran Kurator Seni Media Baru",
+    "difficulty": "menengah",
+    "passage": "Dalam persiapan pameran 'Seni Media Baru & Ekologi Masa Depan', puluhan seniman mengirimkan karya berupa video art, instalasi sensor gerak, dan cetak digital. Beberapa karya secara teknis sangat canggih, tetapi tidak memiliki keterkaitan gagasan dengan tema lingkungan.",
+    "q": "Tindakan kuratorial yang paling tepat dilakukan oleh kurator pameran dalam situasi tersebut adalah ....",
+    "opts": [
+      "Hanya memilih karya yang menggunakan perangkat komputer paling mahal tanpa memperhatikan pesan artistiknya",
+      "Menyeleksi karya berdasarkan kekuatan konsep dan relevansinya dengan tema besar pameran, bukan sekadar kecanggihan teknis",
+      "Meloloskan seluruh karya yang masuk tanpa seleksi agar jumlah peserta pameran terlihat sangat banyak",
+      "Meminta seluruh seniman mengganti karya media baru mereka menjadi lukisan cat minyak di atas kanvas",
+      "Menyerahkan seluruh keputusan seleksi karya kepada petugas keamanan dan bagian ticketing galeri"
+    ],
+    "ans": 1,
+    "whyRight": "Kurator bertanggung jawab menjaga koherensi konseptual pameran. Kecanggihan medium harus selaras dengan kedalaman gagasan dan tema kuratorial yang diusung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_023",
+    "topic": "Seni Rupa • Seni Rupa Postmodern & Ruang Publik",
+    "difficulty": "menengah",
+    "passage": "Sebuah komunitas perupa melukis mural kolaboratif di dinding pasar tradisional yang memadukan gaya lukisan klasik Renaissance dengan ikon budaya pop lokal, karakter komik, dan pesan sosial tentang ketahanan pangan warga kota.",
+    "q": "Fenomena karya seni rupa pada ilustrasi tersebut mencerminkan karakteristik utama seni rupa postmodern, yaitu ....",
+    "opts": [
+      "Peleburan batas antara seni tinggi (high art) dan budaya populer (low art) yang hadir langsung di ruang publik",
+      "Pemisahan tegas antara medium lukisan dinding dengan konteks kehidupan sosial masyarakat sekitar",
+      "Pemurnian bentuk geometris minimalis yang hanya boleh dinikmati oleh kolektor di dalam museum eksklusif",
+      "Kepatuhan mutlak pada aturan perspektif tunggal akademis tanpa unsur parodi atau kutipan visual",
+      "Penolakan terhadap segala bentuk narasi sosial dan keterlibatan masyarakat dalam proses penciptaan karya"
+    ],
+    "ans": 0,
+    "whyRight": "Postmodernisme dalam seni rupa kerap memadukan kutipan sejarah seni tinggi dengan budaya populer (pastiche/eklektik) dan membawanya keluar dari galeri eksklusif ke ruang publik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_024",
+    "topic": "Seni Rupa • Penerapan Mixed Media",
+    "difficulty": "menengah",
+    "passage": "Seorang siswa menciptakan karya dua dimensi bertema 'Jejak Kota Tua' dengan mencetak foto arsitektur kolonial menggunakan teknik cetak saring (sablon), menempelkan sobekan koran lama di beberapa sudut, lalu menyapukan cat akrilik transparan untuk menyatukan suasana.",
+    "q": "Alasan artistik penggunaan teknik campuran (mixed media) pada karya tersebut adalah ....",
+    "opts": [
+      "Menghilangkan seluruh unsur fotografi agar karya terlihat seperti lukisan cat air tradisional murni",
+      "Menghemat biaya pembelian kuas lukis dengan mengganti seluruh proses pewarnaan menggunakan lem kertas",
+      "Menutupi ketidakmampuan siswa dalam membuat sketsa dasar dengan menempelkan sebanyak mungkin kertas bekas",
+      "Menciptakan kekayaan tekstur visual dan lapisan makna historis yang tidak dapat dicapai oleh satu medium tunggal",
+      "Membuat karya menjadi tiga dimensi penuh sehingga tidak dapat dipajang pada panel dinding pameran"
+    ],
+    "ans": 3,
+    "whyRight": "Mixed media memadukan keunggulan masing-masing medium (ketajaman foto sablon, autentisitas teks koran, dan atmosfer cat akrilik) untuk memperkaya tekstur dan kedalaman narasi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_025",
+    "topic": "Seni Rupa • Apresiasi Estetis Karya Kontemporer",
+    "difficulty": "menengah",
+    "passage": "Saat berkunjung ke pameran seni kontemporer, seorang pengunjung melihat sebuah karya instalasi berupa meja kayu tua dengan piring-piring kosong yang retak dan rekaman suara percakapan keluarga. Pengunjung tersebut tidak langsung mencemooh karena bentuknya tidak seperti lukisan indah pada umumnya, melainkan membaca teks kuratorial dan merenungkan maknanya.",
+    "q": "Sikap pengunjung tersebut menunjukkan tingkat apresiasi estetis yang tepat terhadap seni kontemporer karena ....",
+    "opts": [
+      "Memaksakan standar keindahan lukisan pemandangan alam klasik untuk menilai karya seni instalasi modern",
+      "Menilai karya seni hanya berdasarkan kemiripan bentuk fisiknya dengan foto atau objek nyata di alam",
+      "Menganggap bahwa semua benda bekas yang diletakkan di ruang pamer otomatis bernilai seni tinggi tanpa perlu dikaji",
+      "Menyadari bahwa keindahan karya kontemporer bertumpu pada kedalaman konsep, pengalaman ruang, dan nilai simbolis",
+      "Mengabaikan seluruh elemen visual karya dan hanya memercayai harga yang tertera pada katalog pameran"
+    ],
+    "ans": 3,
+    "whyRight": "Seni kontemporer menggeser paradigma estetika dari sekadar 'keindahan rupa kasatmata' menuju 'kekuatan gagasan, konteks, dan pengalaman simbolis'.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_026",
+    "topic": "Seni Rupa • Tata Letak Ruang Pameran",
+    "difficulty": "menengah",
+    "passage": "Dalam merancang tata letak (display) pameran seni rupa di aula sekolah, panitia menempatkan karya patung dan instalasi berukuran besar di area tengah ruangan dengan jarak sirkulasi minimal 1,5 meter di sekelilingnya, sementara karya lukisan dan grafis dipasang sejajar pandangan mata (eye level) di panel dinding.",
+    "q": "Tujuan utama pengaturan tata letak ruang pameran seperti pada skenario tersebut adalah ....",
+    "opts": [
+      "Menjamin kenyamanan sudut pandang apresiator serta kelancaran arus pergerakan pengunjung tanpa merusak karya",
+      "Mengurangi jumlah lampu sorot yang dibutuhkan sehingga ruangan pameran tampak gelap dan misterius",
+      "Mempersempit jalur jalan pengunjung supaya durasi kunjungan di dalam aula menjadi sangat singkat",
+      "Memisahkan pengunjung berdasarkan tingkat pendidikan agar tidak berkerumun di depan karya tiga dimensi",
+      "Menyembunyikan karya dua dimensi di balik patung besar agar pengunjung hanya fokus pada satu titik"
+    ],
+    "ans": 0,
+    "whyRight": "Tata display yang ergonomis menempatkan karya 2D pada eye level (±150 cm dari lantai) dan memberi ruang sirkulasi memadai di sekitar karya 3D agar dapat diapresiasi dari berbagai sudut.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_027",
+    "topic": "Seni Rupa • Evaluasi dalam Kritik Seni",
+    "difficulty": "menengah",
+    "passage": "Setelah menguraikan objek visual, membedah komposisi garis-warna, dan menafsirkan pesan kemanusiaan sebuah karya grafis, seorang kritikus menulis: 'Karya ini berhasil menyatukan penguasaan teknis cukil kayu yang presisi dengan urgensi isu sosial secara jujur tanpa terjebak pada klise visual.'",
+    "q": "Pernyataan kritikus tersebut merupakan bagian dari tahapan ....",
+    "opts": [
+      "Persiapan berkarya, karena dilakukan sebelum seniman mulai membuat sketsa di atas papan kayu",
+      "Publikasi komersial, karena bertujuan mempromosikan diskon pembelian karya kepada kolektor",
+      "Deskripsi awal, karena baru menginventarisasi jenis alat pahat dan ukuran kertas yang digunakan",
+      "Analisis formal murni, karena hanya menghitung jumlah garis lengkung pada bidang cetakan",
+      "Evaluasi/penilaian, karena menetapkan kualitas keberhasilan artistik dan gagasan karya secara menyeluruh"
+    ],
+    "ans": 4,
+    "whyRight": "Tahap evaluasi merupakan puncak kritik seni di mana kritikus menimbang keselarasan antara gagasan, penguasaan medium/teknik, dan orisinalitas untuk merumuskan penilaian mutu karya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_028",
+    "topic": "Seni Rupa • Desain Pameran Interaktif",
+    "difficulty": "menengah",
+    "passage": "Panitia pameran seni rupa siswa merancang sebuah sudut ruang interaktif di mana pengunjung dapat memindai kode QR di samping lukisan untuk mendengarkan narasi suara seniman, serta menuliskan respons emosional mereka pada dinding instalasi partisipatif.",
+    "q": "Keunggulan konsep pameran interaktif tersebut bagi pengalaman apresiator adalah ....",
+    "opts": [
+      "Mengubah fungsi ruang pameran seni menjadi ruang ujian tertulis bagi seluruh tamu yang hadir",
+      "Membatasi akses pameran hanya bagi pengunjung yang memiliki keahlian melukis tingkat profesional",
+      "Menghilangkan kebutuhan akan kurator karena pengunjung bebas mengubah susunan lukisan di dinding",
+      "Menggantikan seluruh karya fisik lukisan dengan layar ponsel sehingga panitia tidak perlu menyiapkan panel",
+      "Membangun keterlibatan multisensori dan dialog aktif antara gagasan seniman dengan pengalaman pengunjung"
+    ],
+    "ans": 4,
+    "whyRight": "Pameran interaktif memperkaya pengalaman estetis melalui stimulasi audio-visual dan partisipasi aktif penonton, sehingga pesan karya lebih mudah dipahami dan dihayati.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_029",
+    "topic": "Seni Rupa • Karya Interdisipliner Patung Kinetik",
+    "difficulty": "menengah",
+    "passage": "Seorang seniman merancang rangkaian bilah bambu dan pelat tembaga yang digantung seimbang pada poros baja ringan. Ketika embusan angin pantai melewati celah ruang pamer, bilah-bilah tersebut berputar membentuk gelombang visual sekaligus menghasilkan denting nada pentatonis yang lembut.",
+    "q": "Karakteristik interdisipliner yang menonjol pada karya seni rupa tersebut adalah ....",
+    "opts": [
+      "Pemisahan total antara medium rupa tiga dimensi dengan lingkungan alam di sekitar lokasi pameran",
+      "Transformasi naskah drama realis menjadi lukisan potret wajah menggunakan cat air di atas kertas",
+      "Perpaduan harmonis antara unsur seni patung (bentuk & ruang), gerak kinetik alami, dan elemen bunyi musikal",
+      "Penggunaan perangkat lunak pengolah angka untuk menghitung biaya tiket masuk gedung pertunjukan",
+      "Penggabungan teknik cetak tinggi (cukil lino) dengan seni tari tradisional berbasis pola lantai melingkar"
+    ],
+    "ans": 2,
+    "whyRight": "Karya tersebut melintasi batas disiplin seni murni dengan mengintegrasikan rupa tiga dimensi (patung), gerak mekanis-alami (kinetik), dan akustik bunyi dalam satu kesatuan pengalaman.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_030",
+    "topic": "Seni Rupa • Strategi Publikasi Pameran",
+    "difficulty": "menengah",
+    "passage": "Untuk menarik minat pelajar dan masyarakat umum agar mengunjungi pameran seni rupa tahunan sekolah, tim publikasi membuat cuplikan video proses kreatif seniman (behind the scenes) berdurasi 30 detik di media sosial dengan narasi kuratorial yang memikat serta jadwal tur kurator.",
+    "q": "Mengapa strategi publikasi berbasis narasi kuratorial dan proses kreatif tersebut lebih efektif dibandingkan sekadar menyebarkan poster berisi daftar nama peserta?",
+    "opts": [
+      "Karena meniadakan kebutuhan untuk menata ruang pamer dan pencahayaan karya di dalam gedung sekolah",
+      "Karena membatasi informasi jadwal pameran hanya kepada kalangan internal panitia penyelenggara",
+      "Karena memastikan seluruh karya yang dipamerkan langsung terjual habis sebelum pameran resmi dibuka",
+      "Karena menggantikan peran sambutan kepala sekolah dan pembukaan resmi pada hari pertama pameran",
+      "Karena membangkitkan rasa ingin tahu emosional dan memberikan konteks pemahaman awal sebelum pengunjung melihat karya"
+    ],
+    "ans": 4,
+    "whyRight": "Publikasi yang menampilkan cerita di balik karya (storytelling) dan proses kreatif menciptakan koneksi emosional dan edukatif, sehingga mendorong masyarakat hadir mengapresiasi langsung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_031",
+    "topic": "Seni Rupa • Unsur Gelap Terang (Chiaroscuro)",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam lukisan realis maupun fotografi seni, pengaturan transisi cahaya yang kuat antara area yang terkena sinar langsung dengan area bayangan pekat untuk menciptakan ilusi volume tiga dimensi dan suasana dramatis dikenal dengan istilah ....",
+    "opts": [
+      "Sfumato kabur",
+      "Impasto",
+      "Chiaroscuro",
+      "Pointilisme",
+      "Kolase datar"
+    ],
+    "ans": 2,
+    "whyRight": "Chiaroscuro adalah teknik pengolahan kontras gelap-terang yang tajam untuk menghadirkan kesan kedalaman ruang, volume plastis, dan dramatisasi atmosfer.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_032",
+    "topic": "Seni Rupa • Perbedaan Desain dan Seni Murni",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Perbedaan mendasar antara penciptaan karya seni rupa murni (fine art) dengan desain komunikasi visual (DKV) dalam konteks komunikasi dengan publik terletak pada ....",
+    "opts": [
+      "Seni murni selalu bertujuan menjual produk komersial, sedangkan desain bertujuan menyembunyikan informasi dari publik",
+      "Seni murni wajib diproduksi secara massal oleh mesin pabrik, sedangkan desain hanya boleh dibuat satu buah dengan tangan",
+      "Seni murni tidak pernah menggunakan unsur garis dan warna, sedangkan desain hanya memakai huruf tipografi tanpa gambar",
+      "Seni murni mengutamakan kebebasan ekspresi personal seniman, sedangkan desain terikat pada pemecahan masalah komunikasi klien/audiens",
+      "Seni murni hanya berkembang pada masa prasejarah, sedangkan desain baru muncul setelah ditemukannya internet"
+    ],
+    "ans": 3,
+    "whyRight": "Seni rupa murni berangkat dari dorongan ekspresi estetik personal seniman, sementara desain berorientasi pada fungsi praktis dan ketepatan penyampaian pesan kepada target audiens.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_033",
+    "topic": "Seni Rupa • Teknik Dekonstruksi Kriya",
+    "difficulty": "menengah",
+    "passage": "Dalam perancangan kriya fesyen kontemporer berbasis tenun tradisional, seorang desainer memecah pola simetris kain tenun klasik dan menyusunnya kembali secara asimetris bersama bahan denim daur ulang.",
+    "q": "Pendekatan pengolahan bentuk dan struktur visual yang diterapkan desainer tersebut dikenal sebagai teknik ....",
+    "opts": [
+      "Standarisasi baku",
+      "Stilasi simetris",
+      "Dekonstruksi",
+      "Reproduksi identik",
+      "Konservasi museum"
+    ],
+    "ans": 2,
+    "whyRight": "Dekonstruksi membongkar tatanan atau struktur bentuk konvensional yang mapan lalu merakitnya kembali menjadi komposisi baru yang segar dan kritis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_034",
+    "topic": "Seni Rupa • Kritik Pedagogik di Sekolah",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Jenis kritik seni rupa yang diterapkan guru di kelas untuk membimbing siswa mengenali kelebihan dan kekurangan karyanya secara konstruktif demi meningkatkan kemampuan berkarya disebut kritik ....",
+    "opts": [
+      "Jurnalistik media massa",
+      "Pedagogik (kependidikan)",
+      "Populer komersial",
+      "Ilmiah akademis ketat",
+      "Kuratorial balai lelang"
+    ],
+    "ans": 1,
+    "whyRight": "Kritik pedagogik bertujuan mendidik dan mengembangkan potensi artistik peserta didik melalui umpan balik yang membangun dan mudah dipahami.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_035",
+    "topic": "Seni Rupa • Pencahayaan (Lighting) Pameran",
+    "difficulty": "menengah",
+    "passage": "Pada pameran lukisan di ruang galeri tertutup, penata artistik mengarahkan lampu sorot (track light) dengan sudut kemiringan sekitar 30 derajat dari plafon ke arah bidang lukisan.",
+    "q": "Alasan teknis pemilihan sudut pencahayaan 30 derajat tersebut adalah ....",
+    "opts": [
+      "Mengarahkan cahaya langsung ke wajah pengunjung agar mereka tidak dapat melihat detail sapuan kuas",
+      "Mencegah pantulan cahaya menyilaukan (glare) ke mata pengunjung sekaligus menghindari bayangan tubuh pengunjung pada karya",
+      "Menghemat daya listrik dengan cara mematikan seluruh lampu di area tengah ruang pameran",
+      "Membuat warna cat pada lukisan cepat memudar sehingga karya terlihat seperti artefak kuno berusia ratusan tahun",
+      "Menciptakan bayangan bingkai kayu yang menutupi setengah bagian atas permukaan kanvas"
+    ],
+    "ans": 1,
+    "whyRight": "Sudut 30 derajat adalah standar ergonomis pencahayaan galeri untuk menerangi karya secara merata tanpa menimbulkan silau pantulan kaca/pernis maupun bayangan pemirsa.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_036",
+    "topic": "Seni Rupa • Evaluasi Kritik Seni Holistik",
+    "difficulty": "sulit",
+    "passage": "Sebuah lukisan kontemporer berukuran 200 x 300 cm berjudul 'Elegi Lumbung Padi' menampilkan hamparan sawah retak yang dibentuk dari tempelan ribuan struk belanja ritel modern, sementara di sudut kanan atas tampak sosok petani tua dilukis dengan teknik realis halus yang memandang ke arah gedung-gedung pencakar langit.",
+    "q": "Jika Anda bertindak sebagai kritikus seni rupa yang melakukan evaluasi menyeluruh sesuai pendekatan Feldman, sintesis penilaian paling tajam dan komprehensif terhadap karya tersebut adalah ....",
+    "opts": [
+      "Karya ini sepenuhnya bersifat dekoratif untuk memperindah ruang lobi pusat perbelanjaan modern karena menampilkan simbol transaksi ekonomi yang menguntungkan sektor ritel",
+      "Karya ini kurang berhasil secara akademis karena perupa mencampurkan teknik realis konvensional dengan tempelan kertas bekas yang melanggar kemurnian medium cat minyak di atas kanvas",
+      "Karya ini mencapai kesatuan artistik dan konseptual yang kuat karena medium struk belanja bukan sekadar eksperimen tekstur mixed media, melainkan metafora langsung atas alih fungsi lahan pangan oleh ekspansi konsumerisme urban",
+      "Karya ini hanya layak diapresiasi dari segi ukuran kanvasnya yang monumental dan ketelitian anatomi wajah petani, sedangkan tempelan struk belanja sebaiknya dihilangkan agar terlihat rapi",
+      "Karya ini gagal menyampaikan pesan sosial karena tidak mencantumkan data statistik luas penyusutan lahan pertanian secara tertulis di bagian tengah bidang lukisan"
+    ],
+    "ans": 2,
+    "whyRight": "Evaluasi kritik seni yang mendalam menilai bagaimana pilihan medium dan teknik (struk belanja sebagai tanah retak + realisme sosok petani) saling memperkuat makna simbolis mengenai krisis agraria dan konsumerisme.",
+    "wrongDiag": {
+      "1": "Dalam seni rupa modern dan kontemporer, penggabungan beragam medium (mixed media) justru sah dan menjadi kekuatan ekspresif, bukan pelanggaran aturan."
+    }
+  },
+  {
+    "id": "SB_037",
+    "topic": "Seni Rupa • Dilema Kuratorial & Etika Pameran",
+    "difficulty": "sulit",
+    "passage": "Menjelang pembukaan pameran seni rupa kontemporer bertema 'Jejak Memori Kota', seorang seniman mengajukan instalasi interaktif yang menggunakan arsip foto keluarga warga setempat tanpa meminta izin terlebih dahulu kepada pemilik foto. Secara visual, karya tersebut sangat memukau dan sesuai dengan tema pameran.",
+    "q": "Berdasarkan prinsip kurasi dan etika pengelolaan pameran seni rupa kontemporer, keputusan paling tepat yang harus diambil oleh kurator adalah ....",
+    "opts": [
+      "Menunda pemasangan karya hingga seniman memperoleh persetujuan tertulis (informed consent) dari warga pemilik arsip atau menggantinya dengan arsip yang memiliki izin sah",
+      "Mengubah seluruh tema pameran menjadi pameran fotografi komersial agar pihak galeri dapat menjual salinan foto warga",
+      "Menghapus nama seniman dari label karya namun tetap memajang foto-foto warga tersebut sebagai bagian dari dekorasi ruangan",
+      "Menyerahkan tanggung jawab hukum sepenuhnya kepada pengunjung pameran apabila terjadi protes dari warga pemilik foto",
+      "Tetap memamerkan karya tersebut tanpa pemberitahuan karena kebebasan berekspresi seniman berada di atas hak privasi masyarakat"
+    ],
+    "ans": 0,
+    "whyRight": "Kurasi profesional tidak hanya menilai estetika visual, tetapi juga menjamin integritas etis dan perlindungan hak subjek/pemilik arsip agar pameran tidak melanggar privasi maupun hak cipta.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_038",
+    "topic": "Seni Rupa • Analisis Paradoks Seni Postmodern",
+    "difficulty": "sulit",
+    "passage": "Dalam wacana seni rupa postmodern, seniman kerap melakukan 'apropriasi' (pengambilan kembali citra ikonik yang sudah ada) untuk diberi konteks makna baru. Misalnya, sebuah karya cetak digital menampilkan figur tokoh wayang klasik yang sedang memegang gawai pintar sambil dikelilingi logo-logo iklan komersial.",
+    "q": "Analisis yang paling tepat menjelaskan tujuan kritis di balik strategi apropriasi visual dalam karya postmodern tersebut adalah ....",
+    "opts": [
+      "Mempromosikan merek gawai pintar tertentu dengan memanfaatkan popularitas tokoh pewayangan tradisional",
+      "Membongkar narasi tunggal budaya adiluhung dan mempertanyakan bagaimana identitas tradisi dinegosiasikan di tengah gempuran kapitalisme digital",
+      "Menunjukkan bahwa seniman postmodern tidak memiliki kemampuan menggambar bentuk anatomi wayang secara orisinal dari nol",
+      "Mengembalikan fungsi wayang kulit semata-mata sebagai ritual sakral yang tertutup dari perkembangan teknologi informasi",
+      "Membuktikan bahwa seni rupa tradisional lebih rendah kualitas estetisnya dibandingkan desain iklan komersial modern"
+    ],
+    "ans": 1,
+    "whyRight": "Apropriasi postmodern berfungsi sebagai kritik kultural—mempertemukan simbol tradisi dengan realitas konsumerisme digital untuk memicu refleksi kritis penonton atas pergeseran nilai budaya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_039",
+    "topic": "Seni Rupa • Perancangan Pameran Multisensori Inklusif",
+    "difficulty": "sulit",
+    "passage": "Sebuah galeri seni rupa berencana menyelenggarakan pameran inklusif yang dapat dinikmati secara setara oleh pengunjung umum maupun pengunjung penyandang disabilitas netra (tunanetra), tanpa mengurangi kedalaman pengalaman estetis masing-masing pengunjung.",
+    "q": "Rancangan kuratorial dan tata pamer paling komprehensif untuk mewujudkan tujuan tersebut adalah ....",
+    "opts": [
+      "Hanya memamerkan karya seni musik instrumental dan meniadakan seluruh karya seni rupa dua dimensi maupun tiga dimensi",
+      "Menyediakan replika taktil bertekstur tinggi yang boleh disentuh, deskripsi audio spasial melalui QR code, serta label kuratorial berhuruf Braille di samping setiap karya utama",
+      "Menempatkan seluruh karya lukisan di balik kaca tebal berlapis ganda tanpa panduan suara maupun teks pendamping apa pun",
+      "Mewajibkan seluruh pengunjung menutup mata saat memasuki ruang pamer agar merasakan kesetaraan pengalaman tanpa melihat karya",
+      "Membatasi jadwal kunjungan penyandang disabilitas hanya setelah pameran resmi ditutup dan sebagian karya telah diturunkan"
+    ],
+    "ans": 1,
+    "whyRight": "Aksesibilitas estetis dalam pameran inklusif diwujudkan melalui pendekatan multisensori (taktil/sentuhan, auditori/audio description, dan teks Braille) sehingga makna visual dapat diterjemahkan secara utuh.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_040",
+    "topic": "Seni Rupa • Keberlanjutan Kriya Lokal di Pasar Global",
+    "difficulty": "sulit",
+    "passage": "Sentra kerajinan anyaman pandan di sebuah daerah mengalami penurunan minat dari pembeli muda karena produknya hanya berupa tikar polos tradisional. Ketika mencoba masuk ke pasar ekspor, produk mereka ditolak karena standar ketahanan jamur dan dimensi ukuran yang tidak konsisten.",
+    "q": "Rangkaian solusi terpadu yang memadukan inovasi desain seni rupa dan tata kelola produksi untuk mengatasi dua persoalan tersebut sekaligus adalah ....",
+    "opts": [
+      "Mengganti seluruh bahan serat pandan alami dengan lembaran plastik PVC cetak bermotif anyaman agar tahan air dan seragam",
+      "Menurunkan harga jual tikar polos hingga di bawah biaya produksi agar pembeli muda tertarik membeli dalam jumlah besar",
+      "Menyerahkan seluruh desain motif kepada mesin pencetak otomatis tanpa melibatkan perajin anyaman lokal sama sekali",
+      "Menghentikan proses pengeringan bahan baku di bawah sinar matahari agar serat pandan tetap basah dan mudah dilipat",
+      "Melakukan diversifikasi desain produk fungsional-estetis (seperti kap lampu dan tas kontemporer) berbasis stilasi motif lokal disertai standardisasi pengeringan bahan dan kontrol kualitas (QC)"
+    ],
+    "ans": 4,
+    "whyRight": "Keberhasilan kriya lokal menembus pasar modern menuntut dua hal simultan: pembaruan desain/fungsi yang relevan (stilasi & diversifikasi) dan peningkatan mutu teknis produksi (pengeringan anti-jamur & presisi ukuran).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_041",
+    "topic": "Seni Rupa • Kajian Semiotika Visual Karya Rupa",
+    "difficulty": "sulit",
+    "passage": "Dalam kajian semiotika seni rupa (Charles Sanders Peirce), tanda visual dibedakan menjadi ikon (kemiripan bentuk), indeks (hubungan sebab-akibat/jejak fisik), dan simbol (kesepakatan makna kultural). Pada sebuah lukisan ekspresionis, tampak jejak telapak tangan berlumuran tanah merah yang ditekan langsung ke kanvas di samping gambar timbangan yang miring.",
+    "q": "Identifikasi semiotik yang paling tepat terhadap dua elemen visual dalam lukisan tersebut adalah ....",
+    "opts": [
+      "Jejak telapak tangan bertanah merah berfungsi sebagai simbol matematis, sedangkan timbangan miring berfungsi sebagai ikon fotografi alam",
+      "Timbangan miring berfungsi sebagai indeks cuaca hujan, sedangkan jejak telapak tangan berfungsi sebagai ikon mesin industri",
+      "Jejak telapak tangan bertanah merah berfungsi sebagai indeks (bukti fisik kehadiran/kerja langsung), sedangkan timbangan miring berfungsi sebagai simbol ketidakadilan",
+      "Jejak telapak tangan berfungsi sebagai logo merek cat akrilik, sedangkan timbangan miring berfungsi sebagai tanda batas ukuran kanvas",
+      "Kedua elemen tersebut semata-mata berfungsi sebagai unsur dekoratif garis tanpa mengandung relasi tanda maupun makna kultural"
+    ],
+    "ans": 2,
+    "whyRight": "Jejak fisik telapak tangan yang menyentuh langsung kanvas merupakan indeks (jejak eksistensial), sedangkan timbangan miring adalah simbol konvensional yang merepresentasikan ketimpangan keadilan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_042",
+    "topic": "Seni Rupa • Konservasi dan Pemeliharaan Karya",
+    "difficulty": "sulit",
+    "passage": "Sebuah museum daerah menyimpan koleksi lukisan cat minyak abad ke-20 yang mulai mengalami keretakan halus (craquelure) dan pengelupasan lapisan cat akibat fluktuasi kelembapan udara serta paparan sinar matahari langsung dari jendela galeri.",
+    "q": "Langkah preventif tata ruang pamer yang paling mendesak dilakukan pengelola museum untuk menghentikan degradasi karya tersebut adalah ....",
+    "opts": [
+      "Menstabilkan suhu dan kelembapan relatif (RH) ruangan menggunakan dehumidifier/AC terkontrol serta mengganti pencahayaan alami dengan lampu LED bebas sinar UV berintensitas rendah",
+      "Memindahkan seluruh lukisan ke ruang terbuka di halaman museum agar mendapatkan sirkulasi angin alami secara langsung",
+      "Menyemprotkan air bersih secara berkala ke permukaan kanvas agar lapisan cat minyak kembali lembap dan lentur",
+      "Mengamplas permukaan lukisan yang retak lalu mengecat ulang seluruh bagian gambar dengan cat tembok akrilik baru",
+      "Menutup permukaan lukisan dengan lembaran plastik kedap udara yang direkatkan langsung ke lapisan cat minyak"
+    ],
+    "ans": 0,
+    "whyRight": "Fluktuasi kelembapan ekstrem dan radiasi ultraviolet (UV) merupakan penyebab utama kerusakan pigmen dan kanvas. Kontrol mikroklimat (suhu & RH) serta pencahayaan rendah UV adalah standar konservasi preventif.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_043",
+    "topic": "Seni Rupa • Analisis Komposisi Asimetris Dinamis",
+    "difficulty": "sulit",
+    "passage": "Seorang pelukis menempatkan sebuah bidang lingkaran merah pekat berukuran kecil di pojok kanan atas kanvas, sementara tiga perempat bidang lainnya di sisi kiri bawah diisi sapuan kuas abu-abu lembut bertekstur tipis. Secara keseluruhan, karya tersebut tetap terasa seimbang dan memikat perhatian.",
+    "q": "Prinsip estetika komposisi yang berhasil diterapkan pelukis pada karya tersebut adalah ....",
+    "opts": [
+      "Penghapusan pusat perhatian (emphasis) agar mata pengamat tidak pernah berhenti pada satu titik tertentu",
+      "Keseimbangan simetris radial, di mana seluruh elemen visual berpusat tepat di titik tengah geometris bidang gambar",
+      "Keseimbangan asimetris (asymmetric balance), di mana intensitas warna cerah dan kontras tinggi pada bidang kecil mengimbangi luasnya bidang netral berintensitas rendah",
+      "Pengulangan ritmis monoton, di mana bentuk lingkaran merah digandakan dalam ukuran dan jarak yang identik di seluruh kanvas",
+      "Dominasi proporsi klasik, di mana ukuran objek utama wajib mencakup minimal delapan puluh persen dari luas bidang"
+    ],
+    "ans": 2,
+    "whyRight": "Dalam keseimbangan asimetris, bobot visual tidak ditentukan oleh kesamaan ukuran geometris, melainkan oleh kontras warna, intensitas (merah pekat vs abu-abu lembut), dan posisi ruang.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_044",
+    "topic": "Seni Rupa • Seni Rupa Partisipatif (Relational Aesthetics)",
+    "difficulty": "sulit",
+    "passage": "Dalam praktik seni rupa kontemporer yang dikenal sebagai 'Estetika Relasional' (Nicolas Bourriaud), seorang perupa tidak memajang lukisan atau patung di dinding galeri, melainkan membuka dapur umum sementara di ruang pamer tempat ia memasak dan berbagi makanan tradisional bersama pengunjung sambil mendiskusikan sejarah pangan lokal.",
+    "q": "Pergeseran mendasar konsep karya seni yang terjadi dalam praktik estetika relasional tersebut adalah ....",
+    "opts": [
+      "Nilai estetis karya diukur semata-mata dari kelezatan bumbu masakan tanpa mempertimbangkan konteks sosialnya",
+      "Ruang galeri diubah menjadi restoran mewah eksklusif yang melarang diskusi kebudayaan di antara para pengunjung",
+      "Karya seni tidak lagi berwujud objek fisik mati yang diperjualbelikan, melainkan ruang pertemuan sosial dan interaksi antarmanusia itu sendiri",
+      "Seniman beralih profesi sepenuhnya menjadi pengusaha katering komersial yang meninggalkan seluruh wacana seni rupa",
+      "Karya seni rupa kembali pada tradisi pembuatan arca batu monumental untuk menghormati tokoh penguasa kerajaan"
+    ],
+    "ans": 2,
+    "whyRight": "Estetika relasional menempatkan relasi sosial, perjumpaan, dan dialog antarmanusia sebagai medium dan wujud utama karya seni kontemporer.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_045",
+    "topic": "Seni Rupa • Evaluasi Tata Cahaya Dramatik Karya 3D",
+    "difficulty": "sulit",
+    "passage": "Seorang penata pameran memasang lampu sorot tunggal berintensitas tajam dari sudut bawah (low-angle uplighting) tepat di depan patung figuratif bertekstur kasar yang menggambarkan tokoh pejuang.",
+    "q": "Dampak visual dan psikologis yang ditimbulkan oleh teknik pencahayaan dari sudut bawah tersebut terhadap persepsi penonton adalah ....",
+    "opts": [
+      "Menciptakan ilusi bahwa patung tersebut sedang melayang ringan tanpa bobot di tengah ruangan pamer",
+      "Membalik arah bayangan alami wajah dan tubuh sehingga menonjolkan tekstur kasar serta menciptakan kesan monumental, misterius, dan dramatis",
+      "Menghilangkan seluruh bayangan di permukaan patung sehingga bentuk tiga dimensinya tampak rata seperti gambar siluet dua dimensi",
+      "Membuat ekspresi wajah patung terlihat santai, ceria, dan ramah seperti pencahayaan siang hari di taman bermain",
+      "Mengurangi kontras gelap-terang pada lekukan pahatan sehingga detail tekstur patung tidak dapat diamati dari jarak dekat"
+    ],
+    "ans": 1,
+    "whyRight": "Uplighting membalik pola bayangan normal (yang biasanya jatuh dari atas), mempertegas relief tekstur, dan membangkitkan aura dramatis serta heroik/misterius.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_046",
+    "topic": "Seni Rupa • Hak Kekayaan Intelektual Karya Rupa",
+    "difficulty": "sulit",
+    "passage": "Seorang ilustrator muda menemukan bahwa karya ilustrasi digitalnya yang diunggah ke portofolio daring telah dicetak ulang secara massal pada kaus oleh sebuah perusahaan konveksi komersial tanpa izin dan tanpa mencantumkan namanya.",
+    "q": "Berdasarkan ketentuan hak cipta karya seni rupa, dua jenis hak yang dilanggar oleh perusahaan konveksi tersebut adalah ....",
+    "opts": [
+      "Hak paten teknologi industri berat serta hak merek dagang produk makanan kemasan",
+      "Hak kuratorial museum negara serta hak distribusi arsip perpustakaan nasional",
+      "Hak waris tanah adat serta hak pengelolaan sumber daya alam pesisir",
+      "Hak kebebasan berkarya di ruang publik serta hak pinjam koleksi galeri daerah",
+      "Hak moral (pencantuman nama pencipta dan keutuhan karya) serta hak ekonomi (izin penggandaan dan pemanfaatan komersial)"
+    ],
+    "ans": 4,
+    "whyRight": "Dalam hukum hak cipta, pencipta memiliki hak moral (melekat abadi untuk dicantumkan namanya dan menjaga keutuhan karya) serta hak ekonomi (hak eksklusif atas penggandaan dan keuntungan finansial).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_047",
+    "topic": "Seni Rupa • Transformasi Seni Grafis Kontemporer",
+    "difficulty": "sulit",
+    "passage": "Seni grafis secara tradisional dikenal sebagai seni mencetak karya di atas kertas secara terbatas (edisi bernomor). Namun, dalam seni rupa kontemporer, banyak pegrafis mencetak matriks cukil kayu mereka di atas lembaran kain transparan yang digantung berlapis-lapis di ruang pamer.",
+    "q": "Inovasi konseptual yang dicapai melalui pengembangan medium seni grafis tersebut adalah ....",
+    "opts": [
+      "Menghilangkan seluruh jejak tekstur cukilan kayu supaya permukaan kain tampak mulus seperti cetakan mesin laser",
+      "Membatasi produksi karya grafis hanya menjadi satu cetakan tunggal (monoprint) agar tidak dapat dipamerkan",
+      "Mengubah fungsi karya seni grafis menjadi spanduk iklan komersial yang dipasang di sepanjang jalan raya",
+      "Memperluas dimensi seni grafis dari karya datar berbingkai menjadi instalasi keruangan yang dapat dimasuki dan dilihat tembus pandang oleh penonton",
+      "Menghapus proses pembuatan acuan cetak (matriks) sehingga setiap lembar kain dilukis secara manual menggunakan kuas air"
+    ],
+    "ans": 3,
+    "whyRight": "Dengan mengganti kertas buram menjadi kain transparan gantung, pegrafis kontemporer menghadirkan pengalaman keruangan (spatial printmaking) dan interaksi cahaya berlapis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_048",
+    "topic": "Seni Rupa • Analisis Kritik Jurnalistik vs Kritik Ilmiah",
+    "difficulty": "sulit",
+    "passage": "Seorang penulis seni rupa menyusun dua tulisan berbeda tentang pameran retrospektif yang sama: tulisan pertama dimuat di surat kabar harian dengan bahasa lugas dan ringkas untuk pembaca umum, sedangkan tulisan kedua diterbitkan dalam jurnal seni rupa dengan kerangka teori estetika, catatan kaki, dan metodologi historis yang ketat.",
+    "q": "Perbedaan tipe kritik seni rupa yang tercermin dari kedua tulisan tersebut adalah ....",
+    "opts": [
+      "Tulisan pertama bersifat ilegal karena dimuat di media massa, sedangkan tulisan kedua satu-satunya bentuk kritik yang sah",
+      "Tulisan pertama merupakan kritik jurnalistik yang komunikatif dan aktual, sedangkan tulisan kedua merupakan kritik ilmiah/akademis yang mendalam dan teruji metodologinya",
+      "Tulisan pertama hanya membahas harga lukisan, sedangkan tulisan kedua hanya berisi daftar tamu VIP pembukaan pameran",
+      "Tulisan pertama merupakan kritik pedagogik untuk siswa SD, sedangkan tulisan kedua merupakan katalog lelang barang antik",
+      "Kedua tulisan tersebut sama-sama tidak memerlukan proses pengamatan langsung terhadap karya yang dipamerkan"
+    ],
+    "ans": 1,
+    "whyRight": "Kritik jurnalistik bertujuan menginformasikan dan mengedukasi publik luas secara cepat melalui media massa, sedangkan kritik ilmiah mengkaji karya secara mendalam berbasis teori dan metodologi akademis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_049",
+    "topic": "Seni Rupa • Kurasi Pameran Retrospektif",
+    "difficulty": "sulit",
+    "passage": "Sebuah galeri nasional mengadakan 'Pameran Retrospektif' untuk menghormati perjalanan 40 tahun berkarya seorang maestro seni lukis Indonesia. Kurator menata ruang pamer secara kronologis mulai dari sketsa masa muda sang maestro tahun 1980-an hingga karya eksperimental terbarunya.",
+    "q": "Tujuan utama pendekatan kuratorial kronologis dalam pameran retrospektif tersebut adalah ....",
+    "opts": [
+      "Membuktikan bahwa gaya melukis seorang seniman tidak pernah mengalami perubahan sejak pertama kali belajar menggambar",
+      "Memperlihatkan evolusi gaya visual, pergeseran tema, dan kematangan teknis sang seniman dari satu periode ke periode berikutnya",
+      "Menjual seluruh koleksi sketsa lama dengan harga diskon agar gudang penyimpanan galeri menjadi kosong",
+      "Menyembunyikan karya-karya terbaru seniman agar pengunjung hanya mengingat masa lalunya",
+      "Membandingkan kualitas karya maestro tersebut dengan karya-karya siswa sekolah menengah untuk menentukan pemenang lomba"
+    ],
+    "ans": 1,
+    "whyRight": "Pameran retrospektif meninjau kembali perjalanan panjang seorang seniman secara kronologis atau tematik untuk memetakan transformasi estetis dan intelektualnya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_050",
+    "topic": "Seni Rupa • Evaluasi Dampak Digital Art & AI",
+    "difficulty": "sulit",
+    "passage": "Kemunculan generator gambar berbasis kecerdasan buatan (AI) memicu perdebatan sengit di kalangan perupa kontemporer terkait orisinalitas, hak cipta data latih, dan nilai kerja kreatif manusia.",
+    "q": "Sikap kritis dan konstruktif paling tepat bagi pelajar seni rupa dalam menyikapi teknologi AI tersebut adalah ....",
+    "opts": [
+      "Memposisikan teknologi digital sebagai alat bantu eksplorasi ide sambil tetap mengutamakan kepekaan rasa, orisinalitas konsep personal, serta etika hak cipta",
+      "Mengklaim hasil generasi gambar otomatis tanpa modifikasi konseptual sebagai karya lukis manual orisinal dalam kompetisi seni",
+      "Berhenti melatih keterampilan dasar menggambar dan kepekaan komposisi karena seluruh proses visual dapat diserahkan pada mesin",
+      "Mengambil karya seniman lain tanpa izin untuk dijadikan bahan latihan perangkat lunak komersial pribadi",
+      "Menolak penggunaan seluruh perangkat komputer dan kembali melarang pameran seni rupa digital di lingkungan pendidikan"
+    ],
+    "ans": 0,
+    "whyRight": "Teknologi digital/AI dapat memperluas horizon eksplorasi visual, namun esensi karya seni tetap bertumpu pada intensi konseptual manusia, kepekaan rasa, dan integritas etis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_051",
+    "topic": "Seni Musik • Karakteristik Musik Kontemporer",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Salah satu ciri utama musik kontemporer yang membedakannya dari musik klasik konvensional adalah ....",
+    "opts": [
+      "Larangan memadukan instrumen musik tradisional daerah dengan perangkat elektronik modern",
+      "Kewajiban mutlak menggunakan tangga nada mayor diatonis tanpa modulasi sedikit pun",
+      "Eksplorasi sumber bunyi tidak konvensional serta kebebasan mengolah warna bunyi (timbre) dan harmoni",
+      "Ketergantungan penuh pada partitur notasi balok abad ke-17 tanpa ruang improvisasi",
+      "Penggunaan birama 4/4 secara tetap dari awal hingga akhir komposisi tanpa perubahan tempo"
+    ],
+    "ans": 2,
+    "whyRight": "Musik kontemporer menekankan kebebasan berekspresi, perluasan konsep bunyi (termasuk benda sehari-hari), dan pengutamaan eksplorasi timbre.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_052",
+    "topic": "Seni Musik • Klasifikasi Sumber Bunyi",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam sistem klasifikasi alat musik Hornbostel-Sachs, instrumen yang sumber bunyi utamanya berasal dari getaran dawai atau senar yang dipetik, digesek, maupun dipukul disebut ....",
+    "opts": [
+      "Elektrofon (electrophone)",
+      "Kordofon (chordophone)",
+      "Idiofon (idiophone)",
+      "Aerofon (aerophone)",
+      "Membranofon (membranophone)"
+    ],
+    "ans": 1,
+    "whyRight": "Kordofon menghasilkan bunyi melalui getaran senar/dawai yang direntangkan (contoh: sasando, kecapi, gitar, biola, siter).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_053",
+    "topic": "Seni Musik • Instrumen Elektrofon",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Alat musik yang sumber bunyi utamanya dibangkitkan melalui rangkaian sirkuit listrik, osilator, atau pemrosesan sinyal digital (seperti synthesizer dan theremin) diklasifikasikan sebagai ....",
+    "opts": [
+      "Elektrofon",
+      "Kordofon dawai",
+      "Idiofon akustik",
+      "Membranofon kulit",
+      "Aerofon bambu"
+    ],
+    "ans": 0,
+    "whyRight": "Elektrofon mengandalkan tenaga dan sirkuit listrik untuk menghasilkan maupun memanipulasi gelombang bunyi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_054",
+    "topic": "Seni Musik • Unsur Ekspresi Dinamika",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Unsur ekspresi dalam musik yang berkaitan dengan tingkat keras dan lembutnya volume bunyi yang dimainkan untuk membangun suasana dramatik disebut ....",
+    "opts": [
+      "Kadens akhir",
+      "Birama",
+      "Dinamika",
+      "Interval harmonis",
+      "Tangga nada"
+    ],
+    "ans": 2,
+    "whyRight": "Dinamika mengatur intensitas keras-lembutnya suara (seperti pianissimo/pp hingga fortissimo/ff) guna menghidupkan ekspresi emosional karya musik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_055",
+    "topic": "Seni Musik • Istilah Tempo dan Dinamika",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam partitur musik, tanda ekspresi 'ritardando' (rit.) dan 'decrescendo' secara berurutan memberi instruksi kepada pemain musik untuk ....",
+    "opts": [
+      "Mengulang kembali bagian intro lagu dan menghentikan seluruh permainan instrumen perkusi",
+      "Memperlambat tempo secara bertahap dan melembutkan volume bunyi secara berangsur-angsur",
+      "Mempercepat ketukan secara tiba-tiba dan menaikkan volume suara hingga titik maksimal",
+      "Menaikkan nada dasar satu oktaf lebih tinggi dan memainkan nada secara terputus-putus",
+      "Mempertahankan kecepatan ketukan secara konstan tanpa perubahan keras-lembut suara"
+    ],
+    "ans": 1,
+    "whyRight": "Ritardando berarti berangsur-angsur melambat, sedangkan decrescendo berarti berangsur-angsur melembut.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_056",
+    "topic": "Seni Musik • Warna Bunyi (Timbre)",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Kualitas khas bunyi yang memungkinkan pendengar membedakan suara seruling bambu dengan suara biola meskipun keduanya memainkan nada dengan tinggi frekuensi dan volume yang sama persis disebut ....",
+    "opts": [
+      "Durasi ketukan",
+      "Tanda mula kruis",
+      "Timbre (warna bunyi)",
+      "Amplitudo gelombang",
+      "Metronom dasar"
+    ],
+    "ans": 2,
+    "whyRight": "Timbre dipengaruhi oleh bentuk resonator, bahan instrumen, serta spektrum nada harmonik atas (overtones) yang menyertai nada dasar.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_057",
+    "topic": "Seni Musik • Sistem Notasi Grafis",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Sistem penulisan partitur dalam musik kontemporer yang menggunakan simbol-simbol visual, garis, bentuk geometris, atau gambar abstrak alih-alih not balok tradisional disebut ....",
+    "opts": [
+      "Tablatur gitar klasik",
+      "Partitur Gregorian kuno",
+      "Solmisasi relatif",
+      "Notasi grafis (graphic notation)",
+      "Notasi angka kepatihan"
+    ],
+    "ans": 3,
+    "whyRight": "Notasi grafis dikembangkan oleh komposer kontemporer (seperti John Cage dan Krzysztof Penderecki) untuk merepresentasikan tekstur bunyi bebas dan membuka ruang interpretasi pemain.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_058",
+    "topic": "Seni Musik • Aransemen Vokal Acapella",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Penyajian musik vokal secara berkelompok tanpa iringan alat musik instrumen, di mana seluruh harmoni, melodi, hingga efek ritmis dihasilkan oleh suara manusia disebut ....",
+    "opts": [
+      "Orkestra simfoni",
+      "Acapella",
+      "Kuartet gesek",
+      "Konserto solo",
+      "Ansambel gamelan"
+    ],
+    "ans": 1,
+    "whyRight": "Acapella mengandalkan paduan suara manusia murni untuk mengisi peran melodi utama, harmoni pengiring, garis bas, maupun ritme perkusi vokal.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_059",
+    "topic": "Seni Musik • Teknik Beatbox dalam Acapella",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Penambahan teknik perkusi vokal (beatbox) dalam sebuah aransemen grup vokal acapella berfungsi utama sebagai ....",
+    "opts": [
+      "Alat bantu penyeteman nada dasar bagi penyanyi sopran sebelum memasuki panggung",
+      "Pengganti seluruh lirik lagu agar penonton tidak perlu memahami pesan syair yang dinyanyikan",
+      "Penutup seluruh bagian harmoni suara dua dan tiga agar terdengar monofonik",
+      "Penentu perubahan tangga nada dari pentatonis pelog menjadi diatonis minor",
+      "Penjaga stabilitas tempo, pola ritmis, dan penguat dinamika tanpa memerlukan alat perkusi fisik"
+    ],
+    "ans": 4,
+    "whyRight": "Beatbox menghadirkan tiruan suara drum dan perkusi melalui organ bicara manusia sehingga menjaga ketukan (groove) dan ketepatan tempo ansambel acapella.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_060",
+    "topic": "Seni Musik • Tangga Nada Pentatonis dan Diatonis",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Perbedaan mendasar antara tangga nada pentatonis (seperti slendro dan pelog) dengan tangga nada diatonis terletak pada ....",
+    "opts": [
+      "Pentatonis tidak memiliki variasi tinggi rendah nada, sedangkan diatonis hanya memiliki dua nada",
+      "Pentatonis berasal dari Eropa abad pertengahan, sedangkan diatonis berasal dari tradisi gamelan Jawa",
+      "Jumlah nada pokok dalam satu oktaf: pentatonis terdiri atas 5 nada pokok, sedangkan diatonis terdiri atas 7 nada pokok",
+      "Pentatonis hanya boleh dimainkan dengan alat musik listrik, sedangkan diatonis khusus alat musik bambu",
+      "Pentatonis wajib memakai tanda mula enam mol, sedangkan diatonis tidak memiliki jarak interval"
+    ],
+    "ans": 2,
+    "whyRight": "Secara etimologis, penta berarti lima (5 nada pokok per oktaf) dan diatonis memiliki tujuh nada pokok dalam satu oktaf dengan jarak interval beraturan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_061",
+    "topic": "Seni Musik • Musik Programatis",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Karya musik instrumental yang dirancang secara khusus untuk menggambarkan cerita, suasana alam, peristiwa sejarah, atau imajinasi non-musikal tertentu kepada pendengarnya disebut ....",
+    "opts": [
+      "Musik programatis (program music)",
+      "Musik latar iklan singkat",
+      "Musik liturgi monofon",
+      "Musik absolut murni",
+      "Latihan tangga nada etude"
+    ],
+    "ans": 0,
+    "whyRight": "Musik programatis memiliki narasi atau tema ekstramusikal (misalnya suasana badai, aliran sungai, atau kisah kepahlawanan) yang diterjemahkan ke dalam bunyi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_062",
+    "topic": "Seni Musik • Tugas Stage Manager Musik",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam manajemen produksi pergelaran musik, petugas yang bertanggung jawab penuh mengatur alur keluar-masuk penampil, kesiapan instrumen di atas panggung, dan ketepatan susunan acara (rundown) adalah ....",
+    "opts": [
+      "Komposer partitur",
+      "Stage manager (manajer panggung)",
+      "Bendahara tiket masuk",
+      "Desainer poster publikasi",
+      "Kritikus musik media"
+    ],
+    "ans": 1,
+    "whyRight": "Stage manager mengoordinasikan seluruh operasional teknis dan perpindahan penampil di area panggung agar pertunjukan berjalan tepat waktu dan lancar.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_063",
+    "topic": "Seni Musik • Pengertian Aransemen",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Kegiatan menggubah atau menyesuaikan kembali suatu karya lagu yang sudah ada—baik untuk format vokal maupun instrumen—tanpa menghilangkan melodi pokok dan karakter esensial lagu tersebut disebut ....",
+    "opts": [
+      "Penyeteman frekuensi akustik",
+      "Improvisasi bebas tanpa tema",
+      "Penciptaan lirik puisi baru",
+      "Rekaman mentah lapangan",
+      "Aransemen musik"
+    ],
+    "ans": 4,
+    "whyRight": "Aransemen memperkaya harmoni, ritme, dan instrumentasi sebuah komposisi dengan tetap mempertahankan identitas melodi utamanya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_064",
+    "topic": "Seni Musik • Instrumen Idiofon",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Alat musik tradisional seperti bonang, saron, angklung, dan kolintang termasuk ke dalam kelompok idiofon karena sumber bunyinya berasal dari ....",
+    "opts": [
+      "Gelombang sinus yang dihasilkan oleh perangkat lunak komputer",
+      "Petikan dawai logam yang terhubung dengan pickup magnetik",
+      "Getaran selaput kulit hewan yang direntangkan pada bingkai kayu",
+      "Getaran badan alat musik itu sendiri ketika dipukul, digoyangkan, atau digesek",
+      "Tiupan udara bertekanan tinggi ke dalam tabung resonator berlubang"
+    ],
+    "ans": 3,
+    "whyRight": "Idiofon berasal dari kata 'idio' (sendiri) dan 'phone' (bunyi), artinya tubuh instrumen itu sendiri yang bergetar menghasilkan suara.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_065",
+    "topic": "Seni Musik • Kontrapung dalam Musik",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Teknik komposisi musik yang memadukan dua atau lebih alur melodi yang berdiri sendiri secara independen namun tetap membentuk keselarasan harmonis ketika dimainkan bersamaan disebut ....",
+    "opts": [
+      "Staccato terputus",
+      "Kontrapung (counterpoint)",
+      "Glissando geser",
+      "Unisono monofonik",
+      "Ostinato tunggal"
+    ],
+    "ans": 1,
+    "whyRight": "Kontrapung menyandingkan alur-alur melodi berbeda yang saling berdialog secara horizontal sekaligus harmonis secara vertikal.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_066",
+    "topic": "Seni Musik • Fungsi Soundcheck",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tahap pemeriksaan dan penyesuaian level suara setiap mikrofon, instrumen, serta monitor panggung sebelum penonton memasuki gedung pertunjukan musik disebut ....",
+    "opts": [
+      "Reading naskah",
+      "Soundcheck (cek suara)",
+      "Encore penutup",
+      "Curatorial tour",
+      "Casting pemain"
+    ],
+    "ans": 1,
+    "whyRight": "Soundcheck memastikan kejernihan akustik, mencegah feedback, dan menyeimbangkan volume antar-instrumen sebelum konser dimulai.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_067",
+    "topic": "Seni Musik • Unsur Ritme dan Tempo",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Perbedaan mendasar antara tempo dan ritme (irama) dalam sebuah karya musik adalah ....",
+    "opts": [
+      "Tempo mengatur keras lembutnya volume suara, sedangkan ritme mengatur jumlah penonton di gedung",
+      "Tempo adalah tinggi rendahnya frekuensi nada, sedangkan ritme adalah merek alat musik yang digunakan",
+      "Tempo adalah kecepatan ketukan dasar lagu, sedangkan ritme adalah pola panjang-pendeknya bunyi dan diam dalam ketukan tersebut",
+      "Tempo bersifat tetap sepanjang sejarah musik, sedangkan ritme tidak pernah memiliki pola berulang",
+      "Tempo hanya terdapat pada musik vokal, sedangkan ritme hanya digunakan dalam orkestra simfoni"
+    ],
+    "ans": 2,
+    "whyRight": "Tempo bertindak sebagai denyut kecepatan dasar (BPM), sementara ritme menyusun variasi durasi nada dan tanda diam di atas denyut tersebut.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_068",
+    "topic": "Seni Musik • Musik Tradisional dan Modern",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Kolaborasi antara ansambel gamelan Jawa dengan alat musik band modern (gitar elektrik, bas, dan drum) dalam satu panggung pertunjukan merupakan wujud dari ....",
+    "opts": [
+      "Latihan solfegio tangga nada dasar",
+      "Musik liturgi monofonik abad pertengahan",
+      "Musik latar teater bisu era awal perfilman",
+      "Musik kreasi lintas budaya / kolaborasi kontemporer",
+      "Musik akustik solo tanpa iringan harmoni"
+    ],
+    "ans": 3,
+    "whyRight": "Perpaduan instrumen tradisi dan modern menciptakan warna bunyi baru (fusi musikal) yang memadukan akar budaya lokal dengan estetika kontemporer.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_069",
+    "topic": "Seni Musik • Analisis Sumber Bunyi Kontemporer",
+    "difficulty": "menengah",
+    "passage": "Dalam sebuah pementasan musik kontemporer di aula sekolah, kelompok penyaji memanfaatkan galon air mineral, wajan aluminium, sendok logam, serta gitar elektrik yang bunyinya direkam dan ditumpuk secara langsung di atas panggung menggunakan pedal live looping.",
+    "q": "Klasifikasi sumber bunyi yang berpadu dalam pertunjukan musik eksperimental tersebut adalah ....",
+    "opts": [
+      "Aerofon bambu tradisional, membranofon kulit hewan, dan vokal sopran akustik murni",
+      "Elektrofon digital murni tanpa ada satu pun sumber getaran fisik dari benda nyata",
+      "Bunyi non-konvensional (benda sehari-hari yang berfungsi sebagai idiofon), kordofon, dan elektrofon",
+      "Kordofon gesek akustik, aerofon organ pipa gereja, dan perkusi marimba kayu",
+      "Idiofon logam klasik, aerofon tiup logam orkestra, dan membranofon timpani simfoni"
+    ],
+    "ans": 2,
+    "whyRight": "Galon dan wajan dimanfaatkan sebagai sumber bunyi idiofon non-konvensional, gitar elektrik memadukan prinsip kordofon dan elektrofon, serta live looping memproses sinyal secara elektronik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_070",
+    "topic": "Seni Musik • Fungsi Notasi Grafis",
+    "difficulty": "menengah",
+    "passage": "Seorang komposer musik kontemporer menulis partitur bukan dalam bentuk garis paranada dan not balok, melainkan berupa rangkaian garis gelombang tebal-tipis, titik-titik menyebar, serta gradasi arsiran arang yang disertai petunjuk durasi waktu per 15 detik.",
+    "q": "Alasan utama komposer tersebut memilih sistem notasi grafis dibandingkan notasi balok konvensional adalah ....",
+    "opts": [
+      "Untuk memastikan bahwa setiap kali karya tersebut dimainkan oleh kelompok berbeda, hasilnya terdengar identik seratus persen",
+      "Menghemat biaya pencetakan kertas partitur karena simbol garis tidak memerlukan tinta hitam",
+      "Menghilangkan seluruh peran pemimpin ansambel sehingga setiap pemain bebas berhenti kapan saja",
+      "Karena komposer belum menguasai aturan penulisan tanda kunci G dan tanda birama pecahan sederhana",
+      "Membuka ruang kebebasan interpretasi bagi pemain untuk mengeksplorasi tekstur dan warna bunyi yang sulit dituliskan dengan notasi nada tetap"
+    ],
+    "ans": 4,
+    "whyRight": "Notasi grafis sangat efektif merepresentasikan bunyi non-nada (noise, gesekan, klaster bunyi) dan menjadikan pemain musik sebagai rekan kreatif yang aktif menafsirkan simbol visual.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_071",
+    "topic": "Seni Musik • Analisis Musik Programatis",
+    "difficulty": "menengah",
+    "passage": "Sebuah komposisi musik programatis berjudul 'Fajar di Pantai Menganti' diawali dengan petikan harpa lembut berdinamika pianissimo (pp) dan tempo lambat, lalu secara bertahap disusul tiupan suling berornamen melodi bebas, dan memuncak pada masuknya perkusi serta orkestra penuh berdinamika fortissimo (ff).",
+    "q": "Perubahan unsur-unsur musikal pada komposisi tersebut dirancang untuk membangun imajinasi suasana ....",
+    "opts": [
+      "Suasana upacara pemakaman khidmat yang ditutup dengan keheningan tanpa bunyi sedikit pun",
+      "Kepanikan massa di tengah kerusuhan kota metropolitan yang berakhir dengan kehancuran total",
+      "Kesunyian ruang bawah tanah yang tertutup rapat tanpa adanya perubahan waktu maupun cahaya",
+      "Pertandingan olahraga cepat yang berlangsung konstan sejak detik pertama hingga peluit akhir",
+      "Ketenangan malam yang perlahan diterangi cahaya matahari terbit hingga memuncak pada kemegahan deburan ombak pagi"
+    ],
+    "ans": 4,
+    "whyRight": "Peningkatan dinamika secara bertahap (crescendo dari pp ke ff) dan penambahan lapisan timbre (harpa -> suling -> orkestra penuh) melukiskan transisi fajar dari sunyi menuju terang dan megah.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_072",
+    "topic": "Seni Musik • Transkripsi Kreatif Tradisi ke Modern",
+    "difficulty": "menengah",
+    "passage": "Sebuah grup musik remaja di Kebumen mengaransemen ulang pola ritmis rancak pengiring kesenian tradisional 'Cepetan Alas' ke dalam komposisi musik modern dengan memindahkan pola ketukan kendang dan dogdog ke dalam permainan set drum dan garis bas elektrik yang sinkopatif.",
+    "q": "Nilai artistik utama yang dihasilkan dari teknik transkripsi kreatif tersebut adalah ....",
+    "opts": [
+      "Menghilangkan identitas kesenian Cepetan Alas agar penonton tidak mengenali asal-usul daerahnya",
+      "Mempertahankan energi dan karakter ritmis khas tradisi lokal dalam kemasan bunyi modern yang segar dan komunikatif",
+      "Menyederhanakan struktur ritme kompleks menjadi ketukan datar agar mudah dihafal dalam lima detik",
+      "Membuktikan bahwa pola ritmis tradisional tidak dapat dimainkan menggunakan instrumen perkusi modern",
+      "Menggantikan seluruh fungsi tarian rakyat dengan konser musik instrumen tunggal tanpa ekspresi gerak"
+    ],
+    "ans": 1,
+    "whyRight": "Transkripsi kreatif memindahkan esensi pola ritmik tradisi ke medium instrumen baru sehingga warisan musikal daerah tetap hidup dan bertransformasi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_073",
+    "topic": "Seni Musik • Tantangan Lintas Tangga Nada",
+    "difficulty": "menengah",
+    "passage": "Dalam sebuah proyek kolaborasi, musisi hendak memadukan instrumen gamelan berlaras pelog (pentatonis) dengan gitar akustik dan keyboard berlaras diatonis dalam satu lagu yang sama.",
+    "q": "Tantangan teknis-musikal paling krusial yang harus diselesaikan terlebih dahulu oleh penata musik (arranger) adalah ....",
+    "opts": [
+      "Memotong bilah logam gamelan di atas panggung agar jumlah bilahnya menjadi tujuh nada kromatis",
+      "Menyesuaikan frekuensi laras (tuning) dan memilih progresi akor diatonis yang beririsan harmonis dengan nada-nada pelog agar tidak terdengar sumbang",
+      "Mengubah seluruh tempo lagu menjadi sangat cepat sehingga telinga penonton tidak sempat mendengar nada sumbang",
+      "Melarang pemain keyboard menekan tuts putih dan hanya membolehkan penggunaan efek suara tepuk tangan",
+      "Memainkan gamelan dan gitar secara bergantian di ruangan terpisah agar bunyinya tidak pernah bertemu"
+    ],
+    "ans": 1,
+    "whyRight": "Sistem interval pelog memiliki perbedaan frekuensi (cent) dibandingkan sistem equal temperament diatonis, sehingga diperlukan penyelarasan tuning serta pemilihan nada/akor irisan yang konsonan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_074",
+    "topic": "Seni Musik • Solusi Audio Balancing Ansambel",
+    "difficulty": "menengah",
+    "passage": "Pada saat gladi resik ansambel campuran yang terdiri atas gitar elektrik, drum akustik, seruling bambu, dan vokal solo, suara seruling bambu dan vokal tenggelam oleh kerasnya dentuman drum dan distorsi gitar elektrik.",
+    "q": "Langkah evaluasi tata suara (audio balancing) paling efektif yang harus dilakukan oleh tim penata suara dan musisi adalah ....",
+    "opts": [
+      "Meminta pemain seruling bambu meniup sekuat tenaga hingga melampaui batas wajar kontrol pernapasan",
+      "Menurunkan gain/volume amplifier gitar, mengatur dinamika pukulan drummer, serta menaikkan level mikrofon kondensor seruling dan vokal pada mixer",
+      "Menambahkan tiga unit subwoofer berukuran besar khusus untuk memperkuat frekuensi rendah bas dan drum",
+      "Mematikan seluruh saluran mikrofon vokal dan seruling agar penonton hanya mendengarkan permainan band",
+      "Memindahkan posisi pemain drum ke belakang layar tertutup di luar gedung pertunjukan"
+    ],
+    "ans": 1,
+    "whyRight": "Audio balancing menuntut pengendalian dinamika sumber bunyi keras (drum/gitar elektrik) sekaligus penguatan sensitivitas mikrofon pada instrumen akustik lembut (seruling/vokal).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_075",
+    "topic": "Seni Musik • Analisis Kelemahan Emosional Pertunjukan",
+    "difficulty": "menengah",
+    "passage": "Sebuah kelompok musik membawakan lagu balada bertema perjuangan dengan ketepatan nada dan tempo yang hampir sempurna secara teknis. Namun, penonton merasa pertunjukan tersebut terasa datar, kaku, dan kurang menyentuh perasaan.",
+    "q": "Faktor musikal yang paling mungkin menjadi penyebab lemahnya daya sentuh emosional pertunjukan tersebut adalah ....",
+    "opts": [
+      "Minimnya pengolahan dinamika (datar tanpa klimaks), kurangnya penghayatan frasa melodi, dan lemahnya interaksi musikal antarpemain",
+      "Jumlah penonton di dalam gedung yang duduk dengan tenang mendengarkan lagu hingga selesai",
+      "Penggunaan instrumen musik yang harganya terlalu terjangkau sehingga tidak mampu menghasilkan gelombang suara",
+      "Penggunaan tangga nada diatonis mayor yang memang tidak pernah bisa menyampaikan pesan haru",
+      "Ketepatan tempo para pemain yang terlalu stabil mengikuti ketukan metronom dari awal hingga akhir lagu"
+    ],
+    "ans": 0,
+    "whyRight": "Teknik yang presisi tanpa kontur dinamika (naik-turun intensitas), artikulasi frasa (phrasing), dan komunikasi rasa antarmusisi akan membuat musik terdengar mekanis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_076",
+    "topic": "Seni Musik • Kontrapung dalam Paduan Suara",
+    "difficulty": "menengah",
+    "passage": "Dalam aransemen lagu daerah untuk paduan suara, suara sopran menyanyikan melodi utama dengan nilai not panjang-panjang, sementara suara tenor dan alto menyanyikan motif melodi pendek yang bergerak lincah saling bersahutan di bawahnya.",
+    "q": "Teknik pengolahan tekstur musik yang diterapkan oleh arranger pada bagian tersebut adalah ....",
+    "opts": [
+      "Ostinato perkusif, karena penyanyi hanya mengucapkan suku kata tanpa tinggi rendah nada",
+      "Monofoni unisono, karena seluruh bagian suara menyanyikan nada dan ritme yang sama persis",
+      "Modulasi ekstrem, karena setiap birama berpindah tangga nada secara acak",
+      "Kontrapung polifonik, karena memadukan dua karakter gerak melodi yang berbeda secara mandiri namun harmonis",
+      "Atonalitas serial, karena menghilangkan seluruh pusat nada dasar dan akor pengiring"
+    ],
+    "ans": 3,
+    "whyRight": "Perbedaan gerak ritmis dan kontur melodi yang saling melengkapi antara sopran dan suara pria/alto merupakan ciri khas teknik kontrapung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_077",
+    "topic": "Seni Musik • Peran Dinamika dalam Dramaturgi Musik",
+    "difficulty": "menengah",
+    "passage": "Sebelum memasuki bagian reffrain yang megah dan penuh semangat, seorang arranger menyisipkan satu birama tanda diam menyeluruh (grand pause) tepat setelah crescendo singkat pada akhir bait.",
+    "q": "Fungsi estetis penyisipan tanda diam (grand pause) tersebut dalam komposisi musik adalah ....",
+    "opts": [
+      "Mengganti tanda birama lagu dari ketukan genap menjadi ketukan ganjil secara permanen",
+      "Memberikan waktu istirahat bagi penonton untuk meninggalkan kursi dan membeli makanan di luar gedung",
+      "Menurunkan ketegangan lagu agar penonton mengira pertunjukan telah selesai sepenuhnya",
+      "Menutupi kesalahan pemain drum yang lupa pola ketukan transisi menuju bagian reffrain",
+      "Menciptakan efek kejutan dan ketegangan antisipatif sehingga ledakan dinamika pada bagian reffrain terasa jauh lebih kuat"
+    ],
+    "ans": 4,
+    "whyRight": "Tanda diam (rest/silence) merupakan elemen musik yang aktif; jeda sejenak sebelum klimaks melipatgandakan dampak emosional masuknya bagian utama.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_078",
+    "topic": "Seni Musik • Manajemen Rundown Pergelaran",
+    "difficulty": "menengah",
+    "passage": "Di tengah jalannya konser musik sekolah, salah satu penampil tunggal mengalami kendala teknis putus senar gitar beberapa menit sebelum gilirannya tampil. Penonton mulai gelisah karena panggung kosong terlalu lama.",
+    "q": "Tindakan koordinatif paling tepat yang harus dilakukan oleh stage manager bersama pembawa acara (MC) adalah ....",
+    "opts": [
+      "Mematikan seluruh lampu gedung dan sistem tata suara selama 30 menit hingga senar baru terpasang",
+      "Menyalahkan panitia perlengkapan melalui pengeras suara di hadapan seluruh tamu undangan",
+      "Menutup tirai panggung dan memulangkan seluruh penonton karena jadwal rundown tidak boleh diubah sedikit pun",
+      "Menukar urutan tampil sementara dengan penampil berikutnya yang sudah siap sambil memberi waktu teknisi mengganti senar dan melakukan tuning di belakang panggung",
+      "Meminta penampil tersebut tetap naik ke panggung dan bernyanyi tanpa gitar meskipun ia belum siap"
+    ],
+    "ans": 3,
+    "whyRight": "Stage manager harus sigap melakukan penyesuaian urutan (re-routing rundown) secara mulus agar alur pertunjukan tetap terjaga tanpa jeda kosong yang mengganggu.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_079",
+    "topic": "Seni Musik • Eksplorasi Harmoni Klaster (Tone Cluster)",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam musik kontemporer untuk piano, komposer menginstruksikan pianis menekan beberapa tuts berdekatan secara bersamaan menggunakan telapak tangan atau lengan bawah untuk menghasilkan blok bunyi padat yang dikenal sebagai ....",
+    "opts": [
+      "Trill ornamen barok",
+      "Arpeggio patah",
+      "Kanon berulang",
+      "Tone cluster (klaster nada)",
+      "Kadens autentik"
+    ],
+    "ans": 3,
+    "whyRight": "Tone cluster (dipopulerkan oleh Henry Cowell) menyusun nada-nada berjarak sekon mayor/minor secara serentak untuk menciptakan efek warna bunyi perkusif dan atmosferik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_080",
+    "topic": "Seni Musik • Fungsi Garis Bas dalam Ansambel",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam susunan aransemen band maupun ansambel vokal-instrumental, instrumen bas memiliki peran jembatan yang sangat vital karena ....",
+    "opts": [
+      "Membatasi jangkauan nada gitar dan keyboard agar hanya bermain di satu akor yang sama",
+      "Menghilangkan kebutuhan akan ketukan tempo sehingga setiap musisi dapat bermain bebas",
+      "Menggantikan fungsi mikrofon vokal dalam menyampaikan syair lagu kepada pendengar",
+      "Menghubungkan fondasi ritmis dari perkusi/drum dengan kerangka progresi akor harmonis dari instrumen pengiring",
+      "Selalu memainkan melodi utama di wilayah nada paling tinggi di atas suara penyanyi sopran"
+    ],
+    "ans": 3,
+    "whyRight": "Bas mengunci ketukan bersama drum (fungsi ritmis) sekaligus menegaskan nada dasar (root) setiap perpindahan akor (fungsi harmonis).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_081",
+    "topic": "Seni Musik • Musik Minimalis Kontemporer",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Aliran musik kontemporer yang ditandai oleh pengulangan pola motif ritmis atau melodis singkat secara terus-menerus dengan perubahan bertahap yang sangat halus dalam durasi panjang (seperti karya Steve Reich dan Philip Glass) disebut ....",
+    "opts": [
+      "Musik mars militer",
+      "Musik dodekafoni acak",
+      "Musik barok polifonik",
+      "Musik minimalis",
+      "Musik romantik heroik"
+    ],
+    "ans": 3,
+    "whyRight": "Musik minimalis membangun efek hipnotis dan transformasi warna bunyi melalui repetisi sel-sel motif sederhana yang bergeser fase secara perlahan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_082",
+    "topic": "Seni Musik • Kriteria Evaluasi Musik Kreasi",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Saat mengevaluasi karya musik kreasi kontemporer karya siswa, aspek 'orisinalitas pengolahan gagasan' dinilai tinggi apabila karya tersebut ....",
+    "opts": [
+      "Menunjukkan ide musikal segar, eksplorasi timbre yang kreatif, dan keunikan struktur, bukan sekadar meniru mentah-mentah lagu populer yang sudah ada",
+      "Menggunakan pakaian seragam paling mewah tanpa memperhatikan ketepatan ritme dan harmoni",
+      "Dimainkan dengan volume pengeras suara paling keras hingga menggetarkan kaca jendela ruangan",
+      "Memiliki durasi penampilan paling lama di antara seluruh kelompok peserta ujian praktik",
+      "Menggunakan alat musik impor paling mahal meskipun susunan akor dan melodinya menyalin persis lagu yang sedang viral"
+    ],
+    "ans": 0,
+    "whyRight": "Orisinalitas dalam musik kreasi diukur dari kebaruan ide penggarapan elemen musikal (melodi, ritme, timbre, dan bentuk), bukan dari mahalnya instrumen.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_083",
+    "topic": "Seni Musik • Artikulasi dalam Penyajian Musik",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Perbedaan antara tanda artikulasi 'legato' dengan 'staccato' pada partitur musik yang memengaruhi karakter penyajian melodi adalah ....",
+    "opts": [
+      "Legato dimainkan dengan tempo sangat cepat, sedangkan staccato dimainkan dengan tempo sangat lambat",
+      "Legato dimainkan dengan memukul badan instrumen, sedangkan staccato dimainkan tanpa menyentuh senar",
+      "Legato hanya berlaku untuk alat musik perkusi kulit, sedangkan staccato khusus untuk penyanyi solo",
+      "Legato berarti menaikkan nada setengah laras, sedangkan staccato berarti menurunkan nada satu oktaf",
+      "Legato dimainkan mengalir bersambung halus antarnada, sedangkan staccato dimainkan pendek-pendek dan terputus tegas"
+    ],
+    "ans": 4,
+    "whyRight": "Artikulasi mengatur cara membunyikan tiap nada: legato menyambungkan nada secara mulus (lyrical), sementara staccato memisahkan nada secara singkat dan tajam.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_084",
+    "topic": "Seni Musik • Persiapan Akustik Ruang Pertunjukan",
+    "difficulty": "menengah",
+    "passage": "Sebuah aula serbaguna berdinding beton polos dan berlantai keramik menimbulkan gema pantulan suara (reverberation) yang terlalu panjang sehingga ucapan penyaji dan detail instrumen terdengar kabur.",
+    "q": "Solusi teknis akustik ruang yang paling efektif untuk mengurangi pantulan gema berlebih tersebut adalah ....",
+    "opts": [
+      "Memasang panel peredam berpori (acoustic foam), tirai kain tebal di dinding samping, serta karpet di area tertentu untuk menyerap gelombang pantul",
+      "Meminta seluruh musisi memainkan instrumen mereka dengan tempo dua kali lebih cepat",
+      "Menambah jumlah speaker monitor yang diarahkan langsung ke permukaan dinding beton polos",
+      "Membuka seluruh kaca jendela yang menghadap ke jalan raya agar suara kendaraan masuk ke ruangan",
+      "Menaikkan frekuensi treble pada mixer hingga batas maksimum agar pantulan suara semakin nyaring"
+    ],
+    "ans": 0,
+    "whyRight": "Permukaan keras memantulkan gelombang bunyi; material lunak dan berpori (tirai kain, karpet, panel akustik) berfungsi sebagai absorber untuk mengendalikan waktu dengung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_085",
+    "topic": "Seni Musik • Harmoni Konsonan dan Disonan",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam komposisi musik kreasi, perpaduan dua atau lebih nada yang terdengar tegang, bergetar keras, dan membutuhkan penyelesaian (resolusi) ke arah akor yang lebih stabil disebut interval atau akor ....",
+    "opts": [
+      "Kadens plagal tenang",
+      "Disonan",
+      "Unisono datar",
+      "Oktaf murni",
+      "Konsonan sempurna"
+    ],
+    "ans": 1,
+    "whyRight": "Ketegangan harmonis (disonansi) yang diselesaikan menuju kestabilan (konsonansi) merupakan penggerak utama alur dramatik dalam harmoni musik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_086",
+    "topic": "Seni Musik • Analisis Komposisi Lintas Laras & Poliritme",
+    "difficulty": "sulit",
+    "passage": "Seorang komposer menciptakan karya berjudul 'Dialog Pesisir' yang mempertemukan ansambel bonang dan saron berlaras slendro dengan kuartet gesek (biola, viola, selo) serta perkusi cajon. Pada bagian tengah karya, gamelan memainkan siklus ketukan 4/4 yang stabil sementara kuartet gesek memainkan motif melodi dalam birama 3/4 secara bersamaan, disertai pertukaran timbre melalui efek pizzicato biola yang meniru petikan siter.",
+    "q": "Analisis musikologis paling tepat yang menjelaskan strategi komposisi karya tersebut adalah ....",
+    "opts": [
+      "Penggunaan teknik pizzicato pada biola bertujuan menurunkan volume suara gesek agar tidak terdengar sama sekali oleh penonton di dalam gedung",
+      "Komposer menerapkan poliritme (3/4 melawan 4/4) dan teknik imitasi timbre lintas budaya (pizzicato gesek menyerupai petikan tradisi) untuk menciptakan dialog setara tanpa meleburkan identitas masing-masing instrumen",
+      "Karya tersebut sepenuhnya merupakan musik klasik Eropa murni karena kehadiran kuartet gesek otomatis menghapus karakter laras slendro gamelan",
+      "Perbedaan birama 3/4 dan 4/4 membuktikan bahwa musik tradisional Indonesia tidak memiliki sistem perhitungan ketukan yang teratur",
+      "Komposer mengalami kegagalan dalam menyamakan ketukan dasar sehingga pemain gamelan dan kuartet gesek berjalan sendiri-sendiri tanpa struktur waktu"
+    ],
+    "ans": 1,
+    "whyRight": "Memadukan dua meter berbeda secara simultan (poliritme/polimeter) serta menjembatani warna bunyi melalui teknik permainan (pizzicato menyerupai petikan) merupakan strategi komposisi kontemporer tingkat lanjut.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_087",
+    "topic": "Seni Musik • Evaluasi Kritik Pertunjukan Musik",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah festival musik kreasi tingkat provinsi, Grup A membawakan aransemen lagu daerah dengan koreografi panggung sangat atraktif dan efek pencahayaan megah, namun progresi akornya terasa kacau dan transisi antarbagian lagu patah-patah. Sementara itu, Grup B tampil dengan tata panggung sederhana tetapi memiliki alur dinamika yang terencana, kejelasan kontrapung vokal-instrumen, dan kesatuan harmoni yang matang.",
+    "q": "Berdasarkan kriteria estetika dan kritik pertunjukan musik, penilaian objektif yang paling tepat terhadap kedua kelompok tersebut adalah ....",
+    "opts": [
+      "Kedua kelompok tidak layak dinilai karena festival musik kreasi hanya boleh diikuti oleh musisi tunggal tanpa iringan vokal maupun instrumen",
+      "Grup B memiliki kualitas musikalitas lebih unggul karena kekuatan utama pertunjukan musik terletak pada koherensi struktur harmonis, penggarapan dinamika, dan kejernihan tekstur bunyi",
+      "Grup A mutlak lebih unggul secara musikal karena pencahayaan panggung dan gerakan tarian dapat menggantikan kesalahan progresi akor dan transisi lagu",
+      "Progresi akor yang kacau pada Grup A merupakan bukti penguasaan teknik atonalitas modern yang jauh melampaui kemampuan Grup B",
+      "Tata panggung yang sederhana pada Grup B menunjukkan kurangnya persiapan teknis dalam memadukan melodi dan ritme lagu"
+    ],
+    "ans": 1,
+    "whyRight": "Dalam kritik pertunjukan musik, elemen visual hanyalah pendukung; kualitas inti tetap diukur dari organisasi bunyi (harmoni, ritme, tekstur, dinamika, dan koherensi bentuk).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_088",
+    "topic": "Seni Musik • Rekayasa Akustik dan Live Looping",
+    "difficulty": "sulit",
+    "passage": "Seorang musisi solo eksperimental menggunakan perangkat live looping di atas panggung untuk merekam lapisan perkusi meja, petikan kecapi, dan vokal harmoni secara real-time. Pada lapisan keempat, bunyi mulai terdengar keruh (muddy) dan terjadi penumpukan frekuensi rendah yang mendengung hebat di ruang pertunjukan.",
+    "q": "Analisis teknis paling tepat mengenai penyebab masalah tersebut beserta solusi musikalnya adalah ....",
+    "opts": [
+      "Masalah dengung terjadi karena musisi memainkan nada-nada di wilayah oktaf tinggi dengan dinamika pianissimo secara terus-menerus",
+      "Musisi harus merekam seluruh lapisan suara pada ruangan terbuka tanpa mikrofon agar tidak terjadi gelombang pantul",
+      "Solusi terbaiknya adalah menaikkan seluruh kontrol bass (low EQ) pada mixer agar bunyi perkusi meja terdengar lebih menggelegar",
+      "Terjadi penumpukan energi pada spektrum frekuensi rendah-menengah (200–500 Hz) akibat rekaman berulang; solusinya adalah membatasi kepadatan ritme tiap lapisan, membagi register nada (rendah-tengah-tinggi), dan menerapkan pemangkasan frekuensi rendah (high-pass filter)",
+      "Perangkat live looping hanya dirancang untuk merekam suara manusia dan tidak mampu memproses getaran akustik yang berasal dari petikan senar kecapi"
+    ],
+    "ans": 3,
+    "whyRight": "Dalam aransemen berlapis (layering), kejernihan bunyi dijaga melalui pemisahan register frekuensi (orchestration) dan filtering agar lapisan-lapisan bunyi tidak saling bertabrakan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_089",
+    "topic": "Seni Musik • Filsafat Bunyi Musik Kontemporer (John Cage)",
+    "difficulty": "sulit",
+    "passage": "Dalam karya kontroversial '4'33\"' karya komposer kontemporer John Cage, pemain piano duduk di depan piano selama empat menit tiga puluh tiga detik tanpa menekan satu pun tuts piano, hanya membuka dan menutup penutup tuts untuk menandai tiga bagian komposisi.",
+    "q": "Gagasan estetika dan filosofis paling mendasar yang ingin dibuktikan oleh komposer melalui karya tersebut adalah ....",
+    "opts": [
+      "Tidak pernah ada keheningan mutlak; suara-suara lingkungan sekitar (napas penonton, derit kursi, angin) adalah bagian sah dari peristiwa musikal yang layak disimak secara sadar",
+      "Pertunjukan musik di gedung konser sebaiknya ditiadakan dan diganti dengan rapat diskusi tanpa suara",
+      "Seorang pianis profesional tidak perlu lagi berlatih membaca partitur maupun menguasai teknik penjarian tangga nada",
+      "Instrumen piano akustik telah kehilangan seluruh fungsi musikalnya sejak ditemukannya alat musik elektronik",
+      "Penonton harus dilarang bernapas atau bergerak sedikit pun selama berada di dalam gedung pertunjukan seni"
+    ],
+    "ans": 0,
+    "whyRight": "Karya 4'33\" mendefinisikan ulang musik sebagai seni mendengarkan secara sadar (attentive listening), di mana bunyi-bunyi lingkungan yang tidak disengaja menjadi materi utama komposisi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_090",
+    "topic": "Seni Musik • Analisis Modulasi dan Ketegangan Dramatik",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah lagu bertema kebangkitan, dua bait pertama dimainkan dalam tangga nada C Mayor dengan tempo moderato. Memasuki bagian klimaks akhir, arranger menaikkan nada dasar secara langsung satu nada penuh ke D Mayor (modulasi naik) sambil mempertebal tekstur orkestrasi dan menambah lapisan vokal latar.",
+    "q": "Dampak psikologis-musikal yang dicapai melalui teknik modulasi naik di bagian akhir komposisi tersebut adalah ....",
+    "opts": [
+      "Mengembalikan suasana lagu ke bagian pengantar awal sehingga struktur komposisi menjadi simetris datar",
+      "Menciptakan dorongan energi psikologis yang terangkat (uplifting) dan mempertegas puncak klimaks emosional lagu menjelang penutup",
+      "Menghilangkan seluruh pusat tonalitas lagu sehingga karya berubah menjadi komposisi atonal tanpa nada dasar",
+      "Menurunkan ketegangan pendengar agar suasana lagu berubah menjadi murung, lamban, dan penuh keraguan",
+      "Menyamarkan ketidaksesuaian nada antara penyanyi utama dengan pemain bas yang salah menyetem senarnya"
+    ],
+    "ans": 1,
+    "whyRight": "Modulasi naik (upward modulation) di bagian klimaks meningkatkan tegangan frekuensi secara kolektif sehingga membangkitkan gelora emosi pendengar.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_091",
+    "topic": "Seni Musik • Peran Musik Kontrapung dalam Film/Teater",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah adegan pertunjukan teater-musik yang menggambarkan kehancuran kota akibat perang, penata musik justru mengiringinya dengan melodi kotak musik anak-anak yang lembut, lambat, dan bernada mayor polos (musik kontrapung).",
+    "q": "Efek dramatik yang terbangun dari penyandingan antara visual kehancuran dengan musik yang lembut dan polos tersebut adalah ....",
+    "opts": [
+      "Menutupi dialog teriakan para aktor di atas panggung agar penonton hanya fokus mendengarkan melodi kotak musik",
+      "Menghilangkan empati penonton terhadap penderitaan tokoh yang kehilangan tempat tinggalnya",
+      "Menunjukkan kesalahan komunikasi antara sutradara teater dengan komposer musik karena salah memutar rekaman lagu",
+      "Menciptakan kontras ironi yang menusuk secara emosional sehingga tragedi kemanusiaan terasa jauh lebih menggugah daripada sekadar memakai musik dentuman keras",
+      "Mengubah suasana adegan perang menjadi komedi ringan yang mengundang tawa penonton di seluruh ruangan"
+    ],
+    "ans": 3,
+    "whyRight": "Musik kontrapung (counterpoint to the visual) menolak ilustrasi klise dan justru memicu ketegangan ironis yang memperdalam refleksi batin penonton.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_092",
+    "topic": "Seni Musik • Manajemen Produksi Konser Lintas Disiplin",
+    "difficulty": "sulit",
+    "passage": "Sebuah produksi konser musik kontemporer menggabungkan 20 pemusik ansambel akustik, 4 pemusik elektronik, proyeksi visual real-time yang merespons frekuensi audio, serta tata cahaya terprogram. Pada saat gladi bersih, terjadi keterlambatan sinkronisasi antara perubahan suasana cahaya dengan pergantian bagian komposisi.",
+    "q": "Prosedur manajemen produksi paling sistematis untuk memastikan akurasi sinkronisasi pada malam pementasan adalah ....",
+    "opts": [
+      "Menyerahkan keputusan perubahan warna lampu sepenuhnya kepada improvisasi bebas operator cahaya tanpa perlu membaca partitur",
+      "Meminta konduktor menghentikan musik setiap kali terjadi pergantian suasana cahaya untuk memberi aba-aba lisan kepada operator",
+      "Menyusun buku panduan teknis (cue sheet) terpadu berbasis nomor birama/kode waktu (timecode) yang dipegang bersama oleh stage manager, operator cahaya, dan operator visual",
+      "Mengganti seluruh komposisi musik kontemporer dengan rekaman musik pemutar otomatis agar waktunya pasti",
+      "Mematikan seluruh proyeksi visual dan lampu panggung agar musisi dapat bermain dalam kegelapan total"
+    ],
+    "ans": 2,
+    "whyRight": "Cue sheet terintegrasi yang memetakan titik masuk (cue in/out) pada partitur atau timecode menjadi standar profesional dalam produksi pertunjukan multimedia.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_093",
+    "topic": "Seni Musik • Eksplorasi Mikrotonal dalam Musik Nusantara",
+    "difficulty": "sulit",
+    "passage": "Sebagian besar musisi yang terbiasa dengan instrumen berlaras diatonis Barat sering menganggap nada-nada pada gamelan tradisional terdengar 'fals' atau tidak tepat.",
+    "q": "Penjelasan ilmiah-musikologis yang paling akurat untuk meluruskan anggapan keliru tersebut adalah ....",
+    "opts": [
+      "Tangga nada diatonis Barat merupakan satu-satunya sistem frekuensi bunyi yang diakui secara universal oleh hukum fisika",
+      "Para empu pembuat gamelan pada masa lalu belum mengenal konsep matematika perbandingan gelombang suara",
+      "Gamelan Nusantara menggunakan sistem penyeteman non-equal temperament (slendro dan pelog) dengan variasi jarak interval (embat) yang khas dan sah secara estetika, bukan penyimpangan dari standar Barat",
+      "Gamelan memang sengaja dibuat sumbang agar tidak dapat dimainkan bersamaan dengan suara nyanyian sinden",
+      "Alat musik tradisional dibuat dari logam berkualitas rendah sehingga nadanya selalu berubah setiap kali dipukul oleh pemain"
+    ],
+    "ans": 2,
+    "whyRight": "Setiap tradisi musik memiliki sistem penalaan (tuning system) sendiri. Embat dalam gamelan merupakan karakter estetika terukur, bukan kesalahan laras.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_094",
+    "topic": "Seni Musik • Aransemen Polifoni Imitatif (Kanon/Fuga)",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah karya paduan suara kontemporer bertema 'Gema Hutan', suara sopran menyanyikan motif melodi singkat pada birama pertama, disusul suara alto menirukan motif yang sama pada jarak interval kuint di bawahnya pada birama kedua, lalu tenor dan bas masuk secara bertahap dengan pola serupa.",
+    "q": "Teknik pengembangan melodi dalam komposisi polifonik yang digunakan pada bagian tersebut adalah ....",
+    "opts": [
+      "Imitasi berantai (kanonik/fugato), yang membangun kesan ruang bergema dan kepadatan tekstur secara bertahap",
+      "Deklamasi ritmis tanpa nada, di mana seluruh penyanyi membaca naskah pidato secara serempak",
+      "Monofoni solo bergantian, di mana hanya satu penyanyi yang bersuara sementara yang lain diam total",
+      "Homofoni akordik paralel, di mana keempat jenis suara bergerak serentak pada ritme yang identik",
+      "Improvisasi bebas tanpa tema, di mana setiap penyanyi menciptakan syair dan nada yang tidak berhubungan"
+    ],
+    "ans": 0,
+    "whyRight": "Imitasi adalah pengulangan motif melodi oleh suara lain secara bersahutan; teknik ini secara efektif melukiskan efek gema (echo) dan pertumbuhan energi musikal.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_095",
+    "topic": "Seni Musik • Evaluasi Aransemen Lagu Daerah",
+    "difficulty": "sulit",
+    "passage": "Seorang siswa mengaransemen lagu daerah bernuansa khidmat dan sakral menjadi versi musik dansa elektronik (EDM) berdurasi cepat dengan lirik yang dipotong-potong menjadi sampel ritmis tanpa memperhatikan makna syair aslinya.",
+    "q": "Kritik etis dan estetis paling tepat terhadap hasil aransemen tersebut adalah ....",
+    "opts": [
+      "Eksplorasi genre modern sah dilakukan, namun pemotongan syair sakral tanpa kepekaan konteks budaya berisiko mereduksi nilai filosofis dan kesantunan terhadap tradisi asal lagu",
+      "Aransemen tersebut sudah sempurna secara etis karena semakin cepat tempo lagu maka semakin dalam makna spiritualnya",
+      "Lirik lagu daerah memang tidak memiliki arti penting sehingga dapat diganti dengan bunyi acak tanpa batas",
+      "Lagu daerah sama sekali tidak boleh diaransemen menggunakan instrumen elektronik apa pun dalam kegiatan pembelajaran seni",
+      "Penggunaan tempo cepat dalam musik modern selalu menghasilkan karya yang lebih bermutu dibandingkan tempo lambat tradisional"
+    ],
+    "ans": 0,
+    "whyRight": "Inovasi aransemen lintas genre menuntut keseimbangan antara kebebasan kreativitas musikal dan penghormatan terhadap integritas makna kultural karya sumber.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_096",
+    "topic": "Seni Musik • Peran Frekuensi dan Masking dalam Mixing",
+    "difficulty": "sulit",
+    "passage": "Dalam proses mixing rekaman ansambel musik, suara gitar akustik ritmis dan piano elektrik dimainkan pada wilayah oktaf tengah yang sama secara terus-menerus sehingga keduanya terdengar bertabrakan dan mengaburkan kejernihan vokal utama.",
+    "q": "Fenomena akustik yang terjadi pada situasi tersebut beserta langkah penyelesaiannya adalah ....",
+    "opts": [
+      "Terjadi 'frequency masking' (penutupan spektrum frekuensi); solusinya adalah mengatur penempatan panorama stereo (panning kiri-kanan) serta memangkas frekuensi yang tumpang tindih dengan equalizer (EQ)",
+      "Terjadi 'hilangnya nada dasar'; solusinya adalah mengganti seluruh partitur piano menjadi ketukan drum tunggal",
+      "Terjadi 'resonansi sub-bass ekstrem'; solusinya adalah menaikkan volume semua instrumen hingga melewati batas merah (clipping)",
+      "Terjadi 'distorsi harmonik total'; solusinya adalah menghapus seluruh trek vokal utama agar piano dan gitar terdengar jelas",
+      "Terjadi 'keterlambatan kecepatan rambat bunyi di udara'; solusinya adalah mempercepat tempo rekaman sebesar lima puluh persen"
+    ],
+    "ans": 0,
+    "whyRight": "Frequency masking terjadi ketika dua instrumen mendominasi rentang frekuensi yang sama secara bersamaan; panning dan subtractive EQ menciptakan ruang bagi tiap instrumen dan vokal.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_097",
+    "topic": "Seni Musik • Musik Elektroakustik (Musique Concrète)",
+    "difficulty": "sulit",
+    "passage": "",
+    "q": "Dalam sejarah musik kontemporer abad ke-20, aliran 'Musique Concrète' yang dipelopori oleh Pierre Schaeffer menciptakan komposisi musik dengan cara ....",
+    "opts": [
+      "Merekam bunyi-bunyi nyata dari lingkungan (suara kereta api, tetesan air, percakapan) ke dalam pita magnetik lalu memanipulasi kecepatan, arah putar, dan potongannya menjadi struktur musik",
+      "Menulis simfoni untuk seratus pemain biola yang wajib memainkan tangga nada mayor klasik di dalam gedung opera",
+      "Melarang penggunaan segala bentuk alat perekam dan pengeras suara dalam setiap pertunjukan musik modern",
+      "Mengubah seluruh lirik lagu rakyat menjadi rumus matematika aljabar tanpa menghasilkan bunyi apa pun",
+      "Menyusun komposisi khusus untuk alat musik tiup logam kerajaan yang dimainkan saat upacara penobatan"
+    ],
+    "ans": 0,
+    "whyRight": "Musique Concrète berangkat dari materi bunyi konkret dunia nyata yang direkam dan diolah di studio sebagai bahan dasar komposisi elektroakustik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_098",
+    "topic": "Seni Musik • Analisis Struktur Bentuk Lagu (Form)",
+    "difficulty": "sulit",
+    "passage": "Sebuah komposisi instrumental modern disusun dengan pola struktur A – B – A' – Coda. Bagian A menghadirkan tema melodi lembut dalam tangga nada minor, bagian B menyajikan tema kontras yang lincah dalam tangga nada mayor, bagian A' mengulang tema awal dengan orkestrasi yang lebih padat dan harmonisasi diperkaya, lalu ditutup dengan Coda.",
+    "q": "Keunggulan dramatik dari penggunaan bentuk tiga bagian bervariasi (ternary form A–B–A') tersebut adalah ....",
+    "opts": [
+      "Membuat pendengar merasa bosan karena tidak ada perubahan karakter melodi maupun tangga nada sejak awal hingga akhir",
+      "Memaksa seluruh pemusik melakukan improvisasi acak tanpa batas waktu pada setiap pergantian bagian",
+      "Memberikan keseimbangan antara kesatuan tema (melalui kembalinya A') dan variasi penyegaran (melalui kontras B) sehingga pendengar merasakan perjalanan musikal yang utuh dan tuntas",
+      "Menghilangkan identitas tema utama sehingga pendengar tidak dapat mengingat melodi pokok komposisi",
+      "Menjadikan bagian Coda sebagai pengantar pembuka sebelum tema A dimainkan untuk pertama kali"
+    ],
+    "ans": 2,
+    "whyRight": "Bentuk A–B–A' memenuhi prinsip estetika 'unity in variety': bagian B memberi kontras menyegarkan, sementara A' menghadirkan kepulangan tematik yang diperkaya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_099",
+    "topic": "Seni Musik • Kepemimpinan Konduktor dalam Musik Kontemporer",
+    "difficulty": "sulit",
+    "passage": "",
+    "q": "Dalam memimpin ansambel musik kontemporer yang memuat bagian-bagian improvisasi terkendali (aleatorik) dan perubahan birama asimetris (seperti 5/8 ke 7/8), peran seorang konduktor melampaui sekadar pemberi ketukan standar karena ia harus ....",
+    "opts": [
+      "Memukulkan tongkat konduktor ke podium dengan keras sepanjang lagu untuk menggantikan peran pemain perkusi",
+      "Menggunakan isyarat gestur tangan dan kontak mata yang sangat spesifik untuk memberi tanda masuk-berhenti tiap seksi instrumen serta mengendalikan kepadatan tekstur bunyi secara real-time",
+      "Menyalakan rekaman metronom melalui pengeras suara utama agar terdengar oleh seluruh penonton di gedung",
+      "Membelakangi seluruh pemain musik dan hanya menghadap ke arah penonton sambil ikut bernyanyi solo",
+      "Menghentikan ansambel di tengah pertunjukan setiap kali terjadi perubahan tanda birama dari 5/8 ke 7/8"
+    ],
+    "ans": 1,
+    "whyRight": "Pada karya bermeter kompleks dan aleatorik, konduktor bertindak sebagai navigator waktu dan arsitek dinamika yang mengoordinasikan masuknya tiap lapis bunyi secara presisi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_100",
+    "topic": "Seni Musik • Evaluasi Dampak Akustik Konser Ruang Terbuka",
+    "difficulty": "sulit",
+    "passage": "Sebuah kelompok ansambel musik akustik (gitar klasik, selo, seruling bambu, dan vokal) dijadwalkan tampil di lapangan terbuka tanpa dinding pantul dan mengalami embusan angin kencang.",
+    "q": "Analisis teknis paling tepat mengenai tantangan akustik lingkungan terbuka tersebut serta langkah antisipasinya adalah ....",
+    "opts": [
+      "Ruang terbuka justru menghasilkan gema pantulan beton yang terlalu panjang sehingga seluruh instrumen harus dimainkan tanpa mikrofon",
+      "Penonton di lapangan terbuka akan mendengar nada-nada musik berubah menjadi satu oktaf lebih tinggi akibat tekanan udara",
+      "Energi gelombang bunyi akustik menyebar bebas tanpa pantulan dinding dan rentan terganggu derau angin; diperlukan sistem penguatan suara (sound reinforcement) dengan mikrofon berpelindung angin (windscreen)",
+      "Alat musik gesek seperti selo tidak dapat bergetar sama sekali apabila dimainkan di luar ruangan tertutup",
+      "Embusan angin kencang akan memperkeras suara petikan gitar akustik hingga tiga kali lipat sehingga volume mixer harus dimatikan"
+    ],
+    "ans": 2,
+    "whyRight": "Tanpa batas dinding pemantul (reverberation), suara instrumen akustik cepat melemah di ruang terbuka, sehingga amplifikasi terkontrol dan windscreen mikrofon mutlak diperlukan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_101",
+    "topic": "Seni Tari • Tahapan Penciptaan Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tahap paling awal dalam proses penciptaan karya tari yang dilakukan melalui penjajakan, pengamatan objek, dan pencarian berbagai kemungkinan gerak baru disebut ....",
+    "opts": [
+      "Publikasi pentas",
+      "Gladi bersih",
+      "Evaluasi akhir",
+      "Komposisi baku",
+      "Eksplorasi"
+    ],
+    "ans": 4,
+    "whyRight": "Eksplorasi merupakan langkah pertama koreografi berupa pengalaman langsung mengamati stimulus (alam, aktivitas manusia, benda) untuk menggali perbendaharaan gerak.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_102",
+    "topic": "Seni Tari • Unsur Utama Seni Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tiga unsur utama yang tidak dapat dipisahkan dalam membentuk wujud gerak tari adalah ....",
+    "opts": [
+      "Kamera, lensa, dan tata cahaya lampu",
+      "Partitur, birama, dan tangga nada",
+      "Naskah, dialog, dan panggung proscenium",
+      "Ruang, waktu, dan tenaga",
+      "Kanvas, kuas, dan pigmen warna"
+    ],
+    "ans": 3,
+    "whyRight": "Setiap gerak tari selalu berlangsung dalam ruang (volume/arah/level), membutuhkan waktu (tempo/durasi/ritme), dan digerakkan oleh tenaga (intensitas/aksen).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_103",
+    "topic": "Seni Tari • Teknik Stilasi Gerak",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Proses pengolahan gerak maknawi sehari-hari dengan cara menghaluskan, memperindah, dan menggayakan bentuknya agar bernilai estetis tinggi dalam tari disebut ....",
+    "opts": [
+      "Distorsi ekstrim",
+      "Stilasi gerak",
+      "Monolog verbal",
+      "Improvisasi acak",
+      "Transkripsi notasi"
+    ],
+    "ans": 1,
+    "whyRight": "Stilasi memperindah dan menghaluskan gerak alamiah atau gerak keseharian sehingga tampil lebih anggun dan artistik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_104",
+    "topic": "Seni Tari • Teknik Distorsi Gerak",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pengolahan gerak tari dengan cara merombak, melebih-lebihkan, atau menyimpangkan bentuk gerak asli untuk melahirkan karakter gerak baru yang ekspresif disebut ....",
+    "opts": [
+      "Duplikasi identik",
+      "Distorsi gerak",
+      "Stilasi halus",
+      "Imitasi pasif",
+      "Konservasi pakem"
+    ],
+    "ans": 1,
+    "whyRight": "Distorsi merombak proporsi, arah, atau tenaga gerak asli untuk mencapai ekspresi dramatik atau simbolis tertentu.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_105",
+    "topic": "Seni Tari • Tari Kreasi Baru Berpolakan Tradisi",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Karya tari yang dikembangkan dari pijakan gerak, iringan, maupun nilai budaya tari daerah setempat yang sudah ada, namun diolah kembali sesuai semangat zaman masa kini disebut ....",
+    "opts": [
+      "Tari klasik istana murni",
+      "Tari ritual sakral tertutup",
+      "Tari balet romantik Eropa",
+      "Tari kreasi baru berpolakan tradisi",
+      "Senam irama massal"
+    ],
+    "ans": 3,
+    "whyRight": "Tari kreasi berpolakan tradisi berpijak pada kekayaan motif gerak tradisi daerah namun mengembangkannya secara kreatif dalam komposisi, dinamika, dan tema.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_106",
+    "topic": "Seni Tari • Level dalam Gerak Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam unsur ruang tari, posisi penari saat melakukan gerak berguling, duduk bersimpuh, atau rebah menyentuh lantai dikategorikan ke dalam level ....",
+    "opts": [
+      "Rendah",
+      "Sedang",
+      "Diagonal atas",
+      "Tinggi",
+      "Melayang vertikal"
+    ],
+    "ans": 0,
+    "whyRight": "Level rendah mencakup gerak-gerak yang dilakukan dekat atau menyentuh permukaan lantai, level sedang sejajar posisi berdiri/jongkok setengah, dan level tinggi meliputi lompatan atau angkatan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_107",
+    "topic": "Seni Tari • Pengertian Pola Lantai",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Garis-garis imajiner di atas lantai pentas yang dilalui oleh seorang penari atau terbentuk oleh formasi kelompok penari selama pertunjukan disebut ....",
+    "opts": [
+      "Tata rias karakter",
+      "Properti tangan",
+      "Iringan internal",
+      "Pola lantai (floor design)",
+      "Sinopsis cerita"
+    ],
+    "ans": 3,
+    "whyRight": "Pola lantai mengatur perpindahan posisi dan komposisi visual penari di panggung (garis lurus, diagonal, zig-zag, melingkar, spiral).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_108",
+    "topic": "Seni Tari • Gladi Bersih Pergelaran Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Latihan gabungan terakhir secara menyeluruh di atas panggung pertunjukan dengan mengenakan kostum, tata rias, iringan musik, dan tata cahaya lengkap sebelum pementasan utama disebut ....",
+    "opts": [
+      "Gladi bersih (dress rehearsal)",
+      "Penyusunan proposal dana",
+      "Evaluasi pasca-pertunjukan",
+      "Casting pemilihan penari",
+      "Tahap eksplorasi awal"
+    ],
+    "ans": 0,
+    "whyRight": "Gladi bersih (dress rehearsal) menyimulasikan kondisi pementasan sesungguhnya untuk menguji kesiapan seluruh elemen artistik dan teknis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_109",
+    "topic": "Seni Tari • Tari Site-Specific",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Karya tari kontemporer yang dirancang secara khusus untuk dipentaskan di lokasi non-teater tertentu—seperti kawasan situs bersejarah, pabrik tua, atau tepi pantai—di mana karakter tempat tersebut menyatu dengan makna tarian disebut ....",
+    "opts": [
+      "Tari tunggal seremonial",
+      "Tari site-specific",
+      "Tari berpasangan standar",
+      "Tari proscenium klasik",
+      "Tari kamar istana"
+    ],
+    "ans": 1,
+    "whyRight": "Tari site-specific menjadikan arsitektur, sejarah, dan atmosfer lokasi pertunjukan sebagai bagian tak terpisahkan dari koreografi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_110",
+    "topic": "Seni Tari • Musik Internal dan Eksternal Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Iringan tari yang bersumber langsung dari anggota tubuh penari sendiri—seperti tepukan tangan, hentakan kaki, petikan jari, atau nyanyian penari—disebut musik ....",
+    "opts": [
+      "Gamelan pengiring",
+      "Orkestra simfoni",
+      "Eksternal rekaman",
+      "Elektronik synthesizer",
+      "Internal"
+    ],
+    "ans": 4,
+    "whyRight": "Musik internal dihasilkan oleh tubuh penari itu sendiri (contoh: Tari Saman dan Tari Kecak), sedangkan musik eksternal berasal dari instrumen atau pemusik di luar penari.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_111",
+    "topic": "Seni Tari • Komposisi Tari Kelompok",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Desain gerak tari kelompok di mana para penari melakukan rangkaian gerak yang sama secara serempak dan bersamaan waktu disebut desain ....",
+    "opts": [
+      "Terpecah (broken)",
+      "Serempak (unison)",
+      "Berurutan (canon)",
+      "Selang-seling (alternate)",
+      "Berlawanan arah (counter)"
+    ],
+    "ans": 1,
+    "whyRight": "Unison menampilkan keseragaman gerak dan waktu secara serentak oleh seluruh penari untuk membangun kesan kekompakan dan kekuatan kolektif.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_112",
+    "topic": "Seni Tari • Fungsi Tata Rias dalam Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Selain memperindah penampilan penari di bawah sorotan lampu panggung, fungsi utama tata rias dalam pertunjukan tari adalah ....",
+    "opts": [
+      "Menentukan kecepatan tempo musik pengiring yang dimainkan oleh pemusik",
+      "Mempertegas garis ekspresi wajah dan membantu membangun karakter tokoh atau tema tarian",
+      "Mengurangi penggunaan energi tenaga penari saat melakukan gerak melompat tinggi",
+      "Menyembunyikan wajah penari agar penonton tidak mengetahui jumlah penari di panggung",
+      "Menggantikan seluruh kebutuhan latihan kelenturan tubuh dan keseimbangan gerak"
+    ],
+    "ans": 1,
+    "whyRight": "Tata rias panggung mempertajam kontur wajah agar tidak tampak pucat terkena lampu sorot sekaligus mentransformasi karakter penari sesuai tema karya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_113",
+    "topic": "Seni Tari • Properti Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Benda atau perlengkapan yang dibawa dan dimainkan langsung oleh penari sebagai bagian integral dari gerak tarian (seperti kipas, selendang, tombak, atau topeng) disebut ....",
+    "opts": [
+      "Tiket masuk penonton",
+      "Tata lampu sorot",
+      "Buku program acara",
+      "Properti tari (dance props)",
+      "Setting latar panggung"
+    ],
+    "ans": 3,
+    "whyRight": "Properti tari menjadi perpanjangan ekspresi gerak penari dan memperkuat identitas tema maupun karakter tarian.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_114",
+    "topic": "Seni Tari • Tahap Improvisasi Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tahap dalam penciptaan tari setelah eksplorasi, di mana koreografer dan penari bergerak secara spontan mengikuti dorongan rasa dan imajinasi tanpa terikat pola baku terlebih dahulu disebut ....",
+    "opts": [
+      "Penjualan tiket",
+      "Penyusunan anggaran",
+      "Notasi laban",
+      "Improvisasi",
+      "Publikasi media"
+    ],
+    "ans": 3,
+    "whyRight": "Improvisasi memberi ruang spontanitas bagi tubuh untuk menemukan alur transisi dan kejutan gerak sebelum diseleksi pada tahap evaluasi dan komposisi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_115",
+    "topic": "Seni Tari • Gerak Maknawi vs Gerak Murni",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Perbedaan mendasar antara gerak maknawi dan gerak murni dalam seni tari adalah ....",
+    "opts": [
+      "Gerak maknawi selalu bertempo sangat cepat, sedangkan gerak murni selalu dilakukan sambil duduk",
+      "Gerak maknawi mengandung arti atau simbol tertentu dari aktivitas/peristiwa, sedangkan gerak murni diolah semata-mata untuk keindahan bentuk tanpa maksud simbolik spesifik",
+      "Gerak maknawi tidak membutuhkan ruang dan waktu, sedangkan gerak murni tidak membutuhkan tenaga",
+      "Gerak maknawi hanya ada pada tari balet Barat, sedangkan gerak murni hanya ada pada tari klasik Jawa",
+      "Gerak maknawi hanya dilakukan oleh penari pria, sedangkan gerak murni khusus untuk penari wanita"
+    ],
+    "ans": 1,
+    "whyRight": "Gerak maknawi memiliki pesan/referensi makna (misalnya gerak menabur benih atau menghalau musuh), sedangkan gerak murni berorientasi pada keindahan plastis gerak itu sendiri.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_116",
+    "topic": "Seni Tari • Dinamika dalam Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Perubahan kualitas gerak tari yang tercipta melalui variasi penggunaan tenaga (kuat-lemah), kecepatan tempo (cepat-lambat), dan pergantian level ruang disebut ....",
+    "opts": [
+      "Tiket pertunjukan",
+      "Kostum tradisi",
+      "Ukuran panggung",
+      "Dinamika tari",
+      "Sinopsis naskah"
+    ],
+    "ans": 3,
+    "whyRight": "Dinamika menjaga pertunjukan tari tetap hidup, tidak monoton, dan mampu menggerakkan emosi penonton.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_117",
+    "topic": "Seni Tari • Pimpinan Produksi Pergelaran Tari",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam kepanitiaan pergelaran tari di sekolah, pihak yang bertanggung jawab mengoordinasikan aspek manajerial non-artistik seperti perizinan tempat, anggaran dana, dan publikasi adalah ....",
+    "opts": [
+      "Penari solis",
+      "Penata iringan musik",
+      "Koreografer utama",
+      "Penata rias karakter",
+      "Pimpinan produksi"
+    ],
+    "ans": 4,
+    "whyRight": "Pimpinan produksi memimpin jalannya organisasi manajerial dan logistik pendukung agar koreografer dan penari dapat fokus berkarya secara artistik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_118",
+    "topic": "Seni Tari • Proses Eksplorasi Tari Kontekstual",
+    "difficulty": "menengah",
+    "passage": "Untuk menciptakan karya tari kreasi baru bertema kehidupan pesisir selatan Kebumen, seorang koreografer mengajak para penarinya mengamati langsung aktivitas nelayan saat menarik jaring, menjaga keseimbangan di atas perahu yang terombang-ambing ombak, hingga memikul keranjang ikan.",
+    "q": "Tahapan proses penciptaan karya tari yang sedang dilakukan oleh koreografer dan para penari tersebut adalah ....",
+    "opts": [
+      "Evaluasi akhir, karena menyeleksi gerakan yang paling mudah dihafal oleh penonton awam",
+      "Eksplorasi, karena menggali rangsang visual dan kinestetik langsung dari objek kehidupan nyata sebelum diolah menjadi motif gerak",
+      "Notasi koreografi, karena menuliskan seluruh hitungan gerak ke dalam simbol grafik",
+      "Gladi bersih, karena sudah memadukan seluruh kostum nelayan dengan tata cahaya panggung",
+      "Manajemen produksi, karena menghitung biaya sewa perahu dan pembelian tiket pertunjukan"
+    ],
+    "ans": 1,
+    "whyRight": "Pengamatan langsung ke lapangan untuk menyerap ritme kerja, berat tubuh, dan karakter gerak objek merupakan tahap eksplorasi yang autentik dalam penciptaan tari.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_119",
+    "topic": "Seni Tari • Distorsi Gerak Tari Lawet untuk Isu Ekologi",
+    "difficulty": "menengah",
+    "passage": "Dalam sebuah koreografi kontemporer, gerak anggun burung walet pada 'Tari Lawet' tradisional dirombak secara tajam: kepakan sayap dibuat patah-patah, tubuh penari merendah terjatuh ke lantai dengan napas tersengal, dan ruang gerak menyempit terkurung sorotan lampu kotak.",
+    "q": "Tujuan artistik penerapan teknik distorsi gerak tersebut terhadap makna karya adalah ....",
+    "opts": [
+      "Mempersingkat durasi pertunjukan tari agar dapat dipentaskan dalam waktu kurang dari satu menit",
+      "Menyampaikan kritik ekologis tentang terancamnya habitat alami burung walet akibat eksploitasi berlebihan dan kerusakan lingkungan goa karang",
+      "Menunjukkan bahwa para penari belum menguasai teknik keseimbangan dan kelenturan gerak Tari Lawet tradisional",
+      "Menghapus seluruh ingatan masyarakat terhadap keberadaan burung walet sebagai ikon daerah Kebumen",
+      "Mengubah Tari Lawet menjadi tarian komedi hiburan untuk menyambut tamu wisata di pantai"
+    ],
+    "ans": 1,
+    "whyRight": "Distorsi gerak (kepakan patah-patah dan jatuh menyempit) mentransformasikan simbol keanggunan alam menjadi ekspresi luka dan krisis lingkungan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_120",
+    "topic": "Seni Tari • Efek Kontras Dinamika Ruang-Waktu-Tenaga",
+    "difficulty": "menengah",
+    "passage": "Pada bagian pertengahan sebuah karya tari kontemporer, lima penari bergerak sangat lambat pada level rendah dengan tenaga tertahan selama 30 detik dalam keheningan, lalu secara tiba-tiba meledak melakukan lompatan tinggi serempak ke arah depan dengan teriakan vokal tajam.",
+    "q": "Dampak dramatik yang tercipta dari pengolahan unsur ruang, waktu, dan tenaga tersebut adalah ....",
+    "opts": [
+      "Membangun ketegangan dramatik melalui kontras dinamika yang ekstrem sehingga mengejutkan dan menggugah emosi penonton",
+      "Membuat alur pertunjukan terasa datar dan membosankan karena tidak ada perpindahan posisi",
+      "Menunjukkan bahwa gerakan melompat tinggi tidak memerlukan tenaga maupun pengaturan napas",
+      "Menyamarkan ketidaksiapan penari yang lupa urutan pola lantai berikutnya di atas panggung",
+      "Menggantikan fungsi tata rias dan busana agar penari tidak perlu mengenakan kostum panggung"
+    ],
+    "ans": 0,
+    "whyRight": "Perubahan kontras dari lambat-rendah-tertahan menuju cepat-tinggi-eksplosif menciptakan aksen dramatik yang sangat kuat dalam koreografi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_121",
+    "topic": "Seni Tari • Fungsi Dramatik Perubahan Pola Lantai",
+    "difficulty": "menengah",
+    "passage": "Dalam koreografi bertema 'Rekonsiliasi', pada awal tarian para penari terbagi menjadi dua kelompok yang bergerak berlawanan arah membentuk garis diagonal terpisah dan saling membelakangi. Menjelang akhir karya, kedua kelompok perlahan melebur membentuk satu pola lantai lingkaran konsentris yang berputar bersama.",
+    "q": "Makna simbolis yang dikomunikasikan melalui perubahan pola lantai tersebut adalah ....",
+    "opts": [
+      "Perpisahan abadi antaranggota kelompok yang memilih berjalan menuju arah yang bertentangan",
+      "Pengurangan jumlah penari secara bertahap hingga tidak ada satu pun yang tersisa di atas panggung",
+      "Transformasi sosial dari kondisi keterbelahan dan konflik menuju persatuan, kesetaraan, dan keharmonisan kolektif",
+      "Keterbatasan ukuran panggung sekolah yang memaksa seluruh penari berdiri berdesakan di titik tengah",
+      "Penolakan terhadap seluruh bentuk kerja sama kelompok dalam menyelesaikan persoalan bersama"
+    ],
+    "ans": 2,
+    "whyRight": "Pola lantai memiliki bahasa simbolis ruang: garis terpisah melambangkan jarak/konflik, sedangkan lingkaran terpusat melambangkan keutuhan, siklus bersama, dan harmoni.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_122",
+    "topic": "Seni Tari • Analisis Tari Site-Specific di Pabrik Genteng Sokka",
+    "difficulty": "menengah",
+    "passage": "Sebuah kelompok tari kontemporer mementaskan karya bertema 'Tanah dan Keringat' langsung di dalam bangunan tua bekas pabrik genteng Sokka yang berarsitektur bata merah tinggi, dengan memanfaatkan tungku pembakaran lama dan tumpukan genteng sebagai bagian dari ruang gerak penari.",
+    "q": "Keunggulan utama pementasan tari site-specific tersebut dibandingkan jika dipentaskan di panggung gedung tertutup biasa adalah ....",
+    "opts": [
+      "Karya tari tersebut menjadi mustahil untuk diapresiasi oleh masyarakat sekitar karena lokasinya tidak berada di gedung mewah",
+      "Panitia terbebas sepenuhnya dari tanggung jawab menjaga keselamatan penari dan mengatur jalur aman penonton",
+      "Penari tidak perlu lagi berlatih olah tubuh maupun menghafal rangkaian gerak karena lokasi pementasan sudah menarik",
+      "Suara musik iringan dapat diputar dengan volume tak terbatas tanpa memperhatikan gema bangunan bata",
+      "Memori historis, tekstur material, dan atmosfer autentik lokasi bersejarah langsung memperkuat makna dramaturgi karya tanpa perlu dekorasi tiruan"
+    ],
+    "ans": 4,
+    "whyRight": "Pada tari site-specific, situs sejarah (seperti pabrik genteng Sokka) bertindak sebagai 'mitra dramaturgi' yang menghadirkan aura historis dan tekstur ruang nyata.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_123",
+    "topic": "Seni Tari • Penerapan Musik Kontrapung dalam Tari",
+    "difficulty": "menengah",
+    "passage": "Sebuah tarian menampilkan gerakan tubuh penari yang cepat, gelisah, dan penuh hentakan tajam menggambarkan tekanan batin manusia modern. Namun, koreografer memilih mengiringinya dengan alunan musik vokal lullaby (ninabobo) yang sangat lambat dan tenang.",
+    "q": "Tujuan estetis penggunaan musik iringan yang berlawanan karakter (kontrapung) dengan gerak tari tersebut adalah ....",
+    "opts": [
+      "Memperdalam ketegangan psikologis melalui kontras ironis antara kegelisahan batin di dalam diri dengan ketenangan semu di luar",
+      "Menutupi kesalahan hitungan penari yang tidak mampu menyelaraskan gerak dengan ketukan musik",
+      "Mengubah tema tarian menjadi kisah pengantar tidur yang damai dan bebas dari konflik batin",
+      "Menghemat biaya produksi musik karena hanya menggunakan satu rekaman lagu sederhana",
+      "Memperlambat gerakan penari secara paksa agar mengikuti tempo lagu ninabobo yang sangat lambat"
+    ],
+    "ans": 0,
+    "whyRight": "Musik kontrapung menolak keselarasan ilustrasi klise dan justru memicu lapisan makna baru melalui benturan emosi antara gerak dan bunyi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_124",
+    "topic": "Seni Tari • Perancangan Tata Rias dan Busana Simbolis",
+    "difficulty": "menengah",
+    "passage": "Untuk membawakan tarian bertema 'Krisis Air Bersih', penata artistik merancang kostum berbahan kain perca berwarna cokelat tanah retak dengan juntaian plastik bening di bagian lengan, serta tata rias wajah pucat bergaris retakan tipis.",
+    "q": "Pertimbangan utama dalam perancangan tata rias dan busana kontemporer tersebut adalah ....",
+    "opts": [
+      "Menjadikan rias dan busana sebagai media simbolis yang mengomunikasikan pesan tema karya sekaligus mendukung keleluasaan gerak penari",
+      "Menyamakan penampilan seluruh penari dengan kostum seragam olahraga sekolah sehari-hari",
+      "Menampilkan kemewahan bahan sutra mahal agar penari terlihat seperti bangsawan kerajaan klasik",
+      "Membatasi ruang gerak tangan dan kaki penari sehingga penari hanya dapat berdiri diam di tempat",
+      "Mengalihkan perhatian penonton dari gerak tari agar hanya mengamati merek kain yang dipakai"
+    ],
+    "ans": 0,
+    "whyRight": "Rias dan busana tari kontemporer tidak hanya bersifat dekoratif, melainkan berfungsi sebagai tanda visual yang mempertegas konsep dan tetap ergonomis bagi tubuh penari.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_125",
+    "topic": "Seni Tari • Evaluasi Kelemahan Struktur Dramatik Tari",
+    "difficulty": "menengah",
+    "passage": "Sebuah karya tari kelompok berdurasi 8 menit memiliki rangkaian gerakan yang sangat lincah sejak detik pertama hingga menit terakhir. Namun, penonton merasa lelah secara visual dan tidak merasakan puncak emosi tertentu.",
+    "q": "Berdasarkan prinsip komposisi koreografi, kelemahan utama struktur dramatik karya tari tersebut adalah ....",
+    "opts": [
+      "Durasi pertunjukan tari kelompok yang terlalu singkat karena idealnya sebuah tarian berlangsung minimal dua jam",
+      "Ketidakhadiran pembawa acara di atas panggung untuk menjelaskan setiap gerakan penari secara lisan",
+      "Tidak terbangunnya alur dramatik (pengenalan, pengembangan, klimaks, dan penyelesaian) serta minimnya variasi dinamika ruang-waktu-tenaga",
+      "Terlalu banyaknya jeda diam total sehingga penari lebih sering berdiri mematung daripada bergerak",
+      "Penggunaan pola lantai lingkaran yang membuat seluruh penari selalu menghadap ke belakang panggung"
+    ],
+    "ans": 2,
+    "whyRight": "Koreografi yang bergerak pada intensitas tinggi terus-menerus tanpa kontur pembangunan klimaks dan jeda dinamika akan terasa monoton dan melelahkan secara visual.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_126",
+    "topic": "Seni Tari • Abstraksi Energi Tari Ebeg ke Tari Modern",
+    "difficulty": "menengah",
+    "passage": "Seorang koreografer muda mengkaji kesenian tradisional 'Tari Ebeg' (kuda kepang) khas Banyumas-Kebumen. Alih-alih menampilkan properti kuda kepang secara harfiah, ia menyerap esensi energi hentakan kaki yang membumi, putaran trance yang intens, dan ritme perkusi kendang ke dalam koreografi tari modern berbusana minimalis.",
+    "q": "Pendekatan penciptaan karya tari yang dilakukan oleh koreografer tersebut adalah ....",
+    "opts": [
+      "Abstraksi esensi energi dan karakter gerak tradisi ke dalam bahasa tubuh kontemporer tanpa terikat pada simbol harfiah",
+      "Dokumentasi antropologis yang merekam urutan upacara tradisional tanpa melakukan perubahan gerak",
+      "Penghapusan seluruh unsur gerak tradisi Jawa dan menggantinya dengan teknik tari balet klasik Prancis",
+      "Reproduksi murni tarian tradisional untuk kepentingan upacara ritual penyembuhan masyarakat desa",
+      "Parodi komedi yang bertujuan merendahkan nilai-nilai spiritual kesenian rakyat daerah"
+    ],
+    "ans": 0,
+    "whyRight": "Abstraksi tradisi mengambil 'roh' atau kualitas energi kinestetik kesenian tradisional dan menerjemahkannya ke dalam bentuk visual modern yang baru.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_127",
+    "topic": "Seni Tari • Desain Canon dalam Koreografi Kelompok",
+    "difficulty": "menengah",
+    "passage": "Pada salah satu adegan tari kelompok berjumlah enam orang yang berjajar diagonal, penari pertama memulai gerakan mengayun tangan pada hitungan ke-1, disusul penari kedua pada hitungan ke-2, penari ketiga pada hitungan ke-3, dan seterusnya hingga membentuk efek visual seperti gelombang ombak berantai.",
+    "q": "Desain komposisi kelompok yang diterapkan pada adegan tersebut adalah ....",
+    "opts": [
+      "Desain berurutan (canon)",
+      "Desain serempak (unison)",
+      "Desain acak tanpa hitungan",
+      "Desain tunggal terisolasi",
+      "Desain simetris statis"
+    ],
+    "ans": 0,
+    "whyRight": "Canon menyusun kemunculan motif gerak yang sama secara susul-menyusul berdasarkan selisih hitungan waktu untuk menghasilkan efek gelombang visual.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_128",
+    "topic": "Seni Tari • Fokus (Focus) dalam Komposisi Tari",
+    "difficulty": "menengah",
+    "passage": "Dalam komposisi tari kelompok berjumlah tujuh penari, enam penari melakukan gerak lembut berulang di latar belakang dengan level rendah, sementara satu penari solis melakukan gerak tajam berintensitas tinggi di pusat sorotan cahaya depan.",
+    "q": "Prinsip estetika komposisi tari yang diterapkan koreografer pada adegan tersebut adalah ....",
+    "opts": [
+      "Keseimbangan simetris datar di mana seluruh penari memiliki bobot visual yang sama persis",
+      "Penekanan atau pusat perhatian (focus/emphasis) melalui kontras level, jumlah penari, dan kualitas tenaga",
+      "Penghapusan latar belakang panggung sehingga enam penari lainnya tidak dianggap bagian dari karya",
+      "Pengulangan motif tanpa batas agar durasi pertunjukan dapat diperpanjang sesuai keinginan",
+      "Keseragaman mutlak (monotoni) agar mata penonton tidak dapat membedakan peran setiap penari"
+    ],
+    "ans": 1,
+    "whyRight": "Focus mengarahkan mata penonton pada titik dramatik utama dengan menciptakan kontras yang jelas antara subjek utama dan kelompok pendukung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_129",
+    "topic": "Seni Tari • Hubungan Pernapasan dan Tenaga Gerak",
+    "difficulty": "menengah",
+    "passage": "Seorang penari profesional selalu menyelaraskan tarikan dan embusan napasnya dengan setiap aksen gerakan—menarik napas saat mengumpulkan energi sebelum melompat dan mengembuskannya saat mendarat atau melepaskan dorongan tangan.",
+    "q": "Fungsi utama pengaturan pernapasan dalam teknik gerak tari tersebut adalah ....",
+    "opts": [
+      "Mengurangi volume ruang gerak tangan dan kaki di atas panggung",
+      "Menjaga efisiensi tenaga, stabilitas keseimbangan pusat tubuh (core), serta menghadirkan kualitas aliran gerak yang organik dan hidup",
+      "Menggantikan seluruh kebutuhan iringan alat musik perkusi karena suara napas terdengar hingga barisan belakang",
+      "Mempercepat detak jantung penari agar segera kelelahan sebelum bagian klimaks tarian dimulai",
+      "Membuat gerakan penari tampak kaku dan terputus-putus seperti robot mekanis"
+    ],
+    "ans": 1,
+    "whyRight": "Pernapasan adalah motor penggerak internal dalam tari; napas yang terkelola mencegah ketegangan otot berlebih dan memberi jiwa pada setiap frasa gerak.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_130",
+    "topic": "Seni Tari • Peran Sinopsis dalam Program Pergelaran",
+    "difficulty": "menengah",
+    "passage": "Pada buku program atau pamflet digital pergelaran tari kontemporer, koreografer mencantumkan sinopsis singkat mengenai latar belakang gagasan karya sebelum pertunjukan dimulai.",
+    "q": "Manfaat utama penyajian sinopsis karya tari tersebut bagi penonton adalah ....",
+    "opts": [
+      "Memberikan pintu masuk pemahaman konseptual sehingga penonton lebih mudah menangkap simbol-simbol gerak abstrak yang disajikan",
+      "Menjelaskan secara rinci harga seluruh kostum dan honorarium tim tata cahaya",
+      "Menggantikan seluruh pementasan tari di atas panggung sehingga penonton cukup membaca teks tanpa melihat penari",
+      "Memaksa penari untuk mengucapkan seluruh isi sinopsis dengan suara lantang sambil menari",
+      "Membatasi kebebasan penonton dalam merasakan emosi selama menyaksikan pertunjukan tari"
+    ],
+    "ans": 0,
+    "whyRight": "Karena bahasa gerak tari kontemporer sering bersifat simbolis dan non-literal, sinopsis berfungsi sebagai jembatan komunikasi awal antara koreografer dan apresiator.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_131",
+    "topic": "Seni Tari • Evaluasi Keselamatan Panggung pada Gladi Bersih",
+    "difficulty": "menengah",
+    "passage": "Saat gladi bersih pergelaran tari di aula sekolah, koreografer menemukan bahwa lantai panggung terlalu licin akibat lapisan pernis baru sehingga dua penari hampir terpeleset saat melakukan gerak berputar cepat.",
+    "q": "Langkah korektif paling tepat dan profesional yang harus segera dilakukan sebelum pementasan utama adalah ....",
+    "opts": [
+      "Meminta seluruh penari mengenakan sepatu hak tinggi berbahan plastik keras agar dapat meluncur lebih cepat",
+      "Membatalkan seluruh pergelaran tari dan mengembalikan biaya produksi kepada pihak sekolah",
+      "Melapisi permukaan lantai dengan karpet tari khusus (marley floor) atau membersihkan residu licin serta menyesuaikan alas kaki/teknik pijakan penari",
+      "Menghapus seluruh adegan berputar dan melompat 10 menit sebelum penonton masuk ke dalam ruangan",
+      "Tetap membiarkan lantai licin apa adanya karena penari yang jatuh di atas panggung akan menambah kesan dramatis"
+    ],
+    "ans": 2,
+    "whyRight": "Keselamatan fisik penari (K3 panggung) adalah prioritas utama dalam gladi bersih; penanganan permukaan lantai dan pengujian pijakan wajib diselesaikan sebelum pertunjukan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_132",
+    "topic": "Seni Tari • Rangsang Kinestetik dalam Penciptaan Tari",
+    "difficulty": "menengah",
+    "passage": "Seorang koreografer memulai proses penciptaan karya dengan merasakan sensasi tarikan elastis karet gelang, pantulan bola basket, dan ayunan bandul jam, lalu menerjemahkan kualitas fisik tersebut ke dalam gerakan tubuhnya.",
+    "q": "Jenis rangsang awal penciptaan tari yang digunakan oleh koreografer tersebut adalah rangsang ....",
+    "opts": [
+      "Gagasan ideologis",
+      "Literer puisi",
+      "Rias wajah",
+      "Kinestetik",
+      "Auditif vokal"
+    ],
+    "ans": 3,
+    "whyRight": "Rangsang kinestetik berangkat dari kesadaran sensasi gerak fisik (tarikan, ayunan, tekanan, pantulan) sebagai sumber inspirasi motif tari.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_133",
+    "topic": "Seni Tari • Komposisi Tari Tunggal vs Kelompok",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Tantangan artistik utama yang dihadapi seorang penari tunggal (solis) dibandingkan dengan penari dalam komposisi kelompok besar di atas panggung yang luas adalah ....",
+    "opts": [
+      "Penari tunggal harus memiliki penguasaan proyeksi energi ruang, ketahanan stamina, dan kekuatan ekspresi personal penuh untuk mengisi panggung sendirian",
+      "Penari tunggal tidak perlu menghafal urutan gerak maupun memperhatikan ketepatan irama musik pengiring",
+      "Penari tunggal dilarang berpindah tempat dari titik tengah panggung selama seluruh durasi pertunjukan",
+      "Penari tunggal tidak memerlukan tata cahaya maupun perancangan kostum yang mendukung karakter karya",
+      "Penari tunggal selalu mendapatkan durasi waktu tampil lebih lama dibandingkan pergelaran sendratari kolosal"
+    ],
+    "ans": 0,
+    "whyRight": "Tanpa dukungan formasi penari lain, solis memikul beban penuh untuk menghidupkan seluruh ruang panggung melalui karisma gerak dan kendali energi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_134",
+    "topic": "Seni Tari • Adaptasi Tari ke Format Video (Dance Film)",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam perkembangan seni tari kontemporer, karya 'screendance' atau 'dance film' berbeda dari sekadar rekaman dokumentasi panggung karena ....",
+    "opts": [
+      "Seluruh unsur ruang, waktu, dan tenaga dihapuskan melalui proses pemotongan gambar acak",
+      "Kamera hanya diletakkan diam pada satu tripod di barisan penonton paling belakang tanpa perubahan sudut pandang",
+      "Penari dilarang bergerak dan hanya menampilkan foto-foto diam dengan iringan narasi berita",
+      "Sudut pengambilan kamera, pergerakan lensa, dan teknik penyuntingan (editing) dirancang menyatu sebagai bagian dari koreografi itu sendiri",
+      "Video tari hanya boleh direkam di dalam studio gedung teater proscenium dengan tirai merah"
+    ],
+    "ans": 3,
+    "whyRight": "Pada screendance, kamera menjadi 'penari kedua'—pembingkaian gambar (framing), ritme cut, dan perspektif lensa ikut membentuk pengalaman koreografis.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_135",
+    "topic": "Seni Tari • Keseimbangan Simetris vs Asimetris Tari",
+    "difficulty": "menengah",
+    "passage": "Dalam koreografi tari kontemporer, koreografer menempatkan empat penari berkelompok rapat di sudut kiri depan dengan level rendah, sementara satu penari berdiri tegak di sudut kanan belakang dengan rentangan tangan lebar dan sorotan lampu terang.",
+    "q": "Prinsip penataan ruang panggung yang berhasil diwujudkan melalui formasi tersebut adalah ....",
+    "opts": [
+      "Pengabaian total terhadap dimensi kedalaman panggung (depan-belakang)",
+      "Keseimbangan simetris cermin yang membagi sisi kiri dan kanan panggung dengan jumlah penari yang sama persis",
+      "Keseimbangan asimetris yang dinamis, di mana kekuatan posisi ruang dan cahaya pada satu penari mengimbangi kepadatan empat penari lainnya",
+      "Pengosongan titik fokus sehingga penonton kebingungan menentukan arah pandangan di atas panggung",
+      "Penumpukan seluruh penari pada satu garis lurus horizontal di bibir panggung depan"
+    ],
+    "ans": 2,
+    "whyRight": "Keseimbangan asimetris dalam ruang tari mempertemukan kepadatan kelompok dengan kekuatan isolasi ruang/cahaya untuk menciptakan ketegangan visual yang memikat.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_136",
+    "topic": "Seni Tari • Evaluasi Koreografi Kontemporer Lintas Tradisi",
+    "difficulty": "sulit",
+    "passage": "Sebuah karya tari kontemporer berjudul 'Jejak Karst' menggabungkan gerak dasar tayuban pesisir dengan gerak akrobatik kontemporer dan iringan musik elektronik industrial. Pada bagian pembuka, penari mengenakan kebaya tradisional lengkap, namun di tengah pertunjukan melepaskan atribut tradisi tersebut dan bergerak bebas dengan kostum netral di antara tumpukan batu kapur.",
+    "q": "Interpretasi dramaturgis paling mendalam mengenai tindakan simbolis melepaskan atribut kostum tradisi di tengah pertunjukan tersebut adalah ....",
+    "opts": [
+      "Proses pembebasan diri dari beban ekspektasi formal menuju pencarian jati diri manusia yang jujur dan menyatu kembali dengan alam asal-usulnya",
+      "Penolakan total koreografer terhadap seluruh nilai kearifan lokal yang pernah hidup di masyarakat pesisir",
+      "Upaya menghemat waktu pergantian kostum di belakang panggung karena panitia tidak menyediakan ruang rias",
+      "Ketidakmampuan penari dalam menjaga kerapian busana sehingga kostum terlepas secara tidak sengaja akibat gerakan akrobatik",
+      "Bukti bahwa gerakan akrobatik kontemporer tidak pernah bisa dipadukan dengan iringan musik elektronik"
+    ],
+    "ans": 0,
+    "whyRight": "Dalam dramaturgi tari kontemporer, transformasi kostum di atas panggung (costume shedding) merupakan tindakan simbolis yang menandai pergeseran identitas, pelepasan peran sosial, dan keterbukaan eksistensial.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_137",
+    "topic": "Seni Tari • Analisis Ketegangan Ruang dan Waktu",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah adegan puncak karya tari berdurasi 12 menit, delapan penari berlari memutar membentuk lingkaran besar dengan kecepatan penuh hingga napas mereka terdengar jelas melalui mikrofon panggung. Tiba-tiba, musik berhenti total dan tujuh penari membeku (freeze) dalam pose jatuh asimetris, sementara satu penari di tengah bergerak super-lambat (slow motion) mengangkat kedua tangannya selama 45 detik.",
+    "q": "Analisis koreografis paling tepat mengenai strategi penggarapan waktu dan tenaga pada adegan tersebut adalah ....",
+    "opts": [
+      "Ketujuh penari yang membeku kehilangan fungsi artistiknya karena tidak lagi melakukan perpindahan pola lantai",
+      "Suara napas terengah-engah yang tertangkap mikrofon merupakan kesalahan teknis penata suara yang lupa mematikan saluran audio",
+      "Para penari mengalami kelelahan fisik ekstrem akibat berlari memutar sehingga terpaksa berhenti bergerak di tengah lagu sambil menunggu musik diputar kembali",
+      "Kontras ekstrem antara kecepatan kolektif yang meledak dengan keheningan beku dan gerak super-lambat menciptakan distorsi persepsi waktu (time dilation) yang memusatkan seluruh empati penonton pada tokoh tunggal",
+      "Penggunaan gerak super-lambat bertujuan memperpanjang durasi pertunjukan agar memenuhi syarat minimal waktu ujian praktik sekolah"
+    ],
+    "ans": 3,
+    "whyRight": "Kontras dinamis antara ledakan energi kolektif dan kesunyian gerak super-lambat memperluas pengalaman psikologis waktu bagi penonton serta mempertajam fokus dramatik.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_138",
+    "topic": "Seni Tari • Kritik Tari Objektif vs Subjektif",
+    "difficulty": "sulit",
+    "passage": "Dua orang penonton menyaksikan pementasan tari kontemporer bertema 'Migrasi Urban'. Penonton pertama menilai karya tersebut 'buruk karena tidak memiliki alur cerita dongeng yang jelas dan gerakannya tidak seragam seperti tarian penyambutan tamu'. Penonton kedua membedah bagaimana koreografer menggunakan pola lantai zig-zag yang saling bertabrakan dan tempo musik yang makin cepat untuk merepresentasikan kecemasan perantau di kota besar.",
+    "q": "Perbedaan mendasar pendekatan apresiasi dan kritik antara penonton pertama dan penonton kedua terletak pada ....",
+    "opts": [
+      "Penonton kedua mengabaikan aspek gerak tubuh dan hanya menilai pertunjukan berdasarkan kepopuleran nama koreografernya",
+      "Penonton pertama menggunakan teori kritik ilmiah akademis modern, sedangkan penonton kedua hanya mengandalkan tebakan emosional tanpa dasar",
+      "Penonton pertama memiliki kepekaan estetis lebih tinggi karena tarian yang baik wajib selalu menampilkan gerakan seragam dari awal hingga akhir",
+      "Kedua penonton sama-sama keliru karena karya tari kontemporer bertema sosial tidak boleh dianalisis dari pola lantai maupun iringan musiknya",
+      "Penonton pertama terjebak pada standar selera subjektif yang sempit dan mengharapkan bentuk konvensional, sedangkan penonton kedua melakukan pembacaan formal dan simbolis sesuai intensi karya kontemporer"
+    ],
+    "ans": 4,
+    "whyRight": "Kritik tari yang konstruktif menilai karya berdasarkan kerangka konseptual dan bahasa ekspresif yang dibangun karya itu sendiri, bukan memaksakan konvensi genre lain.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_139",
+    "topic": "Seni Tari • Manajemen Produksi Pergelaran Tari Kolaboratif",
+    "difficulty": "sulit",
+    "passage": "Sebuah sekolah merencanakan pergelaran tari akhir tahun yang melibatkan 45 penari dari tiga kelompok berbeda, pemusik pengiring langsung, dan tim multimedia. Dua minggu sebelum hari pementasan, terjadi konflik jadwal penggunaan aula latihan antara kelompok tari dan kelompok musik, serta keterlambatan penyelesaian kostum utama.",
+    "q": "Langkah manajerial paling strategis yang harus diambil oleh Pimpinan Produksi bersama Stage Manager adalah ....",
+    "opts": [
+      "Menyusun matriks jadwal latihan terintegrasi (jadwal terpisah di ruang kelas untuk pemantapan gerak/musik dan jadwal gabungan terukur di aula) sekaligus menetapkan tenggat pengepasan kostum sebelum gladi kotor",
+      "Membubarkan panitia produksi dan menyerahkan seluruh urusan jadwal, kostum, dan tata panggung kepada para penari",
+      "Menghapus seluruh iringan musik langsung dan menggantinya dengan rekaman acak dari internet tanpa persetujuan koreografer",
+      "Menunda pembelian bahan kostum hingga pagi hari menjelang pementasan agar ukuran tubuh penari tidak berubah",
+      "Menggabungkan seluruh 45 penari dan pemusik di aula setiap hari tanpa jadwal sehingga masing-masing kelompok berebut ruang latihan"
+    ],
+    "ans": 0,
+    "whyRight": "Manajemen produksi seni pertunjukan bertumpu pada penjadwalan terstruktur (time-blocking) dan pengendalian linimasa artistik-logistik agar seluruh elemen siap menyatu saat gladi kotor dan bersih.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_140",
+    "topic": "Seni Tari • Eksplorasi Tubuh sebagai Arsip Budaya",
+    "difficulty": "sulit",
+    "passage": "Dalam wacana koreografi kontemporer Indonesia, tubuh penari sering dipandang bukan sekadar alat teknis untuk membentuk garis-garis indah, melainkan sebagai 'arsip hidup' yang menyimpan memori gerak ritual, kebiasaan kerja agraris, hingga gestur keseharian masyarakat.",
+    "q": "Implikasi metodologis dari pandangan 'tubuh sebagai arsip' dalam proses penciptaan karya tari baru adalah ....",
+    "opts": [
+      "Latihan teknik kelenturan dan kekuatan otot dianggap tidak lagi diperlukan dalam proses pendidikan seni tari",
+      "Koreografer menggali memori kinestetik dan sejarah gestur lokal yang melekat pada tubuh penari untuk diolah secara kritis menjadi bahasa gerak baru yang autentik",
+      "Penari diwajibkan meniru persis seluruh gerakan tarian asing dari video daring tanpa mempertimbangkan latar belakang budaya dirinya sendiri",
+      "Karya tari hanya boleh diciptakan oleh penari yang berusia di atas enam puluh tahun",
+      "Seluruh karya tari baru harus menggunakan naskah pidato tertulis untuk menjelaskan silsilah keluarga setiap penari"
+    ],
+    "ans": 1,
+    "whyRight": "Konsep tubuh sebagai arsip mendorong penciptaan koreografi yang berakar pada pengalaman tubuh dan memori kultural penari, bukan sekadar imitasi bentuk luar.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_141",
+    "topic": "Seni Tari • Hubungan Ruang Negatif (Negative Space) dalam Koreografi",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah koreografi kuartet, keempat penari tidak pernah saling bersentuhan secara fisik, namun jarak di antara tubuh mereka terus menyempit dan melebar secara terukur sehingga membentuk ketegangan tarik-menarik ruang yang terasa nyata oleh penonton.",
+    "q": "Konsep komposisi visual-kinestetik yang dioptimalkan oleh koreografer pada adegan tersebut adalah ....",
+    "opts": [
+      "Penerapan desain serempak datar di mana keempat penari berdiri berimpitan di sudut belakang panggung",
+      "Pengalihan perhatian penonton dari formasi penari menuju proyeksi teks di dinding latar",
+      "Penggunaan properti tali tambang untuk mengikat keempat penari agar jarak mereka tidak pernah berubah",
+      "Penghapusan seluruh unsur ruang pribadi penari melalui kontak fisik akrobatik yang terus-menerus",
+      "Pengolahan ruang negatif (negative space) atau ruang antara antartubuh sebagai medan energi dramatik yang aktif"
+    ],
+    "ans": 4,
+    "whyRight": "Dalam koreografi, ruang kosong di antara tubuh para penari (negative space) bukan kekosongan pasif, melainkan ruang bermuatan tegangan hubungan antarindividu.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_142",
+    "topic": "Seni Tari • Evaluasi Pemanfaatan Cahaya Samping (Side Lighting)",
+    "difficulty": "sulit",
+    "passage": "Dalam pementasan tari kontemporer, penata cahaya lebih banyak menggunakan lampu sorot dari arah samping panggung setinggi bahu/pinggang penari (boom/side lighting) dibandingkan lampu depan datar (front lighting).",
+    "q": "Alasan artistik dan teknis utama pemilihan pencahayaan dari arah samping dalam pertunjukan tari adalah ....",
+    "opts": [
+      "Membuat wajah dan tubuh penari tampak datar dua dimensi menyatu dengan tirai latar belakang panggung",
+      "Menghilangkan seluruh bayangan tubuh penari di atas lantai pentas sehingga gerakan terlihat melayang",
+      "Memahat kontur otot dan lekuk tiga dimensi tubuh penari yang bergerak serta memisahkan figur penari dari latar belakang tanpa menyilaukan mata penari saat menghadap depan",
+      "Mengurangi biaya penyewaan perlengkapan listrik karena lampu samping tidak memerlukan kabel daya",
+      "Menyilaukan pandangan penonton di barisan depan agar tidak dapat melihat kesalahan pola lantai penari"
+    ],
+    "ans": 2,
+    "whyRight": "Side lighting adalah standar emas pencahayaan tari karena menonjolkan plastisitas bentuk tubuh bergerak (sculpting the body) sekaligus menjaga kenyamanan penglihatan penari.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_143",
+    "topic": "Seni Tari • Tari Participatory & Pemberdayaan Komunitas",
+    "difficulty": "sulit",
+    "passage": "Seorang koreografer bekerja selama tiga bulan bersama para buruh tani dan ibu rumah tangga di sebuah desa untuk menyusun karya tari berbasis gestur kerja keseharian mereka, yang kemudian dipentaskan di balai desa bersama warga sebagai penari sekaligus penonton.",
+    "q": "Nilai sosial-artistik utama yang membedakan praktik 'koreografi berbasis komunitas' tersebut dari pertunjukan tari komersial konvensional adalah ....",
+    "opts": [
+      "Proses penciptaan menempatkan warga sebagai subjek kreatif yang merayakan martabat pengalaman hidup mereka sendiri, bukan sekadar objek tontonan hiburan pasif",
+      "Karya tari tersebut bertujuan menggantikan seluruh pekerjaan pertanian warga desa menjadi kelompok penari keliling profesional",
+      "Kualitas estetika gerak diabaikan sepenuhnya karena warga tidak diperbolehkan menjalani proses latihan terlebih dahulu",
+      "Seluruh gerakan tarian dirancang menggunakan teknik akrobatik berbahaya yang hanya dapat dilakukan oleh atlet profesional",
+      "Pertunjukan tersebut melarang kehadiran masyarakat desa dan hanya mengundang kritikus seni dari luar negeri"
+    ],
+    "ans": 0,
+    "whyRight": "Community dance memberdayakan warga non-penari untuk mengekspresikan narasi sosial mereka melalui bahasa tubuh yang akrab dengan keseharian mereka.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_144",
+    "topic": "Seni Tari • Dinamika Kontras Musik Internal & Eksternal",
+    "difficulty": "sulit",
+    "passage": "Pada bagian pembuka sebuah tarian kelompok, 12 penari menciptakan ritme kompleks hanya melalui hentakan tumit, tepukan dada, dan desisan napas (musik internal) dalam keheningan instrumen. Memasuki bagian puncak, orkestra gamelan elektronik masuk secara serempak menyatu dengan ketukan tubuh para penari.",
+    "q": "Efek struktural dan emosional yang dicapai dari peralihan musik internal menuju musik eksternal tersebut adalah ....",
+    "opts": [
+      "Memaksa penari berhenti bergerak total begitu orkestra gamelan elektronik mulai dimainkan",
+      "Mengurangi keterlibatan emosional penonton karena perubahan warna bunyi terlalu drastis",
+      "Menghilangkan ketepatan tempo tarian karena suara hentakan kaki tidak memiliki keteraturan hitungan",
+      "Menunjukkan bahwa pemusik pengiring terlambat datang ke gedung pertunjukan sehingga penari terpaksa bertepuk tangan",
+      "Membangun keintiman organik yang bertumpu pada kesadaran ritmik tubuh manusia terlebih dahulu sebelum diperluas menjadi kemegahan lanskap bunyi kolektif"
+    ],
+    "ans": 4,
+    "whyRight": "Transisi dari bunyi tubuh intim (internal) menuju amplifikasi instrumen (eksternal) menciptakan eskalasi energi yang sangat efektif dari mikro ke makro.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_145",
+    "topic": "Seni Tari • Analisis Koreografi Postmodern (Pedestrian Movement)",
+    "difficulty": "sulit",
+    "passage": "Dalam gerakan tari postmodern yang dipelopori oleh Judson Dance Theater pada tahun 1960-an, para koreografer sering memasukkan gerakan keseharian biasa (pedestrian movement)—seperti berjalan santai, duduk, berlari kecil, atau membawa kursi—tanpa diberi embel-embel stilasi maupun dramatisasi emosional.",
+    "q": "Gagasan pembaharuan estetika tari yang diperjuangkan melalui penggunaan gerakan keseharian (pedestrian movement) tersebut adalah ....",
+    "opts": [
+      "Melarang penggunaan iringan musik, tata cahaya, maupun ruang panggung dalam setiap pergelaran tari modern",
+      "Membuktikan bahwa penari tidak memerlukan kesadaran ruang, waktu, maupun berat tubuh saat tampil",
+      "Mengembalikan seni tari pada aturan ketat tarian istana kerajaan Eropa abad ke-17",
+      "Menghapus seluruh lembaga pendidikan seni tari karena semua orang sudah bisa berjalan dan duduk sejak kecil",
+      "Mendemokratisasi seni tari dengan membuktikan bahwa setiap gerak tubuh manusia yang jujur dan fungsional memiliki nilai estetis tanpa harus selalu terikat virtuositas akrobatik"
+    ],
+    "ans": 4,
+    "whyRight": "Tari postmodern menantang elitisme teknik virtuosik dengan mengangkat keindahan alami dari fisikalitas keseharian manusia (pedestrian movement).",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_146",
+    "topic": "Seni Tari • Penanganan Cedera & Kesiapan Fisik Penari",
+    "difficulty": "sulit",
+    "passage": "Menjelang pementasan karya tari dengan intensitas gerak level rendah dan lompatan tinggi yang padat, beberapa penari langsung melakukan latihan lompatan penuh tanpa melalui tahapan pemanasan (warm-up) dan pendinginan (cool-down).",
+    "q": "Risiko fisiologis dan artistik paling serius yang dapat terjadi akibat pengabaian prosedur pemanasan dan pendinginan tersebut adalah ....",
+    "opts": [
+      "Mempercepat proses hafalan pola lantai karena otot tubuh bekerja dalam kondisi dingin dan tegang",
+      "Meningkatnya risiko cedera otot dan sendi (kram, keseleo) serta menurunnya kelenturan dan kontrol presisi gerak penari di atas panggung",
+      "Mengubah karakter tarian dari bertempo cepat menjadi tarian ritual bertempo sangat lambat",
+      "Membuat gerakan penari menjadi terlalu lentur dan melayang sehingga melampaui batas ketinggian panggung",
+      "Menghilangkan kebutuhan akan konsumsi air mineral dan asupan nutrisi selama masa latihan produksi"
+    ],
+    "ans": 1,
+    "whyRight": "Warm-up meningkatkan aliran darah ke otot dan pelumasan sendi untuk mencegah cedera, sedangkan cool-down membantu pemulihan otot pasca-latihan intensif.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_147",
+    "topic": "Seni Tari • Semiotika Properti dalam Tari Kontemporer",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah tarian tunggal bertema 'Beban Warisan', penari terus-menerus menggendong sebatang kayu jati tua yang berat sepanjang pertunjukan; sesekali kayu tersebut dijadikan jembatan untuk dipijak, lalu menjadi penghalang yang menghimpit langkahnya.",
+    "q": "Fungsi artistik properti kayu jati tua dalam koreografi tersebut adalah ....",
+    "opts": [
+      "Simbol kemewahan ekonomi daerah penghasil kayu jati untuk tujuan promosi perdagangan mebel",
+      "Sekadar alat bantu penyeimbang tubuh agar penari tidak terjatuh saat berdiri dengan satu kaki",
+      "Pengganti fungsi iringan musik gamelan karena kayu tersebut dipukul terus-menerus sepanjang tarian",
+      "Bertransformasi menjadi metafora visual yang dinamis dan multi-makna—sekaligus menjadi penopang identitas sekaligus beban sejarah yang membatasi gerak",
+      "Dekorasi latar belakang statis yang diletakkan di sudut panggung tanpa pernah disentuh penari"
+    ],
+    "ans": 3,
+    "whyRight": "Dalam koreografi kontemporer, properti tidak bersifat statis melainkan menjadi mitra dialog fisik yang maknanya terus berubah melalui cara penari memperlakukannya.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_148",
+    "topic": "Seni Tari • Evaluasi Keseimbangan Musik dan Gerak",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah ujian penciptaan tari, kelompok peserta menggunakan rekaman lagu pop terkenal dengan lirik vokal yang sangat dominan. Akibatnya, seluruh gerakan penari hanya menirukan secara harfiah kata demi kata yang diucapkan penyanyi dalam lirik lagu tersebut.",
+    "q": "Kritik koreografis paling tepat terhadap kelemahan penggarapan karya tari tersebut adalah ....",
+    "opts": [
+      "Penari seharusnya berdiri diam mematung dan ikut menyanyikan seluruh lirik lagu tanpa melakukan gerak tubuh",
+      "Penggunaan lagu pop bervokal mutlak dilarang dalam seluruh kegiatan pembelajaran seni tari di tingkat SMA/SMK",
+      "Koreografi terjebak pada ilustrasi harfiah (mickey-mousing) yang mematikan otonomi bahasa gerak simbolis dan membuat tarian sekadar menjadi pelengkap lirik lagu",
+      "Koreografi tersebut sudah mencapai tingkat artistik tertinggi karena setiap kata dalam lagu berhasil diterjemahkan secara literal",
+      "Kesalahan utama terletak pada durasi lagu pop yang terlalu pendek untuk digunakan dalam pergelaran tari"
+    ],
+    "ans": 2,
+    "whyRight": "Gerak tari yang hanya meniru literal kata per kata lirik (pantomim ilustratif berlebih) kehilangan kekuatan puitis dan abstraksi bahasa tubuh.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_149",
+    "topic": "Seni Tari • Kolaborasi Koreografer dan Penata Artistik",
+    "difficulty": "sulit",
+    "passage": "Sebuah produksi tari kontemporer ingin menghadirkan ilusi perubahan musim dari kemarau kering menuju hujan deras di atas panggung teater tanpa merusak perangkat elektronik tata suara.",
+    "q": "Solusi kolaboratif antara koreografer, penata cahaya, dan penata artistik yang paling aman sekaligus efektif secara estetis adalah ....",
+    "opts": [
+      "Menyemprotkan air bertekanan tinggi menggunakan selang pemadam kebakaran langsung ke arah speaker dan lampu panggung",
+      "Meminta penari menceritakan cuaca hujan secara lisan kepada penonton selama sepuluh menit",
+      "Menggunakan proyeksi efek cahaya partikel hujan (gobo/video mapping), suara gemuruh hujan spasial, serta perubahan warna kostum dan ritme gerak penari yang merespons suasana tersebut",
+      "Menampilkan tulisan besar berbunyi 'SEKARANG MUSIM HUJAN' di tengah panggung tanpa ada perubahan gerak maupun cahaya",
+      "Membongkar atap gedung pertunjukan agar air hujan alami masuk membasahi seluruh kabel listrik panggung"
+    ],
+    "ans": 2,
+    "whyRight": "Sinergi cahaya gobo/proyeksi, desain suara atmosferik, dan kualitas gerak tubuh mampu membangun ilusi lingkungan yang meyakinkan sekaligus aman bagi teknis panggung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_150",
+    "topic": "Seni Tari • Dokumentasi dan Pengarsipan Karya Tari",
+    "difficulty": "sulit",
+    "passage": "Berbeda dengan lukisan atau patung yang berwujud benda fisik permanen, karya seni tari bersifat 'ephemeral' (sesaat/hadir hanya pada momen pementasan). Oleh karena itu, dokumentasi karya tari menjadi sangat krusial bagi pelestarian dan kajian akademis.",
+    "q": "Langkah dokumentasi komprehensif yang paling ideal dilakukan setelah selesainya suatu produksi pergelaran tari adalah ....",
+    "opts": [
+      "Mengarsipkan rekaman video multi-sudut (wide shot untuk pola lantai dan medium shot untuk detail ekspresi), notasi/catatan koreografi, partitur musik, serta buku program kuratorial",
+      "Menghapus seluruh rekaman latihan dan pementasan agar karya tersebut tidak pernah dapat dipelajari oleh generasi berikutnya",
+      "Mencatat jumlah kursi penonton yang kosong tanpa mendokumentasikan konsep maupun struktur gerak karya",
+      "Hanya menyimpan foto selfie para penari di ruang ganti tanpa merekam jalannya pertunjukan di atas panggung",
+      "Menyimpan kostum pementasan di gudang lembap tanpa disertai catatan sinopsis maupun kredit tim kreatif"
+    ],
+    "ans": 0,
+    "whyRight": "Kombinasi rekaman wide-shot (merekam komposisi ruang/pola lantai) dan detail ekspresi, disertai catatan koreografis serta musik, menjaga keutuhan arsip karya seni pertunjukan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_151",
+    "topic": "Seni Teater • Teknik Pemeranan Stanislavski",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Teknik akting dalam metode pemeranan realis Constantin Stanislavski di mana seorang aktor menggali pengalaman emosional pribadinya di masa lalu untuk menghidupkan perasaan tokoh secara jujur di atas panggung disebut ....",
+    "opts": [
+      "Ingatan emosi (emotion memory)",
+      "Slapstick komedi fisik",
+      "Blocking diagonal",
+      "Improvisasi vokal acak",
+      "Anakronisme historis"
+    ],
+    "ans": 0,
+    "whyRight": "Emotion memory (ingatan emosi) membantu aktor menghubungkan pengalaman batin pribadinya dengan situasi emosional tokoh yang diperankan.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_152",
+    "topic": "Seni Teater • Struktur Dramatik Gustav Freytag",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Bagian dalam struktur alur dramatik piramida Gustav Freytag yang ditandai dengan mulai munculnya pertentangan, ketegangan antartokoh, dan kerumitan masalah menuju puncak konflik disebut ....",
+    "opts": [
+      "Komplikasi / penggawatan (rising action)",
+      "Epilog penutup cerita",
+      "Eksposisi / pemaparan awal",
+      "Prolog pengantar panggung",
+      "Resolusi / penyelesaian akhir"
+    ],
+    "ans": 0,
+    "whyRight": "Rising action (komplikasi) mengembangkan benih konflik dari eksposisi menjadi rangkaian ketegangan yang menanjak menuju klimaks.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_153",
+    "topic": "Seni Teater • Olah Vokal Aktor",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Kemampuan aktor melontarkan suara dengan artikulasi yang jelas dan volume yang bertenaga hingga menjangkau penonton di barisan paling belakang tanpa harus berteriak yang merusak pita suara disebut ....",
+    "opts": [
+      "Monolog batin berbisik",
+      "Skenografi latar",
+      "Tata rias korektif",
+      "Casting karakter",
+      "Proyeksi suara (vocal projection)"
+    ],
+    "ans": 4,
+    "whyRight": "Proyeksi suara bertumpu pada dukungan pernapasan diafragma, resonansi rongga tubuh, dan kejelasan artikulasi.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_154",
+    "topic": "Seni Teater • Tahap Reading dalam Penyutradaraan",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tahap latihan awal setelah pembagian peran (casting), di mana sutradara bersama seluruh aktor duduk bersama membaca dan membedah naskah untuk menyamakan tafsir cerita serta karakter tokoh disebut ....",
+    "opts": [
+      "Reading (bedah naskah)",
+      "Penjualan tiket masuk",
+      "Gladi bersih kostum",
+      "Setting tata lampu",
+      "Evaluasi pasca-pentas"
+    ],
+    "ans": 0,
+    "whyRight": "Tahap reading membangun kesatuan visi interpretasi naskah, subteks dialog, dan relasi antartokoh sebelum memasuki latihan gerak di panggung.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_155",
+    "topic": "Seni Teater • Pengertian Blocking Panggung",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Pengaturan posisi berdiri, duduk, dan perpindahan gerak setiap aktor di atas panggung yang dirancang oleh sutradara agar komposisi visual seimbang dan tidak saling menutupi disebut ....",
+    "opts": [
+      "Blocking",
+      "Apropriasi",
+      "Sinopsis",
+      "Artikulasi",
+      "Prolog"
+    ],
+    "ans": 0,
+    "whyRight": "Blocking mengatur lalu lintas dan kedudukan fisik pemain di ruang pentas untuk memperjelas hubungan dramatik dan estetika visual.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_156",
+    "topic": "Seni Teater • Teater Absurd",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Aliran teater modern yang muncul pasca-Perang Dunia II dengan ciri panggung minimalis, dialog yang melingkar atau terputus-putus, serta menggambarkan krisis makna dan keterasingan eksistensi manusia disebut ....",
+    "opts": [
+      "Drama Sejarah Kolosal",
+      "Teater Absurd",
+      "Opera Romantik Italia",
+      "Teater Realis Konvensional",
+      "Teater Bangsawan Klasik"
+    ],
+    "ans": 1,
+    "whyRight": "Teater Absurd (seperti karya Samuel Beckett dan Eugène Ionesco) menolak logika alur konvensional untuk mencerminkan absurditas kondisi manusia modern.",
+    "wrongDiag": {}
+  },
+  {
+    "id": "SB_157",
+    "topic": "Seni Teater • Teater Interaktif / Teater Forum",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Konsep teater interaktif yang digagas oleh Augusto Boal, di mana penonton tidak sekadar menonton secara pasif melainkan diajak naik ke panggung untuk menggantikan tokoh dan menguji solusi atas konflik sosial yang ditampilkan disebut ....",
+    "opts": [
+      "Pantomim Bisu Tunggal",
+      "Teater Boneka Bayangan",
       "Teater Monolog Tertutup",
-      "Teater Opera Klasik",
-      "Teater Wayang Wong Keraton",
-      "Teater Forum (Forum Theatre)"
+      "Teater Forum (Theater of the Oppressed)",
+      "Opera Simfoni Klasik"
     ],
-    "kunci": 4,
-    "pembahasan": "Teater Forum (bagian dari Theatre of the Oppressed karya Augusto Boal) mengubah penonton menjadi 'spect-actor' yang aktif berintervensi mengubah jalannya konflik di panggung."
+    "ans": 3,
+    "whyRight": "Teater Forum mengubah penonton menjadi 'spect-actor' (penonton sekaligus aktor) yang aktif mencari alternatif penyelesaian masalah sosial.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-155",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Tahapan Penyutradaraan",
-    "soal": "Tahap awal latihan setelah pemilihan pemeran (casting) di mana sutradara bersama seluruh aktor duduk bersama membaca naskah secara utuh untuk membedah karakter, latar cerita, dan penekanan dialog disebut ....",
-    "opsi": [
-      "strike (pembongkaran panggung)",
-      "dress rehearsal (gladi bersih)",
-      "reading (bedah naskah)",
-      "running through (latihan utuh)",
-      "blocking (penataan gerak)"
+    "id": "SB_158",
+    "topic": "Seni Teater • Pemecahan Dinding Keempat",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Teknik penyutradaraan dan pemeranan ketika seorang aktor secara sadar menatap dan berbicara langsung kepada penonton seolah-olah sekat imajiner antara panggung dan ruang penonton ditiadakan disebut ....",
+    "opts": [
+      "Method acting tertutup",
+      "Illusion of the first time",
+      "Upstaging pemain lain",
+      "Breaking the fourth wall (memecahkan dinding keempat)",
+      "Backstage management"
     ],
-    "kunci": 2,
-    "pembahasan": "Tahapan penyutradaraan dimulai dari bedah naskah/casting, reading (pembacaan & analisis dialog), blocking (pengaturan posisi/perpindahan di panggung), running, hingga gladi bersih."
+    "ans": 3,
+    "whyRight": "Breaking the fourth wall meruntuhkan batas ilusi panggung realis untuk mengajak penonton terlibat langsung secara kritis maupun emosional.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-156",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Pemecahan Dinding Keempat (Breaking the Fourth Wall)",
-    "soal": "Dalam pementasan teater, ketika seorang aktor tiba-tiba menoleh langsung ke arah kursi penonton dan mengajak penonton berdialog atau mengomentari jalannya adegan, teknik dramaturgi tersebut dikenal sebagai ....",
-    "opsi": [
-      "membangun ilusi realisme tertutup",
-      "memecahkan dinding keempat (breaking the fourth wall)",
-      "improvisasi kesalahan lupa dialog",
-      "penghapusan konflik utama naskah",
-      "teknik akting metode bawah sadar"
+    "id": "SB_159",
+    "topic": "Seni Teater • Skenografi / Tata Panggung",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Bidang kerja artistik dalam seni teater yang merancang keseluruhan visual ruang panggung, dekorasi latar, arsitektur set, serta properti untuk membangun atmosfer dunia cerita disebut ....",
+    "opts": [
+      "Skenografi (tata panggung)",
+      "Koreografi tari",
+      "Vokalisasi paduan suara",
+      "Dramaturgi naskah",
+      "Akuntansi produksi"
     ],
-    "kunci": 1,
-    "pembahasan": "'Dinding keempat' adalah sekat imajiner antara dunia panggung dan penonton; menyapa atau berinteraksi langsung dengan audiens disebut breaking the fourth wall."
+    "ans": 0,
+    "whyRight": "Skenografi menciptakan lingkungan visual dan keruangan yang mendukung jalannya peristiwa dramatik di atas pentas.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-157",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Teknik Proyeksi Vokal Aktor",
-    "soal": "Agar suara dialog seorang aktor di atas panggung dapat terdengar lantang, bulat, bertenaga, dan jelas hingga barisan kursi paling belakang tanpa membuat tenggorokan cepat serak, teknik pernapasan yang harus digunakan adalah ....",
-    "opsi": [
-      "berbisik dengan intonasi datar",
-      "pernapasan bahu cepat",
-      "pernapasan diafragma (perut)",
-      "pernapasan dada dangkal",
-      "berteriak menggunakan pita suara tenggorokan"
+    "id": "SB_160",
+    "topic": "Seni Teater • Kesalahan Anakronisme",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Munculnya benda atau atribut yang tidak sesuai dengan latar zaman cerita dalam sebuah pementasan drama sejarah—misalnya tokoh prajurit kerajaan abad ke-15 tampak mengenakan jam tangan digital modern—disebut kesalahan ....",
+    "opts": [
+      "Proyeksi vokal",
+      "Katarsis",
+      "Anakronisme",
+      "Antagonisme",
+      "Improvisasi"
     ],
-    "kunci": 2,
-    "pembahasan": "Pernapasan diafragma memberikan dukungan tekanan udara yang stabil dan kuat untuk proyeksi suara panggung tanpa membebani pita suara."
+    "ans": 2,
+    "whyRight": "Anakronisme adalah ketidaksesuaian kronologis antara unsur visual/properti/bahasa pementasan dengan periode sejarah latar cerita.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-158",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Struktur Dramatik Gustav Freytag",
-    "soal": "Bagian awal dalam struktur dramatik piramida Gustav Freytag yang berfungsi memperkenalkan tokoh-tokoh utama, latar tempat, suasana, dan situasi awal sebelum konflik mulai memanas disebut ....",
-    "opsi": [
-      "katastrofe (akhir tragis)",
-      "komplikasi (kerumitan konflik)",
-      "klimaks (puncak ketegangan)",
-      "eksposisi (pemaparan awal)",
-      "resolusi (penyelesaian)"
+    "id": "SB_161",
+    "topic": "Seni Teater • Pimpinan Produksi vs Sutradara",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Perbedaan pembagian wewenang yang paling mendasar antara Pimpinan Produksi dan Sutradara dalam sebuah pementasan teater adalah ....",
+    "opts": [
+      "Pimpinan Produksi melatih intonasi dialog aktor, sedangkan Sutradara menjual tiket dan menyewa gedung pertunjukan",
+      "Pimpinan Produksi mengelola aspek manajerial, anggaran, dan publikasi, sedangkan Sutradara bertanggung jawab penuh atas konsep artistik dan latihan pemeranan",
+      "Pimpinan Produksi hanya bekerja setelah pertunjukan selesai, sedangkan Sutradara hanya bekerja saat pembukaan acara",
+      "Pimpinan Produksi menentukan gerakan blocking aktor, sedangkan Sutradara menghitung pajak penyelenggaraan acara",
+      "Pimpinan Produksi menulis seluruh naskah drama, sedangkan Sutradara bertugas membersihkan ruang ganti pemain"
     ],
-    "kunci": 3,
-    "pembahasan": "Struktur dramatik Freytag terdiri atas: eksposisi (pengenalan), rising action/komplikasi (konflik menanjak), klimaks (puncak), falling action (peleraian), dan resolusi/denouement (penyelesaian)."
+    "ans": 1,
+    "whyRight": "Pemisahan tegas antara jalur manajerial-finansial (Pimpinan Produksi) dan jalur kreatif-artistik (Sutradara) menjaga efektivitas produksi teater.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-159",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Properti Panggung (Handprop vs Stageprop)",
-    "soal": "Dalam tata artistik dan skenografi teater, benda-benda yang dipegang dan dimainkan langsung oleh aktor selama berakting—seperti surat, kacamata, tongkat jalan, atau cangkir teh—dikategorikan sebagai ....",
-    "opsi": [
-      "backdrop (layar latar)",
-      "stageprop (perabot panggung)",
-      "rigging (sistem katrol atas)",
-      "cyclorama (dinding langit panggung)",
-      "handprop (properti tangan aktor)"
+    "id": "SB_162",
+    "topic": "Seni Teater • Jenis Panggung Proscenium",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Bentuk panggung teater konvensional yang dilengkapi bingkai lengkung (proscenium arch) dan tirai pembatas sehingga penonton hanya menyaksikan pertunjukan dari satu arah depan layaknya melihat gambar dalam bingkai disebut panggung ....",
+    "opts": [
+      "Thrust menjorok tiga sisi",
+      "Terbuka lapangan bebas",
+      "Proscenium",
+      "Arena melingkar penuh",
+      "Keliling arak-arakan"
     ],
-    "kunci": 4,
-    "pembahasan": "Handprop adalah perlengkapan kecil yang dibawa atau dimanipulasi langsung oleh aktor, sedangkan stageprop adalah perabot besar penata latar seperti meja, lemari, dan sofa."
+    "ans": 2,
+    "whyRight": "Panggung proscenium memisahkan ruang penonton dan ruang aktor secara tegas melalui bingkai proscenium dan dinding keempat imajiner.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-160",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Fungsi Tata Cahaya Teater",
-    "soal": "Penggunaan lampu sorot fokus tunggal (spotlight) yang menyoroti seorang tokoh di tengah panggung yang gelap gulita saat menyampaikan monolog batin bertujuan untuk ....",
-    "opsi": [
-      "menghemat penggunaan listrik dengan mematikan pendingin ruangan gedung",
-      "memperlihatkan seluruh kru panggung yang sedang mengganti dekorasi di belakang",
-      "mengisolasi tokoh dari lingkungan sekitarnya dan memusatkan perhatian penonton pada gejolak psikologisnya",
-      "menghilangkan bayangan wajah aktor sehingga tampak datar tanpa ekspresi",
-      "menerangi seluruh isi gedung agar penonton mudah membaca buku panduan acara"
+    "id": "SB_163",
+    "topic": "Seni Teater • Tokoh Protagonis dan Antagonis",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Dalam struktur penokohan drama, tokoh utama yang menggerakkan tujuan cerita serta berhadapan langsung dengan kekuatan penghalang utama disebut tokoh ....",
+    "opts": [
+      "Narator luar",
+      "Protagonis",
+      "Stage crew",
+      "Prompter naskah",
+      "Figuran latar"
     ],
-    "kunci": 2,
-    "pembahasan": "Spotlight tunggal dalam ruang gelap menciptakan isolasi visual dan atmosfer introspektif yang memusatkan emosi penonton sepenuhnya pada tokoh tersebut."
+    "ans": 1,
+    "whyRight": "Protagonis adalah pusat penggerak alur cerita yang berkonflik dengan antagonis (kekuatan penghambat utama).",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-161",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Blocking Panggung",
-    "soal": "Pengaturan posisi berdiri, duduk, serta arah perpindahan langkah para aktor di atas panggung yang dirancang sutradara agar tercipta komposisi visual yang estetis dan tidak saling menutupi disebut ....",
-    "opsi": [
-      "blocking",
-      "audisi",
-      "improvisasi",
-      "artikulasi",
-      "monolog"
+    "id": "SB_164",
+    "topic": "Seni Teater • Pernapasan Diafragma dalam Akting",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Jenis teknik pernapasan yang paling dianjurkan bagi aktor teater untuk menopang ketahanan vokal, kestabilan volume, dan pengucapan kalimat panjang di atas panggung adalah pernapasan ....",
+    "opts": [
+      "Diafragma",
+      "Bahu terangkat cepat",
+      "Mulut terbuka pendek",
+      "Dada atas dangkal",
+      "Tenggorokan tegang"
     ],
-    "kunci": 0,
-    "pembahasan": "Blocking adalah desain penempatan dan pergerakan aktor di ruang pentas yang mendukung kejelasan cerita serta keindahan komposisi visual."
+    "ans": 0,
+    "whyRight": "Pernapasan diafragma memaksimalkan kapasitas paru-paru bagian bawah dan memberi kontrol tekanan udara yang stabil tanpa menegangkan otot leher dan pita suara.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-162",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Anakronisme dalam Tata Artistik",
-    "soal": "Sebuah pementasan drama sejarah berlatar kerajaan Nusantara abad ke-14 secara tidak sengaja menampilkan seorang prajurit yang mengenakan jam tangan digital modern di pergelangan tangannya. Kesalahan ketidaksesuaian periode zaman dalam tata artistik tersebut disebut ....",
-    "opsi": [
-      "solilokui",
-      "katharsis",
-      "anakronisme",
-      "foreshadowing",
-      "prolog"
+    "id": "SB_165",
+    "topic": "Seni Teater • Fungsi Tata Rias Karakter Teater",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Tata rias yang bertujuan mengubah penampilan fisik aktor agar menyerupai usia, ras, atau ciri fisik tokoh yang berbeda jauh dari wajah asli aktor (misalnya aktor remaja memerankan kakek berusia 70 tahun) disebut tata rias ....",
+    "opts": [
+      "Karakter",
+      "Komersial iklan",
+      "Natural polos",
+      "Fantasi abstrak",
+      "Korektif sehari-hari"
     ],
-    "kunci": 2,
-    "pembahasan": "Anakronisme adalah ketidaksesuaian kronologis antara objek, kostum, atau bahasa dengan latar waktu sejarah yang digambarkan dalam karya."
+    "ans": 0,
+    "whyRight": "Tata rias karakter memodifikasi struktur bayangan dan garis wajah aktor untuk menciptakan identitas visual tokoh sesuai tuntutan naskah.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-163",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Manajemen Produksi Teater",
-    "soal": "Dalam struktur tim produksi pementasan teater, pihak yang bertanggung jawab mencari pendanaan, menyusun anggaran, mengurus perizinan gedung, serta memasarkan pertunjukan kepada publik adalah ....",
-    "opsi": [
-      "penata rias dan rambut",
-      "sutradara artistik",
-      "pimpinan produksi (produser)",
-      "aktor pemeran utama",
-      "penata musik ilustrasi"
+    "id": "SB_166",
+    "topic": "Seni Teater • Eksposisi dalam Naskah Drama",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Bagian awal sebuah lakon teater yang berfungsi memperkenalkan identitas tokoh-tokoh utama, latar tempat dan waktu, serta situasi awal sebelum konflik mulai memanas disebut ....",
+    "opts": [
+      "Denouement akhir",
+      "Antiklimaks",
+      "Eksposisi (pemaparan)",
+      "Klimaks puncak",
+      "Koda musikal"
     ],
-    "kunci": 2,
-    "pembahasan": "Tim teater terbagi menjadi tim artistik (dipimpin sutradara) dan tim non-artistik/manajemen produksi (dipimpin pimpinan produksi yang mengelola anggaran, administrasi, dan pemasaran)."
+    "ans": 2,
+    "whyRight": "Eksposisi memberikan informasi dasar kepada penonton agar memahami konteks hubungan antartokoh dan dunia cerita.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-164",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Dialog vs Solilokui",
-    "soal": "Ucapan panjang seorang tokoh teater ketika berada sendirian di atas panggung untuk mengungkapkan rahasia pikiran, keraguan, atau rencana batinnya secara jujur kepada penonton disebut ....",
-    "opsi": [
-      "koor massal",
-      "pantomim bisu",
-      "epilog penutup",
-      "narasi pengantar",
-      "solilokui"
+    "id": "SB_167",
+    "topic": "Seni Teater • Artikulasi dalam Dialog Teater",
+    "difficulty": "mudah",
+    "passage": "",
+    "q": "Kejelasan pengucapan setiap huruf vokal dan konsonan dalam dialog teater sehingga setiap kata terdengar utuh dan tidak tertelan oleh penonton disebut ....",
+    "opts": [
+      "Mimik wajah",
+      "Artikulasi",
+      "Gestur tubuh",
+      "Blocking panggung",
+      "Intonasi nada"
     ],
-    "kunci": 4,
-    "pembahasan": "Solilokui adalah tuturan seorang tokoh kepada dirinya sendiri (dan penonton) saat sendirian di panggung untuk menyingkap isi batinnya."
+    "ans": 1,
+    "whyRight": "Artikulasi melatih kelenturan organ bicara (bibir, lidah, rahang) agar diksi naskah tersampaikan secara presisi.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-165",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Skenografi Teater",
-    "soal": "Ilmu dan seni merancang keseluruhan lingkungan visual dan atmosfer ruang panggung teater—meliputi desain latar (set), tata cahaya, kostum, dan properti—dikenal dengan istilah ....",
-    "opsi": [
-      "diskografi",
-      "koreografi",
-      "tipografi",
-      "skenografi (scenography)",
-      "kaligrafi"
+    "id": "SB_168",
+    "topic": "Seni Teater • Penerapan Metode Stanislavski ('Magic If')",
+    "difficulty": "menengah",
+    "passage": "Dalam latihan drama realis, seorang aktor muda kesulitan menghayati peran sebagai seorang kepala desa yang harus mengambil keputusan pahit menggusur lahan warga demi pembangunan waduk. Sutradara kemudian memintanya bertanya pada diri sendiri: 'Apa yang akan aku rasakan dan lakukan seandainya aku benar-benar berada di posisi pemimpin tersebut saat ini?'",
+    "q": "Konsep kunci dalam sistem akting Constantin Stanislavski yang diterapkan oleh sutradara tersebut adalah ....",
+    "opts": [
+      "Akrobatik fisik biomekanika yang mengutamakan kelenturan gerak tubuh di atas psikologi",
+      "Deklamasi puitis klasik yang memusatkan latihan pada hafalan ritme syair",
+      "Breaking the fourth wall untuk mengajak penonton memberikan suara di atas panggung",
+      "Alienasi epik Brechtian agar aktor menjaga jarak emosional dan tidak menghayati tokoh",
+      "The Magic If (andaikan ajaib) untuk menjembatani imajinasi aktor dengan realitas psikologis tokoh"
     ],
-    "kunci": 3,
-    "pembahasan": "Skenografi adalah perancangan holistik ruang visual pertunjukan teater yang menyatukan set dekorasi, cahaya, kostum, dan tata ruang."
+    "ans": 4,
+    "whyRight": "'The Magic If' mendorong aktor memproyeksikan dirinya secara jujur ke dalam situasi terberi (given circumstances) tokoh sehingga reaksi emosionalnya lahir secara alami.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-166",
-    "tingkat": "mudah",
-    "level": "L1 (C2)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Artikulasi & Diksi Aktor",
-    "soal": "Kejelasan pengucapan setiap huruf konsonan dan vokal oleh aktor saat melafalkan dialog sehingga tidak terdengar bergumam atau tertelan disebut ....",
-    "opsi": [
-      "konsentrasi",
-      "artikulasi",
-      "gestur",
-      "intonasi",
-      "improvisasi"
+    "id": "SB_169",
+    "topic": "Seni Teater • Analisis Efek Tata Cahaya Spotlight Tunggal",
+    "difficulty": "menengah",
+    "passage": "Pada adegan monolog menjelang akhir pementasan, seluruh lampu panggung dipadamkan kecuali satu lampu sorot tajam (spotlight) dari sudut atas (top light) yang menyinari tepat tubuh aktor yang duduk meringkuk di tengah panggung gelap.",
+    "q": "Dampak psikologis dan dramatik yang dibangun melalui desain pencahayaan tersebut adalah ....",
+    "opts": [
+      "Menonjolkan keterasingan, kesunyian batin, dan tekanan psikologis mendalam yang dialami tokoh di tengah kegelapan ruang",
+      "Menghilangkan kontras gelap-terang sehingga ekspresi wajah aktor tampak datar tanpa bayangan",
+      "Menyamarkan kehadiran tokoh utama agar penonton hanya fokus mengamati perpindahan petugas panggung",
+      "Menciptakan suasana pesta rakyat yang meriah, hangat, dan penuh kegembiraan bersama seluruh warga",
+      "Memperlihatkan secara jelas seluruh detail properti dekorasi latar belakang di sudut kiri dan kanan panggung"
     ],
-    "kunci": 1,
-    "pembahasan": "Artikulasi adalah kejelasan pelafalan bunyi bahasa; intonasi adalah lagu kalimat/nada bicara; gestur adalah gerak anggota tubuh."
+    "ans": 0,
+    "whyRight": "Spotlight tunggal dari atas (top/down lighting) mengisolasi subjek dari ruang sekitarnya, memperkuat nuansa keterjepitan, kesendirian, dan perenungan batin tokoh.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-167",
-    "tingkat": "mudah",
-    "level": "L1 (C1)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Teater Tradisional Nusantara",
-    "soal": "Kesenian teater rakyat tradisional dari Jawa Timur seperti Ludruk memiliki ciri khas berupa pembukaan dengan tari Remo, lawakan (dagelan) yang menyindir masalah sosial terkini, serta cerita yang umumnya mengangkat ....",
-    "opsi": [
-      "kisah mitologi dewa-dewa Yunani kuno dalam bahasa Inggris",
-      "kehidupan rakyat sehari-hari dan perjuangan tokoh masyarakat",
-      "upacara pernikahan bangsawan Eropa abad pertengahan",
-      "pertunjukan boneka tali tanpa dialog verbal sama sekali",
-      "adaptasi novel fiksi ilmiah luar angkasa abad ke-23"
+    "id": "SB_170",
+    "topic": "Seni Teater • Analisis Struktur Dramatik Rising Action",
+    "difficulty": "menengah",
+    "passage": "Dalam naskah drama bertema lingkungan, setelah babak pertama memperkenalkan kehidupan damai warga desa di kaki bukit (eksposisi), pada babak kedua datang utusan perusahaan tambang membawa surat izin eksplorasi, memicu perdebatan sengit antara kepala desa yang tergiur janji kompensasi dengan pemuda desa yang menolak kerusakan mata air.",
+    "q": "Menurut struktur dramatik Gustav Freytag, peristiwa pada babak kedua tersebut menempati fase ....",
+    "opts": [
+      "Epilog refleksi, karena disampaikan setelah seluruh peristiwa utama dalam lakon berakhir",
+      "Antiklimaks penutup, karena ketegangan emosi tokoh mulai mereda menuju akhir cerita",
+      "Komplikasi / rising action (penggawatan), karena benih pertentangan mulai berkembang menjadi ketegangan nyata antartokoh",
+      "Prolog pengantar, karena belum ada satu pun tokoh yang terlibat dalam interaksi konflik",
+      "Resolusi / penyelesaian, karena seluruh permasalahan desa telah menemukan jalan keluar yang damai"
     ],
-    "kunci": 1,
-    "pembahasan": "Ludruk mengangkat realitas kehidupan rakyat jelata, perjuangan tokoh rakyat (seperti Sakera), serta kritik sosial sehari-hari dengan bahasa yang komunikatif."
+    "ans": 2,
+    "whyRight": "Masuknya kepentingan yang bertentangan dan terbelahnya sikap tokoh-tokoh menandai fase rising action yang menggerakkan konflik menuju klimaks.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-168",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Aplikasi Metode Stanislavski (Emotion Memory)",
-    "soal": "Seorang aktor siswa memerankan tokoh ayah yang harus menahan kesedihan mendalam saat melepas anaknya merantau, sementara di depan anaknya ia harus tetap tampak tegar dan tersenyum. Jika menggunakan pendekatan metode Stanislavski, teknik latihan yang paling tepat diterapkan aktor tersebut adalah ....",
-    "opsi": [
-      "menghafal dialog secara cepat tanpa memikirkan hubungan emosional dengan lawan main",
-      "menggali ingatan emosi (emotion memory) tentang pengalaman perpisahan pribadinya untuk menghidupkan getaran batin di balik senyum tegar sang ayah",
-      "meminta sutradara menghapus adegan perpisahan karena terlalu sulit dimainkan secara alami",
-      "membelakangi penonton sepenuhnya selama sepuluh menit agar ekspresi wajahnya tidak terlihat",
-      "menangis tersedu-sedu dengan suara keras agar penonton tahu bahwa tokoh tersebut sedang bersedih"
+    "id": "SB_171",
+    "topic": "Seni Teater • Pengaturan Blocking dan Komposisi Visual",
+    "difficulty": "menengah",
+    "passage": "Saat latihan adegan persidangan, sutradara melihat bahwa tiga aktor berdiri sejajar lurus menghadap ke belakang (membelakangi penonton) sehingga menutupi aktor utama yang sedang berbicara di tengah panggung.",
+    "q": "Tindakan penyutradaraan paling tepat untuk memperbaiki kesalahan blocking tersebut adalah ....",
+    "opts": [
+      "Menghapus dialog aktor utama dan menyerahkan seluruh percakapan kepada aktor yang berdiri di paling pinggir",
+      "Memadamkan lampu sorot pada aktor utama agar penonton tidak menyadari bahwa ia sedang berbicara",
+      "Memindahkan seluruh kursi penonton ke bagian belakang panggung agar dapat melihat wajah ketiga aktor tersebut",
+      "Meminta aktor utama berteriak lebih keras dari balik punggung ketiga aktor lainnya tanpa mengubah posisi",
+      "Mengatur ulang posisi ketiga aktor membentuk formasi diagonal terbuka (cheating out) dengan variasi level berdiri dan duduk sehingga arah pandang dan suara terbuka ke penonton"
     ],
-    "kunci": 1,
-    "pembahasan": "Metode Stanislavski menekankan kejujuran psikologis (subtext): emosi kesedihan yang nyata di dalam batin aktor (lewat emotion memory) akan memancar secara halus melalui sorot mata dan getaran suara meskipun tokoh berusaha tersenyum."
+    "ans": 4,
+    "whyRight": "Blocking yang baik menghindari formasi garis lurus datar dan posisi membelakangi penonton (upstaging/blocking view), menggunakan formasi diagonal dan variasi level untuk menjaga kejelasan visual.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-169",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Penyutradaraan & Komposisi Blocking",
-    "soal": "Dalam sebuah adegan persidangan rakyat, sutradara menempatkan tokoh hakim yang korup berdiri di atas mimbar tinggi di sisi tengah belakang, sementara para warga yang menuntut keadilan duduk bersimpuh di lantai depan panggung sambil menengadah ke arah mimbar. Komposisi blocking dan level tersebut secara visual menegaskan ....",
-    "opsi": [
-      "upaya sutradara menyembunyikan wajah para pemeran warga dari penonton",
-      "keakraban hubungan kekeluargaan antara hakim dan warga desa",
-      "kesetaraan kedudukan hukum antara penguasa dan rakyat jelata",
-      "keterbatasan jumlah kursi yang dimiliki oleh tim artistik panggung",
-      "ketimpangan relasi kuasa dan dominasi otoritas yang menekan rakyat kecil"
+    "id": "SB_172",
+    "topic": "Seni Teater • Evaluasi Kesalahan Anakronisme Drama Sejarah",
+    "difficulty": "menengah",
+    "passage": "Dalam sebuah pementasan drama berlatar perjuangan kemerdekaan tahun 1947, tim artistik bekerja sangat teliti menyiapkan seragam pejuang era revolusi dan mesin tik manual tua. Namun, pada adegan rapat markas, salah satu tokoh mengeluarkan botol air mineral kemasan plastik modern dan berbicara menggunakan istilah gaul media sosial masa kini.",
+    "q": "Evaluasi artistik paling tepat terhadap kelemahan pementasan drama sejarah tersebut adalah ....",
+    "opts": [
+      "Penggunaan botol plastik modern dan bahasa gaul justru membuat drama sejarah tahun 1947 menjadi lebih akurat secara akademis",
+      "Terjadi anakronisme properti dan bahasa yang merusak kredibilitas latar historis serta memecahkan konsentrasi imajinasi penonton",
+      "Kesalahan tersebut sepenuhnya merupakan tanggung jawab penonton yang terlalu teliti mengamati properti di atas panggung",
+      "Masalah tersebut dapat diatasi hanya dengan memperkeras volume musik gamelan pengiring selama adegan berlangsung",
+      "Drama sejarah memang tidak memerlukan riset periode waktu karena semua benda modern boleh digunakan secara bebas"
     ],
-    "kunci": 4,
-    "pembahasan": "Perbedaan level ekstrem (tinggi di mimbar vs rendah bersimpuh di lantai) memvisualisasikan hierarki kekuasaan, dominasi, dan ketidakberdayaan rakyat."
+    "ans": 1,
+    "whyRight": "Konsistensi historis dalam properti dan diksi dialog wajib dijaga pada drama realis berlatar sejarah agar ilusi periode zaman tidak runtuh oleh anakronisme.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-170",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Penerapan Teater Forum (Augusto Boal)",
-    "soal": "Kelompok teater sekolah mementaskan Teater Forum bertema perundungan siber (cyberbullying). Setelah menampilkan adegan seorang siswa yang tertekan akibat komentar jahat di media sosial, fasilitator (Joker) menghentikan pertunjukan dan mengundang penonton naik ke panggung. Peran utama penonton yang naik ke panggung dalam konsep Teater Forum adalah ....",
-    "opsi": [
-      "memimpin tepuk tangan penutup dan membagikan konsumsi kepada seluruh panitia",
-      "mengubah tema cerita menjadi komedi percintaan remaja agar suasana tidak tegang",
-      "menggantikan peran operator musik untuk memutar lagu-lagu populer",
-      "membacakan kritik tertulis mengenai kekurangan tata cahaya dan rias wajah aktor",
-      "menggantikan posisi tokoh korban atau saksi untuk mempraktikkan langsung strategi intervensi nyata dalam menghadapi perundungan tersebut"
+    "id": "SB_173",
+    "topic": "Seni Teater • Penerapan Teater Forum untuk Isu Sekolah",
+    "difficulty": "menengah",
+    "passage": "Kelompok teater sekolah mementaskan lakon singkat tentang perundungan siber (cyberbullying) yang berakhir dengan tokoh korban terpuruk. Setelah adegan selesai, fasilitator memutar ulang adegan tersebut dan mempersilakan penonton naik ke panggung menggantikan tokoh teman sekelas untuk mempraktikkan tindakan intervensi yang positif.",
+    "q": "Tujuan edukatif dan artistik penerapan metode Teater Forum tersebut adalah ....",
+    "opts": [
+      "Melatih penonton bertransformasi dari pengamat pasif menjadi subjek aktif (spect-actor) yang menguji langsung keberanian dan strategi penyelesaian masalah sosial",
+      "Menghilangkan seluruh struktur naskah drama sehingga setiap pementasan berlangsung tanpa persiapan latihan",
+      "Membuktikan bahwa masalah perundungan tidak dapat diselesaikan melalui dialog maupun tindakan nyata",
+      "Menunjukkan bahwa aktor utama kelompok teater sekolah tidak mampu menghafal naskah bagian akhir pertunjukan",
+      "Mengubah pementasan teater menjadi ajang kompetisi adu akting untuk mencari pemeran terbaik di sekolah"
     ],
-    "kunci": 4,
-    "pembahasan": "Dalam Teater Forum Boal, penonton (spect-actor) masuk ke dalam adegan menggantikan tokoh yang tertindas/saksi untuk menguji coba tindakan konkret mengubah situasi penindasan."
+    "ans": 0,
+    "whyRight": "Teater Forum menjadikan panggung sebagai 'laboratorium sosial' di mana publik berlatih mengambil sikap kritis dan empatik menghadapi ketimpangan nyata.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-171",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Evaluasi Tata Artistik & Konsistensi",
-    "soal": "Sebuah pementasan naskah realisme berlatar ruang tamu keluarga sederhana tahun 1980-an menggunakan perabotan rotan tua, radio transistor, dan kalender kertas usang. Namun, di dinding tengah tergantung televisi layar datar LED 55 inci yang menyala. Evaluasi artistik yang paling tepat terhadap penataan panggung tersebut adalah ....",
-    "opsi": [
-      "perabotan rotan tua seharusnya diganti seluruhnya dengan kursi plastik modern",
-      "terjadi anakronisme properti panggung yang merusak keutuhan ilusi realisme latar waktu 1980-an",
-      "televisi layar datar berfungsi menggantikan fungsi lampu sorot utama di panggung",
-      "kalender kertas usang merupakan kesalahan properti karena tidak ada di tahun 1980-an",
-      "penataan panggung sangat berhasil memadukan teknologi modern dengan tradisi keluarga"
+    "id": "SB_174",
+    "topic": "Seni Teater • Fungsi Breaking the Fourth Wall",
+    "difficulty": "menengah",
+    "passage": "Di tengah adegan seorang pejabat korup yang baru saja menerima suap di ruang kerjanya, aktor pemeran pejabat tersebut tiba-tiba berhenti, berjalan ke bibir panggung, menatap penonton sambil tersenyum sinis, dan bertanya: 'Kalian pasti mengira ini hanya terjadi di atas panggung, bukan?'",
+    "q": "Efek dramatik yang hendak dicapai sutradara melalui teknik pemecahan dinding keempat (breaking the fourth wall) tersebut adalah ....",
+    "opts": [
+      "Menghentikan jalannya pertunjukan untuk memulai sesi tanya jawab teknis mengenai tata cahaya panggung",
+      "Mengembalikan pementasan ke dalam gaya teater realisme murni yang menjaga batas ketat antara panggung dan auditorium",
+      "Menunjukkan bahwa aktor tersebut lupa kelanjutan dialog dengan lawan mainnya sehingga terpaksa mengajak bicara penonton",
+      "Mengusik kenyamanan pasif penonton dan memicu kesadaran kritis bahwa persoalan moral di panggung juga terjadi dalam realitas sosial mereka",
+      "Menghilangkan karakter antagonis sang pejabat agar penonton merasa simpati terhadap tindakan suap tersebut"
     ],
-    "kunci": 1,
-    "pembahasan": "Televisi LED layar datar belum ada pada tahun 1980-an; kehadirannya dalam pementasan realisme historis merupakan anakronisme yang mengganggu kredibilitas latar zaman."
+    "ans": 3,
+    "whyRight": "Pemecahan dinding keempat (sejalan dengan efek alienasi/Verfremdungseffekt Bertolt Brecht) mencegah penonton hanyut pasif dan menuntut sikap kritis mereka.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-172",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Aliran Teater Absurd",
-    "soal": "Perhatikan kutipan dialog berikut:\n- Tokoh A: 'Kereta api terakhir sudah berangkat kemarin sore.'\n- Tokoh B: 'Bagus, kalau begitu mari kita duduk di bangku ini sampai kereta itu datang menjemput kita.'\n- Tokoh A: 'Tapi rel keretanya sudah dicabut sejak sepuluh tahun lalu.'\n- Tokoh B: 'Justru karena itu kita tidak boleh terlambat.'\nCiri teater absurd yang tercermin kuat dalam kutipan dialog tersebut adalah ....",
-    "opsi": [
-      "penyampaian pesan moral secara langsung melalui nasihat bijak tokoh utama",
-      "penggunaan bahasa puitis klasik yang memuji keindahan alam pedesaan",
-      "penggambaran sejarah pembangunan jalur kereta api pada masa kolonial secara akurat",
-      "kontradiksi logika bahasa dan perilaku manusia yang terjebak dalam penantian sia-sia tanpa makna",
-      "penokohan realistis dengan motivasi tindakan yang sangat rasional dan logis"
+    "id": "SB_175",
+    "topic": "Seni Teater • Peran Skenografi Simbolis",
+    "difficulty": "menengah",
+    "passage": "Untuk mementaskan lakon bertema 'Birokrasi yang Rumit', penata panggung (skenograf) merancang set berupa labirin pintu-pintu tinggi tanpa dinding pembatas serta tumpukan berkas kertas raksasa yang menggantung miring di atas kepala para aktor.",
+    "q": "Keunggulan pendekatan skenografi simbolis tersebut dibandingkan set ruangan kantor realistis biasa adalah ....",
+    "opts": [
+      "Membuat penonton mengira bahwa mereka sedang berada di dalam toko alat tulis kantor yang sebenarnya",
+      "Membuktikan bahwa seni teater tidak memerlukan naskah maupun dialog apabila dekorasi panggungnya sudah besar",
+      "Menerjemahkan tema psikologis dan kritik sosial lakon secara langsung ke dalam metafora ruang visual yang kuat dan imajinatif",
+      "Menutupi seluruh pergerakan aktor sehingga penonton tidak dapat melihat ekspresi wajah pemain dari kursi depan",
+      "Menghemat seluruh anggaran produksi karena pintu dan tumpukan kertas raksasa tidak memerlukan perhitungan konstruksi keselamatan"
     ],
-    "kunci": 3,
-    "pembahasan": "Dialog di atas menunjukkan kebuntuan rasionalitas, pengulangan penantian yang sia-sia (mirip Waiting for Godot karya Beckett), dan ironi eksistensial yang menjadi ciri teater absurd."
+    "ans": 2,
+    "whyRight": "Skenografi modern tidak sekadar meniru ruangan fisik (ilusi realis), melainkan memvisualisasikan jiwa dan tema abstrak naskah menjadi arsitektur dramatik.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-173",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Efek Psikologis Tata Cahaya Warna",
-    "soal": "Pada adegan klimaks tragedi ketika tokoh utama menyadari bahwa seluruh rencananya telah menghancurkan keluarganya sendiri, penata cahaya mengubah pencahayaan panggung dari cahaya hangat kekuningan menjadi sorotan tajam dari sudut bawah (low-angle) berwarna merah tua dan bayangan panjang di dinding. Perubahan cahaya tersebut berfungsi untuk ....",
-    "opsi": [
-      "mendistorsi ekspresi wajah aktor menjadi mencekam serta memvisualisasikan teror psikologis dan rasa bersalah yang menghantui tokoh",
-      "menciptakan suasana pesta perayaan yang meriah dan penuh kebahagiaan",
-      "menandakan bahwa waktu cerita telah berganti menjadi pagi hari yang cerah",
-      "mengurangi kontras bayangan agar ruangan tampak luas dan nyaman",
-      "mempermudah penonton melihat detail motif pakaian yang dikenakan pemeran figuran"
+    "id": "SB_176",
+    "topic": "Seni Teater • Pembagian Tugas Manajemen Produksi",
+    "difficulty": "menengah",
+    "passage": "Sebuah produksi teater sekolah menghadapi dua persoalan bersamaan: (1) perizinan penggunaan gedung kesenian daerah dan pencetakan tiket belum rampung, serta (2) tempo dialog pada babak klimaks masih terasa lamban dan kurang bertenaga.",
+    "q": "Pihak yang paling tepat bertanggung jawab menyelesaikan masing-masing persoalan tersebut secara berurutan adalah ....",
+    "opts": [
+      "Sutradara untuk urusan perizinan gedung dan tiket; Penata Rias untuk perbaikan tempo dialog babak klimaks",
+      "Penata Cahaya untuk pencetakan tiket masuk; Pimpinan Produksi untuk melatih proyeksi suara aktor utama",
+      "Penata Panggung untuk penjualan tiket daring; Aktor Utama untuk mengurus surat izin keramaian ke pemerintah daerah",
+      "Pimpinan Produksi untuk urusan perizinan gedung dan tiket; Sutradara untuk perbaikan tempo dialog dan intensitas akting",
+      "Stage Manager untuk penulisan ulang naskah drama; Bendahara untuk pengaturan blocking di atas panggung"
     ],
-    "kunci": 0,
-    "pembahasan": "Cahaya dari sudut bawah (underlight/low-angle) dengan warna merah tua menciptakan bayangan tidak wajar pada wajah yang secara psikologis memunculkan kesan horor, kepanikan, dan krisis batin."
+    "ans": 3,
+    "whyRight": "Pimpinan Produksi menangani seluruh aspek manajerial-administratif eksternal, sementara Sutradara memegang kendali penuh atas kualitas artistik pertunjukan.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-174",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Penerapan Teknik Breaking the Fourth Wall",
-    "soal": "Dalam sebuah pertunjukan komedi satir tentang korupsi birokrasi, seorang aktor yang berperan sebagai pejabat tiba-tiba menghentikan dialognya dengan sekretarisnya, berjalan ke bibir panggung, dan bertanya kepada penonton: 'Bapak dan Ibu sekalian pasti pernah melihat tanda tangan seperti ini di kantor kelurahan, bukan?'. Tujuan dramaturgis penggunaan teknik ini adalah ....",
-    "opsi": [
-      "mengakhiri pertunjukan lebih cepat karena durasi sewa gedung hampir habis",
-      "menghilangkan unsur komedi agar pertunjukan berubah menjadi upacara formal",
-      "meminta penonton membantu membacakan naskah yang tertinggal di belakang panggung",
-      "mengajak penonton menyadari keterlibatan dan kedekatan realitas panggung dengan pengalaman sosial mereka sehari-hari",
-      "menunjukkan bahwa aktor tersebut lupa menghafal kelanjutan dialog naskah aslinya"
+    "id": "SB_177",
+    "topic": "Seni Teater • Subteks dalam Dialog Pemeranan",
+    "difficulty": "menengah",
+    "passage": "Dalam sebuah naskah drama, seorang ibu mengucapkan kalimat sederhana: 'Silakan minum tehnya, mumpung masih hangat,' kepada anaknya yang baru pulang larut malam, namun dengan nada suara bergetar tertahan dan tatapan mata penuh kekhawatiran.",
+    "q": "Makna tersirat di balik kalimat lahiriah yang dibangun melalui intonasi dan gestur aktor tersebut dalam ilmu pemeranan disebut ....",
+    "opts": [
+      "Blocking diagonal",
+      "Subteks (subtext)",
+      "Prolog pembuka",
+      "Artikulasi konsonan",
+      "Sinopsis alur"
     ],
-    "kunci": 3,
-    "pembahasan": "Memecahkan dinding keempat dalam teater satir/epik (seperti teknik Brechtian) menyadarkan penonton bahwa peristiwa di panggung adalah cerminan realitas sosial mereka sendiri yang perlu dikritisi."
+    "ans": 1,
+    "whyRight": "Subteks adalah pikiran, emosi, atau maksud batin yang tersembunyi di balik kata-kata tertulis (teks) dan dihidupkan oleh aktor melalui nada suara serta bahasa tubuh.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-175",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Keseimbangan Proyeksi Vokal & Intonasi",
-    "soal": "Seorang aktor harus mengucapkan kalimat berbisik yang penuh rahasia kepada lawan mainnya di atas panggung gedung berkapasitas 300 penonton tanpa menggunakan mikrofon nirkabel. Teknik vokal panggung (stage whisper) yang benar agar bisikan tetap terdengar hingga kursi belakang adalah ....",
-    "opsi": [
-      "berteriak sekeras mungkin sambil menutup mulut menggunakan kedua telapak tangan",
-      "mempertahankan warna bunyi berbisik (desah konsonan tajam) namun tetap didorong oleh tekanan napas diafragma yang kuat",
-      "mengeluarkan suara sangat pelan tanpa tekanan udara sehingga hanya terdengar oleh lawan main",
-      "mengganti dialog bisikan menjadi gerakan isyarat tangan tanpa suara sama sekali",
-      "meminta pembawa acara mengulangi kalimat bisikan tersebut melalui pengeras suara"
+    "id": "SB_178",
+    "topic": "Seni Teater • Ciri Dialog dalam Teater Absurd",
+    "difficulty": "menengah",
+    "passage": "Dalam pementasan lakon Teater Absurd, dua tokoh terus mengulang percakapan tentang menunggu seseorang yang tidak pernah datang, saling membalas kalimat yang tidak nyambung satu sama lain, dan sesekali terdiam dalam jeda hening yang panjang.",
+    "q": "Pesan filosofis yang umumnya tercermin melalui struktur dialog terputus dan berulang pada Teater Absurd tersebut adalah ....",
+    "opts": [
+      "Kurangnya kemampuan penulis naskah dalam menyusun kalimat berita yang efektif sesuai kaidah tata bahasa",
+      "Suasana ceria dan optimisme masyarakat industri dalam menyambut kemajuan teknologi transportasi",
+      "Kegagalan bahasa sebagai alat komunikasi sejati serta perasaan hampa dan keterasingan manusia di dunia yang tidak rasional",
+      "Kepatuhan mutlak tokoh terhadap aturan adat istiadat kerajaan yang berlaku secara turun-temurun",
+      "Keberhasilan komunikasi modern dalam menyelesaikan seluruh konflik antarmanusia secara cepat dan logis"
     ],
-    "kunci": 1,
-    "pembahasan": "Stage whisper memadukan kualitas timbre bisikan (tanpa getaran penuh pita suara) dengan dukungan napas diafragma dan artikulasi konsonan yang tajam sehingga tetap terproyeksi ke seluruh auditorium."
+    "ans": 2,
+    "whyRight": "Teater Absurd menampilkan bahasa yang kehilangan daya komunikasinya untuk mencerminkan kebuntuan eksistensial manusia pasca-tragedi perang dunia.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-176",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Pemanfaatan Handprop sebagai Ekstensi Karakter",
-    "soal": "Seorang pemeran tokoh kakek bijaksana yang mulai pikun menggunakan handprop berupa kacamata baca bertali dan buku catatan kecil lusuh. Selama berdialog, aktor selalu meraba-raba sakunya mencari kacamata yang sebenarnya sedang bertengger di dahinya. Pemanfaatan handprop tersebut berhasil memperkaya akting karena ....",
-    "opsi": [
-      "mengalihkan perhatian penonton dari dialog penting yang sedang diucapkan lawan main",
-      "menunjukkan bahwa properti panggung berasal dari barang antik bernilai tinggi",
-      "membangun detail gestur karakter (stage business) yang alami dan mengomunikasikan sifat kepikunan tokoh tanpa perlu dijelaskan dengan kata-kata",
-      "menutupi kekurangan tata rias wajah yang belum sempat dikerjakan penata rias",
-      "mengisi waktu luang aktor karena sutradara tidak memberikan arahan gerakan"
+    "id": "SB_179",
+    "topic": "Seni Teater • Improvisasi Terkendali saat Lupa Dialog",
+    "difficulty": "menengah",
+    "passage": "Di tengah pementasan langsung di hadapan ratusan penonton, salah seorang aktor mendadak lupa satu baris dialog pentingnya (blank). Lawan mainnya di atas panggung menyadari situasi tersebut.",
+    "q": "Tindakan profesional paling tepat yang harus dilakukan oleh lawan main agar ilusi pertunjukan tetap terjaga tanpa merusak alur cerita adalah ....",
+    "opts": [
+      "Mengeluarkan ponsel dari saku kostum untuk membaca teks naskah di bawah sorotan lampu panggung",
+      "Tertawa terbahak-bahak di hadapan penonton sambil menunjuk teman mainnya yang lupa hafalan dialog",
+      "Melakukan improvisasi dialog pancingan yang tetap sesuai dengan karakter tokoh dan situasi adegan untuk menuntun aktor tersebut kembali ke jalur naskah",
+      "Berhenti berakting, menoleh ke pinggir panggung, dan berteriak meminta petugas pembisik membacakan halaman naskah",
+      "Langsung berjalan keluar meninggalkan panggung dan menutup tirai pertunjukan meskipun adegan belum selesai"
     ],
-    "kunci": 2,
-    "pembahasan": "Stage business dengan handprop (mencari kacamata yang ada di dahi) menghidupkan karakterisasi tokoh secara visual dan organik."
+    "ans": 2,
+    "whyRight": "Aktor terlatih menjaga konsentrasi 'in-character' dan menggunakan improvisasi kontekstual sebagai jembatan penyelamat menuju titik naskah berikutnya.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-177",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Struktur Dramatik Freytag",
-    "soal": "Dalam sebuah naskah drama keluarga, setelah rahasia besar tentang surat wasiat palsu terbongkar pada puncak pertengkaran di ruang tengah (klimaks), suasana berubah menjadi hening; tokoh kakak sulung mengakui kesalahannya dan menyerahkan sertifikat tanah asli kepada adiknya sebelum tirai ditutup. Bagian akhir tersebut dalam struktur dramatik Freytag disebut ....",
-    "opsi": [
-      "resolusi (denouement)",
-      "krisis pembuka",
-      "prolog pengantar",
-      "eksposisi awal",
-      "komplikasi konflik"
+    "id": "SB_180",
+    "topic": "Seni Teater • Katarsis dalam Tragedi Teater",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Menurut konsep estetika tragedi Aristoteles, pengalaman penyucian atau pelepasan emosi mendalam (rasa haru, iba, dan takut) yang dirasakan penonton setelah menyaksikan perjalanan tragis tokoh drama hingga mencapai kesadaran batin disebut ....",
+    "opts": [
+      "Slapstick",
+      "Casting",
+      "Katarsis (catharsis)",
+      "Blocking",
+      "Anakronisme"
     ],
-    "kunci": 0,
-    "pembahasan": "Resolusi (denouement) adalah tahap akhir struktur dramatik setelah klimaks dan peleraian, tempat terurainya simpul konflik utama cerita."
+    "ans": 2,
+    "whyRight": "Katarsis merupakan dampak psikologis dan moral tertinggi dari tragedi drama yang membawa penonton pada empati kemanusiaan dan pencerahan batin.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-178",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Skenografi Minimalis Simbolis",
-    "soal": "Untuk mementaskan drama tentang kehidupan para penambang batu kapur dengan anggaran terbatas, penata artistik tidak membangun dinding gua dari styrofoam, melainkan menyusun belasan kursi kayu berundak dengan kain belacu putih dan permainan bayangan lampu sorot dari samping. Pendekatan skenografi tersebut menunjukkan prinsip ....",
-    "opsi": [
-      "skenografi simbolis-minimalis yang mengandalkan sugesti visual, permainan level, dan imajinasi penonton",
-      "naturalisme fotografis yang meniru seluruh detail benda alam secara persis",
-      "penghapusan seluruh elemen visual sehingga pertunjukan berbentuk drama radio",
-      "pemanfaatan properti mewah untuk menonjolkan status sosial para pemeran",
-      "kegagalan tim produksi dalam mencari sponsor pembelian bahan bangunan"
+    "id": "SB_181",
+    "topic": "Seni Teater • Panggung Arena dan Kedekatan Intim",
+    "difficulty": "menengah",
+    "passage": "Sebuah kelompok teater eksperimental memilih menggunakan panggung arena (penonton duduk melingkar mengelilingi area permainan dari keempat sisi) untuk mementaskan lakon drama psikologis keluarga.",
+    "q": "Konsekuensi teknis penyutradaraan dan pemeranan yang harus diperhatikan secara ketat pada jenis panggung arena adalah ....",
+    "opts": [
+      "Aktor harus terus bergerak dinamis mengubah orientasi tubuh (tidak diam menghadap satu arah terlalu lama) serta menggunakan set properti rendah agar tidak menghalangi pandangan penonton di sisi mana pun",
+      "Tata cahaya panggung tidak diperlukan sama sekali karena cahaya ruangan penonton dibiarkan menyala terang benderang",
+      "Aktor diperbolehkan berbicara dengan suara berbisik pelan tanpa proyeksi karena jarak penonton sangat jauh",
+      "Penonton di sisi belakang dilarang melihat ekspresi wajah aktor selama seluruh durasi pertunjukan",
+      "Seluruh dekorasi dinding tinggi dan tirai beludru tebal wajib dipasang di keempat sisi panggung untuk memisahkan aktor dari penonton"
     ],
-    "kunci": 0,
-    "pembahasan": "Skenografi simbolis-minimalis memanfaatkan objek sederhana (kursi berundak, kain, cahaya) untuk menyugesti ruang dramatik (tebing tambang) dan mengaktifkan imajinasi penonton."
+    "ans": 0,
+    "whyRight": "Panggung arena menghadirkan keintiman tinggi namun menuntut penataan set rendah dan rotasi blocking 360 derajat agar seluruh sisi penonton mendapat pandangan adil.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-179",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Koordinasi Tim Produksi & Artistik",
-    "soal": "Dua hari menjelang pementasan teater sekolah, terjadi perselisihan jadwal penggunaan aula antara tim penata cahaya (yang membutuhkan ruangan gelap untuk pengaturan fokus lampu) dan tim dekorasi (yang membutuhkan penerangan penuh untuk mengecat latar panggung). Keputusan manajerial paling efektif yang harus diambil oleh pimpinan produksi bersama stage manager adalah ....",
-    "opsi": [
-      "meminta tim dekorasi mengecat latar panggung di dalam kegelapan tanpa lampu sama sekali",
-      "membatalkan tata cahaya dan meminta pementasan dilakukan di bawah lampu neon kelas biasa",
-      "menyuruh seluruh aktor mengecat dekorasi sambil berlatih dialog di waktu yang bersamaan",
-      "menyusun pembagian blok waktu kerja secara bergantian (pengecatan dekorasi di siang hari, focusing lampu di sore/malam hari) agar kedua tim bekerja optimal tanpa saling menghambat",
-      "menunda jadwal pementasan selama tiga bulan tanpa berkoordinasi dengan pihak sekolah"
+    "id": "SB_182",
+    "topic": "Seni Teater • Proses Casting dalam Penyutradaraan",
+    "difficulty": "menengah",
+    "passage": "Dalam memilih pemeran (casting) untuk sebuah lakon teater, sutradara melakukan audisi membaca naskah dan improvisasi singkat alih-alih sekadar menunjuk siswa berdasarkan popularitasnya di sekolah.",
+    "q": "Pertimbangan utama sutradara dalam proses casting profesional adalah ....",
+    "opts": [
+      "Kemampuan finansial calon pemeran untuk membiayai sendiri seluruh penyewaan gedung dan tata suara pertunjukan",
+      "Kesesuaian rentang vokal, fleksibilitas ekspresi tubuh, kepekaan emosi, serta chemistry antarpemain dengan tuntutan karakter tokoh dalam naskah",
+      "Jumlah pengikut media sosial calon pemeran tanpa memperhatikan kemampuan menghafal dan menghayati dialog",
+      "Kesamaan tinggi badan dan warna pakaian sehari-hari seluruh calon pemeran di luar jam latihan teater",
+      "Keinginan pemeran untuk mengubah seluruh alur cerita naskah sesuai selera pribadinya masing-masing"
     ],
-    "kunci": 3,
-    "pembahasan": "Manajemen produksi panggung yang efektif menyelesaikan konflik teknis melalui penjadwalan zona waktu kerja (time-blocking) yang memisahkan pekerjaan konstruksi/pengecatan terang dan focusing pencahayaan gelap."
+    "ans": 1,
+    "whyRight": "Casting mempertemukan potensi instrumen tubuh-vokal-psikologis aktor dengan kebutuhan karakter dan dinamika ensembel lakon.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-180",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Subteks dalam Dialog Akting",
-    "soal": "Dalam sebuah naskah drama, seorang tokoh mengucapkan kalimat: 'Silakan saja kau pergi, aku sama sekali tidak peduli!' Namun, saat mengucapkannya, aktor tersebut memegangi ujung meja dengan tangan bergetar, suara tertahan, dan mata berkaca-kaca. Kontras antara kata-kata yang diucapkan dengan bahasa tubuh aktor tersebut menunjukkan pengolahan unsur akting yang disebut ....",
-    "opsi": [
-      "epilog naratif",
-      "anakronisme dialog",
-      "improvisasi kesalahan naskah",
-      "subtext (makna batin tersirat di balik ucapan literal)",
-      "artikulasi monoton"
+    "id": "SB_183",
+    "topic": "Seni Teater • Tata Suara Atmosferik (Soundscape)",
+    "difficulty": "menengah",
+    "passage": "Pada adegan drama yang berlatar pelabuhan tua di malam hari, penata suara menghadirkan lapisan bunyi riak air pelan, derit tali kapal kayu, dan sayup-sayup peluit kapal dari kejauhan dengan volume terkontrol di bawah level dialog aktor.",
+    "q": "Fungsi estetis desain latar bunyi (soundscape) tersebut dalam pertunjukan teater adalah ....",
+    "opts": [
+      "Membangun realitas imajinatif ruang dan waktu kejadian secara sugestif tanpa menenggelamkan kejelasan artikulasi dialog pemain",
+      "Menggantikan seluruh dialog para aktor sehingga pertunjukan berubah menjadi konser efek suara rekaman",
+      "Menghilangkan kebutuhan akan pengaturan tata cahaya dan kostum di atas panggung",
+      "Mengagetkan penonton setiap lima detik dengan suara peluit kapal bervolume maksimal",
+      "Menutupi suara aktor yang tidak menguasai teknik pernapasan diafragma dan proyeksi vokal"
     ],
-    "kunci": 3,
-    "pembahasan": "Subtext adalah pikiran atau perasaan tersembunyi di balik dialog yang diucapkan; dalam kehidupan nyata maupun teater realistis, manusia sering mengatakan hal yang berlawanan dengan isi hatinya."
+    "ans": 0,
+    "whyRight": "Soundscape memperluas dimensi ruang imajiner panggung secara halus sementara dialog tetap menjadi fokus utama komunikasi dramatik.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-181",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Adaptasi Naskah Sastra ke Teater",
-    "soal": "Ketika mengadaptasi sebuah cerita pendek yang banyak berisi narasi deskriptif pikiran tokoh menjadi naskah lakon teater yang siap dipentaskan, langkah dramaturgis utama yang harus dilakukan penulis naskah adalah ....",
-    "opsi": [
-      "mengubah narasi deskriptif menjadi aksi dramatik, dialog interaktif antartokoh, serta petunjuk laku (kramagung) yang dapat divisualisasikan di panggung",
-      "menyalin seluruh paragraf cerpen secara utuh lalu menyuruh satu aktor membacakannya dari awal sampai akhir",
-      "menghapus seluruh konflik utama cerita agar durasi pementasan menjadi sangat singkat",
-      "mempertahankan seluruh sudut pandang narator serba tahu tanpa menghadirkan tokoh di atas panggung",
-      "mengganti seluruh latar tempat cerita menjadi ruang kosong tanpa dialog maupun gerakan"
+    "id": "SB_184",
+    "topic": "Seni Teater • Dramaturgi dan Riset Naskah",
+    "difficulty": "menengah",
+    "passage": "Sebelum memulai latihan pementasan naskah drama tentang kehidupan penambang belerang tradisional, seorang dramaturg mengumpulkan artikel sejarah, foto dokumenter, wawancara pekerja, dan catatan istilah lokal untuk dibagikan kepada sutradara dan seluruh tim kreatif.",
+    "q": "Peran strategis dramaturg dalam produksi teater tersebut adalah ....",
+    "opts": [
+      "Menulis ulang seluruh dialog naskah menjadi bahasa asing agar terdengar lebih akademis",
+      "Mengatur sistem kelistrikan lampu sorot dan pemasangan kabel mikrofon di ruang kontrol",
+      "Menjual buku-buku sejarah kepada penonton di pintu masuk gedung sebelum tirai dibuka",
+      "Menggantikan peran sutradara dalam menentukan posisi blocking dan mengatur jadwal gladi bersih panggung",
+      "Menyediakan landasan riset kontekstual, sosial, dan historis yang mendalam agar tafsir penyutradaraan, akting, dan artistik berpijak pada realitas yang autentik"
     ],
-    "kunci": 0,
-    "pembahasan": "Teater adalah seni pertunjukan visual-auditif berbasis aksi ('show, don't just tell'); adaptasi cerpen ke drama mengubah narasi batin menjadi dialog, konflik aksi, dan kramagung."
+    "ans": 4,
+    "whyRight": "Dramaturg menjembatani teks naskah dengan konteks sejarah, sosial, dan gagasan artistik melalui riset dan pendampingan konseptual.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-182",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Olah Tubuh & Karakterisasi Fisik",
-    "soal": "Untuk memerankan tokoh seorang pekerja pelabuhan tua yang sepanjang hidupnya memanggul karung berat, seorang aktor muda mengubah pusat beban tubuhnya agak condong ke depan, melangkah dengan tumpuan tumit yang berat, dan menjaga bahu kanan sedikit lebih rendah. Pendekatan keaktoran ini berfokus pada ....",
-    "opsi": [
-      "penghematan tenaga fisik agar aktor tidak kelelahan di akhir babak",
-      "penerapan gerak tari balet klasik di dalam pementasan drama realis",
-      "karakterisasi fisik (physical characterization) yang membentuk bahasa tubuh sesuai latar belakang profesi dan usia tokoh",
-      "penyesuaian tinggi badan aktor agar sama dengan lawan mainnya",
-      "penghafalan tanda baca dalam naskah drama secara mekanis"
+    "id": "SB_185",
+    "topic": "Seni Teater • Perbedaan Monolog dan Solilokui",
+    "difficulty": "menengah",
+    "passage": "",
+    "q": "Dalam terminologi dramaturgi teater, perbedaan antara 'monolog' dan 'solilokui' terletak pada ....",
+    "opts": [
+      "Monolog berasal dari teater komedi modern, sedangkan solilokui hanya digunakan dalam pertunjukan wayang kulit",
+      "Monolog tidak memerlukan artikulasi dan proyeksi suara, sedangkan solilokui menggunakan pengeras suara ganda",
+      "Monolog hanya boleh diucapkan sambil duduk di kursi, sedangkan solilokui wajib diucapkan sambil menari berputar",
+      "Monolog dilakukan oleh sepuluh orang secara serempak, sedangkan solilokui dilakukan tanpa mengeluarkan suara",
+      "Monolog adalah pidato panjang seorang tokoh yang dapat ditujukan kepada tokoh lain maupun penonton, sedangkan solilokui adalah pengungkapan isi pikiran batin tokoh seorang diri seolah berbicara kepada dirinya sendiri"
     ],
-    "kunci": 2,
-    "pembahasan": "Karakterisasi fisik membangun postur, cara berjalan, dan gestur khas berdasarkan riwayat pekerjaan, usia, dan kondisi fisik tokoh."
+    "ans": 4,
+    "whyRight": "Solilokui membuka akses langsung bagi penonton ke dalam konflik batin terdalam tokoh saat ia sendirian, sedangkan monolog memiliki jangkauan komunikasi yang lebih luas.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-183",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Tata Suara & Efek Bunyi Teater",
-    "soal": "Dalam sebuah adegan ketegangan di rumah tua pada malam hari, penata suara memutar efek bunyi detak jam dinding yang semakin lama semakin dipercepat dan diperkeras volumenya seiring meningkatnya kepanikan tokoh utama. Fungsi efek suara tersebut adalah ....",
-    "opsi": [
-      "menjadi perpanjangan psikologis tokoh untuk membangun ketegangan dramatik di benak penonton",
-      "menutupi suara aktor yang lupa mengucapkan dialog berikutnya",
-      "membuat penonton merasa sedang berada di dalam stasiun kereta api",
-      "memberi tahu operator lampu bahwa durasi pertunjukan sudah melebihi batas waktu",
-      "menggantikan fungsi dialog seluruh tokoh yang ada di atas panggung"
+    "id": "SB_186",
+    "topic": "Seni Teater • Perbandingan Estetika Realisme Stanislavski vs Teater Epik Brecht",
+    "difficulty": "sulit",
+    "passage": "Dalam dua pementasan berbeda bertema 'Ketimpangan Upah Buruh', Sutradara X melatih aktornya menghayati penderitaan tokoh secara mendalam dengan latar pabrik realistis sehingga penonton menangis terbawa emosi. Sebaliknya, Sutradara Y menampilkan papan judul di setiap pergantian adegan, menyisipkan lagu komentar yang dinyanyikan aktor langsung ke penonton, dan membiarkan lampu sorot panggung terlihat terbuka.",
+    "q": "Analisis dramaturgis paling tepat yang membedakan pendekatan artistik kedua sutradara tersebut adalah ....",
+    "opts": [
+      "Kedua sutradara tersebut sama-sama menerapkan konvensi Teater Absurd yang menolak keberadaan konflik ekonomi maupun struktur pesan sosial",
+      "Pendekatan Sutradara Y melarang penonton menggunakan akal sehat karena hanya mengandalkan tangisan emosional terhadap nasib individu tokoh",
+      "Pendekatan Sutradara X bertujuan membubarkan alur cerita naskah menjadi fragmen-fragmen terpisah tanpa hubungan sebab-akibat",
+      "Sutradara X menguasai teknik penyutradaraan modern secara utuh, sedangkan Sutradara Y mengalami kegagalan teknis karena lupa menyembunyikan lampu sorot dan lupa menghapus nyanyian",
+      "Sutradara X menerapkan Realisme Psikologis Stanislavski yang membangun ilusi empati penuh, sedangkan Sutradara Y menerapkan Teater Epik Bertolt Brecht (efek alienasi) agar penonton menjaga jarak emosional dan berpikir kritis atas akar masalah sosial"
     ],
-    "kunci": 0,
-    "pembahasan": "Tata suara ekspresif (detak jam yang mengeras/mempercepat) mengeksternalisasi kepanikan batin tokoh sehingga penonton ikut merasakan tekanan psikologisnya."
+    "ans": 4,
+    "whyRight": "Realisme Stanislavski mengajak penonton larut dalam empati emosional ('seolah nyata'), sedangkan Teater Epik Brechtian menggunakan Verfremdungseffekt (efek keterasingan) agar penonton tetap sadar bahwa mereka sedang menonton teater dan tergerak menganalisis struktur sosial secara kritis.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-184",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Gladi Teknis (Technical Rehearsal)",
-    "soal": "Berbeda dengan latihan akting biasa di ruang latihan, sesi latihan khusus di gedung pertunjukan yang memfokuskan perhatian pada sinkronisasi isyarat lampu (light cues), efek suara (sound cues), dan perpindahan dekorasi panggung disebut ....",
-    "opsi": [
-      "reading pertama bedah naskah",
-      "gladi teknis (technical rehearsal / cue-to-cue)",
-      "diskusi pemasaran tiket",
-      "evaluasi pascapertunjukan",
-      "audisi pemeran pembantu"
+    "id": "SB_187",
+    "topic": "Seni Teater • Evaluasi Skenografi dan Tata Cahaya Terpadu",
+    "difficulty": "sulit",
+    "passage": "Pada adegan klimaks lakon 'Pengadilan Hati Nurani', panggung dirancang miring ke depan (raked stage) dengan lantai bermotif papan catur raksasa. Ketika tokoh utama terpojok oleh kesaksian masa lalunya, penata cahaya secara bertahap mengubah pencahayaan putih menyebar menjadi cahaya samping merah-dingin berbayang panjang, disertai suara detak jam yang semakin membesar.",
+    "q": "Sintesis artistik paling komprehensif yang menjelaskan bagaimana skenografi, tata cahaya, dan tata suara bekerja membangun makna dramatik adegan tersebut adalah ....",
+    "opts": [
+      "Perubahan warna cahaya putih menjadi merah menandakan bahwa adegan pengadilan telah selesai dan penonton dipersilakan meninggalkan ruangan",
+      "Motif papan catur menunjukkan bahwa lakon tersebut merupakan pertunjukan komedi olahraga tanpa muatan konflik batin",
+      "Lantai miring dan motif papan catur memvisualisasikan ketidakstabilan moral dan jebakan strategi kekuasaan, sementara bayangan panjang cahaya samping dan detak jam mengintensifkan tekanan psikologis waktu yang menghimpit tokoh",
+      "Penggunaan suara detak jam yang membesar bertujuan menutupi kelemahan aktor utama yang tidak mampu mengucapkan dialog dengan artikulasi jelas",
+      "Panggung miring dibuat semata-mata untuk menguji keseimbangan fisik aktor agar tidak terpeleset, sedangkan cahaya merah digunakan untuk menghemat daya listrik gedung"
     ],
-    "kunci": 1,
-    "pembahasan": "Technical rehearsal (tech run) bertujuan menguji dan menyelaraskan seluruh isyarat teknis (pencahayaan, audio, mekanik panggung) dengan alur adegan aktor."
+    "ans": 2,
+    "whyRight": "Skenografi (raked stage + papan catur), lighting (bayangan distorsi dari samping), dan sound design (detak jam) bersinergi sebagai tanda visual-auditif yang memperlihatkan kondisi batin tokoh secara langsung.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-185",
-    "tingkat": "menengah",
-    "level": "L2 (C3)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Evaluasi Pementasan Teater",
-    "soal": "Dalam diskusi evaluasi pascapementasan teater sekolah, seorang penonton memberikan masukan bahwa dialog pada babak kedua sulit dipahami karena dua aktor sering berbicara saling menumpuk secara bersamaan tanpa jeda. Penyebab teknis keaktoran dari kelemahan tersebut adalah ....",
-    "opsi": [
-      "ukuran panggung sekolah yang terlalu luas untuk pementasan drama keluarga",
-      "pemilihan kostum aktor yang warnanya terlalu gelap di bawah cahaya lampu",
-      "pengaturan tempo dialog (pacing) dan kepekaan saling memberi umpan (giving and taking stage) antar-aktor yang belum terlatih",
-      "jumlah penonton yang terlalu banyak sehingga suara dialog terserap oleh kursi",
-      "durasi musik pembuka yang dimainkan terlalu pelan sebelum tirai dibuka"
+    "id": "SB_188",
+    "topic": "Seni Teater • Manajemen Krisis Produksi Teater",
+    "difficulty": "sulit",
+    "passage": "Dua hari sebelum pementasan utama produksi teater berskala besar di gedung kesenian, aktor pemeran tokoh antagonis utama mengalami cedera pita suara akut sehingga tidak mampu berbicara. Tidak tersedia pemeran pengganti (understudy) yang telah menghafal seluruh dialog panjang tersebut.",
+    "q": "Keputusan darurat paling kreatif dan profesional yang dapat diambil oleh Sutradara bersama Pimpinan Produksi untuk menyelamatkan pementasan adalah ....",
+    "opts": [
+      "Menyesuaikan konsep penyutradaraan dengan memindahkan pengucapan dialog antagonis kepada narator/suara latar (voice-over) yang dibacakan aktor lain dari balik panggung sementara aktor utama tetap hadir memerankan gestur fisik secara penuh",
+      "Memaksa aktor yang cedera pita suara tersebut untuk terus berteriak di atas panggung hingga suaranya habis total dan merusak kesehatannya secara permanen",
+      "Menyalahkan tim tata rias di hadapan media massa dan membatalkan pementasan tanpa memberi penjelasan kepada penonton yang sudah membeli tiket",
+      "Meminta penonton yang duduk di barisan paling depan untuk naik ke panggung membacakan naskah menggantikan tokoh antagonis secara spontan",
+      "Menampilkan pertunjukan tanpa tokoh antagonis sama sekali dan membiarkan tokoh protagonis berbicara sendirian menjawab pertanyaan kosong"
     ],
-    "kunci": 2,
-    "pembahasan": "Dalam akting ansambel, 'giving and taking' (memberi dan menerima fokus dialog) serta pengaturan tempo bicara mencegah dialog bertabrakan sehingga pesan cerita tersampaikan jernih."
+    "ans": 0,
+    "whyRight": "Solusi 'split-role' (memisahkan ekspresi tubuh fisik aktor di panggung dengan pengisian suara dari luar panggung) melindungi kesehatan aktor sekaligus mempertahankan keutuhan blok dan dramaturgi pertunjukan.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-186",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Perbandingan Sistem Stanislavski & Teater Epik Brecht",
-    "soal": "Perhatikan dua pendekatan penyutradaraan berikut:\n- Sutradara A melatih aktornya untuk menyatu sepenuhnya dengan karakter tokoh hingga penonton larut secara emosional dan merasa seolah-olah sedang menyaksikan kejadian nyata di balik dinding transparan.\n- Sutradara B justru meminta aktornya sesekali keluar dari karakter, menyanyikan lagu komentar sosial secara langsung kepada penonton, dan menampilkan papan tulisan judul adegan agar penonton tetap sadar bahwa mereka sedang menonton pertunjukan teater.\nAnalisis perbandingan paradigma teater yang digunakan oleh kedua sutradara tersebut adalah ....",
-    "opsi": [
-      "Sutradara A menerapkan sistem realisme psikologis Stanislavski (empati emosional), sedangkan Sutradara B menerapkan Teater Epik Bertolt Brecht dengan efek keterasingan (Verfremdungseffekt) untuk memicu kesadaran kritis penonton",
-      "Kedua sutradara sama-sama bertujuan membuat penonton menangis larut dalam kesedihan tokoh utama",
-      "Sutradara A menerapkan Teater Absurd, sedangkan Sutradara B menerapkan Teater Klasik Yunani",
-      "Sutradara A berfokus pada teater boneka tradisional, sedangkan Sutradara B berfokus pada drama radio",
-      "Sutradara A menolak penggunaan naskah tertulis, sedangkan Sutradara B menolak kehadiran penonton di dalam gedung"
+    "id": "SB_189",
+    "topic": "Seni Teater • Analisis Dramaturgi Naskah Adaptasi Lokal",
+    "difficulty": "sulit",
+    "passage": "Sebuah kelompok teater di Kebumen mengadaptasi naskah tragedi klasik Yunani 'Antigone' ke dalam latar budaya pesisir selatan Jawa, di mana konflik antara hukum penguasa negara melawan hukum hati nurani dan penghormatan leluhur diwujudkan melalui perdebatan antara bupati kolonial dengan seorang perempuan penjaga tradisi pesisir.",
+    "q": "Nilai artistik dan kultural utama dari strategi adaptasi lintas budaya (transkulturasi) dalam seni teater tersebut adalah ....",
+    "opts": [
+      "Memaksakan penggunaan kostum jubah Yunani kuno di tengah latar pasar tradisional Jawa tanpa penyesuaian estetis",
+      "Menunjukkan bahwa masyarakat pesisir Jawa tidak memiliki kisah lokal sendiri sehingga terpaksa menyalin cerita dari luar negeri",
+      "Menghapus seluruh sejarah sastra drama dunia dan menggantinya dengan cerita fiksi tanpa struktur konflik dramatik",
+      "Membuktikan universalitas konflik kemanusiaan dalam naskah klasik sekaligus menghidupkannya kembali secara relevan melalui kearifan lokal dan bahasa estetika masyarakat setempat",
+      "Mengubah tragedi kemanusiaan menjadi pertunjukan lawakan ringan tanpa mempertahankan dilema moral antara hukum dan nurani"
     ],
-    "kunci": 0,
-    "pembahasan": "Stanislavski membangun ilusi realitas dan identifikasi emosional penuh, sedangkan Bertolt Brecht melalui Teater Epik dan Verfremdungseffekt (alienation effect) sengaja memutus ilusi agar penonton berpikir kritis terhadap struktur sosial di balik cerita."
+    "ans": 3,
+    "whyRight": "Adaptasi lintas budaya menjembatani dilema moral universal karya klasik dengan konteks historis dan kultural lokal sehingga resonansi pesannya terasa dekat dengan penonton masa kini.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-187",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Evaluasi Penyutradaraan & Skenografi Simbolis",
-    "soal": "Sebuah pementasan naskah drama bertema 'Kebebasan Pers' merancang skenografi berupa sangkar burung raksasa dari jeruji bambu yang mengelilingi meja kerja seorang jurnalis di tengah panggung. Sepanjang pertunjukan, setiap kali sang jurnalis mengetik berita kritis, jeruji sangkar tersebut ditarik perlahan semakin menyempit ke arah meja kerjanya. Evaluasi artistik terbaik terhadap konsep penyutradaraan ini adalah ....",
-    "opsi": [
-      "skenografi bergerak tersebut sangat kuat secara dramaturgis karena mentransformasikan tekanan sensor dan pembungkaman kebebasan berpikir menjadi ancaman ruang fisik yang nyata di atas panggung",
-      "konsep tersebut keliru karena ruang redaksi surat kabar seharusnya digambarkan secara realistis dengan komputer dan lemari arsip",
-      "konsep tersebut hanya cocok digunakan untuk pertunjukan teater anak-anak bertema kebun binatang",
-      "jeruji bambu di atas panggung hanya akan menghalangi pandangan penonton sehingga sebaiknya seluruh perabot disingkirkan",
-      "penarikan jeruji sangkar seharusnya dilakukan oleh aktor pemeran jurnalis sendiri sambil membacakan berita dengan riang"
+    "id": "SB_190",
+    "topic": "Seni Teater • Evaluasi Penguasaan Ruang & Upstaging",
+    "difficulty": "sulit",
+    "passage": "Dalam sebuah adegan dialog serius antara dua tokoh, Aktor B secara tidak sadar atau sengaja melangkah mundur beberapa langkah ke arah belakang panggung sambil terus mengucapkan dialognya. Akibatnya, Aktor A yang tetap berdiri di depan terpaksa memutar tubuhnya membelakangi penonton setiap kali menatap Aktor B.",
+    "q": "Fenomena kesalahan teknik blocking dan etika ensembel yang terjadi pada adegan tersebut beserta cara mengatasinya adalah ....",
+    "opts": [
+      "Terjadi 'katarsis prematur'; solusinya adalah mempercepat tempo musik pengiring hingga dua kali lipat",
+      "Terjadi 'upstaging' oleh Aktor B yang mencuri fokus secara tidak etis dan memaksa Aktor A membelakangi penonton; solusinya adalah menetapkan titik batas lantai (spike marks) dan menjaga kesadaran komposisi diagonal terbuka",
+      "Terjadi 'proyeksi vokal berlebih' oleh Aktor A; solusinya adalah meminta Aktor A menutup mata dan berbicara menghadap tirai belakang",
+      "Terjadi 'breaking the fourth wall'; solusinya adalah mengajak penonton naik ke panggung untuk memisahkan kedua aktor",
+      "Terjadi 'anakronisme kostum'; solusinya adalah mengganti pakaian kedua aktor dengan warna yang identik"
     ],
-    "kunci": 0,
-    "pembahasan": "Skenografi kinetik/simbolis yang menyempit seiring aksi tokoh menerjemahkan konflik abstrak (tekanan sensor kebebasan pers) menjadi pengalaman visual dan spasial yang mencekam."
+    "ans": 1,
+    "whyRight": "Upstaging adalah pergeseran posisi ke area upstage (belakang) yang memaksa lawan main membelakangi penonton. Disiplin blocking dan spike marks menjaga keadilan komposisi visual.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-188",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Teater Absurd & Krisis Komunikasi",
-    "soal": "Dalam lakon absurd 'The Bald Soprano' (Penyanyi Sopran Botak) karya Eugene Ionesco, sepasang suami istri bercakap-cakap di ruang tamu dan setelah melalui tanya-jawab panjang yang kaku, mereka baru menyadari bahwa mereka ternyata tinggal di rumah yang sama, tidur di ranjang yang sama, dan memiliki anak yang sama. Melalui situasi non-logis tersebut, pengarang sebenarnya sedang mengkritik ....",
-    "opsi": [
-      "keterasingan manusia modern yang menjalani rutinitas rumah tangga dan bahasa secara otomatis tanpa keintiman emosional serta komunikasi sejati",
-      "buruknya sistem pencatatan administrasi kependudukan di kota besar Eropa",
-      "kelemahan daya ingat pasangan lanjut usia akibat kurangnya konsumsi vitamin",
-      "kegagalan seorang penyanyi opera dalam menghafal lirik lagu berbahasa asing",
-      "pentingnya memasang papan nama di setiap pintu kamar rumah agar anggota keluarga tidak tersesat"
+    "id": "SB_191",
+    "topic": "Seni Teater • Teater Pasca-Dramatik (Postdramatic Theatre)",
+    "difficulty": "sulit",
+    "passage": "Dalam perkembangan teater kontemporer yang disebut 'Teater Pasca-Dramatik' (Hans-Thies Lehmann), pementasan tidak lagi berpusat pada penceritaan satu alur naskah drama yang linear dari awal hingga akhir, melainkan menyusun kolase fragmen visual, proyeksi dokumenter, gerakan koreografis, dan potongan monolog filosofis secara sejajar.",
+    "q": "Pergeseran paradigma estetika yang terjadi pada Teater Pasca-Dramatik tersebut adalah ....",
+    "opts": [
+      "Sutradara mewajibkan setiap adegan memiliki alur sebab-akibat yang berakhir dengan pernikahan bahagia tokoh utama",
+      "Pertunjukan teater hanya boleh dipentaskan oleh satu orang aktor tanpa bantuan tim teknis maupun artistik",
+      "Seluruh unsur artistik panggung seperti lampu, kostum, dan suara dihapuskan agar penonton hanya fokus pada satu dialog tunggal",
+      "Seni teater kembali pada tradisi pembacaan naskah puisi di radio tanpa melibatkan kehadiran tubuh aktor maupun ruang visual",
+      "Teks naskah tidak lagi menjadi penguasa tunggal yang harus diilustrasikan, melainkan sejajar dengan unsur ruang, cahaya, tubuh, dan bunyi dalam membangun pengalaman reflektif penonton"
     ],
-    "kunci": 0,
-    "pembahasan": "Teater absurd menggunakan parodi bahasa klise dan situasi irasional untuk menelanjangi keterasingan (alienasi) manusia modern yang hidup berdampingan secara fisik namun terputus secara eksistensial."
+    "ans": 4,
+    "whyRight": "Teater pasca-dramatik meruntuhkan hierarki teks atas elemen performatif lainnya, menghadirkan lanskap pengalaman multisensori yang terbuka bagi penafsiran penonton.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-189",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Peran 'Joker' dalam Teater Forum Boal",
-    "soal": "Dalam pementasan Teater Forum Augusto Boal, ketika seorang penonton (spect-actor) naik ke panggung menggantikan tokoh korban untuk menyelesaikan konflik dengan solusi yang terlalu mudah dan tidak realistis (misalnya tiba-tiba memenangkan lotere miliaran rupiah untuk melunasi utang rentenir), peran krusial sang 'Joker' (fasilitator) dan aktor antagonis di panggung adalah ....",
-    "opsi": [
-      "menertawakan ide penonton tersebut dan melarang penonton lain naik ke atas panggung",
-      "menguji realisme intervensi penonton dengan tetap mempertahankan logika perlawanan karakter antagonis di dunia nyata sehingga penonton diajak berpikir lebih kritis dan strategis",
-      "meminta penonton tersebut membacakan ulang naskah asli dari awal hingga akhir tanpa perubahan",
-      "mengubah peran aktor antagonis menjadi malaikat baik hati yang langsung menyerahkan seluruh hartanya",
-      "langsung menutup pertunjukan dan menyatakan bahwa seluruh masalah sosial telah selesai secara ajaib"
+    "id": "SB_192",
+    "topic": "Seni Teater • Teknik Pengendalian Tempo dan Ritme Adegan",
+    "difficulty": "sulit",
+    "passage": "Sebuah pementasan drama berdurasi 90 menit mendapatkan kritik bahwa babak kedua terasa sangat lamban dan kehilangan ketegangan meskipun seluruh aktor mengucapkan dialog dengan suara lantang dan artikulasi yang sangat jelas.",
+    "q": "Analisis penyutradaraan paling tepat mengenai akar masalah lemahnya dinamika tempo adegan tersebut adalah ....",
+    "opts": [
+      "Tata rias wajah para pemain terlalu tebal sehingga menghambat pergerakan otot bibir saat mengucapkan kalimat pendek",
+      "Aktor terlalu memberi jeda kosong yang seragam di setiap akhir kalimat dan gagal menangkap 'cue' (umpan dialog) secara responsif sehingga ritme pertukaran pikiran terputus-putus",
+      "Volume suara aktor terlalu lantang sehingga gelombang bunyi memantul dan memperlambat gerakan jarum jam penonton",
+      "Babak kedua seharusnya ditiadakan dalam setiap naskah drama agar cerita langsung melompat dari pembuka ke penutup",
+      "Kejelasan artikulasi konsonan selalu membuat durasi pementasan drama bertambah dua kali lebih lama dari naskah"
     ],
-    "kunci": 1,
-    "pembahasan": "Dalam Teater Forum, Joker menjaga agar pertunjukan tidak jatuh pada solusi magis/ajaib; aktor antagonis tetap merespons sesuai karakter realistisnya agar spect-actor benar-benar melatih strategi perjuangan sosial yang masuk akal."
+    "ans": 1,
+    "whyRight": "Tempo dramatik bukan sekadar berbicara cepat, melainkan ketepatan 'picking up cues' (menyambar umpan dialog secara organik sesuai dorongan pikiran tokoh) dan variasi jeda bermakna.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-190",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Evaluasi Pementasan Teater Site-Specific",
-    "soal": "Sebuah kelompok teater pemuda mementaskan lakon bertema sejarah perjuangan kemerdekaan di pelataran benteng bersejarah pada sore hari menjelang senja. Di tengah pertunjukan, suara azan Magrib dari masjid di sebelah benteng berkumandang keras, disusul suara kendaraan lalu lintas yang ramai. Tindakan profesional dan artistik yang paling tepat dilakukan sutradara serta para aktor adalah ....",
-    "opsi": [
-      "memarahi kru teknis dan membubarkan penonton di tengah pertunjukan karena lokasi dianggap tidak kondusif",
-      "mempercepat pengucapan seluruh sisa dialog dalam waktu dua menit agar pertunjukan segera selesai",
-      "menghentikan dialog verbal sejenak dengan mempertahankan sikap tubuh dramatik (frozen tableau) selama azan berkumandang sebagai bentuk penghormatan kultural sekaligus jeda kontemplatif, lalu melanjutkan adegan dengan penyesuaian proyeksi suara",
-      "berteriak sekuat tenaga menyaingi suara azan dan lalu lintas agar dialog tetap terdengar",
-      "memutar musik rock bervolume maksimal untuk menutupi seluruh suara dari luar pelataran benteng"
+    "id": "SB_193",
+    "topic": "Seni Teater • Estetika Teater Lingkungan (Environmental Theatre)",
+    "difficulty": "sulit",
+    "passage": "Dalam konsep 'Environmental Theatre' yang dikembangkan Richard Schechner, batas pemisah antara ruang pertunjukan aktor dan ruang duduk penonton dihilangkan seluruhnya; aksi drama berlangsung di berbagai sudut ruangan, di antara kursi penonton, hingga di balkon atas secara simultan.",
+    "q": "Dampak utama penataan ruang teater lingkungan tersebut terhadap pengalaman penonton adalah ....",
+    "opts": [
+      "Seluruh perangkat tata cahaya dan tata suara menjadi tidak berguna karena penonton dapat menyentuh kabel listrik di lantai",
+      "Penonton tidak lagi memiliki sudut pandang tunggal yang aman seperti di depan layar, melainkan berada di dalam pusaran peristiwa dramatik dan harus aktif memilih fokus perhatiannya",
+      "Penonton dapat tidur dengan tenang selama pertunjukan karena seluruh adegan berlangsung di ruangan tertutup di luar jangkauan mata",
+      "Aktor terbebas dari kewajiban menjaga konsentrasi dan stamina karena penonton tidak dapat melihat mereka dari jarak dekat",
+      "Pementasan teater berubah menjadi upacara formal yang melarang penonton menolehkan kepala ke kiri atau ke kanan"
     ],
-    "kunci": 2,
-    "pembahasan": "Teater lingkungan/site-specific menuntut kepekaan terhadap konteks ruang publik: menghentikan dialog sejenak dalam pose dramatik saat azan menghormati nilai religius masyarakat setempat dan menjaga ketenangan artistik."
+    "ans": 1,
+    "whyRight": "Environmental theatre menciptakan pengalaman imersif di mana ruang menjadi satu kesatuan ekologis bersama antara pemain dan penonton.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-191",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Katharsis dalam Tragedi",
-    "soal": "Dalam teori dramaturgi klasik Aristoteles ('Poetics'), sebuah lakon tragedi yang baik harus mampu membangkitkan rasa belas kasihan (pity) dan ketakutan (fear) pada diri penonton hingga akhirnya melahirkan efek 'katharsis'. Makna filosofis dan psikologis dari pengalaman katharsis tersebut bagi penonton adalah ....",
-    "opsi": [
-      "hiburan komedi ringan yang membuat penonton tertawa terbahak-bahak tanpa memikirkan alur cerita",
-      "rasa bosan dan kantuk yang membuat penonton meninggalkan gedung sebelum babak akhir dimulai",
-      "proses penyucian dan pelepasan ketegangan emosi batin penonton setelah menyaksikan kejatuhan tragis tokoh akibat kesalahan fatalnya (hamartia), sehingga penonton memperoleh kejernihan moral",
-      "keinginan penonton untuk meniru tindakan kekerasan yang dilakukan oleh tokoh antagonis di atas panggung",
-      "kebingungan intelektual karena akhir cerita tidak memiliki hubungan sebab-akibat dengan bagian awal"
+    "id": "SB_194",
+    "topic": "Seni Teater • Peran Tata Rias dan Kostum dalam Transformasi Karakter",
+    "difficulty": "sulit",
+    "passage": "Seorang aktor memerankan tokoh yang mengalami kemerosotan moral dan kekuasaan secara bertahap dari babak pertama hingga babak keempat. Penata busana dan penata rias merancang perubahan halus pada setiap pergantian babak: pakaian yang semula rapi bersinar perlahan tampak kusut, longgar, dan memudar warnanya, disertai bayangan rias wajah yang makin cekung.",
+    "q": "Fungsi dramaturgis perancangan perubahan visual bertahap tersebut adalah ....",
+    "opts": [
+      "Mengalihkan perhatian penonton dari alur cerita agar hanya menghitung jumlah kancing baju yang terlepas",
+      "Memperkuat narasi perkembangan psikologis tokoh secara visual tanpa perlu dijelaskan secara verbal melalui dialog panjang",
+      "Menunjukkan kelalaian tim tata busana yang lupa menyetrika kostum aktor sebelum memasuki babak berikutnya",
+      "Mempersingkat waktu jeda antarbabak dengan membiarkan aktor mengenakan pakaian yang sobek selama pertunjukan",
+      "Membuktikan bahwa aktor tersebut tidak mampu mengekspresikan kesedihan melalui olah vokal dan gestur tubuh"
     ],
-    "kunci": 2,
-    "pembahasan": "Katharsis adalah pemurnian/pelepasan emosi (belas kasihan dan ketakutan) melalui penghayatan tragedi di panggung, yang memberikan kelegaan batin dan kebijaksanaan moral bagi audiens."
+    "ans": 1,
+    "whyRight": "Kostum dan tata rias yang berkembang selaras dengan busur perubahan tokoh (character arc) bertindak sebagai penanda visual atas perjalanan batin karakter.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-192",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Transformasi Teater Tradisi ke Teater Kontemporer",
-    "soal": "Sutradara teater modern Indonesia seperti Putu Wijaya kerap mengusung konsep 'Teater Mandiri' yang bertumpu pada 'teror mental' dan memanfaatkan unsur-unsur teater tradisi Bali (seperti dinamika tempo mendadak, topeng, dan kepadatan ritme gamelan) bukan untuk melestarikan bentuk fisiknya semata, melainkan untuk ....",
-    "opsi": [
-      "menolak segala bentuk teknologi tata cahaya dan tata suara modern dalam pertunjukan teater",
-      "menggantikan seluruh naskah drama berbahasa Indonesia dengan bahasa Sansekerta kuno",
-      "membuktikan bahwa teater tradisi hanya layak dipentaskan di dalam lingkungan pura adat",
-      "membuat paket pertunjukan wisata singkat bagi turis yang berkunjung ke Pulau Bali",
-      "menggali 'roh' atau energi teatrikal tradisi sebagai bahan baku penciptaan karya baru yang mengguncang rutinitas cara berpikir penonton modern"
+    "id": "SB_195",
+    "topic": "Seni Teater • Evaluasi Kritik Teater Komprehensif",
+    "difficulty": "sulit",
+    "passage": "Dalam menulis ulasan kritik pertunjukan teater secara menyeluruh, seorang kritikus tidak hanya menilai kepiawaian akting satu tokoh utama, melainkan membedah bagaimana visi penyutradaraan menyatukan tafsir naskah, irama permainan ensembel, metafora skenografi, serta dinamika tata cahaya dan suara.",
+    "q": "Prinsip estetika seni teater yang menjadi dasar pendekatan kritik menyeluruh tersebut adalah ....",
+    "opts": [
+      "Naskah drama tertulis adalah satu-satunya elemen bernilai seni dalam teater, sedangkan pementasan panggung hanyalah pelengkap teknis",
+      "Setiap elemen artistik seperti penata cahaya dan penata musik harus bekerja secara terpisah tanpa pernah membaca naskah lakon",
+      "Teater merupakan seni kolektif terpadu (gesamtkunstwerk / total theatre) di mana keberhasilan artistik ditentukan oleh keselarasan sinergis seluruh elemen pertunjukan",
+      "Kritik teater yang objektif wajib selalu memuji seluruh aspek pertunjukan tanpa menyebutkan kelemahan artistik sedikit pun",
+      "Keberhasilan pertunjukan teater diukur semata-mata dari besarnya jumlah dana sponsor yang berhasil dikumpulkan panitia"
     ],
-    "kunci": 4,
-    "pembahasan": "Putu Wijaya membedakan 'pelestarian bentuk' dengan 'penggalian roh tradisi': energi ritmis, kejutan, dan magi tradisi diolah menjadi teater kontemporer yang meneror/menggugah kesadaran penonton."
+    "ans": 2,
+    "whyRight": "Teater adalah seni sintesis kolektif; kualitas utuhnya lahir dari koherensi seluruh unsur visual, auditif, spasial, dan pemeranan di bawah visi penyutradaraan.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-193",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Evaluasi Naskah & Konflik Dramatik",
-    "soal": "Seorang siswa menulis naskah lakon satu babak tentang dua sahabat yang ingin mendaki gunung. Sepanjang 15 halaman naskah, kedua tokoh hanya berbincang santai mengenai perlengkapan berkemah, cuaca cerah, dan makanan kesukaan mereka hingga akhirnya tiba di puncak gunung dengan selamat tanpa hambatan apa pun. Evaluasi dramaturgis paling mendasar terhadap naskah tersebut adalah ....",
-    "opsi": [
-      "naskah tersebut sangat sempurna karena mengajarkan kerukunan dan kedamaian antarsahabat",
-      "jumlah tokoh terlalu sedikit karena drama satu babak minimal harus dimainkan oleh dua puluh orang",
-      "dialog mengenai cuaca dan makanan seharusnya dinyanyikan dalam bentuk opera klasik",
-      "naskah tersebut lemah secara dramaturgis karena tidak membangun konflik (benturan tujuan, hambatan internal maupun eksternal) yang menjadi mesin penggerak perubahan karakter dan ketegangan cerita",
-      "latar tempat gunung terlalu sulit diwujudkan di panggung sehingga harus diganti menjadi ruang kelas"
+    "id": "SB_196",
+    "topic": "Seni Teater • Penggunaan Proyeksi Multimedia dalam Teater Modern",
+    "difficulty": "sulit",
+    "passage": "Sebuah pertunjukan teater menggunakan layar proyeksi besar di latar belakang panggung untuk menampilkan rekaman video dokumenter. Namun, karena intensitas cahaya proyektor terlalu terang dan gambarnya bergerak sangat cepat, penonton justru melupakan dialog dan akting para pemain di depan layar.",
+    "q": "Evaluasi teknis dan artistik paling tepat untuk memperbaiki ketidakseimbangan elemen multimedia dalam pertunjukan teater tersebut adalah ....",
+    "opts": [
+      "Menaikkan tingkat kecerahan proyektor hingga seratus persen agar wajah aktor tampak gelap seperti siluet hitam",
+      "Menghilangkan seluruh aktor dari atas panggung dan memutar film dokumenter hingga durasi pertunjukan selesai",
+      "Meminta seluruh aktor berteriak saling bersahutan untuk mengalahkan kecepatan gerak gambar di layar belakang",
+      "Mengendalikan intensitas lumen proyektor, memperlambat ritme visual latar, serta memfokuskan pencahayaan khusus (key light) pada aktor agar multimedia mendukung—bukan menenggelamkan—kehadiran hidup pemain",
+      "Mengganti naskah drama menjadi pembacaan takarir (subtitle) yang muncul di layar proyektor"
     ],
-    "kunci": 3,
-    "pembahasan": "Dalam dramaturgi, konflik (pertentangan kehendak, dilema moral, atau rintangan berat) adalah inti drama. Tanpa konflik dan krisis, dialog hanya menjadi obrolan datar tanpa perkembangan dramatik."
+    "ans": 3,
+    "whyRight": "Esensi teater adalah kehadiran hidup manusia (liveness). Multimedia harus dikalibrasi secara pencahayaan dan ritme agar memperkaya ruang dramatik tanpa mencuri fokus dari aktor.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-194",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Semiotika Kostum & Perubahan Karakter",
-    "soal": "Dalam sebuah pementasan drama politik, tokoh utama mengawali cerita dengan mengenakan kemeja katun sederhana yang agak kusut. Seiring meningkatnya kekuasaan dan keserakahannya di setiap babak, ia secara bertahap menambahkan lapisan jas beludru tebal, kalung emas berat, hingga jubah panjang yang akhirnya membuatnya kesulitan berjalan dan tersungkur di puncak kekuasaannya. Perkembangan kostum tersebut berfungsi sebagai ....",
-    "opsi": [
-      "peragaan busana (fashion show) untuk mempromosikan karya desainer pakaian lokal",
-      "tanda bahwa latar cuaca dalam cerita berubah dari musim kemarau menjadi musim salju",
-      "metafora visual yang mematerialkan ambisi kekuasaan sebagai beban yang pada akhirnya melumpuhkan kemanusiaan tokoh itu sendiri",
-      "kesalahan manajemen waktu sehingga aktor tidak sempat melepas kostum dari adegan sebelumnya",
-      "solusi praktis agar aktor tidak merasa kedinginan akibat pendingin ruangan gedung pertunjukan"
+    "id": "SB_197",
+    "topic": "Seni Teater • Etika dan Hak Cipta Pementasan Naskah Drama",
+    "difficulty": "sulit",
+    "passage": "Sebuah komunitas teater berencana mementaskan naskah drama karya penulis kontemporer Indonesia dengan menjual tiket berbayar kepada masyarakat umum, sekaligus mengubah akhir cerita naskah tersebut secara drastis.",
+    "q": "Prosedur etis dan hukum yang wajib ditempuh oleh pimpinan produksi dan sutradara sebelum memulai produksi tersebut adalah ....",
+    "opts": [
+      "Menjual tiket pertunjukan terlebih dahulu baru kemudian memberitahu penulis jika pertunjukan mengalami kerugian",
+      "Mengubah judul lakon dan nama seluruh tokoh agar dianggap sebagai karya orisinal milik sutradara komunitas",
+      "Mementaskan naskah tersebut secara diam-diam tanpa mencantumkan nama penulis asli pada poster maupun buku program",
+      "Meminta izin lisensi pementasan secara resmi kepada penulis naskah atau ahli warisnya (termasuk kesepakatan royalti dan persetujuan atas perubahan akhir cerita)",
+      "Menganggap seluruh naskah drama yang pernah diterbitkan dalam bentuk buku otomatis bebas diubah dan dikomersialkan tanpa izin"
     ],
-    "kunci": 2,
-    "pembahasan": "Kostum yang bertambah berat hingga melumpuhkan gerak fisik aktor menjadi tanda semiotik langsung bahwa keserakahan kekuasaan berubah menjadi penjara bagi pemiliknya."
+    "ans": 3,
+    "whyRight": "Naskah drama dilindungi undang-undang hak cipta; izin pementasan komersial dan persetujuan atas modifikasi alur cerita merupakan kewajiban hukum dan etika profesional.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-195",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Akting Biomekanika Meyerhold",
-    "soal": "Berbeda dengan pendekatan psikologis internal Stanislavski, sutradara Rusia Vsevolod Meyerhold mengembangkan pelatihan aktor bernama 'Biomekanika' yang melatih efisiensi gerak fisik, keseimbangan akrobatik, dan ritme tubuh mekanis sebelum membangun emosi. Prinsip dasar yang melandasi metode Meyerhold adalah ....",
-    "opsi": [
-      "seluruh pementasan teater harus dimainkan oleh robot mekanik tanpa melibatkan manusia",
-      "emosi batin aktor akan lahir secara otomatis sebagai respons fisiologis dari ketepatan desain gerak tubuh eksternal (dari luar ke dalam)",
-      "gerakan tubuh aktor di atas panggung harus meniru secara lambat gerakan orang yang sedang tidur",
-      "aktor tidak perlu melatih tubuhnya karena ekspresi wajah yang diam sudah cukup mewakili seluruh cerita",
-      "emosi kesedihan hanya dapat dicapai apabila aktor menangis sungguhan selama tiga jam sebelum tampil"
+    "id": "SB_198",
+    "topic": "Seni Teater • Teknik Biomekanika Meyerhold dalam Pemeranan",
+    "difficulty": "sulit",
+    "passage": "Berbeda dengan Stanislavski yang memulai latihan akting dari penggalian emosi batin menuju gerak luar, sutradara Rusia Vsevolod Meyerhold mengembangkan sistem pelatihan 'Biomekanika' yang melatih aktor melalui presisi fisik, ritme gerak akrobatik, dan kesadaran koordinasi tubuh dalam ruang.",
+    "q": "Asumsi dasar estetika pemeranan di balik sistem Biomekanika Meyerhold tersebut adalah ....",
+    "opts": [
+      "Aktor teater tidak perlu memiliki ekspresi emosi maupun kesadaran ruang karena seluruh gerakan diatur menggunakan tali katrol",
+      "Penguasaan bentuk fisik, postur, dan ritme gerak tubuh yang terlatih secara presisi akan membangkitkan respons emosional yang tepat dan terbaca jelas hingga barisan penonton terjauh",
+      "Latihan olah vokal dan artikulasi harus dilarang sepenuhnya dalam setiap pementasan teater modern",
+      "Pemeranan di atas panggung harus meniru gerakan keseharian yang lamban dan tidak teratur tanpa disiplin tubuh",
+      "Panggung teater harus selalu berbentuk ruangan sempit seperti kamar tidur tanpa ruang gerak fisik"
     ],
-    "kunci": 1,
-    "pembahasan": "Biomekanika Meyerhold bekerja 'dari luar ke dalam' (outside-in): ketepatan postur, ritme fisik, dan kesadaran spasial tubuh memicu respons emosional dan komunikasi teatrikal yang jernih."
+    "ans": 1,
+    "whyRight": "Biomekanika memandang tubuh aktor sebagai instrumen mekanis-artistik yang terukur; presisi gerak fisik (otkaz, posyl, tochka) memicu kondisi psikologis secara organik.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-196",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Manajemen Krisis Aktor di Atas Panggung",
-    "soal": "Saat pementasan drama berlangsung secara langsung di hadapan ratusan penonton, salah seorang aktor tiba-tiba mengalami lupa dialog (blank) di tengah adegan krusial yang berisi informasi kunci alur cerita. Reaksi keaktoran ansambel yang paling profesional dari lawan mainnya di atas panggung adalah ....",
-    "opsi": [
-      "tetap bertahan di dalam karakter (stay in character), melakukan improvisasi dialog pancingan yang mengandung petunjuk informasi kunci tersebut, dan menjaga alur adegan tetap mengalir",
-      "berjalan keluar panggung meninggalkan aktor tersebut sendirian di tengah sorotan lampu",
-      "berteriak memanggil pembisik naskah (prompter) di balik layar agar membacakan halaman naskah dengan keras",
-      "terdiam kaku menatap aktor yang lupa dialog sambil menggelengkan kepala ke arah penonton",
-      "tertawa terbahak-bahak dan memberi tahu penonton bahwa temannya belum menghafal naskah"
+    "id": "SB_199",
+    "topic": "Seni Teater • Simbolisme Ruang Kosong (The Empty Space - Peter Brook)",
+    "difficulty": "sulit",
+    "passage": "Sutradara legendaris Peter Brook dalam bukunya 'The Empty Space' menyatakan bahwa teater dapat terjadi hanya dengan seorang manusia melintasi ruang kosong sementara orang lain menyaksikannya.",
+    "q": "Makna konseptual paling mendasar dari pernyataan Peter Brook tersebut bagi praktik berkarya teater di sekolah dengan fasilitas terbatas adalah ....",
+    "opts": [
+      "Naskah drama klasik maupun modern tidak lagi diperlukan dalam proses pendidikan seni pertunjukan",
+      "Pertunjukan teater sebaiknya selalu dilakukan di ruangan kosong tanpa penonton agar aktor tidak merasa gugup",
+      "Esensi kekuatan teater terletak pada kehadiran hidup aktor, kejujuran imajinasi, dan relasi langsung dengan penonton, bukan pada kemewahan gedung maupun mahalnya dekorasi",
+      "Penggunaan tata cahaya, musik pengiring, dan properti panggung selalu merusak kemurnian seni teater",
+      "Sekolah tidak perlu lagi mengajarkan teknik keaktoran, olah suara, maupun penyutradaraan karena berjalan melintasi ruangan sudah cukup"
     ],
-    "kunci": 0,
-    "pembahasan": "Dalam keaktoran profesional, 'the show must go on' dengan menjaga kesatuan ilusi panggung: lawan main merespons dalam karakter melalui improvisasi terarah untuk menyelamatkan informasi cerita."
+    "ans": 2,
+    "whyRight": "Konsep 'The Empty Space' membebaskan kreator teater dari ketergantungan pada kemewahan teknologi panggung, menegaskan bahwa daya imajinasi aktor dan penonton adalah inti teater.",
+    "wrongDiag": {}
   },
   {
-    "id": "SB-XII-197",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Hubungan Ruang Panggung & Psikologi Penonton",
-    "soal": "Pementasan drama keluarga yang intim dan sarat rahasia batin dipentaskan di panggung black box studio kecil di mana jarak antara kursi penonton barisan pertama dengan aktor hanya satu setengah meter tanpa batas panggung tinggi. Pilihan tata ruang intim tersebut berdampak langsung pada teknik pemeranan aktor, yaitu ....",
-    "opsi": [
-      "aktor diperbolehkan membaca catatan kecil di telapak tangan karena penonton tidak akan memperhatikannya",
-      "aktor harus menyederhanakan skala gestur dan vokal agar tetap natural dan jujur, karena setiap perubahan mikro pada tatapan mata dan helaan napas terlihat jelas oleh penonton",
-      "penata rias harus menggambar garis-garis kerutan wajah yang sangat tebal dan mencolok seperti riasan teater terbuka",
-      "aktor harus berteriak dengan volume maksimal dan melakukan gestur tangan yang sangat lebar berlebihan",
-      "sutradara tidak perlu mengatur komposisi blocking karena penonton hanya melihat dari satu sudut jauh"
+    "id": "SB_200",
+    "topic": "Seni Teater • Evaluasi Pasca-Pertunjukan (Post-Mortem Production)",
+    "difficulty": "sulit",
+    "passage": "Setelah seluruh rangkaian malam pementasan teater selesai dilaksanakan dengan sukses, pimpinan produksi dan sutradara mengumpulkan seluruh panitia artistik dan teknis untuk mengadakan rapat evaluasi menyeluruh (post-mortem).",
+    "q": "Tujuan strategis pelaksanaan evaluasi pasca-pertunjukan tersebut bagi keberlanjutan organisasi produksi seni adalah ....",
+    "opts": [
+      "Mencari kesalahan individu untuk dipermalukan di hadapan anggota tim lainnya agar tidak lagi mengikuti kegiatan teater",
+      "Membakar seluruh catatan naskah, laporan keuangan, dan dokumentasi pementasan agar tidak menjadi beban arsip",
+      "Mengubah penilaian penonton yang sudah berlangsung selama malam pementasan menjadi laporan fiktif",
+      "Membatalkan pembayaran honorarium atau penggantian biaya operasional panitia yang bertugas di balik panggung",
+      "Menganalisis capaian artistik, kendala teknis lapangan, laporan pertanggungjawaban keuangan, serta merumuskan rekomendasi perbaikan sistem kerja untuk produksi berikutnya"
     ],
-    "kunci": 1,
-    "pembahasan": "Teater black box dengan jarak sangat dekat menuntut akting intim (mirip akting kamera): ekspresi mikro, tatapan mata, dan intonasi wajar jauh lebih efektif daripada proyeksi besar panggung proscenium."
-  },
-  {
-    "id": "SB-XII-198",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Analisis Ironi Dramatik (Dramatic Irony)",
-    "soal": "Dalam sebuah naskah drama detektif, sejak babak pertama penonton telah diperlihatkan bahwa sahabat terdekat sang detektif adalah pelaku pencurian dokumen rahasia tersebut, sementara sang detektif sendiri masih mempercayainya sepenuhnya dan menceritakan seluruh rencana penyelidikannya kepada sahabatnya itu. Teknik dramaturgi ini dikenal sebagai ....",
-    "opsi": [
-      "anakronisme sejarah yang mencampurkan dua periode waktu berbeda",
-      "monolog eksposisi yang menjelaskan latar belakang sejarah kota",
-      "katastrofe tragedi yang mengakhiri seluruh alur penyelidikan di babak pertama",
-      "ironi dramatik (dramatic irony) yang menciptakan ketegangan antisipatif karena penonton mengetahui kebenaran yang belum disadari oleh tokoh di panggung",
-      "deus ex machina di mana konflik diselesaikan secara tiba-tiba oleh kekuatan luar"
-    ],
-    "kunci": 3,
-    "pembahasan": "Ironi dramatik terjadi ketika audiens memiliki informasi penting yang tidak diketahui oleh tokoh, sehingga setiap ucapan dan tindakan tokoh memicu ketegangan atau ironi berlapis."
-  },
-  {
-    "id": "SB-XII-199",
-    "tingkat": "sulit",
-    "level": "L3 (C5)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Kritik Pertunjukan Teater Holistik",
-    "soal": "Sebuah ulasan kritik pertunjukan teater menyimpulkan bahwa pementasan teater sekolah gagal total hanya karena kostum para pemeran terbuat dari kain perca sederhana, meskipun penyutradaraan, penghayatan akting, ritme dialog, dan tata cahaya berhasil membuat seluruh penonton terharu dan terpukau. Kelemahan mendasar dari kritik tersebut adalah ....",
-    "opsi": [
-      "menilai bahwa kain perca tidak dapat digunakan sebagai bahan busana untuk tokoh rakyat sederhana",
-      "mereduksi penilaian seni teater hanya pada kemewahan material luar (kostum) dan mengabaikan keberhasilan koherensi unsur utama pertunjukan (keaktoran, penyutradaraan, dan komunikasi dramatik)",
-      "terlalu memuji kinerja penata cahaya yang berhasil membangun suasana emosional",
-      "membandingkan pementasan teater sekolah dengan pertunjukan tari kontemporer luar ruang",
-      "terlalu mengutamakan evaluasi kesatuan dramaturgi dan kedalaman akting para pemeran"
-    ],
-    "kunci": 1,
-    "pembahasan": "Kritik teater yang holistik menilai sintesis keseluruhan elemen pertunjukan—terutama kekuatan akting, penyutradaraan, dan dampak dramatik—bukan mengukur mutu artistik dari mahalnya harga bahan kostum."
-  },
-  {
-    "id": "SB-XII-200",
-    "tingkat": "sulit",
-    "level": "L3 (C4)",
-    "cabang": "Seni Teater",
-    "topik": "Seni Teater — Teater Dokumenter & Verbatim",
-    "soal": "Dalam perkembangan teater kontemporer, muncul aliran 'Teater Verbatim' di mana seluruh dialog naskah disusun kata demi kata dari rekaman wawancara nyata dengan narasumber peristiwa sosial atau sejarah tanpa ditambah maupun dikurangi oleh penulis naskah. Nilai estetika dan sosial utama yang ditawarkan oleh bentuk teater ini adalah ....",
-    "opsi": [
-      "menghadirkan kesaksian autentik suara warga nyata ke ruang publik sekaligus menguji tanggung jawab etis aktor dalam merepresentasikan kisah hidup orang lain secara jujur",
-      "mengubah seluruh peristiwa sejarah tragis menjadi pertunjukan komedi fantasi fiktif",
-      "memudahkan penulis naskah karena tidak perlu melakukan riset lapangan maupun transkripsi wawancara",
-      "menggantikan peran wartawan berita televisi dengan siaran langsung tanpa pengolahan artistik",
-      "menghilangkan seluruh peran sutradara dan penata artistik dalam proses produksi pementasan"
-    ],
-    "kunci": 0,
-    "pembahasan": "Teater Verbatim (seperti karya Alecky Blythe atau teater dokumenter) menjembatani jurnalisme dan seni pertunjukan dengan menyuarakan kesaksian autentik masyarakat yang sering terpinggirkan."
+    "ans": 4,
+    "whyRight": "Evaluasi pasca-pertunjukan menutup siklus manajemen produksi secara akuntabel, mengubah pengalaman lapangan menjadi pembelajaran kelembagaan bagi proyek selanjutnya.",
+    "wrongDiag": {}
   }
 ];
 
-// Alias ekspor untuk kompatibilitas penuh dengan berbagai pola import modul HTML
 export const bankSoalSeniBudayaXII = FULL_BANK_SENIBUDAYA;
 export const bankSoalSeniBudaya = FULL_BANK_SENIBUDAYA;
-export const bankSoalSenbud = FULL_BANK_SENIBUDAYA;
-
 export default FULL_BANK_SENIBUDAYA;
+
+if (typeof window !== "undefined") {
+  window.FULL_BANK_SENIBUDAYA = FULL_BANK_SENIBUDAYA;
+  window.bankSoalSeniBudayaXII = FULL_BANK_SENIBUDAYA;
+  window.bankSoalSeniBudaya = FULL_BANK_SENIBUDAYA;
+  }
