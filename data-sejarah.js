@@ -1,3220 +1,3220 @@
 /**
  * Bank Soal Mata Pelajaran Sejarah SMA/MA Kelas XII
- * Referensi Utama: Buku Sejarah SMA/MA Kelas XII (Kemendikbudristek, 2022) & Perluasan Materi
- * Total: 200 Soal (70 Mudah, 70 Menengah, 60 Sulit)
+ * Referensi Utama: Kisi-Kisi SAS Sejarah Kelas XII, Buku Sejarah SMA/MA Kelas XII (Kemendikbudristek, 2022) & Perluasan Materi
+ * Total: 200 Soal (Sedang/Menengah 70% = 140 Soal, Sulit 30% = 60 Soal)
  */
 
 const dataSejarah = {
-  mataPelajaran: "Sejarah",
-  jenjang: "SMA/MA Kelas XII",
-  totalSoal: 200,
-  distribusiTingkat: {
-    mudah: 70,
-    menengah: 70,
-    sulit: 60
-  },
-  soal: [
-  {
-    "id": 1,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Siaran berita Proklamasi Kemerdekaan Indonesia pertama kali dipancarkan ke seluruh dunia melalui studio radio Hoso Kyoku di Jakarta pada 17 Agustus 1945 pukul 19.00 WIB oleh para penyiar muda, salah satunya adalah...",
-    "pilihan": {
-      "A": "Jusuf Ronodipuro",
-      "B": "Latief Hendraningrat",
-      "C": "Suhud Sastro Kusumo",
-      "D": "Sayuti Melik",
-      "E": "Wikana"
-    },
-    "jawaban": "A",
-    "pembahasan": "Berita proklamasi berhasil disiarkan ke seluruh dunia melalui pemancar radio Hoso Kyoku (bekas gedung NIROM) pada pukul 19.00 WIB oleh Bachtiar Lubis, Suprapto, Jusuf Ronodipuro, dan Syahruddin meskipun dijaga ketat tentara Jepang."
-  },
-  {
-    "id": 2,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Sidang perdana Panitia Persiapan Kemerdekaan Indonesia (PPKI) pada tanggal 18 Agustus 1945 menghasilkan tiga keputusan fundamental bagi kelangsungan negara, yaitu mengesahkan UUD 1945, memilih presiden dan wakil presiden, serta...",
-    "pilihan": {
-      "A": "membentuk 12 departemen kementerian negara",
-      "B": "membentuk Komite Nasional untuk membantu presiden",
-      "C": "mendirikan Badan Keamanan Rakyat di setiap daerah",
-      "D": "membagi wilayah Indonesia menjadi delapan provinsi",
-      "E": "menetapkan Partai Nasional Indonesia sebagai partai tunggal"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pada sidang pertama PPKI tanggal 18 Agustus 1945 diputuskan: (1) mengesahkan UUD 1945, (2) memilih Ir. Sukarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden, serta (3) pekerjaan presiden untuk sementara waktu dibantu oleh sebuah Komite Nasional."
-  },
-  {
-    "id": 3,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Alasan utama pemerintah Republik Indonesia pada tanggal 22 Agustus 1945 memilih membentuk Badan Keamanan Rakyat (BKR) alih-alih langsung membentuk tentara nasional adalah...",
-    "pilihan": {
-      "A": "kekurangan tenaga terlatih dari bekas anggota PETA dan Heiho",
-      "B": "belum tersedianya anggaran negara untuk menggaji prajurit resmi",
-      "C": "menghindari kecurigaan dan bentrokan senjata dengan tentara Jepang",
-      "D": "menunggu kedatangan pasukan Sekutu untuk melatih militer Indonesia",
-      "E": "adanya larangan dari Dewan Keamanan PBB bagi negara yang baru merdeka"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pemerintah RI belum membentuk tentara resmi pada Agustus 1945 agar tidak memancing kecurigaan dan bentrokan fisik dengan tentara Jepang yang masih bersenjata lengkap di Indonesia sambil menjalankan tugas status quo dari Sekutu."
-  },
-  {
-    "id": 4,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Dokumen internasional yang ditandatangani oleh Presiden AS Franklin D. Roosevelt dan Perdana Menteri Inggris Winston Churchill pada 14 Agustus 1941 dan menjadi pijakan bangsa terjajah menuntut hak menentukan nasib sendiri adalah...",
-    "pilihan": {
-      "A": "Konvensi Montevideo",
-      "B": "Deklarasi San Francisco",
-      "C": "Perjanjian Chequers",
-      "D": "Piagam Atlantik",
-      "E": "Resolusi Dewan Keamanan"
-    },
-    "jawaban": "D",
-    "pembahasan": "Piagam Atlantik (Atlantic Charter) ditandatangani pada 14 Agustus 1941 oleh F.D. Roosevelt dan Winston Churchill, memuat pengakuan hak setiap bangsa untuk menentukan nasibnya sendiri (self-determination)."
-  },
-  {
-    "id": 5,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perubahan sistem pemerintahan Indonesia dari kabinet presidensial menjadi kabinet parlementer yang dipimpin oleh seorang Perdana Menteri pada awal kemerdekaan ditandai dengan dikeluarkannya...",
-    "pilihan": {
-      "A": "Maklumat Wakil Presiden Nomor X tanggal 16 Oktober 1945",
-      "B": "Maklumat Pemerintah tanggal 3 November 1945",
-      "C": "Dekrit Presiden tanggal 5 Juli 1959",
-      "D": "Mosi Integral Natsir tanggal 3 April 1950",
-      "E": "Maklumat Pemerintah tanggal 14 November 1945"
-    },
-    "jawaban": "E",
-    "pembahasan": "Maklumat Pemerintah tanggal 14 November 1945 mengubah sistem kabinet presidensial menjadi kabinet parlementer dengan Sutan Sjahrir sebagai Perdana Menteri pertama yang bertanggung jawab kepada KNIP."
-  },
-  {
-    "id": 6,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pertempuran lima hari di Semarang yang berlangsung pada tanggal 15 hingga 19 Oktober 1945 dipicu oleh peristiwa...",
-    "pilihan": {
-      "A": "gugurnya dr. Kariadi akibat tembakan tentara Jepang saat memeriksa sumber air",
-      "B": "penginjakan lencana merah putih oleh oknum tentara NICA di hotel",
-      "C": "penurunan bendera Belanda di puncak menara Hotel Yamato",
-      "D": "ultimatum Sekutu agar seluruh pejuang mengosongkan kota bagian selatan",
-      "E": "tewasnya Brigadir Jenderal Mallaby dalam baku tembak di Jembatan Merah"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pertempuran Lima Hari di Semarang (15–19 Oktober 1945) dipicu kecurigaan bahwa tentara Jepang meracuni cadangan air minum di Reservoir Siranda dan gugurnya dr. Kariadi ketika hendak memeriksa air tersebut."
-  },
-  {
-    "id": 7,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Seruan Resolusi Jihad yang dikumandangkan oleh K.H. Hasyim Asy'ari pada tanggal 22 Oktober 1945 di Surabaya memiliki tujuan utama untuk...",
-    "pilihan": {
-      "A": "membentuk partai politik berbasis Islam menjelang pemilihan umum pertama",
-      "B": "menggerakkan kaum santri dan ulama melawan kedatangan Sekutu dan NICA",
-      "C": "mendukung perundingan damai antara pemerintah RI dengan Brigjen Mallaby",
-      "D": "memindahkan pusat pemerintahan Republik Indonesia dari Jakarta ke Yogyakarta",
-      "E": "melucuti persenjataan laskar rakyat yang tidak tergabung dalam BKR"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pada 22 Oktober 1945, K.H. Hasyim Asy'ari menyerukan Resolusi Jihad yang mewajibkan umat Islam membela tanah air dan mempertahankan kemerdekaan dari ancaman kembalinya penjajah Belanda (NICA) dan Sekutu."
-  },
-  {
-    "id": 8,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Taktik bumi hangus kota Bandung bagian selatan pada malam 23–24 Maret 1946 dilakukan oleh para pejuang TRI dan rakyat dengan tujuan...",
-    "pilihan": {
-      "A": "membalas serangan udara Inggris terhadap markas pejuang di Lembang",
-      "B": "menghalangi gerak maju tentara Jepang yang menolak menyerahkan senjata",
-      "C": "mencegah fasilitas dan bangunan penting dimanfaatkan sebagai markas Sekutu",
-      "D": "membuka jalur evakuasi bagi pengungsi menuju ibu kota baru di Yogyakarta",
-      "E": "menunjukkan kepada PBB bahwa rakyat Indonesia menolak Perjanjian Linggarjati"
-    },
-    "jawaban": "C",
-    "pembahasan": "Sebagai jalan tengah antara perintah pengosongan kota dari PM Sjahrir dan penolakan penyerahan kota oleh Kolonel A.H. Nasution, pejuang membumihanguskan Bandung Selatan agar bangunan strategis tidak dapat dipakai Sekutu dan NICA."
-  },
-  {
-    "id": 9,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perlawanan habis-habisan sampai titik darah penghabisan yang dipimpin oleh I Gusti Ngurah Rai bersama pasukan Ciung Wanara melawan Belanda di Desa Marga, Bali pada 20 November 1946 dikenal dengan sebutan...",
-    "pilihan": {
-      "A": "Palagan Ambarawa",
-      "B": "Pertempuran Medan Area",
-      "C": "Perang Lima Hari Lima Malam",
-      "D": "Puputan Margarana",
-      "E": "Peristiwa Merah Putih"
-    },
-    "jawaban": "D",
-    "pembahasan": "Puputan Margarana adalah pertempuran habis-habisan antara pasukan Ciung Wanara pimpinan I Gusti Ngurah Rai melawan tentara Belanda di Desa Marga, Tabanan, Bali pada 20 November 1946."
-  },
-  {
-    "id": 10,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Berdasarkan hasil Perundingan Linggarjati yang ditandatangani pada Maret 1947, wilayah Republik Indonesia yang diakui secara de facto oleh pemerintah Belanda meliputi...",
-    "pilihan": {
-      "A": "Jawa, Bali, dan Kalimantan",
-      "B": "Jawa Tengah, Yogyakarta, dan Sumatra",
-      "C": "Seluruh wilayah bekas Hindia Belanda kecuali Irian Barat",
-      "D": "Jawa, Sulawesi, dan Kepulauan Maluku",
-      "E": "Jawa, Madura, dan Sumatra"
-    },
-    "jawaban": "E",
-    "pembahasan": "Salah satu poin utama Perjanjian Linggarjati adalah pengakuan Belanda secara de facto atas wilayah Republik Indonesia yang meliputi Pulau Jawa, Madura, dan Sumatra."
-  },
-  {
-    "id": 11,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Komisi Tiga Negara (KTN) yang dibentuk oleh Dewan Keamanan PBB untuk menengahi konflik Indonesia–Belanda pasca-Agresi Militer Belanda I beranggotakan tiga negara, yaitu...",
-    "pilihan": {
-      "A": "Australia, Belgia, dan Amerika Serikat",
-      "B": "Inggris, India, dan Australia",
-      "C": "Amerika Serikat, Prancis, dan Tiongkok",
-      "D": "Belgia, Mesir, dan Filipina",
-      "E": "Australia, Selandia Baru, dan Kanada"
-    },
-    "jawaban": "A",
-    "pembahasan": "KTN (Good Offices Committee) dibentuk DK PBB pada 27 Agustus 1947 terdiri dari Australia (dipilih Indonesia), Belgia (dipilih Belanda), dan Amerika Serikat (dipilih oleh Australia dan Belgia)."
-  },
-  {
-    "id": 12,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perjalanan panjang sekitar 30.000 prajurit Divisi Siliwangi dari Jawa Barat menuju Jawa Tengah pada awal tahun 1948 merupakan konsekuensi langsung dari penandatanganan...",
-    "pilihan": {
-      "A": "Perjanjian Linggarjati",
-      "B": "Perjanjian Renville",
-      "C": "Persetujuan Roem-Royen",
-      "D": "Konferensi Meja Bundar",
-      "E": "Konferensi Inter-Indonesia"
-    },
-    "jawaban": "B",
-    "pembahasan": "Akibat ditetapkannya Garis Van Mook dalam Perjanjian Renville (17 Januari 1948), kantong-kantong gerilya TNI di Jawa Barat harus dikosongkan sehingga pasukan Divisi Siliwangi melakukan hijrah (Long March) ke Jawa Tengah."
-  },
-  {
-    "id": 13,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Ketika Belanda melancarkan Agresi Militer II pada 19 Desember 1948 dan menawan Presiden Sukarno beserta Wakil Presiden Moh. Hatta di Yogyakarta, mandat pembentukan Pemerintahan Darurat Republik Indonesia (PDRI) di Bukittinggi diberikan kepada...",
-    "pilihan": {
-      "A": "Mr. A.A. Maramis",
-      "B": "Sri Sultan Hamengku Buwono IX",
-      "C": "Mr. Syafruddin Prawiranegara",
-      "D": "Mr. Mohammad Roem",
-      "E": "Dr. Johannes Leimena"
-    },
-    "jawaban": "C",
-    "pembahasan": "Sebelum ditawan Belanda pada 19 Desember 1948, Presiden Sukarno dan Wapres Hatta mengirim radiogram mandat kepada Menteri Kemakmuran Mr. Syafruddin Prawiranegara di Bukittinggi untuk membentuk PDRI."
-  },
-  {
-    "id": 14,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Serangan Umum 1 Maret 1949 di Yogyakarta memiliki arti strategis yang sangat besar bagi perjuangan diplomasi Indonesia di forum PBB karena berhasil membuktikan bahwa...",
-    "pilihan": {
-      "A": "Belanda telah menarik seluruh pasukannya dari wilayah Jawa Tengah",
-      "B": "persenjataan TNI sudah setara dengan kekuatan militer Belanda",
-      "C": "pemerintahan PDRI di Sumatra telah mengambil alih kekuasaan penuh",
-      "D": "Republik Indonesia dan TNI masih eksis serta mampu melancarkan serangan",
-      "E": "negara-negara bagian bentukan Belanda sepakat membubarkan diri"
-    },
-    "jawaban": "D",
-    "pembahasan": "Serangan Umum 1 Maret 1949 berhasil menduduki Yogyakarta selama 6 jam dan mematahkan propaganda Belanda di PBB yang mengklaim bahwa RI dan TNI sudah hancur lebur pasca-Agresi Militer II."
-  },
-  {
-    "id": 15,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Tokoh penggagas berdirinya negara-negara bagian dalam bentuk federal Republik Indonesia Serikat (RIS) sebagai bagian dari politik pemecah belah Belanda adalah...",
-    "pilihan": {
-      "A": "Jenderal Simon Spoor",
-      "B": "Kapten Raymond Westerling",
-      "C": "Prof. Willem Schermerhorn",
-      "D": "Dr. J.H. van Royen",
-      "E": "Dr. Hubertus J. van Mook"
-    },
-    "jawaban": "E",
-    "pembahasan": "Wakil Gubernur Jenderal Hindia Belanda Dr. H.J. van Mook menggagas pembentukan negara-negara boneka (seperti NIT, NST, Negara Pasundan) dan sistem federal RIS untuk mempertahankan pengaruh Belanda di Indonesia."
-  },
-  {
-    "id": 16,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Usulan politik dalam sidang parlemen RIS pada 3 April 1950 yang berhasil menyatukan kembali negara-negara bagian ke dalam Negara Kesatuan Republik Indonesia dikenal dengan nama...",
-    "pilihan": {
-      "A": "Mosi Integral Natsir",
-      "B": "Petisi Sutarjo",
-      "C": "Maklumat Hatta",
-      "D": "Konvensi Den Haag",
-      "E": "Piagam Yogyakarta"
-    },
-    "jawaban": "A",
-    "pembahasan": "Mosi Integral yang disampaikan oleh Mohammad Natsir pada 3 April 1950 di parlemen RIS menjadi titik balik peleburan negara-negara bagian menuju terbentuknya kembali NKRI pada 17 Agustus 1950."
-  },
-  {
-    "id": 17,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Poster perjuangan revolusi yang sangat ikonik bertuliskan 'Boeng, Ajo Boeng' merupakan hasil kolaborasi antara pelukis Affandi, model lukisan Dullah, serta penyair yang menyumbangkan kalimat semboyannya yaitu...",
-    "pilihan": {
-      "A": "S. Sudjojono",
-      "B": "Chairil Anwar",
-      "C": "Hendra Gunawan",
-      "D": "Pramoedya Ananta Toer",
-      "E": "Ismail Marzuki"
-    },
-    "jawaban": "B",
-    "pembahasan": "Poster 'Boeng, Ajo Boeng' dibuat oleh pelukis Affandi dengan model pelukis Dullah, sedangkan teks semboyannya disumbangkan oleh penyair Chairil Anwar."
-  },
-  {
-    "id": 18,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Tindakan tegas pemerintah Indonesia pada tahun 1958 dalam mengambil alih perusahaan-perusahaan milik Belanda seperti De Javasche Bank yang menjadi Bank Indonesia didasarkan pada...",
-    "pilihan": {
-      "A": "Dekrit Presiden 5 Juli 1959",
-      "B": "UU No. 7 Tahun 1953",
-      "C": "UU No. 86 Tahun 1958",
-      "D": "TAP MPRS No. XXV/MPRS/1966",
-      "E": "Peraturan Pemerintah No. 19 Tahun 1952"
-    },
-    "jawaban": "C",
-    "pembahasan": "Sentimen anti-Belanda akibat berlarut-larutnya sengketa Irian Barat mendorong pemerintah menerbitkan UU No. 86 Tahun 1958 tentang Nasionalisasi Perusahaan-Perusahaan Milik Belanda."
-  },
-  {
-    "id": 19,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Program bantuan pemulihan ekonomi yang diluncurkan oleh Amerika Serikat kepada negara-negara di Eropa Barat pasca-Perang Dunia II untuk membendung penyebaran komunisme disebut...",
-    "pilihan": {
-      "A": "Molotov Plan",
-      "B": "Colombo Plan",
-      "C": "Truman Doctrine",
-      "D": "Marshall Plan",
-      "E": "Bandung Plan"
-    },
-    "jawaban": "D",
-    "pembahasan": "Marshall Plan adalah program bantuan ekonomi AS kepada 17 negara Eropa Barat (1948–1951) agar kemiskinan pascaperang tidak dimanfaatkan untuk menyebarkan ideologi komunisme."
-  },
-  {
-    "id": 20,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Sepuluh prinsip dasar hubungan internasional yang disepakati oleh 29 negara peserta Konferensi Asia-Afrika (KAA) di Bandung pada April 1955 dikenal dengan nama...",
-    "pilihan": {
-      "A": "Piagam Jakarta",
-      "B": "Deklarasi Bogor",
-      "C": "Traktat Bandung",
-      "D": "Navis Bandung",
-      "E": "Dasasila Bandung"
-    },
-    "jawaban": "E",
-    "pembahasan": "Konferensi Asia-Afrika tahun 1955 di Gedung Merdeka Bandung menghasilkan keputusan penting berupa sepuluh prinsip perdamaian dan kerja sama yang disebut Dasasila Bandung."
-  },
-  {
-    "id": 21,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Presiden Sukarno menetapkan tanggal 22 Desember sebagai Hari Ibu nasional melalui Keputusan Presiden No. 316 Tahun 1959 untuk mengenang peristiwa bersejarah berupa...",
-    "pilihan": {
-      "A": "penyelenggaraan Kongres Perempuan Indonesia pertama tahun 1928",
-      "B": "pembentukan organisasi Gerakan Wanita Indonesia tahun 1951",
-      "C": "penyelenggaraan Konferensi Perempuan Asia Afrika di Kolombo",
-      "D": "demonstrasi kaum perempuan menentang PP No. 19 Tahun 1952",
-      "E": "pembentukan Komisi Nikah, Talak, dan Rujuk di parlemen"
-    },
-    "jawaban": "A",
-    "pembahasan": "Penetapan 22 Desember sebagai Hari Ibu dimaksudkan untuk mengapresiasi dan mengenang Kongres Perempuan Indonesia pertama yang berlangsung pada 22–25 Desember 1928 di Yogyakarta."
-  },
-  {
-    "id": 22,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Empat partai politik pemenang suara terbanyak dalam pemilihan umum legislatif pertama Indonesia pada 29 September 1955 secara berurutan adalah...",
-    "pilihan": {
-      "A": "Masyumi, PNI, PKI, dan Partai Sosialis Indonesia",
-      "B": "PNI, Masyumi, Nahdlatul Ulama, dan PKI",
-      "C": "PNI, Nahdlatul Ulama, Masyumi, dan Parkindo",
-      "D": "Masyumi, Nahdlatul Ulama, PNI, dan Partai Murba",
-      "E": "PNI, PKI, Masyumi, dan Partai Katolik"
-    },
-    "jawaban": "B",
-    "pembahasan": "Empat besar pemenang Pemilu DPR 1955 adalah PNI (57 kursi), Masyumi (57 kursi), Nahdlatul Ulama/NU (45 kursi), dan PKI (39 kursi)."
-  },
-  {
-    "id": 23,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Kegagalan Badan Konstituante dalam menyusun undang-undang dasar baru serta meningkatnya instabilitas politik mendorong Presiden Sukarno mengeluarkan Dekrit Presiden pada tanggal...",
-    "pilihan": {
-      "A": "17 Agustus 1950",
-      "B": "29 September 1955",
-      "C": "5 Juli 1959",
-      "D": "30 September 1960",
-      "E": "11 Maret 1966"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dekrit Presiden dikeluarkan pada 5 Juli 1959 yang berisi pembubaran Konstituante, berlakunya kembali UUD 1945, tidak berlakunya UUDS 1950, serta pembentukan MPRS dan DPAS."
-  },
-  {
-    "id": 24,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Konsep persatuan tiga aliran ideologi besar yang digagas oleh Presiden Sukarno pada era Demokrasi Terpimpin untuk menyatukan kekuatan revolusioner bangsa disebut...",
-    "pilihan": {
-      "A": "Manipol USDEK",
-      "B": "Trisakti",
-      "C": "Nefo dan Oldefo",
-      "D": "Nasakom",
-      "E": "Dwitunggal"
-    },
-    "jawaban": "D",
-    "pembahasan": "Nasakom (Nasionalisme, Agama, dan Komunisme) adalah konsep politik yang dikembangkan Sukarno pada era Demokrasi Terpimpin, yang berakar dari tulisannya tahun 1926."
-  },
-  {
-    "id": 25,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Gerakan Darul Islam/Tentara Islam Indonesia (DI/TII) yang diproklamasikan pada 7 Agustus 1949 di Jawa Barat dipimpin oleh...",
-    "pilihan": {
-      "A": "Daud Beureueh",
-      "B": "Kahar Muzakkar",
-      "C": "Ibnu Hajar",
-      "D": "Amir Fatah",
-      "E": "Sekarmaji Marijan Kartosuwiryo"
-    },
-    "jawaban": "E",
-    "pembahasan": "S.M. Kartosuwiryo memproklamasikan berdirinya Negara Islam Indonesia (NII) beserta pasukan DI/TII di Jawa Barat pada 7 Agustus 1949 akibat kekecewaan terhadap Perjanjian Renville."
-  },
-  {
-    "id": 26,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pemberontakan DI/TII di wilayah Aceh yang meletus pada September 1953 di bawah pimpinan Daud Beureueh dilatarbelakangi oleh kekecewaan masyarakat Aceh terhadap...",
-    "pilihan": {
-      "A": "penurunan status Aceh dari Daerah Istimewa menjadi karesidenan di bawah Sumatera Utara",
-      "B": "penolakan pemerintah pusat untuk memasukkan laskar rakyat Aceh ke dalam APRIS",
-      "C": "pembubaran partai-partai politik berbasis Islam oleh pemerintah di Jakarta",
-      "D": "pemberlakuan sistem ekonomi terpusat yang merugikan petani perkebunan di Aceh",
-      "E": "penandatanganan persetujuan Konferensi Meja Bundar yang mengembalikan peran Belanda"
-    },
-    "jawaban": "A",
-    "pembahasan": "Daud Beureueh memproklamasikan Aceh sebagai bagian NII pada 21 September 1953 karena kecewa atas dileburnya status Provinsi Daerah Istimewa Aceh menjadi karesidenan di bawah Provinsi Sumatera Utara."
-  },
-  {
-    "id": 27,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pesta olahraga negara-negara kekuatan baru (GANEFO) pertama diselenggarakan di Jakarta pada November 1963 sebagai reaksi Indonesia setelah...",
-    "pilihan": {
-      "A": "gagal menjadi tuan rumah Olimpiade Musim Panas tahun 1964",
-      "B": "keluar dari keanggotaan Komite Olimpiade Internasional (IOC)",
-      "C": "memutuskan hubungan diplomatik dengan negara-negara Blok Timur",
-      "D": "berhasil menyelenggarakan Konferensi Tingkat Tinggi Gerakan Non-Blok",
-      "E": "menyelesaikan pembangunan proyek bendungan 3K dari dana pampasan perang"
-    },
-    "jawaban": "B",
-    "pembahasan": "Indonesia mundur dari keanggotaan IOC setelah dijatuhi sanksi karena tidak mengundang Israel dan Taiwan pada Asian Games IV (1962), lalu menyelenggarakan GANEFO pada 1963."
-  },
-  {
-    "id": 28,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Konsep pelayanan kesehatan terpadu yang menggabungkan aspek pencegahan (preventif) dan penyembuhan (kuratif) pada tahun 1950-an yang menjadi cikal bakal Puskesmas dicetuskan oleh...",
-    "pilihan": {
-      "A": "dr. Sulianti Saroso",
-      "B": "dr. Gerrit Augustinus Siwabessy",
-      "C": "dr. Johannes Leimena dan dr. Abdoel Patah",
-      "D": "dr. Wahidin Sudirohusodo",
-      "E": "dr. Cipto Mangunkusumo"
-    },
-    "jawaban": "C",
-    "pembahasan": "Konsep Bandung Plan dirumuskan oleh dr. Johannes Leimena bersama dr. Abdoel Patah yang menekankan integrasi pelayanan kesehatan preventif dan kuratif."
-  },
-  {
-    "id": 29,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Ketetapan MPRS yang menjadi landasan hukum pembubaran Partai Komunis Indonesia (PKI) beserta pelarangan penyebaran ajaran Komunisme, Marxisme, dan Leninisme di Indonesia adalah...",
-    "pilihan": {
-      "A": "TAP MPRS No. IX/MPRS/1966",
-      "B": "TAP MPRS No. XIII/MPRS/1966",
-      "C": "TAP MPRS No. XLIV/MPRS/1968",
-      "D": "TAP MPRS No. XXV/MPRS/1966",
-      "E": "TAP MPRS No. XI/MPRS/1966"
-    },
-    "jawaban": "D",
-    "pembahasan": "TAP MPRS No. XXV/MPRS/1966 menetapkan pembubaran PKI, menyatakannya sebagai organisasi terlarang di seluruh wilayah Indonesia, serta melarang penyebaran paham Komunisme/Marxisme-Leninisme."
-  },
-  {
-    "id": 30,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Tiga tuntutan utama yang disuarakan oleh kesatuan aksi mahasiswa dan pelajar (Front Pancasila) pada 10 Januari 1966 dikenal dengan sebutan...",
-    "pilihan": {
-      "A": "Tri Dharma",
-      "B": "Trikora",
-      "C": "Dwikora",
-      "D": "Trisakti",
-      "E": "Tritura"
-    },
-    "jawaban": "E",
-    "pembahasan": "Tritura (Tiga Tuntutan Rakyat) dicetuskan pada 10 Januari 1966 berisi: (1) Bubarkan PKI, (2) Pembersihan kabinet dari unsur G30S/PKI, dan (3) Penurunan harga serta perbaikan ekonomi."
-  },
-  {
-    "id": 31,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Tiga perwira tinggi TNI Angkatan Darat yang diutus menemui Presiden Sukarno di Istana Bogor pada 11 Maret 1966 dan membawa pulang naskah Supersemar adalah...",
-    "pilihan": {
-      "A": "Mayjen Basuki Rahmat, Brigjen M. Jusuf, dan Brigjen Amir Machmud",
-      "B": "Mayjen Soeharto, Jenderal A.H. Nasution, dan Letjen Ahmad Yani",
-      "C": "Brigjen Sabur, Mayjen Suprapto, dan Brigjen D.I. Pandjaitan",
-      "D": "Mayjen Sarwo Edhie Wibowo, Brigjen Kemal Idris, dan Kolonel Untung",
-      "E": "Mayjen M.T. Haryono, Brigjen Sutoyo, dan Mayjen S. Parman"
-    },
-    "jawaban": "A",
-    "pembahasan": "Ketiga perwira tinggi TNI AD yang menemui Presiden Sukarno di Istana Bogor pada 11 Maret 1966 adalah Mayjen Basuki Rahmat, Brigjen M. Jusuf, dan Brigjen Amir Machmud."
-  },
-  {
-    "id": 32,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Langkah awal pemerintahan Orde Baru untuk memulihkan hubungan diplomatik dengan dunia internasional serta mengakhiri isolasi politik luar negeri Indonesia ditunjukkan dengan cara...",
-    "pilihan": {
-      "A": "mempererat poros kerja sama Jakarta–Peking–Pyongyang",
-      "B": "menghentikan konfrontasi dengan Malaysia dan kembali menjadi anggota PBB",
-      "C": "menolak seluruh bantuan pinjaman dari lembaga keuangan internasional",
-      "D": "membentuk pakta pertahanan militer bersama negara-negara Blok Barat",
-      "E": "keluar dari keanggotaan Gerakan Non-Blok pada tahun 1967"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pemerintahan Soeharto menormalisasi hubungan dengan Malaysia dan membawa Indonesia masuk kembali menjadi anggota PBB pada tanggal 28 September 1966."
-  },
-  {
-    "id": 33,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Organisasi kerja sama regional negara-negara Asia Tenggara (ASEAN) resmi didirikan pada tanggal 8 Agustus 1967 melalui penandatanganan...",
-    "pilihan": {
-      "A": "Deklarasi Bogor",
-      "B": "Deklarasi Kuala Lumpur",
-      "C": "Deklarasi Bangkok",
-      "D": "Perjanjian Manila",
-      "E": "Piagam Singapura"
-    },
-    "jawaban": "C",
-    "pembahasan": "ASEAN didirikan pada 8 Agustus 1967 oleh lima menteri luar negeri (Indonesia, Malaysia, Filipina, Singapura, Thailand) melalui penandatanganan Deklarasi Bangkok."
-  },
-  {
-    "id": 34,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kebijakan penyederhanaan partai politik pada tahun 1973 yang meleburkan partai-partai berhaluan Islam seperti NU, Parmusi, PSII, dan Perti melahirkan satu partai baru bernama...",
-    "pilihan": {
-      "A": "Partai Demokrasi Indonesia (PDI)",
-      "B": "Golongan Karya (Golkar)",
-      "C": "Partai Bulan Bintang (PBB)",
-      "D": "Partai Persatuan Pembangunan (PPP)",
-      "E": "Partai Kebangkitan Bangsa (PKB)"
-    },
-    "jawaban": "D",
-    "pembahasan": "Melalui kebijakan fusi partai tahun 1973, empat partai berbasis Islam (NU, Parmusi, PSII, Perti) digabungkan menjadi Partai Persatuan Pembangunan (PPP)."
-  },
-  {
-    "id": 35,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Prestasi monumental Indonesia di sektor pertanian pada masa Orde Baru yang mendapat penghargaan langsung dari organisasi pangan dunia FAO pada tahun 1984 adalah...",
-    "pilihan": {
-      "A": "ekspor komoditas rempah terbesar di kawasan Asia Pasifik",
-      "B": "penerapan sistem irigasi modern di seluruh kepulauan Maluku",
-      "C": "penemuan bibit unggul tanaman perkebunan karet dan kelapa sawit",
-      "D": "keberhasilan diversifikasi pangan nonberas di seluruh provinsi",
-      "E": "keberhasilan mencapai swasembada beras nasional"
-    },
-    "jawaban": "E",
-    "pembahasan": "Pada tahun 1984 Indonesia berhasil mencapai swasembada beras dan Presiden Soeharto diundang berpidato serta menerima medali penghargaan dari Direktur Jenderal FAO Edward Saouma."
-  },
-  {
-    "id": 36,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Peristiwa kerusuhan dan demonstrasi besar mahasiswa di Jakarta pada tanggal 15 Januari 1974 yang menolak dominasi modal asing bertepatan dengan kunjungan...",
-    "pilihan": {
-      "A": "Perdana Menteri Jepang Kakuei Tanaka",
-      "B": "Presiden Amerika Serikat Richard Nixon",
-      "C": "Perdana Menteri Inggris Margaret Thatcher",
-      "D": "Perdana Menteri Australia Gough Whitlam",
-      "E": "Direktur Pelaksana IMF Michel Camdessus"
-    },
-    "jawaban": "A",
-    "pembahasan": "Peristiwa Malapetaka 15 Januari (Malari) tahun 1974 terjadi bersamaan dengan kunjungan resmi Perdana Menteri Jepang Kakuei Tanaka ke Jakarta."
-  },
-  {
-    "id": 37,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Pernyataan keprihatinan yang ditandatangani oleh sejumlah tokoh nasional seperti Ali Sadikin, Mohammad Natsir, dan Jenderal Polisi Hoegeng pada tahun 1980 terhadap penyalahgunaan Pancasila oleh penguasa Orde Baru dikenal sebagai...",
-    "pilihan": {
-      "A": "Manifesto Kebudayaan",
-      "B": "Petisi 50",
-      "C": "Deklarasi Ciganjur",
-      "D": "Piagam Perjuangan",
-      "E": "Trilogi Pembangunan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Petisi 50 adalah dokumen kritik yang ditandatangani oleh 50 tokoh terkemuka Indonesia pada 5 Mei 1980 sebagai respons atas pidato Presiden Soeharto yang dianggap menafsirkan Pancasila secara sepihak."
-  },
-  {
-    "id": 38,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Krisis moneter Asia pada tahun 1997 yang kemudian merembet menjadi krisis multidimensi di Indonesia pertama kali bermula dari jatuhnya nilai mata uang di negara...",
-    "pilihan": {
-      "A": "Korea Selatan",
-      "B": "Malaysia",
-      "C": "Thailand",
-      "D": "Filipina",
-      "E": "Singapura"
-    },
-    "jawaban": "C",
-    "pembahasan": "Krisis finansial Asia 1997 bermula di Thailand ketika pemerintah Thailand terpaksa mengambangkan nilai tukar mata uang Baht pada Juli 1997 akibat serbuan spekulan dan utang luar negeri."
-  },
-  {
-    "id": 39,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Setelah Presiden Soeharto membacakan pernyataan berhenti dari jabatannya pada tanggal 21 Mei 1998 di Istana Negara, tokoh yang langsung dilantik menjadi Presiden Republik Indonesia ke-3 adalah...",
-    "pilihan": {
-      "A": "Abdurrahman Wahid",
-      "B": "Megawati Soekarnoputri",
-      "C": "Amien Rais",
-      "D": "Bacharuddin Jusuf Habibie",
-      "E": "Harmoko"
-    },
-    "jawaban": "D",
-    "pembahasan": "Sesuai ketentuan Pasal 8 UUD 1945, Wakil Presiden B.J. Habibie mengucapkan sumpah jabatan di hadapan Mahkamah Agung pada 21 Mei 1998 sebagai Presiden RI ke-3 menggantikan Soeharto."
-  },
-  {
-    "id": 40,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Undang-undang yang disahkan pada masa pemerintahan Presiden Megawati Soekarnoputri yang mewajibkan negara mengalokasikan minimal 20% anggaran pendidikan dari APBN dan APBD adalah...",
-    "pilihan": {
-      "A": "UU No. 22 Tahun 1999",
-      "B": "UU No. 40 Tahun 1999",
-      "C": "UU No. 25 Tahun 2000",
-      "D": "UU No. 13 Tahun 2003",
-      "E": "UU No. 20 Tahun 2003"
-    },
-    "jawaban": "E",
-    "pembahasan": "UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Sisdiknas) mengamanatkan alokasi dana pendidikan minimal 20% dari APBN dan APBD."
-  },
-  {
-    "id": 41,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Dua departemen pemerintahan yang dibubarkan oleh Presiden Abdurrahman Wahid pada awal masa pemerintahannya karena dianggap mengekang kebebasan pers serta sarat praktik penyelewengan adalah...",
-    "pilihan": {
-      "A": "Departemen Penerangan dan Departemen Sosial",
-      "B": "Departemen Pendidikan dan Departemen Agama",
-      "C": "Departemen Dalam Negeri dan Departemen Kehakiman",
-      "D": "Departemen Keuangan dan Departemen Perdagangan",
-      "E": "Departemen Tenaga Kerja dan Departemen Transmigrasi"
-    },
-    "jawaban": "A",
-    "pembahasan": "Presiden Abdurrahman Wahid membubarkan Departemen Penerangan (untuk menjamin kebebasan pers) dan Departemen Sosial (karena dinilai sarat praktik korupsi)."
-  },
-  {
-    "id": 42,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pemilihan umum presiden dan wakil presiden secara langsung oleh rakyat untuk pertama kalinya dalam sejarah Indonesia diselenggarakan pada tahun...",
-    "pilihan": {
-      "A": "1999",
-      "B": "2004",
-      "C": "2009",
-      "D": "2014",
-      "E": "1997"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pemilu Presiden dan Wakil Presiden secara langsung oleh rakyat pertama kali dilaksanakan pada tahun 2004 dalam dua putaran, yang dimenangkan oleh pasangan Susilo Bambang Yudhoyono dan Jusuf Kalla."
-  },
-  {
-    "id": 43,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Jajak pendapat atau referendum bagi rakyat Timor Timur yang dilaksanakan pada 30 Agustus 1999 pada masa pemerintahan Presiden B.J. Habibie menghasilkan keputusan mayoritas warga memilih...",
-    "pilihan": {
-      "A": "menerima status otonomi khusus seluas-luasnya dalam wilayah NKRI",
-      "B": "bergabung menjadi provinsi baru di bawah administrasi Nusa Tenggara Timur",
-      "C": "memisahkan diri dari Indonesia dan membentuk negara merdeka",
-      "D": "kembali berada di bawah perwalian pemerintah Portugal selama sepuluh tahun",
-      "E": "menunda penentuan status wilayah hingga pemilihan umum tahun 2004"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dalam referendum 30 Agustus 1999, sebanyak 78,5% pemilih menolak tawaran otonomi khusus dan memilih memisahkan diri dari Indonesia hingga merdeka sebagai Timor Leste pada 20 Mei 2002."
-  },
-  {
-    "id": 44,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Program bantuan pendidikan bagi mahasiswa dari keluarga kurang mampu yang diluncurkan pada masa pemerintahan Presiden Susilo Bambang Yudhoyono bernama...",
-    "pilihan": {
-      "A": "Kartu Indonesia Pintar Kuliah",
-      "B": "Program Indonesia Mengajar",
-      "C": "Beasiswa Supersemar",
-      "D": "Bidikmisi",
-      "E": "Dana Alokasi Khusus"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pada masa pemerintahan Presiden Susilo Bambang Yudhoyono, pemerintah meluncurkan program BOS, Bantuan Siswa Miskin (BSM), serta beasiswa Bidikmisi untuk mahasiswa kurang mampu."
-  },
-  {
-    "id": 45,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Kebijakan infrastruktur maritim pada era Presiden Joko Widodo yang bertujuan menghubungkan pelabuhan-pelabuhan utama dan menekan disparitas harga barang pokok di wilayah tertinggal dan perbatasan disebut...",
-    "pilihan": {
-      "A": "Trans-Sumatra",
-      "B": "Sabuk Nusantara",
-      "C": "Poros Agraris",
-      "D": "Jembatan Suramadu",
-      "E": "Tol Laut"
-    },
-    "jawaban": "E",
-    "pembahasan": "Tol Laut merupakan program konektivitas pelayaran terjadwal yang dikembangkan pada masa Presiden Joko Widodo untuk mendistribusikan logistik ke wilayah 3T (tertinggal, terpencil, terluar, dan perbatasan)."
-  },
-  {
-    "id": 46,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Organisasi militer resmi pertama yang dibentuk oleh pemerintah Republik Indonesia pada tanggal 5 Oktober 1945 sebagai cikal bakal Tentara Nasional Indonesia (TNI) adalah...",
-    "pilihan": {
-      "A": "Tentara Keamanan Rakyat (TKR)",
-      "B": "Badan Keamanan Rakyat (BKR)",
-      "C": "Tentara Republik Indonesia (TRI)",
-      "D": "Barisan Pelopor (Suishintai)",
-      "E": "Angkatan Perang Republik Indonesia Serikat (APRIS)"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pada 5 Oktober 1945 pemerintah mengeluarkan maklumat pembentukan Tentara Keamanan Rakyat (TKR) menggantikan BKR sebagai respons atas kedatangan tentara Sekutu dan NICA."
-  },
-  {
-    "id": 47,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Kesepakatan antara pemerintah Kerajaan Belanda dan Inggris pada 24 Agustus 1945 yang mengatur bahwa kekuasaan sipil di wilayah Hindia Belanda akan diserahkan kepada NICA adalah...",
-    "pilihan": {
-      "A": "Perjanjian Postdam",
-      "B": "Civil Affairs Agreement",
-      "C": "Konferensi Inter-Asia",
-      "D": "Notulen Kaliurang",
-      "E": "Piagam San Francisco"
-    },
-    "jawaban": "B",
-    "pembahasan": "Civil Affairs Agreement ditandatangani di Chequers, Inggris pada 24 Agustus 1945 yang mengatur penyerahan administrasi sipil Indonesia kepada Netherlands Indies Civil Administration (NICA)."
-  },
-  {
-    "id": 48,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pertempuran Medan Area yang dimulai pada 13 Oktober 1945 dipicu oleh tindakan provokatif penghuni asrama NICA di Jalan Bali, Medan yang...",
-    "pilihan": {
-      "A": "membakar kantor Gubernur Sumatera di Medan",
-      "B": "menembak komandan TKR Sumatera Timur",
-      "C": "merampas dan menginjak-injak lencana Merah Putih milik pemuda",
-      "D": "menutup pelabuhan Belawan dari kapal dagang Republik",
-      "E": "menurunkan bendera Indonesia di gedung Balai Kota"
-    },
-    "jawaban": "C",
-    "pembahasan": "Insiden pemicu Pertempuran Medan Area terjadi pada 13 Oktober 1945 ketika seorang anggota NICA merampas dan menginjak-injak lencana Merah Putih yang dipakai seorang pemuda Indonesia."
-  },
-  {
-    "id": 49,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Alasan utama pemindahan ibu kota Republik Indonesia dari Jakarta ke Yogyakarta pada tanggal 4 Januari 1946 adalah...",
-    "pilihan": {
-      "A": "seluruh gedung pemerintahan di Jakarta telah hancur akibat pengeboman Sekutu",
-      "B": "keinginan Presiden Sukarno untuk memusatkan pembangunan di Jawa Tengah",
-      "C": "hasil kesepakatan antara delegasi Indonesia dan Belanda dalam perundingan awal",
-      "D": "situasi keamanan Jakarta yang tidak kondusif akibat teror tentara NICA dan Sekutu",
-      "E": "permintaan Dewan Keamanan PBB agar pemerintahan RI menjauhi pelabuhan utama"
-    },
-    "jawaban": "D",
-    "pembahasan": "Situasi Jakarta yang sangat rawan akibat gangguan keamanan dari pasukan NICA serta percobaan pembunuhan terhadap PM Sutan Sjahrir mendorong pemindahan ibu kota ke Yogyakarta atas tawaran Sultan HB IX."
-  },
-  {
-    "id": 50,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Bantuan dana dan perhiasan yang dikumpulkan secara sukarela oleh kaum perempuan dan rakyat Aceh pada masa revolusi kemerdekaan berhasil digunakan untuk membeli pesawat terbang pertama milik RI yang diberi nama...",
-    "pilihan": {
-      "A": "Garuda Indonesia 01",
-      "B": "Nurtanio RI-002",
-      "C": "Merpati Nusantara",
-      "D": "Diponegoro RI-001",
-      "E": "Dakota RI-001 Seulawah"
-    },
-    "jawaban": "E",
-    "pembahasan": "Sumbangan perhiasan dan dana dari perempuan serta rakyat Aceh digunakan untuk membeli pesawat angkut Dakota RI-001 Seulawah yang menjadi cikal bakal maskapai penerbangan nasional."
-  },
-  {
-    "id": 51,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Lagu perjuangan berjudul 'Halo-Halo Bandung' yang merekam semangat perlawanan dan peristiwa pengosongan Kota Bandung pada Maret 1946 diciptakan oleh...",
-    "pilihan": {
-      "A": "Ismail Marzuki",
-      "B": "Cornel Simanjuntak",
-      "C": "Wage Rudolf Supratman",
-      "D": "Kusbini",
-      "E": "Ibu Sud"
-    },
-    "jawaban": "A",
-    "pembahasan": "Lagu 'Halo-Halo Bandung' diciptakan oleh komponis Ismail Marzuki sebagai kenangan dan pembakar semangat perjuangan pascaperistiwa Bandung Lautan Api."
-  },
-  {
-    "id": 52,
-    "tingkat": "mudah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pasukan bersenjata yang dibentuk dari kalangan pelajar dan mahasiswa pada masa perang kemerdekaan dan dilantik pada 17 Juli 1946 di Yogyakarta dikenal dengan sebutan...",
-    "pilihan": {
-      "A": "Barisan Banteng",
-      "B": "Tentara Pelajar",
-      "C": "Laskar Hizbullah",
-      "D": "Pasukan Cakrabirawa",
-      "E": "Resimen Mahasiswa"
-    },
-    "jawaban": "B",
-    "pembahasan": "Markas Pertahanan Pelajar (MPP) yang dibentuk Ikatan Pelajar Indonesia dikukuhkan secara resmi oleh Mayjen dr. Moestopo pada 17 Juli 1946 menjadi Tentara Pelajar."
-  },
-  {
-    "id": 53,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Konferensi Tingkat Tinggi pertama Gerakan Non-Blok (GNB) yang diinspirasi oleh Semangat Bandung diselenggarakan pada tahun 1961 di kota...",
-    "pilihan": {
-      "A": "Kairo, Mesir",
-      "B": "New Delhi, India",
-      "C": "Beograd, Yugoslavia",
-      "D": "Kolombo, Sri Lanka",
-      "E": "Bandung, Indonesia"
-    },
-    "jawaban": "C",
-    "pembahasan": "Gerakan Non-Blok (GNB) resmi berdiri dan menggelar KTT pertamanya pada September 1961 di Beograd, Yugoslavia, dengan Indonesia sebagai salah satu negara pemrakarsanya."
-  },
-  {
-    "id": 54,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Organisasi perempuan yang semula bernama Gerakan Wanita Istri Sedar (Gerwis) pada tahun 1950 kemudian berganti nama dalam kongres pertamanya tahun 1951 menjadi...",
-    "pilihan": {
-      "A": "Perwari",
-      "B": "Kowani",
-      "C": "Aisyiyah",
-      "D": "Gerwani",
-      "E": "Muslimat"
-    },
-    "jawaban": "D",
-    "pembahasan": "Gerwis (Gerakan Wanita Istri Sedar) mengubah namanya menjadi Gerwani (Gerakan Wanita Indonesia) pada kongres tahun 1951 dan kemudian berafiliasi erat dengan PKI."
-  },
-  {
-    "id": 55,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pidato Presiden Sukarno di hadapan Sidang Umum PBB di New York pada tanggal 30 September 1960 yang memperkenalkan Pancasila serta gagasan tatanan dunia baru berjudul...",
-    "pilihan": {
-      "A": "Indonesia Menggugat",
-      "B": "Tahun Vivere Pericoloso",
-      "C": "Penemuan Kembali Revolusi Kita",
-      "D": "Mencapai Indonesia Merdeka",
-      "E": "To Build The World a New"
-    },
-    "jawaban": "E",
-    "pembahasan": "Pada 30 September 1960 di Sidang Umum PBB, Presiden Sukarno menyampaikan pidato bersejarah berjudul 'To Build The World a New' (Membangun Dunia Kembali)."
-  },
-  {
-    "id": 56,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Operasi militer yang dilancarkan TNI dengan melibatkan ratusan ribu rakyat untuk mengepung tempat persembunyian S.M. Kartosuwiryo di Gunung Geber, Jawa Barat disebut operasi...",
-    "pilihan": {
-      "A": "Pagar Betis",
-      "B": "17 Agustus",
-      "C": "Merdeka",
-      "D": "Trikomando",
-      "E": "Seroja"
-    },
-    "jawaban": "A",
-    "pembahasan": "Untuk menumpas gerakan DI/TII di Jawa Barat, TNI menerapkan taktik Operasi Pagar Betis dengan mengerahkan rakyat mengepung lereng Gunung Geber hingga Kartosuwiryo tertangkap pada 4 Juni 1962."
-  },
-  {
-    "id": 57,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Gerakan pergolakan daerah di Sumatra yang dideklarasikan pada 15 Februari 1958 di Padang sebagai bentuk protes terhadap ketimpangan pembangunan antara pusat dan daerah bernama...",
-    "pilihan": {
-      "A": "Republik Maluku Selatan (RMS)",
-      "B": "Pemerintah Revolusioner Republik Indonesia (PRRI)",
-      "C": "Angkatan Perang Ratu Adil (APRA)",
-      "D": "Angkatan Umat Islam (AUI)",
-      "E": "Gerakan Aceh Merdeka (GAM)"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pemerintah Revolusioner Republik Indonesia (PRRI) diproklamasikan pada 15 Februari 1958 di Padang, Sumatera Barat oleh Letkol Ahmad Husein dengan Syafruddin Prawiranegara sebagai perdana menterinya."
-  },
-  {
-    "id": 58,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Salah satu bangunan ikonik di Jakarta yang dibangun menggunakan dana pampasan perang dari Jepang pada masa Demokrasi Terpimpin dan berfungsi sebagai pusat perbelanjaan modern pertama adalah...",
-    "pilihan": {
-      "A": "Gedung Merdeka",
-      "B": "Stadion Utama Senayan",
-      "C": "Toserba Sarinah",
-      "D": "Masjid Istiqlal",
-      "E": "Monumen Nasional"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dana pampasan perang Jepang senilai 223,08 juta USD dimanfaatkan pemerintah untuk membangun berbagai proyek mercusuar, antara lain Hotel Indonesia, Hotel Bali Beach, serta Toserba Sarinah."
-  },
-  {
-    "id": 59,
-    "tingkat": "mudah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Undang-undang pendidikan pertama pascapengakuan kedaulatan yang menghapuskan penggunaan bahasa Belanda di sekolah dan menetapkan bahasa Indonesia sebagai bahasa pengantar adalah...",
-    "pilihan": {
-      "A": "UU No. 20 Tahun 2003",
-      "B": "UU No. 2 Tahun 1989",
-      "C": "UU No. 86 Tahun 1958",
-      "D": "UU No. 4 Tahun 1950",
-      "E": "UU No. 7 Tahun 1953"
-    },
-    "jawaban": "D",
-    "pembahasan": "UU No. 4 Tahun 1950 tentang Dasar-Dasar Pendidikan dan Pengajaran di Sekolah menghapus bahasa Belanda dari kurikulum nasional dan mewajibkan bahasa Indonesia sebagai bahasa pengantar."
-  },
-  {
-    "id": 60,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Mahasiswa Universitas Indonesia yang gugur tertembak saat mengikuti aksi demonstrasi menyuarakan Tritura pada 24 Februari 1966 adalah...",
-    "pilihan": {
-      "A": "Soe Hok Gie",
-      "B": "Elang Mulia Lesmana",
-      "C": "Hafidin Royan",
-      "D": "Hendriawan Sie",
-      "E": "Arif Rachman Hakim"
-    },
-    "jawaban": "E",
-    "pembahasan": "Arif Rachman Hakim, mahasiswa Fakultas Kedokteran UI anggota Laskar Ampera, gugur tertembak saat demonstrasi Tritura di depan Istana Merdeka pada 24 Februari 1966."
-  },
-  {
-    "id": 61,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Konsep keterlibatan militer tidak hanya dalam bidang pertahanan keamanan tetapi juga dalam urusan sosial dan politik pemerintahan pada masa Orde Baru dikenal dengan istilah...",
-    "pilihan": {
-      "A": "Dwifungsi ABRI",
-      "B": "Sishankamrata",
-      "C": "Komando Teritorial",
-      "D": "Wawasan Nusantara",
-      "E": "Sapta Marga"
-    },
-    "jawaban": "A",
-    "pembahasan": "Dwifungsi ABRI memberikan dua peran bagi militer: sebagai kekuatan pertahanan keamanan negara dan sebagai kekuatan sosial politik yang menduduki jabatan sipil maupun legislatif."
-  },
-  {
-    "id": 62,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Empat partai politik berhaluan nasionalis dan Kristen-Katolik yaitu PNI, Parkindo, Partai Katolik, IPKI, dan Murba pada Januari 1973 berfusi membentuk...",
-    "pilihan": {
-      "A": "Partai Persatuan Pembangunan",
-      "B": "Partai Demokrasi Indonesia",
-      "C": "Sekretariat Bersama Golkar",
-      "D": "Partai Nasional Demokrat",
-      "E": "Partai Demokrasi Pembaruan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pada 10 Januari 1973, PNI, Parkindo, Partai Katolik, IPKI, dan Murba bergabung membentuk Partai Demokrasi Indonesia (PDI)."
-  },
-  {
-    "id": 63,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Tokoh dokter perempuan Indonesia yang berperan besar dalam merintis program pengendalian jumlah penduduk dan kesehatan masyarakat sehingga namanya diabadikan menjadi nama RSPI di Jakarta adalah...",
-    "pilihan": {
-      "A": "dr. Marie Thomas",
-      "B": "dr. Nafsiah Mboi",
-      "C": "dr. Sulianti Saroso",
-      "D": "dr. Siti Fadilah Supari",
-      "E": "dr. Martha Tilaar"
-    },
-    "jawaban": "C",
-    "pembahasan": "dr. Julie Sulianti Saroso merupakan pelopor kesehatan masyarakat dan gerakan Keluarga Berencana (KB) di Indonesia yang namanya diabadikan sebagai RSPI Prof. Dr. Sulianti Saroso."
-  },
-  {
-    "id": 64,
-    "tingkat": "mudah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Program pemberantasan buta aksara yang dicanangkan pemerintah Orde Baru sejak tahun 1978 dengan menyasar penduduk usia produktif dilaksanakan melalui pembentukan...",
-    "pilihan": {
-      "A": "Sekolah Rakyat Kilat",
-      "B": "Taman Siswa Rakyat",
-      "C": "Kursus Pendidikan Umum",
-      "D": "Kelompok Belajar (Kejar)",
-      "E": "Pusat Kegiatan Belajar Masyarakat"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pada 16 Agustus 1978 pemerintah Orde Baru mencanangkan pemberantasan buta aksara melalui Kelompok Belajar ('Kejar') Paket A dan Paket B."
-  },
-  {
-    "id": 65,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Peraturan perundang-undangan yang diterbitkan pada masa Presiden B.J. Habibie untuk menjamin kemerdekaan wartawan dan kebebasan pers dari pembredelan adalah...",
-    "pilihan": {
-      "A": "UU No. 9 Tahun 1998",
-      "B": "UU No. 22 Tahun 1999",
-      "C": "UU No. 11 Tahun 2008",
-      "D": "UU No. 5 Tahun 2014",
-      "E": "UU No. 40 Tahun 1999"
-    },
-    "jawaban": "E",
-    "pembahasan": "UU No. 40 Tahun 1999 tentang Pers menghapus sistem Surat Izin Usaha Penerbitan Pers (SIUPP) dan melindungi kebebasan pers nasional."
-  },
-  {
-    "id": 66,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Undang-undang yang menandai dimulainya era desentralisasi dan pelimpahan kewenangan pemerintahan dari pusat kepada pemerintah daerah pada tahun 1999 adalah...",
-    "pilihan": {
-      "A": "UU No. 22 Tahun 1999 tentang Pemerintahan Daerah",
-      "B": "UU No. 20 Tahun 2003 tentang Sistem Pendidikan Nasional",
-      "C": "UU No. 13 Tahun 2003 tentang Ketenagakerjaan",
-      "D": "UU No. 40 Tahun 2004 tentang Sistem Jaminan Sosial Nasional",
-      "E": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik"
-    },
-    "jawaban": "A",
-    "pembahasan": "UU No. 22 Tahun 1999 tentang Pemerintahan Daerah memberikan kewenangan otonomi luas kepada daerah untuk mengatur dan mengurus rumah tangganya sendiri."
-  },
-  {
-    "id": 67,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Lembaga negara independen yang dibentuk pada era Reformasi untuk memberantas tindak pidana korupsi secara luar biasa adalah...",
-    "pilihan": {
-      "A": "Komisi Yudisial (KY)",
-      "B": "Komisi Pemberantasan Korupsi (KPK)",
-      "C": "Ombudsman Republik Indonesia",
-      "D": "Komisi Pemilihan Umum (KPU)",
-      "E": "Mahkamah Konstitusi (MK)"
-    },
-    "jawaban": "B",
-    "pembahasan": "Komisi Pemberantasan Korupsi (KPK) dibentuk berdasarkan UU No. 30 Tahun 2002 pada masa pemerintahan Presiden Megawati Soekarnoputri."
-  },
-  {
-    "id": 68,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Bencana alam dahsyat berupa gempa bumi berkekuatan besar yang disusul gelombang tsunami melanda Provinsi Aceh dan Nias pada tanggal...",
-    "pilihan": {
-      "A": "27 Mei 2006",
-      "B": "26 Oktober 2010",
-      "C": "26 Desember 2004",
-      "D": "28 September 2018",
-      "E": "30 September 2009"
-    },
-    "jawaban": "C",
-    "pembahasan": "Gempa bumi tektonik dan tsunami dahsyat menerjang Aceh pada 26 Desember 2004, yang kemudian mendorong lahirnya Badan Rehabilitasi dan Rekonstruksi (BRR) Aceh-Nias serta mempercepat perjanjian damai Helsinki."
-  },
-  {
-    "id": 69,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pembangunan kompleks hunian sementara dan permanen berbentuk rumah kubah (dome) antigempa di New Nglepen, Prambanan merupakan bagian dari pemulihan pascabencana...",
-    "pilihan": {
-      "A": "Tsunami Aceh tahun 2004",
-      "B": "Likuefaksi Palu tahun 2018",
-      "C": "Erupsi Gunung Merapi tahun 2010",
-      "D": "Gempa bumi Yogyakarta dan Jawa Tengah tahun 2006",
-      "E": "Gempa bumi Lombok tahun 2018"
-    },
-    "jawaban": "D",
-    "pembahasan": "Rumah kubah (dome) antigempa di New Nglepen, Sleman, Yogyakarta dibangun sebagai hunian relokasi warga yang rumahnya hancur akibat gempa bumi Yogyakarta 27 Mei 2006."
-  },
-  {
-    "id": 70,
-    "tingkat": "mudah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Kegiatan masyarakat biasa yang berperan aktif mengumpulkan, melaporkan, menganalisis, serta menyebarluaskan berita melalui platform digital pada era Reformasi disebut...",
-    "pilihan": {
-      "A": "investigative reporting",
-      "B": "public broadcasting",
-      "C": "editorial journalism",
-      "D": "press release",
-      "E": "citizen journalism"
-    },
-    "jawaban": "E",
-    "pembahasan": "Citizen journalism (jurnalisme warga) berkembang pesat pada era Reformasi seiring kebebasan berekspresi dan kemajuan teknologi informasi digital."
-  },
-  {
-    "id": 71,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Perhatikan kutipan naskah sejarah berikut!\n\"Konvensi Montevideo tanggal 26 Desember 1933 tentang Hak dan Kewajiban Negara menetapkan empat unsur konstitutif dan deklaratif agar suatu entitas politik dapat diakui sebagai negara berdaulat dalam hukum internasional, yakni penduduk yang tetap, wilayah yang pasti, pemerintahan yang berdaulat, serta kapasitas menjalin hubungan diplomatik dengan negara lain.\"",
-    "pertanyaan": "Berdasarkan narasi Konvensi Montevideo di atas, langkah konkret pertama yang diambil PPKI pada sidang tanggal 18 dan 19 Agustus 1945 untuk memenuhi syarat unsur pemerintahan dan wilayah negara adalah...",
-    "pilihan": {
-      "A": "mengesahkan UUD 1945, memilih presiden-wakil presiden, serta menetapkan pembagian 8 provinsi dan 12 kementerian",
-      "B": "mengeluarkan maklumat pembentukan partai-partai politik guna mempersiapkan pemilihan umum pertama pada Januari 1946",
-      "C": "mengubah sistem kabinet presidensial menjadi kabinet parlementer di bawah pimpinan Perdana Menteri Sutan Sjahrir",
-      "D": "mengirimkan delegasi diplomatik ke sidang Dewan Keamanan PBB di Lake Success untuk menuntut pengakuan de jure",
-      "E": "membentuk Tentara Keamanan Rakyat di seluruh bekas wilayah karesidenan guna melucuti senjata tentara Jepang"
-    },
-    "jawaban": "A",
-    "pembahasan": "Sidang PPKI pada 18 Agustus 1945 mengesahkan konstitusi (UUD 1945) serta memilih Sukarno-Hatta sebagai pemimpin pemerintahan, lalu pada 19 Agustus 1945 menetapkan 12 departemen dan membagi wilayah RI menjadi 8 provinsi untuk memenuhi syarat pemerintahan dan wilayah negara."
-  },
-  {
-    "id": 72,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Dikeluarkannya Maklumat Pemerintah tanggal 3 November 1945 yang menganjurkan pembentukan partai-partai politik tidak semata-mata bertujuan mempersiapkan pemilu, melainkan juga dilatarbelakangi oleh strategi diplomasi internasional yaitu...",
-    "pilihan": {
-      "A": "memenuhi prasyarat utama dari Belanda sebelum dimulainya perundingan damai di Linggarjati",
-      "B": "menepis tuduhan pihak Sekutu bahwa Republik Indonesia adalah negara fasis bentukan Jepang dengan sistem partai tunggal",
-      "C": "mengakomodasi tuntutan tentara Jepang yang masih memegang kendali status quo di wilayah Jawa dan Sumatra",
-      "D": "menggantikan peran Komite Nasional Indonesia Pusat yang dianggap tidak lagi mewakili aspirasi kelompok sosialis",
-      "E": "mencegah terjadinya revolusi sosial di daerah-daerah yang menentang kekuasaan kaum bangsawan lokal"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pada 22 Agustus 1945 PPKI sempat menetapkan PNI sebagai partai tunggal (staatspartij), sehingga Sekutu menuduh RI sebagai negara fasis warisan Jepang. Maklumat 3 November 1945 membuktikan bahwa RI menganut demokrasi multipartai."
-  },
-  {
-    "id": 73,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Bacalah deskripsi historiografi berikut!\n\"Dalam berbagai literatur kolonial Belanda, periode kekacauan antara akhir 1945 hingga awal 1946 sering disebut sebagai 'Masa Bersiap' yang menyoroti kekerasan terhadap warga Eropa dan Indo. Namun, sejarawan Indonesia seperti Sartono Kartodirdjo dan Bonnie Triyana memandang fenomena tersebut sebagai 'Revolusi Sosial' yang berakar dari struktur penindasan kolonial.\"",
-    "pertanyaan": "Perbedaan mendasar sudut pandang historiografi yang dijelaskan dalam deskripsi tersebut menunjukkan bahwa peristiwa revolusi sosial di daerah seperti Tiga Daerah dan Sumatra Timur terjadi karena...",
-    "pilihan": {
-      "A": "propaganda tentara Sekutu melalui pamflet udara yang memprovokasi laskar pemuda untuk menyerang markas Jepang",
-      "B": "instruksi langsung dari pemerintah pusat di Yogyakarta agar seluruh aset perkebunan asing segera dinasionalisasi",
-      "C": "ledakan kemarahan rakyat terhadap elite lama, bangsawan, dan aparat pangreh praja yang dianggap bagian dari penindasan kolonial",
-      "D": "persaingan terbuka antara pasukan Tentara Keamanan Rakyat dengan laskar-laskar bersenjata yang menolak gencatan senjata",
-      "E": "kegagalan perundingan antara Perdana Menteri Sutan Sjahrir dengan Panglima AFNEI Letjen Sir Philip Christison"
-    },
-    "jawaban": "C",
-    "pembahasan": "Menurut Sartono Kartodirdjo dan M.C. Ricklefs, revolusi sosial 1945–1946 merupakan letupan amarah rakyat terhadap penindasan tatanan feodal dan kolonial lama (bangsawan, pemilik perkebunan, pangreh praja) di tengah kekosongan kontrol pusat."
-  },
-  {
-    "id": 74,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Meskipun pasukan Sekutu (AFNEI) datang ke Indonesia dengan tugas resmi melucuti tentara Jepang dan membebaskan tawanan perang (APWI), dalam praktiknya kedatangan mereka memicu pertempuran di berbagai kota seperti Medan, Ambarawa, dan Makassar karena...",
-    "pilihan": {
-      "A": "Sekutu menolak mengakui keberadaan Gubernur lokal yang diangkat oleh pemerintah Republik Indonesia",
-      "B": "tentara Inggris secara sepihak membatalkan seluruh isi Piagam Atlantik mengenai kemerdekaan bangsa Asia",
-      "C": "pasukan Jepang menyerahkan seluruh gudang persenjataannya kepada tentara Inggris sebelum TKR tiba",
-      "D": "Sekutu diboncengi oleh NICA yang mempersenjatai kembali bekas tawanan perang dan tentara KNIL untuk memulihkan kekuasaan Belanda",
-      "E": "pemerintah Republik Indonesia melarang kapal-kapal pengangkut logistik kemanusiaan Sekutu bersandar di pelabuhan"
-    },
-    "jawaban": "D",
-    "pembahasan": "Berdasarkan Civil Affairs Agreement, pasukan Sekutu datang bersama NICA yang kemudian membebaskan dan mempersenjatai bekas tawanan perang Belanda serta serdadu KNIL untuk menegakkan kembali administrasi Hindia Belanda."
-  },
-  {
-    "id": 75,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Dinamika Pertempuran Surabaya pada akhir Oktober 1945 sempat mereda setelah Presiden Sukarno dan Wakil Presiden Hatta terbang ke Surabaya untuk menegosiasikan gencatan senjata dengan Brigjen Mallaby, namun pertempuran kembali pecah akibat...",
-    "pilihan": {
-      "A": "penolakan Gubernur R.M. Suryo terhadap kehadiran pasukan Gurkha di pelabuhan Tanjung Perak",
-      "B": "penyerangan mendadak oleh tentara NICA terhadap gedung kantor berita Antara di pusat kota",
-      "C": "penyebaran pamflet ultimatum penyerahan senjata oleh Mayjen Hawthorn tanpa sepengetahuan Mallaby",
-      "D": "pembatalan sepihak hasil gencatan senjata oleh Komandan BKR drg. Mustopo pada malam hari",
-      "E": "kesalahpahaman di sekitar Gedung Internatio yang berujung pada terbunuhnya Brigjen Mallaby"
-    },
-    "jawaban": "E",
-    "pembahasan": "Setelah Sukarno-Hatta dan Mallaby menyepakati gencatan senjata pada 29 Oktober 1945, pada 30 Oktober 1945 terjadi insiden salah paham dan baku tembak di Gedung Internatio dekat Jembatan Merah yang menewaskan Brigjen Mallaby."
-  },
-  {
-    "id": 76,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Tindakan kekerasan pasukan khusus Belanda di bawah komando Kapten Raymond Westerling di Sulawesi Selatan pada akhir 1946 hingga awal 1947 menunjukkan perbedaan data jumlah korban dalam historiografi, namun secara hukum internasional kasus ini berakhir pada tahun 2020 ketika...",
-    "pilihan": {
-      "A": "pengadilan sipil di Den Haag memenangkan gugatan keluarga korban sehingga pemerintah Belanda wajib meminta maaf dan membayar kompensasi",
-      "B": "Mahkamah Internasional PBB menjatuhkan sanksi embargo militer kepada Kerajaan Belanda atas pelanggaran Konvensi Jenewa",
-      "C": "pemerintah Indonesia dan Belanda sepakat menutup penyelidikan sejarah demi menjaga hubungan bilateral ekonomi",
-      "D": "para veteran tentara KNIL menyerahkan dokumen rahasia operasi militer langsung kepada Arsip Nasional Republik Indonesia",
-      "E": "Komisi Kebenaran dan Rekonsiliasi Asia Tenggara menetapkan peristiwa tersebut sebagai kejahatan perang kolektif Sekutu"
-    },
-    "jawaban": "A",
-    "pembahasan": "Setelah keluarga korban membawa kasus pembantaian Westerling di Sulawesi Selatan ke pengadilan sipil Den Haag sejak 2012, setelah delapan tahun pengadilan memutuskan keluarga korban menang sehingga pemerintah Belanda meminta maaf dan membayar ganti rugi."
-  },
-  {
-    "id": 77,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Meskipun Perjanjian Linggarjati menuai penolakan keras dari kelompok oposisi di KNIP sehingga memaksa pemerintah mengeluarkan Peraturan Presiden No. 6 Tahun 1946 untuk menambah anggota KNIP, secara diplomatik perjanjian ini menguntungkan Indonesia karena...",
-    "pilihan": {
-      "A": "menghapuskan seluruh bentuk utang warisan pemerintah kolonial Hindia Belanda kepada pihak luar negeri",
-      "B": "menempatkan Republik Indonesia sejajar di meja perundingan dan membuka jalan bagi pengakuan kedaulatan dari negara-negara lain",
-      "C": "menjamin penarikan seluruh pasukan Belanda dari wilayah Kalimantan, Sulawesi, dan Kepulauan Maluku",
-      "D": "membatalkan pembentukan negara-negara boneka yang telah dirancang oleh Letnan Gubernur Jenderal van Mook",
-      "E": "memberikan hak veto kepada pemerintah Indonesia dalam struktur organisasi Uni Indonesia–Belanda"
-    },
-    "jawaban": "B",
-    "pembahasan": "Perjanjian Linggarjati merupakan perjanjian internasional pertama yang mendudukkan RI sejajar dengan Belanda di mata dunia, sehingga mendorong negara-negara seperti Mesir, Inggris, AS, dan Liga Arab memberikan pengakuan diplomatik kepada RI."
-  },
-  {
-    "id": 78,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Keberhasilan pemerintah Republik Indonesia menumpas pemberontakan PKI/FDR di Madiun pada September 1948 membawa dampak geopolitik yang signifikan terhadap perjuangan diplomasi Indonesia di tingkat global, yaitu...",
-    "pilihan": {
-      "A": "Uni Soviet memberikan bantuan persenjataan berat kepada TNI untuk menghadapi Agresi Militer Belanda",
-      "B": "Inggris mendesak Belanda agar segera menyerahkan wilayah Irian Barat kepada pemerintahan RIS",
-      "C": "Amerika Serikat berbalik menekan Belanda untuk berunding karena menilai RI tegas menolak komunisme",
-      "D": "Dewan Keamanan PBB langsung menerima Republik Indonesia sebagai anggota penuh ke-60",
-      "E": "negara-negara anggota Liga Arab membentuk pasukan perdamaian untuk mengamankan ibu kota Yogyakarta"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dalam konstelasi Perang Dingin, keberhasilan pemerintah Sukarno-Hatta menumpas pemberontakan PKI Madiun meyakinkan Amerika Serikat bahwa RI tidak berpihak pada blok komunis, sehingga AS mengancam menghentikan dana Marshall Plan jika Belanda tidak berunding."
-  },
-  {
-    "id": 79,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Konferensi Inter-Asia yang diprakarsai oleh Perdana Menteri India Jawaharlal Nehru di New Delhi pada Januari 1949 merupakan bentuk solidaritas internasional terhadap Indonesia yang menghasilkan rekomendasi kepada Dewan Keamanan PBB berupa...",
-    "pilihan": {
-      "A": "pengiriman pasukan multinasional Asia ke Pulau Jawa untuk melucuti tentara Belanda",
-      "B": "pembekuan seluruh aset ekonomi Belanda di bank-bank sentral negara anggota PBB",
-      "C": "pengakuan kedaulatan Pemerintahan Darurat Republik Indonesia sebagai satu-satunya pemerintahan sah",
-      "D": "penghentian operasi militer Belanda, pembebasan pemimpin RI, serta pembentukan pemerintahan interim",
-      "E": "pemindahan lokasi Konferensi Meja Bundar dari Den Haag ke New Delhi di bawah pengawasan India"
-    },
-    "jawaban": "D",
-    "pembahasan": "Konferensi Inter-Asia di New Delhi (20–23 Januari 1949) mendesak DK PBB agar Belanda segera menghentikan agresi militer, membebaskan pemimpin RI yang ditawan, menarik pasukan dari Yogyakarta, dan menyerahkan kedaulatan kepada Indonesia."
-  },
-  {
-    "id": 80,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Penyelenggaraan Konferensi Inter-Indonesia dalam dua tahap di Yogyakarta dan Jakarta pada Juli–Agustus 1949 memiliki arti sangat vital menjelang Konferensi Meja Bundar karena...",
-    "pilihan": {
-      "A": "menghapuskan seluruh utang luar negeri Belanda yang dibebankan kepada Republik Indonesia Serikat",
-      "B": "menetapkan garis batas wilayah perairan teritorial antara negara bagian dan pemerintah pusat",
-      "C": "menyepakati pembubaran seluruh negara bagian bentukan Belanda sebelum delegasi berangkat ke Den Haag",
-      "D": "memutuskan pemindahan ibu kota negara secara permanen dari Jakarta kembali ke Yogyakarta",
-      "E": "menyatukan visi politik serta membentuk front bersama antara delegasi RI dan negara-negara bagian BFO"
-    },
-    "jawaban": "E",
-    "pembahasan": "Konferensi Inter-Indonesia menyatukan sikap dan pandangan politik antara Republik Indonesia dan Bijeenkomst voor Federaal Overleg (BFO/negara-negara bagian) sehingga Belanda tidak dapat lagi menerapkan politik adu domba saat KMB berlangsung."
-  },
-  {
-    "id": 81,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Meskipun Konferensi Meja Bundar (KMB) berhasil memaksa Belanda mengakui kedaulatan Indonesia pada 27 Desember 1949, terdapat dua poin kesepakatan yang kelak menjadi beban berat bagi perekonomian dan kedaulatan wilayah Indonesia, yaitu...",
-    "pilihan": {
-      "A": "penundaan penyelesaian status Irian Barat selama satu tahun dan kewajiban RIS menanggung utang Belanda sebesar 4,3 miliar gulden",
-      "B": "keharusan mempertahankan sistem kabinet parlementer dan penyerahan kendali pelabuhan utama kepada perusahaan pelayaran Belanda",
-      "C": "pembentukan angkatan perang gabungan di bawah panglima Belanda dan pembatasan jumlah personel Tentara Nasional Indonesia",
-      "D": "kewajiban membayar ganti rugi atas seluruh perkebunan asing yang hancur dan larangan menjalin hubungan dengan negara Blok Timur",
-      "E": "penetapan Ratu Belanda sebagai kepala negara tertinggi RIS dan pemberlakuan mata uang gulden sebagai alat pembayaran resmi"
-    },
-    "jawaban": "A",
-    "pembahasan": "Hasil KMB menyisakan persoalan krusial yaitu status Irian Barat yang ditunda penyelesaiannya satu tahun setelah pengakuan kedaulatan, serta kewajiban RIS mengambil alih utang Hindia Belanda sebesar 4,3 miliar gulden."
-  },
-  {
-    "id": 82,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Proses kembalinya bentuk negara Republik Indonesia Serikat (RIS) menjadi Negara Kesatuan Republik Indonesia (NKRI) pada 17 Agustus 1950 tidak dilakukan dengan membubarkan RIS secara sepihak, melainkan melalui perubahan konstitusi karena...",
-    "pilihan": {
-      "A": "pasukan tentara KNIL masih memiliki hak veto atas perubahan struktur ketatanegaraan di setiap negara bagian",
-      "B": "pengakuan kedaulatan internasional hasil KMB diberikan kepada RIS sehingga perubahan konstitusi menjaga legitimasi diplomatik",
-      "C": "Negara Indonesia Timur dan Negara Sumatera Timur menolak bergabung jika nama Republik Indonesia tetap digunakan",
-      "D": "Dewan Keamanan PBB mensyaratkan perubahan bentuk negara harus melalui referendum di seluruh bekas wilayah jajahan",
-      "E": "Presiden Sukarno menghendaki sistem pemerintahan federal tetap dipertahankan secara terbatas di wilayah Indonesia Timur"
-    },
-    "jawaban": "B",
-    "pembahasan": "Karena pengakuan kedaulatan dari Belanda dan dunia internasional dalam KMB diberikan kepada RIS, peleburan ke dalam NKRI ditempuh dengan mengubah Konstitusi RIS menjadi UUDS 1950 agar status hukum internasional Indonesia tetap sah."
-  },
-  {
-    "id": 83,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Perhatikan deskripsi sejarah berikut!\n\"Selama periode Revolusi Nasional 1945–1949, perjuangan mempertahankan kemerdekaan tidak hanya bertumpu pada pertempuran bersenjata oleh tentara reguler. Di Tondano, Sulawesi Utara, kaum perempuan mendirikan Yayasan Pendidikan Bangsa dan Sekolah Menengah Rendah Kebangsaan (SMRK) pada November 1945, sementara di Bali anggota palang merah perempuan meramu tanaman obat lokal dan menyelundupkan bantuan ke kantong gerilya.\"",
-    "pertanyaan": "Makna historis yang dapat disimpulkan dari kiprah kaum perempuan di berbagai daerah selama masa Revolusi Nasional berdasarkan narasi tersebut adalah...",
-    "pilihan": {
-      "A": "pemerintah pusat mewajibkan seluruh organisasi wanita eks-Fujinkai untuk bertransformasi menjadi kesatuan tempur garis depan",
-      "B": "aktivitas sosial dan pendidikan perempuan hanya dapat berjalan efektif di wilayah yang bebas dari blokade militer Belanda",
-      "C": "perjuangan mempertahankan kemerdekaan bersifat semesta dengan mengadaptasi strategi perlawanan sesuai kebutuhan dan potensi lokal",
-      "D": "peran kaum perempuan pada masa revolusi lebih difokuskan pada upaya diplomasi budaya dibandingkan dukungan logistik perang",
-      "E": "lembaga pendidikan nasional pada masa revolusi sepenuhnya dikelola oleh yayasan swasta tanpa campur tangan pemerintah"
-    },
-    "jawaban": "C",
-    "pembahasan": "Narasi tersebut memperlihatkan bahwa perempuan Indonesia berperan strategis dalam perang semesta melalui jalur medis, pendidikan kebangsaan, dan dapur umum yang disesuaikan dengan kondisi dan tantangan di daerah masing-masing."
-  },
-  {
-    "id": 84,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perpindahan pusat pemerintahan Republik Indonesia ke Yogyakarta pada tahun 1946 turut memicu dinamika baru dalam dunia seni peran dan sastra Indonesia masa revolusi, yang tercermin dari...",
-    "pilihan": {
-      "A": "pelarangan pementasan sandiwara berbahasa daerah oleh Jawatan Penerangan demi mempercepat penggunaan bahasa Indonesia",
-      "B": "beralihnya seluruh seniman lukis ke luar negeri untuk memamerkan karya propaganda anti-kolonial di negara-negara Eropa",
-      "C": "penghentian penerbitan karya sastra bertema perjuangan karena keterbatasan kertas cetak akibat blokade laut Belanda",
-      "D": "lahirnya berbagai lakon teater dan karya sastra realis yang merekam getirnya pengungsian serta perlawanan rakyat di lapangan",
-      "E": "pembentukan lembaga sensor kesenian oleh militer untuk menyeragamkan gaya lukisan para maestro seperti Affandi dan Dullah"
-    },
-    "jawaban": "D",
-    "pembahasan": "Perpindahan ibu kota ke Yogyakarta membuat para seniman ikut mengungsi dan merasakan langsung pahit getir perjuangan, sehingga melahirkan karya teater perjuangan (karya Usmar Ismail, Sri Murtono) maupun sastra revolusi (Pramoedya Ananta Toer, Idrus)."
-  },
-  {
-    "id": 85,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Meskipun Piagam Atlantik dan Piagam PBB mencantumkan prinsip hak menentukan nasib sendiri bagi setiap bangsa, dalam praktiknya dokumen tersebut sering kali menjadi bumerang bagi negara-negara Sekutu pemenang Perang Dunia II karena...",
-    "pilihan": {
-      "A": "Uni Soviet menggunakan pasal-pasal piagam tersebut untuk mencaplok wilayah Eropa Timur tanpa perlawanan",
-      "B": "Amerika Serikat menolak memberikan bantuan ekonomi Marshall Plan kepada negara Eropa yang masih memiliki daerah jajahan",
-      "C": "negara-negara di Asia dan Afrika menuntut pengembalian seluruh aset ekonomi kolonial sebelum membentuk pemerintahan sendiri",
-      "D": "Dewan Keamanan PBB membekukan hak veto Inggris dan Prancis selama proses dekolonisasi berlangsung di Asia Tenggara",
-      "E": "bangsa-bangsa terjajah di Asia dan Afrika menjadikan prinsip dalam piagam tersebut sebagai legitimasi hukum untuk menuntut kemerdekaan"
-    },
-    "jawaban": "E",
-    "pembahasan": "Negara-negara Sekutu seperti Inggris dan Belanda awalnya menandatangani Piagam Atlantik dan Piagam PBB untuk melawan fasisme Axis, namun bangsa-bangsa terjajah di Asia-Afrika memakainya sebagai dasar moral dan hukum menuntut kemerdekaan."
-  },
-  {
-    "id": 86,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Di tengah menguatnya polarisasi Perang Dingin antara Blok Barat dan Blok Timur pada dekade 1950-an, penyelenggaraan Konferensi Asia-Afrika (KAA) tahun 1955 di Bandung menunjukkan posisi politik luar negeri Indonesia yang...",
-    "pilihan": {
-      "A": "membangun solidaritas negara-negara baru merdeka untuk meredakan ketegangan global dan menentang segala bentuk kolonialisme",
-      "B": "membentuk blok pertahanan militer ketiga di kawasan Samudra Hindia guna menandingi kekuatan pakta NATO dan Pakta Warsawa",
-      "C": "menggalang dukungan negara-negara Blok Timur agar membantu Indonesia merebut kembali wilayah Irian Barat secara militer",
-      "D": "menolak seluruh bentuk kerja sama ekonomi dan teknologi dari negara-negara maju di Eropa Barat maupun Amerika Utara",
-      "E": "menjadikan Indonesia sebagai pemimpin tunggal organisasi persatuan negara-negara berkembang di bawah pengawasan PBB"
-    },
-    "jawaban": "A",
-    "pembahasan": "Melalui KAA 1955 dan Dasasila Bandung, Indonesia memelopori politik bebas aktif dan solidaritas Asia-Afrika untuk mempercepat dekolonisasi serta menjaga perdamaian dunia tanpa memihak Blok Barat maupun Blok Timur."
-  },
-  {
-    "id": 87,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Isu utama yang menyatukan berbagai organisasi perempuan lintas ideologi dan agama—seperti Perwari, Aisyiyah, dan Muslimat—dalam aksi unjuk rasa pada tahun 1952 adalah...",
-    "pilihan": {
-      "A": "tuntutan kuota keterwakilan perempuan minimal 30% dalam daftar calon anggota parlemen pada Pemilu 1955",
-      "B": "penolakan terhadap Peraturan Pemerintah No. 19 Tahun 1952 yang dinilai melegitimasi praktik poligami di kalangan pegawai negeri",
-      "C": "desakan penghapusan kurikulum pendidikan kolonial yang membatasi akses perempuan masuk ke perguruan tinggi",
-      "D": "protes terhadap kebijakan nasionalisasi perusahaan asing yang menyebabkan pemutusan hubungan kerja bagi buruh perempuan",
-      "E": "permintaan pembubaran Komisi Nikah, Talak, dan Rujuk karena dianggap menghambat pengesahan Undang-Undang Perkawinan"
-    },
-    "jawaban": "B",
-    "pembahasan": "PP No. 19 Tahun 1952 yang mengatur pemberian tunjangan pensiun bagi janda pegawai negeri yang berpoligami memicu gelombang demonstrasi berbagai organisasi perempuan yang menuntut perlindungan hak perempuan dalam hukum perkawinan."
-  },
-  {
-    "id": 88,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pelaksanaan Pemilihan Umum pertama tahun 1955 yang bertujuan menciptakan stabilitas pemerintahan melalui penyederhanaan partai ternyata belum mampu meredam krisis kabinet pada masa Demokrasi Liberal karena...",
-    "pilihan": {
-      "A": "tingkat partisipasi pemilih di luar Pulau Jawa sangat rendah akibat gangguan keamanan gerakan separatis",
-      "B": "Presiden Sukarno menolak melantik anggota parlemen hasil pemilu sebelum terbentuknya Dewan Konstituante",
-      "C": "tidak ada satu pun partai yang meraih mayoritas mutlak sehingga kabinet koalisi tetap rapuh dan terjadi polarisasi ideologi yang tajam",
-      "D": "sistem distrik yang digunakan dalam pemilu menyebabkan partai-partai berbasis agama kehilangan seluruh kursinya di parlemen",
-      "E": "terjadi kecurangan masif dalam penghitungan suara yang memicu pemboikotan sidang DPR oleh fraksi oposisi"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pemilu 1955 menggunakan sistem perwakilan berimbang yang menghasilkan empat partai besar dengan kekuatan berimbang (PNI, Masyumi, NU, PKI) namun tidak ada mayoritas tunggal, sehingga koalisi kabinet tetap rentan jatuh dan polarisasi ideologi di Konstituante menemui jalan buntu."
-  },
-  {
-    "id": 89,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Penerapan konsep Demokrasi Terpimpin dan gagasan Nasakom oleh Presiden Sukarno pada akhir tahun 1950-an mengakibatkan keretakan kepemimpinan nasional (pecahnya Dwitunggal) karena Wakil Presiden Mohammad Hatta menilai bahwa...",
-    "pilihan": {
-      "A": "pembangunan proyek-proyek mercusuar di Jakarta akan menguras habis dana pampasan perang dari Jepang",
-      "B": "Indonesia seharusnya bergabung secara resmi dengan Blok Barat guna mendapatkan pinjaman modal pembangunan",
-      "C": "pembubaran partai-partai Islam dan sosialis akan memicu pemberontakan bersenjata baru di wilayah Sumatra",
-      "D": "pemusatan kekuasaan di tangan presiden dan penyatuan ideologi yang bertentangan mengancam prinsip demokrasi konstitusional",
-      "E": "kebijakan konfrontasi terhadap Malaysia akan merusak citra Indonesia sebagai pelopor Gerakan Non-Blok"
-    },
-    "jawaban": "D",
-    "pembahasan": "Mohammad Hatta menolak konsep Demokrasi Terpimpin dan Nasakom karena dinilai mengarah pada otoritarianisme serta menyatukan ideologi yang secara prinsip tidak dapat dipadukan (terutama agama dan komunisme), hingga Hatta mengundurkan diri pada 1 Desember 1956."
-  },
-  {
-    "id": 90,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Persamaan akar permasalahan yang melatarbelakangi munculnya pergolakan PRRI di Sumatra dan Permesta di Sulawesi pada tahun 1957–1958 adalah...",
-    "pilihan": {
-      "A": "keinginan mendirikan negara bagian berdaulat yang terlepas sepenuhnya dari wilayah Republik Indonesia",
-      "B": "penolakan terhadap rencana pemerintah pusat untuk melaksanakan pemilihan umum anggota Konstituante",
-      "C": "upaya mempertahankan keberadaan tentara bekas KNIL dalam struktur komando daerah militer di luar Jawa",
-      "D": "protes atas masuknya investasi perusahaan pertambangan asing yang merusak lingkungan hidup di daerah",
-      "E": "ketidakpuasan terhadap ketimpangan alokasi dana pembangunan serta sentralisasi kekuasaan pemerintah pusat di Jakarta"
-    },
-    "jawaban": "E",
-    "pembahasan": "PRRI dan Permesta berakar dari kekecewaan para panglima militer dan tokoh daerah di luar Jawa atas ketidakadilan pembagian hasil devisa ekspor serta pembangunan yang dinilai terlalu terpusat di Jawa."
-  },
-  {
-    "id": 91,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pemberontakan DI/TII di Sulawesi Selatan yang dipimpin oleh Kahar Muzakkar pada tahun 1952 memiliki latar belakang pemicu yang berbeda dengan gerakan Kartosuwiryo di Jawa Barat, yaitu...",
-    "pilihan": {
-      "A": "penolakan pemerintah terhadap tuntutan agar seluruh anggota Kesatuan Gerilya Sulawesi Selatan (KGSS) dimasukkan langsung ke dalam APRIS",
-      "B": "penurunan status administratif Sulawesi Selatan menjadi karesidenan di bawah pemerintahan Provinsi Indonesia Timur",
-      "C": "kekecewaan terhadap penarikan pasukan Divisi Siliwangi dari wilayah Sulawesi Selatan akibat Garis Van Mook",
-      "D": "penolakan atas kebijakan reformasi agraria sepihak yang dilancarkan oleh organisasi massa komunis di pedesaan",
-      "E": "dukungan terbuka dari sisa-sisa pasukan khusus Kapten Westerling untuk memisahkan Sulawesi dari NKRI"
-    },
-    "jawaban": "A",
-    "pembahasan": "Kahar Muzakkar menuntut agar seluruh anggota laskar Kesatuan Gerilya Sulawesi Selatan (KGSS) diterima secara utuh menjadi anggota APRIS dalam satu brigade Hasanuddin tanpa seleksi ketat; penolakan pemerintah memicu pemberontakan yang kemudian berafiliasi dengan DI/TII."
-  },
-  {
-    "id": 92,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pengelolaan dana pampasan perang dari Jepang senilai 223,08 juta dolar AS pada masa Demokrasi Terpimpin tidak hanya menghasilkan pembangunan infrastruktur dan hotel berstandar internasional, tetapi juga menimbulkan kritik tajam karena...",
-    "pilihan": {
-      "A": "seluruh dana pampasan perang dialihkan untuk membiayai operasi militer pembebasan Irian Barat",
-      "B": "terjadi skandal penyimpangan serta minimnya transparansi oleh anggota Komite Pampasan Pemerintah Indonesia",
-      "C": "pemerintah Jepang membatalkan sisa pembayaran kompensasi akibat memanasnya konflik Indonesia–Malaysia",
-      "D": "pembangunan bendungan Proyek 3K di Jawa Timur gagal total karena tidak melibatkan tenaga ahli dalam negeri",
-      "E": "hasil keuntungan devisa dari Hotel Indonesia langsung disita oleh lembaga keuangan internasional untuk membayar utang"
-    },
-    "jawaban": "B",
-    "pembahasan": "Dalam catatan sejarah masa Demokrasi Terpimpin, pengelolaan dana pampasan perang Jepang diwarnai kurangnya transparansi dan skandal korupsi/kolusi oleh oknum anggota Komite Pampasan Pemerintah Indonesia bersama rekanan Jepang."
-  },
-  {
-    "id": 93,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Perubahan kurikulum pendidikan pada tahun 1952 menjadi 'Rentjana Pelajaran Terurai 1952' menandai tonggak penting dalam sejarah pendidikan nasional Indonesia karena...",
-    "pilihan": {
-      "A": "mewajibkan penggunaan bahasa Inggris sebagai bahasa pengantar utama mulai dari jenjang Sekolah Rakyat",
-      "B": "menghapuskan mata pelajaran agama dari sekolah negeri demi menjaga netralitas ideologi negara",
-      "C": "mengintegrasikan materi pembelajaran di sekolah agar relevan dengan kehidupan sehari-hari masyarakat Indonesia",
-      "D": "menyerahkan seluruh pengelolaan kurikulum dan pendanaan sekolah dasar kepada pemerintah daerah otonom",
-      "E": "menetapkan program wajib belajar sembilan tahun bagi seluruh anak berusia tujuh hingga lima belas tahun"
-    },
-    "jawaban": "C",
-    "pembahasan": "Kurikulum 1952 (Rentjana Pelajaran Terurai 1952) menyempurnakan Kurikulum 1947 dengan mengarahkan sistem pendidikan nasional agar setiap rencana pelajaran dihubungkan dengan kehidupan nyata sehari-hari."
-  },
-  {
-    "id": 94,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Ketegangan sosial dan politik di tingkat akar rumput menjelang meletusnya Peristiwa 30 September 1965 semakin memuncak akibat aksi sepihak PKI di pedesaan yang menargetkan kelompok yang mereka juluki sebagai 'Tujuh Setan Desa', yaitu...",
-    "pilihan": {
-      "A": "para perwira tinggi TNI Angkatan Darat yang menolak pembentukan Angkatan Kelima dari kalangan buruh dan tani",
-      "B": "tokoh-tokoh partai Masyumi dan Partai Sosialis Indonesia yang tetap aktif bergerak setelah partai mereka dibubarkan",
-      "C": "para pegawai negeri sipil dan manajer perusahaan negara hasil nasionalisasi aset milik pemerintah kolonial Belanda",
-      "D": "tuan tanah jahat, lintah darat, tukang ijon, tengkulak jahat, kapitalis birokrasi desa, pejabat desa jahat, dan bandit desa",
-      "E": "para wartawan dan seniman penandatangan Manifes Kebudayaan yang menentang dominasi lembaga kesenian Lekra"
-    },
-    "jawaban": "D",
-    "pembahasan": "Melalui kampanye 'aksi sepihak' dalam pelaksanaan Undang-Undang Pokok Agraria (UUPA), PKI menggerakkan perampasan tanah milik kelompok yang dilabeli 'Tujuh Setan Desa', yang memicu konflik horizontal tajam di pedesaan Jawa dan Bali."
-  },
-  {
-    "id": 95,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "Perhatikan kutipan ringkasan historiografi berikut!\n\"Dalam studi sejarah mengenai Peristiwa Gerakan 30 September 1965 terdapat beragam penafsiran. Nugroho Notosusanto dan Ismail Saleh menegaskan peran sentral PKI sebagai dalang kudeta. Sebaliknya, Benedict Anderson dan Ruth McVey dalam 'Cornell Paper' menyoroti konflik internal di tubuh Angkatan Darat, sementara Geoffrey Robinson menggarisbawahi konteks Perang Dingin dan dukungan logistik internasional dalam pembantaian massal 1965–1966.\"",
-    "pertanyaan": "Sikap metodologis yang paling tepat bagi peserta didik ketika menghadapi keberagaman teori sejarah mengenai peristiwa kontroversial seperti G30S tahun 1965 adalah...",
-    "pilihan": {
-      "A": "menerima sepenuhnya versi narasi resmi negara karena disusun berdasarkan dokumen pengadilan militer",
-      "B": "menolak seluruh karya sejarawan asing karena dianggap tidak memahami kondisi sosial budaya masyarakat Indonesia",
-      "C": "menganggap semua peristiwa masa lalu tidak memiliki fakta objektif sehingga tidak perlu dikaji lebih lanjut",
-      "D": "memilih salah satu teori yang paling sesuai dengan pandangan politik pribadi tanpa membandingkan sumber lain",
-      "E": "melakukan kritik sumber secara objektif dan membandingkan berbagai perspektif untuk memahami kompleksitas peristiwa"
-    },
-    "jawaban": "E",
-    "pembahasan": "Dalam penelitian sejarah, perbedaan interpretasi dipengaruhi sudut pandang dan sumber yang digunakan penulis. Oleh karena itu, langkah metodologis yang tepat adalah melakukan kritik sumber serta membandingkan berbagai perspektif secara kritis."
-  },
-  {
-    "id": 96,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kebijakan sanering atau pemotongan nilai mata uang dari Rp1.000 menjadi Rp1 pada Desember 1965 gagal meredam krisis ekonomi dan justru memicu gelombang demonstrasi Tritura pada Januari 1966 karena...",
-    "pilihan": {
-      "A": "pemotongan nilai uang tidak diimbangi pengendalian pasokan barang sehingga harga kebutuhan pokok terus melonjak akibat hiperinflasi",
-      "B": "pemerintah melarang bank-bank swasta nasional melayani penukaran uang lama bagi masyarakat di luar Pulau Jawa",
-      "C": "kebijakan tersebut hanya berlaku bagi pegawai negeri sipil sementara harga barang di pasar tetap menggunakan kurs lama",
-      "D": "seluruh cadangan devisa negara digunakan untuk membiayai konfrontasi bersenjata di perbatasan Kalimantan",
-      "E": "lembaga keuangan internasional membekukan seluruh rekening pemerintah Republik Indonesia di luar negeri"
-    },
-    "jawaban": "A",
-    "pembahasan": "Sanering Rp1.000 menjadi Rp1 pada Desember 1965 disertai kenaikan tarif transportasi dan harga bahan bakar tanpa ketersediaan barang yang memadai, sehingga hiperinflasi mencapai sekitar 600% dan memicu aksi mahasiswa."
-  },
-  {
-    "id": 97,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kelahiran Surat Perintah Sebelas Maret (Supersemar) tahun 1966 menjadi titik balik peralihan kekuasaan politik di Indonesia karena Letjen Soeharto menggunakannya sebagai landasan untuk...",
-    "pilihan": {
-      "A": "mengambil alih jabatan Presiden Republik Indonesia secara langsung pada tanggal 12 Maret 1966",
-      "B": "membubarkan PKI beserta ormasnya serta mengamankan menteri-menteri yang diduga terlibat G30S",
-      "C": "membubarkan Majelis Permusyawaratan Rakyat Sementara (MPRS) dan membentuk parlemen baru",
-      "D": "menandatangani perjanjian pinjaman modal luar negeri dengan Dana Moneter Internasional (IMF)",
-      "E": "menetapkan pemilihan umum nasional diselenggarakan selambat-lambatnya pada akhir tahun 1966"
-    },
-    "jawaban": "B",
-    "pembahasan": "Sehari setelah menerima Supersemar, pada 12 Maret 1966 Letjen Soeharto atas nama Presiden membubarkan PKI dan menyatakannya sebagai organisasi terlarang, lalu mengamankan 15 menteri Kabinet Dwikora yang dicurigai terlibat G30S."
-  },
-  {
-    "id": 98,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Situasi dualisme kepemimpinan nasional yang berlangsung antara tahun 1966 hingga awal 1967 ditandai oleh pembagian kewenangan yang tidak seimbang, yakni...",
-    "pilihan": {
-      "A": "Sukarno memimpin urusan pertahanan militer sementara Soeharto mengendalikan kebijakan politik luar negeri",
-      "B": "Sukarno menjabat sebagai Perdana Menteri di Jakarta sedangkan Soeharto memimpin pemerintahan sementara di Bogor",
-      "C": "Sukarno tetap menjadi kepala negara secara simbolis namun kekuasaan eksekutif pemerintahan dijalankan oleh Soeharto sebagai pengemban Supersemar",
-      "D": "MPRS membagi wilayah kekuasaan Indonesia menjadi dua zona administrasi selama masa transisi pemulihan keamanan",
-      "E": "Kabinet Ampera dipimpin secara bergantian setiap enam bulan antara Presiden Sukarno dan Ketua MPRS A.H. Nasution"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dualisme kepemimpinan terjadi ketika Sukarno masih berstatus Presiden/Pemimpin Besar Revolusi, sementara kewenangan nyata pemerintahan dan pimpinan Presidium Kabinet Ampera dipegang oleh Letjen Soeharto berdasarkan Supersemar dan TAP MPRS."
-  },
-  {
-    "id": 99,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Gagasan awal konsep 'Jalan Tengah' tentara yang dicetuskan oleh Jenderal A.H. Nasution pada tahun 1958 mengalami pergeseran makna ketika diterapkan sebagai Dwifungsi ABRI pada era Orde Baru, yaitu...",
-    "pilihan": {
-      "A": "militer membatasi diri hanya pada pengamanan perbatasan negara dan menyerahkan jabatan sipil kepada teknokrat",
-      "B": "seluruh perwira aktif diwajibkan mengundurkan diri dari dinas militer sebelum mencalonkan diri sebagai kepala daerah",
-      "C": "keterlibatan tentara dalam pemerintahan hanya diberlakukan sementara pada daerah yang berstatus darurat perang",
-      "D": "peran sosial-politik militer dilembagakan secara permanen melalui jatah kursi legislatif tanpa pemilu dan jabatan strategis birokrasi",
-      "E": "pembentukan fraksi militer di parlemen ditujukan untuk mengawasi dan membatasi kekuasaan lembaga kepresidenan"
-    },
-    "jawaban": "D",
-    "pembahasan": "Jika konsep awal Nasution memberi ruang terbatas bagi militer agar tidak terpinggirkan maupun melakukan kudeta, pada masa Orde Baru Dwifungsi ABRI dilembagakan secara struktural di legislatif (Fraksi ABRI tanpa pemilu), eksekutif (gubernur/bupati/menteri), hingga BUMN."
-  },
-  {
-    "id": 100,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Penerapan kebijakan 'Politik Tiga Warna' melalui fusi partai tahun 1973 dan pembentukan Golongan Karya (Golkar) berhasil melanggengkan stabilitas kekuasaan Orde Baru selama lebih dari tiga dekade karena...",
-    "pilihan": {
-      "A": "Golkar mendapatkan dukungan penuh dari seluruh organisasi buruh dan mahasiswa independen di perkotaan",
-      "B": "PPP dan PDI dilarang mencalonkan wakilnya untuk menduduki kursi Dewan Perwakilan Rakyat di tingkat pusat",
-      "C": "sistem pemilu proporsional diubah menjadi sistem distrik murni yang hanya menguntungkan partai pemerintah",
-      "D": "seluruh dana kampanye pemilu ketiga kontestan ditanggung secara merata oleh anggaran pendapatan negara",
-      "E": "aparatur sipil negara (monoloyalitas Korpri) dan struktur militer dikerahkan untuk memenangkan Golkar dalam setiap pemilu"
-    },
-    "jawaban": "E",
-    "pembahasan": "Stabilitas dan kemenangan mutlak Golkar dalam enam kali pemilu Orde Baru ditopang oleh kebijakan monoloyalitas PNS (Korpri), dukungan birokrasi dan ABRI, serta pembatasan ruang gerak politik PPP dan PDI."
-  },
-  {
-    "id": 101,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Lonjakan pertumbuhan ekonomi Indonesia pada dekade 1970-an sangat terbantu oleh dua kali peristiwa 'Oil Boom' di tingkat global yang dipicu oleh...",
-    "pilihan": {
-      "A": "embargo minyak negara-negara Arab anggota OPEC terhadap Barat pada 1973 serta Revolusi Iran tahun 1979",
-      "B": "penemuan ladang minyak lepas pantai terbesar di Laut Jawa dan Selat Makassar oleh perusahaan pertambangan nasional",
-      "C": "kesepakatan negara-negara ASEAN untuk menetapkan harga jual minyak mentah tunggal di kawasan Asia Pasifik",
-      "D": "runtuhnya industri pertambangan minyak Uni Soviet akibat sanksi ekonomi yang dijatuhkan oleh Amerika Serikat",
-      "E": "peralihan seluruh pembangkit listrik negara-negara industri Eropa dari tenaga batu bara ke bahan bakar minyak"
-    },
-    "jawaban": "A",
-    "pembahasan": "Indonesia sebagai negara pengekspor minyak (anggota OPEC) menikmati lonjakan devisa besar saat harga minyak dunia meroket akibat embargo minyak Arab (Perang Yom Kippur 1973) dan terganggunya produksi minyak dunia saat Revolusi Iran (1979)."
-  },
-  {
-    "id": 102,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Keberhasilan program Revolusi Hijau dan transmigrasi pada masa Orde Baru yang mengantarkan Indonesia meraih swasembada beras tahun 1984 menyimpan sisi negatif dalam pola pangan masyarakat, yaitu...",
-    "pilihan": {
-      "A": "menurunnya tingkat kesuburan tanah di Pulau Jawa akibat pembukaan lahan perkebunan sawit secara besar-besaran",
-      "B": "terjadinya penyeragaman pangan pokok ('berasisasi') yang menggeser pangan lokal seperti sagu, jagung, dan umbi-umbian",
-      "C": "meningkatnya ketergantungan petani Indonesia terhadap impor beras murah dari negara-negara tetangga di Asia Tenggara",
-      "D": "hilangnya lahan pertanian rakyat di luar Pulau Jawa karena seluruhnya diambil alih oleh perusahaan negara",
-      "E": "berkurangnya jumlah tenaga kerja muda di pedesaan karena seluruhnya dipindahkan ke sektor industri manufaktur"
-    },
-    "jawaban": "B",
-    "pembahasan": "Kebijakan 'berasisasi' membuat masyarakat di wilayah Indonesia Timur dan daerah lain yang semula mengonsumsi sagu, jagung, atau singkong beralih ke beras, sehingga menggerus ketahanan dan keragaman pangan lokal."
-  },
-  {
-    "id": 103,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kebijakan deregulasi perbankan melalui Paket Kebijakan Oktober (Pakto) 1988 yang mempermudah pendirian bank-bank swasta baru berdampak positif pada ekspansi kredit, namun kemudian menjadi titik lemah saat krisis 1997 karena...",
-    "pilihan": {
-      "A": "seluruh bank swasta nasional diwajibkan menyalurkan kredit tanpa bunga kepada perusahaan milik negara",
-      "B": "Bank Indonesia melarang masyarakat menyimpan tabungan dalam bentuk mata uang valuta asing di bank dalam negeri",
-      "C": "lemahnya pengawasan sistem perbankan serta menumpuknya utang luar negeri swasta jangka pendek tanpa lindung nilai",
-      "D": "pemerintah menutup seluruh kantor cabang bank asing sehingga arus investasi modal ke Indonesia terhenti total",
-      "E": "nilai tukar rupiah dipatok secara kaku terhadap harga emas dunia tanpa mempertimbangkan cadangan devisa"
-    },
-    "jawaban": "C",
-    "pembahasan": "Deregulasi perbankan akhir 1980-an memicu menjamurnya bank swasta tanpa pengawasan ketat dari otoritas moneter serta tingginya utang luar negeri swasta jangka pendek, yang membuat sektor perbankan kolaps saat rupiah jatuh pada 1997/1998."
-  },
-  {
-    "id": 104,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Gerakan perempuan pada masa Orde Baru mengalami proses depolitisasi dan penyeragaman peran melalui institusionalisasi organisasi seperti Dharma Wanita dan PKK, yang berdampak pada...",
-    "pilihan": {
-      "A": "meningkatnya partisipasi perempuan dalam mendirikan serikat buruh independen di kawasan industri",
-      "B": "penghapusan seluruh program pelayanan kesehatan ibu dan anak di tingkat desa oleh pemerintah daerah",
-      "C": "terbukanya ruang kritik yang luas bagi organisasi perempuan terhadap kebijakan ekonomi pemerintah",
-      "D": "menguatnya ideologi domestikasi ('ibuisme negara') yang membatasi gerak perempuan sebagai pendamping suami dan pendukung pembangunan",
-      "E": "pembubaran Kongres Wanita Indonesia (Kowani) karena dianggap terlalu kritis terhadap kebijakan Keluarga Berencana"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pada masa Orde Baru, organisasi perempuan diseragamkan di bawah payung Kowani dan Dharma Wanita dengan peran utama mendukung program pembangunan negara dan membatasi aktivitas politik kritis."
-  },
-  {
-    "id": 105,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "Bacalah kutipan laporan sejarah berikut!\n\"Meskipun pada akhir tahun 1996 produksi beras nasional mencapai 159,8 kg/kapita/tahun dengan tingkat konsumsi 111,7 kg/kapita/tahun, penelitian pakar IPB menunjukkan bahwa ketika krisis ekonomi 1997/1998 melanda, kasus rawan pangan dan gizi buruk justru melonjak tajam di berbagai rumah tangga.\"",
-    "pertanyaan": "Fenomena paradoks antara ketersediaan pangan nasional dan kerawanan pangan rumah tangga pada krisis 1997/1998 tersebut membuktikan bahwa...",
-    "pilihan": {
-      "A": "data statistik produksi pertanian yang dilaporkan oleh pemerintah Orde Baru seluruhnya merupakan rekayasa",
-      "B": "masyarakat perkotaan menolak mengonsumsi beras lokal dan lebih memilih bahan pangan impor",
-      "C": "bencana kekeringan El Nino memusnahkan seluruh cadangan beras yang disimpan di gudang Bulog",
-      "D": "distribusi bahan pangan hanya diprioritaskan bagi wilayah industri di luar Pulau Jawa",
-      "E": "surplus produksi pangan secara makro tidak menjamin ketahanan pangan jika daya beli, pendapatan, dan distribusi di tingkat lokal terganggu"
-    },
-    "jawaban": "E",
-    "pembahasan": "Ketahanan pangan tidak hanya ditentukan oleh ketersediaan pasokan nasional, melainkan juga keterjangkauan ekonomi (daya beli dan pendapatan rumah tangga) serta kelancaran sistem distribusi lokal yang lumpuh saat krisis moneter 1997/1998."
-  },
-  {
-    "id": 106,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Perbedaan prinsipil antara konsep 'revolusi' dan 'reformasi' dalam kajian ilmu politik dan sejarah ketatanegaraan Indonesia terletak pada aspek...",
-    "pilihan": {
-      "A": "mekanisme perubahan, di mana reformasi ditempuh melalui prosedur konstitusional dan lembaga negara yang ada, sedangkan revolusi merombak total sistem di luar aturan lama",
-      "B": "tujuan akhir gerakan, di mana revolusi selalu bertujuan memperbaiki sistem ekonomi sementara reformasi hanya berfokus pada pergantian kepala negara",
-      "C": "pelaku utama perubahan, di mana reformasi digerakkan sepenuhnya oleh kalangan militer sedangkan revolusi hanya melibatkan golongan petani dan buruh",
-      "D": "jangka waktu pelaksanaan, di mana revolusi selalu berlangsung puluhan tahun secara bertahap sementara reformasi selesai dalam hitungan hari",
-      "E": "dukungan internasional, di mana gerakan reformasi tidak memerlukan pengakuan negara lain sementara revolusi harus mendapat persetujuan PBB"
-    },
-    "jawaban": "A",
-    "pembahasan": "Reformasi merupakan penataan ulang atau perubahan sistem politik/ketatanegaraan secara bertahap maupun cepat melalui mekanisme konstitusional dan lembaga yang ada, berbeda dengan revolusi yang menjebol tatanan lama secara radikal di luar aturan konstitusi."
-  },
-  {
-    "id": 107,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Meskipun masa jabatan Presiden B.J. Habibie hanya berlangsung selama sekitar 17 bulan (Mei 1998–Oktober 1999), pemerintahannya dianggap berhasil meletakkan fondasi demokrasi Indonesia melalui berbagai kebijakan monumental, di antaranya...",
-    "pilihan": {
-      "A": "mengesahkan Undang-Undang Sistem Pendidikan Nasional serta merealisasikan anggaran pendidikan sebesar 20% dari APBN",
-      "B": "membebaskan tahanan politik, mencabut pembatasan pendirian partai politik, menerbitkan UU Pers, dan mempercepat pelaksanaan Pemilu 1999",
-      "C": "membubarkan Departemen Penerangan dan Departemen Sosial serta mengakui Konghucu sebagai agama resmi negara",
-      "D": "menyelenggarakan pemilihan presiden secara langsung oleh rakyat serta membentuk Komisi Pemberantasan Korupsi",
-      "E": "meluncurkan program Tol Laut dan Kartu Indonesia Pintar untuk memperluas wajib belajar hingga dua belas tahun"
-    },
-    "jawaban": "B",
-    "pembahasan": "Presiden B.J. Habibie membuka keran demokrasi melalui pembebasan tapol/napol, kebebasan mendirikan parpol, UU No. 40/1999 tentang Pers, UU No. 9/1998 tentang Kemerdekaan Menyampaikan Pendapat, UU Otonomi Daerah, dan percepatan Pemilu 1999."
-  },
-  {
-    "id": 108,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pengesahan Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara (ASN) merupakan tonggak penting dalam agenda reformasi birokrasi karena mengubah paradigma kepegawaian dari...",
-    "pilihan": {
-      "A": "sistem rekrutmen terpusat menjadi pengangkatan langsung oleh kepala daerah tanpa seleksi nasional",
-      "B": "pengabdian seumur hidup di satu instansi menjadi sistem kontrak jangka pendek bagi seluruh pegawai negeri",
-      "C": "pola administrasi kepegawaian berbasis senioritas menjadi sistem merit dan karier terbuka yang mengutamakan kompetensi",
-      "D": "kewajiban netralitas politik pegawai menjadi keterlibatan aktif ASN dalam struktur kepengurusan partai peserta pemilu",
-      "E": "standar pelayanan berbasis daerah menjadi penyeragaman tugas birokrasi di bawah komando lembaga nonstruktural"
-    },
-    "jawaban": "C",
-    "pembahasan": "UU ASN memperkenalkan sistem merit (kompetensi, kualifikasi, dan kinerja) serta seleksi terbuka untuk menggantikan pola senioritas dan politisasi birokrasi yang mengakar sejak era Orde Baru."
-  },
-  {
-    "id": 109,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Perampingan jumlah Lembaga Non-Struktural (LNS) dari 127 lembaga sebelum tahun 2015 menjadi 93 lembaga pada tahun 2022 menunjukkan upaya pemerintah era Reformasi untuk...",
-    "pilihan": {
-      "A": "mengembalikan seluruh kewenangan pengawasan pemilu dan pemberantasan korupsi ke dalam kementerian teknis",
-      "B": "menghapuskan partisipasi unsur masyarakat sipil dan akademisi dalam perumusan kebijakan publik",
-      "C": "mengalihkan seluruh anggaran operasional lembaga negara untuk membiayai pembangunan infrastruktur perbatasan",
-      "D": "meningkatkan efisiensi anggaran serta menghindari tumpang tindih fungsi kelembagaan dalam pelayanan publik",
-      "E": "memusatkan kembali kewenangan pemerintahan daerah yang sebelumnya dilimpahkan melalui otonomi daerah"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pembubaran dan penggabungan sejumlah Lembaga Non-Struktural (LNS) dilakukan berdasarkan evaluasi kinerja guna mencegah duplikasi tugas antarlembaga dan mengefisienkan anggaran negara."
-  },
-  {
-    "id": 110,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Jika dibandingkan dengan jumlah partai politik peserta Pemilu 1999 yang mencapai 48 partai, penurunan jumlah partai peserta Pemilu 2014 (12 partai) dan Pemilu 2019 (16 partai) disebabkan oleh...",
-    "pilihan": {
-      "A": "penerapan kembali kebijakan fusi partai oleh pemerintah untuk menyederhanakan sistem kepartaian nasional",
-      "B": "pembekuan izin pendirian partai politik baru oleh Mahkamah Konstitusi pascaamandemen UUD 1945",
-      "C": "kewajiban seluruh partai politik untuk berkoalisi terlebih dahulu sebelum mengikuti tahapan verifikasi",
-      "D": "berkurangnya minat masyarakat dalam menyalurkan aspirasi politik melalui jalur pemilihan umum legislatif",
-      "E": "pengetatan syarat verifikasi kepengurusan partai di tingkat provinsi, kabupaten/kota, hingga kecamatan oleh undang-undang pemilu"
-    },
-    "jawaban": "E",
-    "pembahasan": "Meskipun kebebasan mendirikan partai tetap dijamin, undang-undang pemilu menetapkan syarat verifikasi faktual yang semakin ketat (sebaran kepengurusan di seluruh provinsi dan mayoritas kabupaten/kota) sehingga hanya partai yang siap secara struktur yang lolos menjadi peserta pemilu."
-  },
-  {
-    "id": 111,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Penerapan sistem pemilihan presiden dan wakil presiden secara langsung oleh rakyat mulai tahun 2004 membawa perubahan signifikan dalam sistem ketatanegaraan Indonesia dibandingkan masa sebelumnya, yaitu...",
-    "pilihan": {
-      "A": "presiden memiliki legitimasi langsung dari rakyat sehingga tidak lagi mudah dijatuhkan oleh MPR hanya karena alasan politik",
-      "B": "Majelis Permusyawaratan Rakyat dibubarkan dan seluruh fungsinya dialihkan kepada Mahkamah Konstitusi",
-      "C": "calon presiden dapat maju melalui jalur perseorangan tanpa memerlukan dukungan dari partai politik peserta pemilu",
-      "D": "pemilihan kepala daerah tetap dilakukan oleh DPRD sementara hanya presiden yang dipilih langsung oleh rakyat",
-      "E": "masa jabatan presiden dibatasi hanya untuk satu periode selama lima tahun tanpa hak dipilih kembali"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pascaamandemen UUD 1945 dan penerapan pilpres langsung 2004, presiden bukan lagi mandataris MPR melainkan dipilih langsung oleh rakyat, sehingga memperkuat sistem presidensial dan mencegah pemakzulan berdasarkan dinamika politik semata."
-  },
-  {
-    "id": 112,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Penerbitan Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (ITE) beserta revisinya dilatarbelakangi oleh kebutuhan negara pada era Reformasi untuk...",
-    "pilihan": {
-      "A": "membatasi akses masyarakat terhadap media sosial dan portal berita daring yang mengkritik kebijakan pemerintah",
-      "B": "mengatur tata kelola transaksi digital serta memberikan perlindungan hukum dan etika dalam penyebaran informasi di ruang siber",
-      "C": "menggantikan peran Undang-Undang Pers dalam mengatur perizinan perusahaan media cetak dan penyiaran",
-      "D": "mewajibkan seluruh pelaku jurnalisme warga mendaftarkan diri sebagai wartawan resmi di Dewan Pers",
-      "E": "memusatkan pengelolaan jaringan internet nasional di bawah pengawasan Kementerian Komunikasi dan Informatika"
-    },
-    "jawaban": "B",
-    "pembahasan": "Perkembangan pesat teknologi informasi, transaksi elektronik, dan ruang digital mendorong lahirnya UU ITE tahun 2008 guna memberikan kepastian hukum dalam transaksi elektronik serta mengatur tanggung jawab penyebaran informasi di ruang maya."
-  },
-  {
-    "id": 113,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Keterlibatan pasukan Australia dalam pertempuran di Makassar pada akhir tahun 1945 menunjukkan adanya pergeseran peran tentara Sekutu di lapangan, yaitu dari...",
-    "pilihan": {
-      "A": "pasukan penjaga perdamaian PBB menjadi penengah perundingan antara pemuda PPNI dan tentara Jepang",
-      "B": "sekutu militer Republik Indonesia menjadi pengawas gencatan senjata di wilayah Sulawesi Selatan",
-      "C": "pelaksana tugas pelucutan tentara Jepang menjadi pendukung NICA dan serdadu KNIL dalam menghadapi pejuang kemerdekaan",
-      "D": "pemasok logistik senjata bagi laskar pemuda Makassar menjadi penentang utama pendirian negara bagian NIT",
-      "E": "mediator Konferensi Malino menjadi pelaksana administratif pemerintahan sipil di seluruh Indonesia Timur"
-    },
-    "jawaban": "C",
-    "pembahasan": "Meskipun awalnya mendarat untuk melucuti Jepang, pasukan Australia sebagai bagian dari Sekutu di Makassar justru membantu NICA dan serdadu KNIL yang baru dibebaskan dalam memadamkan perlawanan pemuda PPNI dan pejuang RI."
-  },
-  {
-    "id": 114,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Peran diplomatik Sutan Sjahrir dan H. Agus Salim saat hadir dalam sidang Dewan Keamanan PBB di Lake Success, New York pada Agustus 1947 sangat bersejarah bagi posisi Indonesia karena...",
-    "pilihan": {
-      "A": "berhasil memaksa Belanda membayar denda perang secara langsung di hadapan Majelis Umum PBB",
-      "B": "menjadikan Indonesia sebagai negara Asia pertama yang memperoleh hak veto dalam Dewan Keamanan PBB",
-      "C": "menggagalkan rencana pengiriman pasukan perdamaian Inggris ke wilayah Jawa dan Sumatra",
-      "D": "membawa sengketa Indonesia–Belanda keluar dari klaim 'masalah dalam negeri Belanda' menjadi isu internasional di forum PBB",
-      "E": "mendapatkan persetujuan langsung dari negara-negara Eropa Barat untuk membubarkan negara bagian buatan van Mook"
-    },
-    "jawaban": "D",
-    "pembahasan": "Kehadiran delegasi Indonesia di DK PBB (meski tanpa hak suara) mematahkan argumen Belanda bahwa konflik di Indonesia hanyalah 'urusan dalam negeri' Kerajaan Belanda, sehingga masalah Indonesia resmi masuk agenda internasional PBB."
-  },
-  {
-    "id": 115,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perubahan Komisi Tiga Negara (KTN) menjadi United Nations Commission for Indonesia (UNCI) berdasarkan Resolusi DK PBB tanggal 28 Januari 1949 memperkuat posisi tawar Indonesia karena UNCI memiliki wewenang...",
-    "pilihan": {
-      "A": "memimpin langsung operasi militer gabungan PBB untuk mengusir tentara Belanda dari Yogyakarta",
-      "B": "menjatuhkan sanksi pencabutan keanggotaan Belanda dari Perserikatan Bangsa-Bangsa",
-      "C": "mengambil alih pengelolaan seluruh perusahaan perkebunan dan pertambangan asing di Indonesia",
-      "D": "menetapkan batas wilayah kedaulatan Republik Indonesia secara sepihak tanpa melalui perundingan",
-      "E": "mengambil keputusan yang mengikat, mengawasi pengembalian pemerintah RI ke Yogyakarta, dan memediasi perundingan"
-    },
-    "jawaban": "E",
-    "pembahasan": "Berbeda dengan KTN yang hanya berfungsi sebagai fasilitator jasa baik, UNCI diberi mandat lebih luas oleh DK PBB untuk mengawasi pelaksanaan resolusi 28 Januari 1949, mengawasi pemulihan pemerintahan RI di Yogyakarta, dan menengahi perundingan."
-  },
-  {
-    "id": 116,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Negara bagian bentukan Belanda yang pertama kali mengambil inisiatif membubarkan diri dan bergabung kembali ke dalam pangkuan Republik Indonesia pada 10 Februari 1950 adalah...",
-    "pilihan": {
-      "A": "Negara Sumatera Selatan",
-      "B": "Negara Pasundan",
-      "C": "Negara Jawa Timur",
-      "D": "Negara Madura",
-      "E": "Negara Indonesia Timur"
-    },
-    "jawaban": "A",
-    "pembahasan": "Gelombang pembubaran negara bagian RIS diawali oleh Negara Sumatera Selatan yang menyerahkan kekuasaannya kembali kepada Pemerintah RI pada 10 Februari 1950, disusul Negara Pasundan dan negara bagian lainnya."
-  },
-  {
-    "id": 117,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Pengakuan arsip Konferensi Asia-Afrika (KAA) 1955 sebagai Warisan Ingatan Dunia (Memory of the World) oleh UNESCO pada tahun 2015 merupakan hasil pengajuan bersama dari lima negara sponsor utama KAA, yaitu...",
-    "pilihan": {
-      "A": "Indonesia, Mesir, Tiongkok, Ghana, dan Yugoslavia",
-      "B": "Indonesia, India, Pakistan, Sri Lanka, dan Myanmar",
-      "C": "Indonesia, Filipina, Thailand, Malaysia, dan Singapura",
-      "D": "Indonesia, Jepang, Iran, Irak, dan Arab Saudi",
-      "E": "Indonesia, Vietnam, Kamboja, Laos, dan Nepal"
-    },
-    "jawaban": "B",
-    "pembahasan": "Lima negara pemrakarsa/sponsor KAA 1955 (Konferensi Kolombo/Bogor)—yakni Indonesia, India, Pakistan, Sri Lanka, dan Myanmar—mengajukan arsip KAA sejak 2012 hingga ditetapkan UNESCO sebagai Memory of the World pada 2015."
-  },
-  {
-    "id": 118,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Penerapan politik mercusuar serta konfrontasi pada masa Demokrasi Terpimpin berdampak serius terhadap kondisi ekonomi dan sektor pendidikan di Indonesia pada periode 1959–1965, yang terlihat dari...",
-    "pilihan": {
-      "A": "penutupan seluruh perguruan tinggi negeri akibat pemutusan hubungan diplomatik dengan negara Barat",
-      "B": "pengalihan seluruh dana bantuan PBB untuk membiayai program wajib belajar enam tahun di pedesaan",
-      "C": "melonjaknya inflasi hingga 600% yang menyusutkan anggaran pendidikan sehingga program wajib belajar terhambat",
-      "D": "meningkatnya utang sektor pendidikan kepada lembaga Bank Dunia akibat pembangunan stadion olahraga",
-      "E": "penghapusan program pemberantasan buta huruf karena dianggap tidak sejalan dengan ajaran Manipol USDEK"
-    },
-    "jawaban": "C",
-    "pembahasan": "Krisis ekonomi dan hiperinflasi mencapai 600% pada akhir masa Demokrasi Terpimpin menyebabkan anggaran pendidikan mengecil drastis sehingga pelaksanaan program wajib belajar 6 tahun tidak dapat berjalan optimal."
-  },
-  {
-    "id": 119,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keputusan Presiden Sukarno untuk membubarkan Partai Masyumi dan Partai Sosialis Indonesia (PSI) pada Agustus 1960 memperlihatkan dinamika politik masa Demokrasi Terpimpin, yaitu...",
-    "pilihan": {
-      "A": "upaya menyederhanakan jumlah peserta pemilihan umum sesuai amanat Undang-Undang No. 7 Tahun 1953",
-      "B": "tindak lanjut atas rekomendasi Dewan Konstituante sebelum lembaga tersebut dibubarkan melalui dekrit",
-      "C": "langkah diplomatik untuk meredam ketegangan perbatasan antara Indonesia dengan Federasi Malaysia",
-      "D": "penyingkiran kekuatan politik kritis yang menentang konsep Demokrasi Terpimpin dan dianggap terkait pergolakan PRRI",
-      "E": "persiapan pembentukan kabinet koalisi baru yang sepenuhnya diisi oleh kalangan teknokrat nonpartai"
-    },
-    "jawaban": "D",
-    "pembahasan": "Masyumi dan PSI dibubarkan pada Agustus 1960 karena tokoh-tokohnya kritis terhadap Demokrasi Terpimpin dan sebagian terlibat dalam pergolakan PRRI, yang sekaligus melemahkan penyeimbang politik bagi PKI."
-  },
-  {
-    "id": 120,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Peristiwa pemberontakan Angkatan Umat Islam (AUI) di Sumolangu, Kebumen pada Juli–Agustus 1950 mencerminkan persoalan transisi pascapengakuan kedaulatan berupa...",
-    "pilihan": {
-      "A": "penolakan masyarakat Jawa Tengah terhadap kembalinya bentuk negara kesatuan pada 17 Agustus 1950",
-      "B": "intervensi pasukan khusus Belanda yang menghasut laskar lokal untuk menyerang markas kepolisian",
-      "C": "persaingan perebutan lahan perkebunan bekas milik Belanda antara petani lokal dan pemerintah daerah",
-      "D": "protes terhadap kebijakan pemerintah pusat yang melarang pendirian sekolah-sekolah berbasis keagamaan",
-      "E": "gesekan dalam proses integrasi dan pelucutan senjata laskar perjuangan nonreguler ke dalam angkatan perang resmi (APRIS)"
-    },
-    "jawaban": "E",
-    "pembahasan": "Peristiwa AUI di Kebumen (Juli–Agustus 1950) bermula dari ketegangan saat anggota AUI membawa senjata di ruang publik lalu bentrok dengan Corps Polisi Militer (CPM) dan APRIS dalam masa penertiban laskar pascarevolusi."
-  },
-  {
-    "id": 121,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Langkah awal tim penasihat ekonomi Presiden Soeharto (kelompok ekonom Universitas Indonesia) pada tahun 1966–1973 untuk menstabilkan perekonomian yang mengalami hiperinflasi dilakukan melalui...",
-    "pilihan": {
-      "A": "penerapan anggaran berimbang, menjalin kerja sama kembali dengan IMF dan Bank Dunia, serta mengesahkan UU Penanaman Modal Asing",
-      "B": "nasionalisasi seluruh bank swasta asing dan pelarangan impor barang konsumsi dari negara-negara Eropa Barat",
-      "C": "pemotongan nilai mata uang rupiah secara berkala setiap tahun guna menekan jumlah uang beredar di masyarakat",
-      "D": "pengalihan seluruh anggaran pembangunan infrastruktur ke sektor industri berat berbasis teknologi tinggi",
-      "E": "pembentukan monopoli perdagangan ekspor minyak bumi dan hasil hutan melalui perusahaan swasta nasional"
-    },
-    "jawaban": "A",
-    "pembahasan": "Untuk memulihkan ekonomi 1966–1973, pemerintah Orde Baru menerapkan kebijakan anggaran berimbang (balanced budget), menjalin kerja sama dengan IMF, Bank Dunia, dan IGGI, serta membuka investasi asing lewat UU PMA Tahun 1967."
-  },
-  {
-    "id": 122,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Pembentukan Pos Pelayanan Terpadu (Posyandu) pada tahun 1986 melalui instruksi bersama Menteri Kesehatan, Kepala BKKBN, dan Menteri Dalam Negeri bertujuan untuk...",
-    "pilihan": {
-      "A": "menggantikan seluruh fungsi rumah sakit umum daerah di tingkat kecamatan dalam menangani penyakit menular",
-      "B": "mengintegrasikan layanan KIA, KB, imunisasi, gizi, dan penanggulangan diare berbasis partisipasi masyarakat desa",
-      "C": "menyalurkan bantuan pinjaman modal usaha kecil bagi keluarga yang mengikuti program transmigrasi ke luar Jawa",
-      "D": "melatih tenaga dokter spesialis untuk ditempatkan di wilayah perbatasan dan pulau-pulau terluar",
-      "E": "mengawasi distribusi beras bersubsidi dari Bulog kepada keluarga prasejahtera di daerah rawan kekeringan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Posyandu dibentuk tahun 1986 untuk mempercepat penurunan angka kematian ibu dan bayi dengan memadukan lima layanan dasar (KIA, KB, imunisasi, perbaikan gizi, dan penanggulangan diare) di tingkat desa/kelurahan."
-  },
-  {
-    "id": 123,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Meskipun pembangunan ribuan Sekolah Dasar Instruksi Presiden (SD Inpres) sejak tahun 1973 berhasil mendongkrak angka partisipasi sekolah secara drastis, kebijakan pendidikan Orde Baru ini memiliki kelemahan utama berupa...",
-    "pilihan": {
-      "A": "tidak berlakunya program tersebut bagi wilayah provinsi di luar Pulau Jawa dan Sumatra",
-      "B": "penghapusan mata pelajaran ilmu pengetahuan alam dan matematika di tingkat sekolah dasar",
-      "C": "perluasan kuantitas gedung sekolah yang tidak diimbangi dengan pemerataan guru berkualitas dan peningkatan mutu pembelajaran",
-      "D": "mahalnya biaya sumbangan pembinaan pendidikan yang dibebankan kepada orang tua murid di pedesaan",
-      "E": "penolakan masyarakat desa terhadap kurikulum nasional karena tidak menyertakan muatan bahasa daerah"
-    },
-    "jawaban": "C",
-    "pembahasan": "Program SD Inpres sukses besar memperluas akses fisik sekolah dasar hingga ke pelosok, namun peningkatan jumlah peserta didik tidak diimbangi oleh kualitas dan distribusi tenaga pendidik maupun sarana belajar yang merata."
-  },
-  {
-    "id": 124,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Reaksi keras pemerintahan Orde Baru terhadap para tokoh penandatangan Petisi 50 pada tahun 1980 memperlihatkan karakter kekuasaan negara saat itu yang...",
-    "pilihan": {
-      "A": "mengakomodasi kritik oposisi dengan membentuk tim perumus ulang pedoman penghayatan Pancasila",
-      "B": "menyerahkan penyelesaian gugatan politik kepada Mahkamah Agung secara terbuka dan transparan",
-      "C": "mengajak para tokoh oposisi bergabung ke dalam struktur Kabinet Pembangunan untuk meredam kritik",
-      "D": "membatasi hak sipil dan ekonomi para pengkritik pemerintah melalui pencekalan ke luar negeri serta pemutusan akses kredit dan media",
-      "E": "mempercepat jadwal pemilihan umum agar rakyat dapat menilai langsung legitimasi pemerintahan Soeharto"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pemerintah Orde Baru membungkam para tokoh Petisi 50 dengan sanksi nonyudisial yang mematikan ruang gerak sipil dan ekonomi, seperti larangan bepergian ke luar negeri (cekal), pelarangan tampil di media massa, dan pemutusan fasilitas kredit bank."
-  },
-  {
-    "id": 125,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Faktor alam yang turut memperparah krisis ekonomi dan krisis pangan menjelang jatuhnya pemerintahan Orde Baru pada tahun 1997–1998 adalah...",
-    "pilihan": {
-      "A": "gempa bumi dan tsunami besar yang menghancurkan sentra produksi padi di pesisir selatan Pulau Jawa",
-      "B": "letusan gunung berapi di Sumatra yang menimbun lahan perkebunan ekspor selama dua tahun berturut-turut",
-      "C": "banjir bandang di seluruh wilayah Kalimantan yang memutus jalur distribusi bahan bakar minyak nasional",
-      "D": "serangan wabah hama wereng cokelat akibat pelarangan penggunaan pupuk kimia di seluruh lahan irigasi",
-      "E": "badai kekeringan El Nino yang menurunkan produksi beras sekitar 10% serta kebakaran hutan hebat di Sumatra dan Kalimantan"
-    },
-    "jawaban": "E",
-    "pembahasan": "Sepanjang 1997–1998 Indonesia dilanda fenomena El Nino yang memicu kemarau panjang, penurunan produksi beras sekitar 10%, serta kebakaran hutan masif di Sumatra dan Kalimantan yang menimbulkan kabut asap lintas negara."
-  },
-  {
-    "id": 126,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Kebijakan Presiden Abdurrahman Wahid dalam menyusun cetak biru pendidikan berbasis sekolah melalui UU No. 25 Tahun 2000 (Propenas) menandai pergeseran pengelolaan pendidikan di era Reformasi menuju...",
-    "pilihan": {
-      "A": "desentralisasi dan otonomi sekolah dalam mengelola pembelajaran serta pemetaan kewenangan pusat dan daerah",
-      "B": "penyeragaman buku teks pelajaran dan ujian kelulusan yang dikendalikan sepenuhnya oleh pemerintah pusat",
-      "C": "pengalihan pengelolaan seluruh perguruan tinggi negeri menjadi badan usaha milik negara berorientasi profit",
-      "D": "penghapusan peran komite sekolah dan orang tua murid dalam pengawasan penggunaan dana pendidikan",
-      "E": "pembatasan pendirian sekolah swasta berbasis keagamaan di wilayah perkotaan"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pada masa Presiden Abdurrahman Wahid, reformasi pendidikan diarahkan pada desentralisasi dan otonomi sekolah (Manajemen Berbasis Sekolah) selaras dengan semangat otonomi daerah."
-  },
-  {
-    "id": 127,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Penerbitan Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan serta pembentukan BPJS Ketenagakerjaan pada era Reformasi merupakan upaya negara untuk...",
-    "pilihan": {
-      "A": "melarang pembentukan serikat pekerja di luar organisasi tunggal yang dibina oleh pemerintah",
-      "B": "memberikan perlindungan hukum, standar pengupahan, dan jaminan sosial yang lebih manusiawi bagi tenaga kerja",
-      "C": "mempermudah pemutusan hubungan kerja sepihak oleh perusahaan asing tanpa kewajiban membayar pesangon",
-      "D": "menggantikan seluruh tenaga kerja asing di sektor pertambangan dengan lulusan sekolah menengah kejuruan",
-      "E": "menyerahkan penentuan upah minimum provinsi sepenuhnya kepada kesepakatan asosiasi pengusaha"
-    },
-    "jawaban": "B",
-    "pembahasan": "Belajar dari pengekangan hak buruh pada masa Orde Baru (seperti kasus Marsinah), UU No. 13 Tahun 2003 dan program SJSN/BPJS Ketenagakerjaan dirancang untuk melindungi hak, keselamatan, dan kesejahteraan pekerja serta keluarganya."
-  },
-  {
-    "id": 128,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pemberian status otonomi khusus bagi wilayah Aceh dan Papua (Irian Jaya) serta pemekaran sejumlah provinsi baru pada era Reformasi dilatarbelakangi oleh tujuan strategis untuk...",
-    "pilihan": {
-      "A": "mengurangi jumlah anggota Dewan Perwakilan Rakyat di tingkat pusat agar proses legislasi lebih cepat",
-      "B": "memusatkan pengelolaan seluruh sumber daya alam tambang dan energi di bawah kendali pemerintah pusat",
-      "C": "meredam konflik separatisme, mempercepat pemerataan pembangunan, dan mengurangi kesenjangan pusat–daerah",
-      "D": "menggantikan sistem pemilihan kepala daerah secara langsung dengan penunjukan oleh gubernur jenderal",
-      "E": "membentuk negara-negara bagian otonom seperti struktur ketatanegaraan Republik Indonesia Serikat"
-    },
-    "jawaban": "C",
-    "pembahasan": "Kebijakan desentralisasi, otonomi khusus (Aceh dan Papua), serta pemekaran daerah bertujuan mengatasi ketimpangan pembangunan antara Jawa dan luar Jawa serta mengakomodasi aspirasi lokal dalam bingkai NKRI."
-  },
-  {
-    "id": 129,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Jika dibandingkan antara masa pemerintahan Presiden Megawati Soekarnoputri dan Presiden Susilo Bambang Yudhoyono dalam bidang ekonomi, kesamaan fokus kebijakan keduanya terletak pada...",
-    "pilihan": {
-      "A": "pembangunan proyek-proyek infrastruktur mercusuar yang dibiayai sepenuhnya oleh pinjaman luar negeri",
-      "B": "penerapan kembali sistem ekonomi komando dengan mengendalikan harga seluruh komoditas pasar secara ketat",
-      "C": "penghapusan seluruh program subsidi bahan bakar minyak dan bantuan sosial bagi masyarakat berpenghasilan rendah",
-      "D": "upaya menjaga stabilitas makroekonomi, pengendalian inflasi, serta pemulihan kepercayaan pasar pascakrisis 1998",
-      "E": "pembubaran Badan Usaha Milik Negara di sektor perbankan dan telekomunikasi untuk diserahkan kepada investor asing"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pemerintahan Presiden Megawati dan Presiden SBY sama-sama menitikberatkan kebijakan ekonominya pada menjaga stabilitas makroekonomi, penyehatan fiskal dan perbankan, serta stabilitas nilai tukar pascakrisis."
-  },
-  {
-    "id": 130,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Tantangan terbesar yang dihadapi masyarakat dalam praktik kebebasan pers dan jurnalisme warga (citizen journalism) di era digital masa Reformasi adalah...",
-    "pilihan": {
-      "A": "kembalinya kebijakan pembredelan surat kabar secara sepihak oleh Kementerian Penerangan",
-      "B": "terbatasnya jumlah stasiun televisi dan media daring akibat mahalnya biaya perizinan penyiaran",
-      "C": "larangan bagi warga negara untuk melaporkan peristiwa publik tanpa mengantongi kartu pers resmi",
-      "D": "monopoli pemberitaan politik oleh satu kantor berita milik pemerintah seperti pada masa Orde Baru",
-      "E": "maraknya penyebaran disinformasi (hoaks) dan ujaran kebencian akibat rendahnya verifikasi etika jurnalistik"
-    },
-    "jawaban": "E",
-    "pembahasan": "Kebebasan pers dan media sosial membuka ruang partisipasi luas melalui jurnalisme warga, namun tanpa literasi digital dan standar verifikasi jurnalistik yang kuat, kebebasan ini berisiko memicu penyebaran hoaks dan polarisasi sosial."
-  },
-  {
-    "id": 131,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Kesalahan informasi intelijen yang diterima pihak Inggris sebelum mendarat di Indonesia pada September 1945 berdampak fatal pada memanasnya konflik awal revolusi karena Inggris meyakini bahwa...",
-    "pilihan": {
-      "A": "rakyat Indonesia membenci Jepang dan akan menyambut hangat kedatangan kembali pemerintahan Belanda",
-      "B": "seluruh tentara Jepang di Pulau Jawa telah menyerahkan persenjataannya kepada pasukan Republik Indonesia",
-      "C": "Presiden Sukarno dan Wakil Presiden Hatta telah meninggalkan Jakarta menuju pengasingan di luar negeri",
-      "D": "Kerajaan Belanda telah memberikan kemerdekaan penuh kepada Indonesia sebelum Jepang menyerah kepada Sekutu",
-      "E": "pasukan Republik Indonesia memiliki armada angkatan laut yang siap memblokade pelabuhan Tanjung Priok"
-    },
-    "jawaban": "A",
-    "pembahasan": "Sejarawan Richard McMillan mencatat bahwa Inggris keliru memverifikasi laporan intelijen yang menyebut rakyat Indonesia akan menyambut baik kembalinya Belanda dan menganggap Proklamasi 17 Agustus sekadar rekayasa kolaborator Jepang."
-  },
-  {
-    "id": 132,
-    "tingkat": "menengah",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Perbedaan sikap antara pihak Indonesia dan pihak Belanda dalam memaknai peristiwa tanggal 27 Desember 1949 tercermin dari penggunaan istilah yang berbeda, yakni...",
-    "pilihan": {
-      "A": "Indonesia menyebutnya 'Gencatan Senjata Umum', sedangkan Belanda menyebutnya 'Aksi Polisionil'",
-      "B": "Indonesia menyebutnya 'Pengakuan Kedaulatan', sedangkan Belanda menyebutnya 'Penyerahan Kedaulatan'",
-      "C": "Indonesia menyebutnya 'Revolusi Sosial', sedangkan Belanda menyebutnya 'Masa Bersiap'",
-      "D": "Indonesia menyebutnya 'Agresi Militer', sedangkan Belanda menyebutnya 'Operasi Pemulihan Ketertiban'",
-      "E": "Indonesia menyebutnya 'Konferensi Inter-Indonesia', sedangkan Belanda menyebutnya 'Muktamar Denpasar'"
-    },
-    "jawaban": "B",
-    "pembahasan": "Indonesia memaknai 27 Desember 1949 sebagai 'Pengakuan Kedaulatan' karena Indonesia sudah merdeka sejak 17 Agustus 1945, sedangkan Belanda menggunakan istilah 'Penyerahan Kedaulatan' karena menganggap kedaulatan sebelumnya masih berada di tangan Kerajaan Belanda."
-  },
-  {
-    "id": 133,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Salah satu pemicu utama memburuknya hubungan antara Indonesia dan Belanda pada masa Demokrasi Liberal hingga berujung pada pembatalan sepihak hasil KMB tahun 1956 adalah...",
-    "pilihan": {
-      "A": "penolakan pemerintah Belanda terhadap keanggotaan Indonesia dalam Perserikatan Bangsa-Bangsa",
-      "B": "tindakan Belanda yang mendirikan negara boneka baru di wilayah Kalimantan dan Sulawesi",
-      "C": "keengganan Belanda untuk merundingkan dan menyerahkan wilayah Irian Barat sesuai batas waktu kesepakatan KMB",
-      "D": "embargo perdagangan rempah-rempah yang diberlakukan Belanda terhadap pelabuhan ekspor Indonesia",
-      "E": "campur tangan militer Belanda secara terbuka dalam pemberontakan DI/TII di Jawa Barat"
-    },
-    "jawaban": "C",
-    "pembahasan": "Sesuai KMB, masalah Irian Barat seharusnya dirundingkan dan diselesaikan satu tahun setelah 27 Desember 1949, namun Belanda terus mengulur waktu sehingga Indonesia membatalkan perjanjian KMB pada 1956 dan menasionalisasi perusahaan Belanda tahun 1958."
-  },
-  {
-    "id": 134,
-    "tingkat": "menengah",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Konferensi Perempuan Asia-Afrika di Kolombo tahun 1958 yang diprakarsai oleh Kongres Wanita Indonesia (Kowani) bersama organisasi perempuan dari empat negara lainnya menunjukkan bahwa...",
-    "pilihan": {
-      "A": "gerakan perempuan Indonesia pada masa itu sepenuhnya dikendalikan oleh partai-partai politik berhaluan komunis",
-      "B": "isu kesetaraan hak perempuan dan perlindungan anak menjadi bagian penting dari solidaritas antikolonial Semangat Bandung",
-      "C": "pemerintah negara-negara Barat melarang delegasi perempuan Asia-Afrika menghadiri sidang umum PBB di New York",
-      "D": "organisasi perempuan di Indonesia tidak memiliki perhatian terhadap masalah sosial di dalam negeri sendiri",
-      "E": "seluruh negara peserta Konferensi Asia-Afrika sepakat menghapuskan hukum perkawinan adat di negaranya"
-    },
-    "jawaban": "B",
-    "pembahasan": "Konferensi Perempuan Asia-Afrika 1958 di Kolombo merupakan turunan langsung Semangat Bandung 1955 yang membahas enam isu krusial (kesehatan, pendidikan, kewarganegaraan, perdagangan perempuan/anak, perburuhan, dan kerja sama regional)."
-  },
-  {
-    "id": 135,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kontroversi yang menyelimuti naskah Surat Perintah Sebelas Maret (Supersemar) dalam historiografi Indonesia hingga saat ini terutama berkaitan dengan...",
-    "pilihan": {
-      "A": "penolakan tiga perwira tinggi TNI AD untuk menyampaikan surat tersebut kepada Letjen Soeharto",
-      "B": "ketidakhadiran Presiden Sukarno di Istana Bogor saat penandatanganan dokumen tersebut berlangsung",
-      "C": "keberadaan tiga versi naskah yang berbeda serta belum ditemukannya naskah asli yang autentik di Arsip Nasional",
-      "D": "pembatalan isi surat perintah tersebut oleh Majelis Permusyawaratan Rakyat Sementara pada Juni 1966",
-      "E": "penolakan seluruh kesatuan aksi mahasiswa terhadap tindakan pembubaran PKI oleh pengemban Supersemar"
-    },
-    "jawaban": "C",
-    "pembahasan": "Hingga kini naskah asli Supersemar belum ditemukan di ANRI dan terdapat beberapa versi salinan dengan perbedaan redaksi, serta perdebatan apakah surat tersebut sekadar perintah pemulihan keamanan atau mandat pengalihan kekuasaan."
-  },
-  {
-    "id": 136,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Penundaan pelaksanaan pemilihan umum pertama Orde Baru yang semula diamanatkan TAP MPRS No. XI/MPRS/1966 paling lambat Juli 1968 menjadi Juli 1971 dianalisis oleh para sejarawan sebagai upaya pemerintah untuk...",
-    "pilihan": {
-      "A": "menunggu selesainya proses penumpasan sisa-sisa gerakan separatis PRRI dan Permesta di luar Jawa",
-      "B": "memberikan waktu bagi partai-partai politik lama untuk melakukan fusi menjadi tiga kekuatan sosial politik",
-      "C": "menyesuaikan sistem pemilu Indonesia dengan rekomendasi pengamat politik dari Perserikatan Bangsa-Bangsa",
-      "D": "melakukan konsolidasi kekuatan politik, menata instrumen pemenangan Golkar, dan mengendalikan peta kompetisi partai",
-      "E": "menunggu pemulihan total krisis moneter akibat meledaknya harga minyak bumi di pasar internasional"
-    },
-    "jawaban": "D",
-    "pembahasan": "Penundaan Pemilu ke tahun 1971 memberi waktu bagi pemerintahan Soeharto untuk mengonsolidasikan birokrasi, memperkuat Sekber Golkar, dan menyusun aturan pemilu yang menjamin stabilitas kemenangan pemerintah."
-  },
-  {
-    "id": 137,
-    "tingkat": "menengah",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Pengaruh gerakan Keluarga Berencana (KB) pada masa Orde Baru yang dipelopori oleh tokoh-tokoh seperti dr. Sulianti Saroso memberikan dampak jangka panjang terhadap pembangunan nasional berupa...",
-    "pilihan": {
-      "A": "penurunan jumlah penduduk usia produktif secara drastis sehingga Indonesia kekurangan tenaga kerja industri",
-      "B": "berhentinya program transmigrasi penduduk dari Pulau Jawa ke wilayah Sumatra dan Kalimantan",
-      "C": "penghapusan seluruh fasilitas puskesmas pembantu di tingkat kecamatan karena angka kelahiran menurun",
-      "D": "meningkatnya angka pernikahan usia dini di pedesaan akibat pembatasan jumlah anak dalam keluarga",
-      "E": "pengendalian laju pertumbuhan penduduk yang membantu peningkatan kualitas kesehatan ibu dan anak serta perencanaan ekonomi"
-    },
-    "jawaban": "E",
-    "pembahasan": "Program KB melalui BKKBN berhasil menekan laju pertumbuhan penduduk Indonesia, meningkatkan kesehatan ibu dan anak, serta meringankan beban penyediaan layanan pendidikan dan pangan nasional."
-  },
-  {
-    "id": 138,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pembangunan infrastruktur jalan tol lintas pulau, pos lintas batas negara (PLBN), dan jalur transportasi di daerah tertinggal pada era Reformasi memiliki tujuan strategis dalam perspektif ketahanan nasional, yaitu...",
-    "pilihan": {
-      "A": "membuka isolasi fisik wilayah perbatasan, menurunkan biaya logistik, dan memperkuat integrasi sosial-ekonomi antarwilayah",
-      "B": "menggantikan seluruh fungsi transportasi laut dan udara dengan jaringan jalan darat antarpulau",
-      "C": "memindahkan pusat industri manufaktur nasional dari Pulau Jawa ke kawasan perbatasan negara tetangga",
-      "D": "membatasi arus perpindahan penduduk dari wilayah pedesaan menuju kota-kota besar di Indonesia",
-      "E": "menyerahkan pengelolaan seluruh pelabuhan dan bandar udara perintis kepada perusahaan swasta asing"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pembangunan infrastruktur hingga kawasan perbatasan dan wilayah 3T berfungsi membuka keterisolasian geografis, menekan kesenjangan harga barang, mempercepat mobilitas ekonomi, serta memperkokoh kedaulatan dan integrasi nasional."
-  },
-  {
-    "id": 139,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Pembentukan Badan Rehabilitasi dan Rekonstruksi (BRR) Aceh-Nias pascabencana tsunami 26 Desember 2004 menjadi salah satu model penanganan bencana besar di era Reformasi karena...",
-    "pilihan": {
-      "A": "seluruh dana bantuan kemanusiaan internasional dikelola secara tertutup tanpa melibatkan pemerintah daerah",
-      "B": "lembaga tersebut mengoordinasikan pemulihan infrastruktur, perumahan, dan sosial-ekonomi secara terpadu sekaligus mendorong perdamaian di Aceh",
-      "C": "memindahkan seluruh penduduk pesisir Aceh secara permanen ke wilayah Pulau Kalimantan dan Sulawesi",
-      "D": "menyerahkan sepenuhnya kedaulatan administratif wilayah Aceh kepada pasukan penjaga perdamaian PBB",
-      "E": "menunda pelaksanaan pemilihan kepala daerah di Aceh selama sepuluh tahun hingga seluruh gedung pemerintahan selesai dibangun"
-    },
-    "jawaban": "B",
-    "pembahasan": "BRR Aceh-Nias bekerja secara terpadu membangun kembali infrastruktur, hunian, dan kehidupan masyarakat pascatsunami 2004, yang momentum kemanusiaannya turut mempercepat tercapainya Perjanjian Damai Helsinki pada Agustus 2005."
-  },
-  {
-    "id": 140,
-    "tingkat": "menengah",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Penerapan program Wajib Belajar 12 Tahun melalui Kartu Indonesia Pintar (KIP) pada masa pemerintahan Presiden Joko Widodo merupakan kelanjutan evolusi kebijakan pendidikan Reformasi yang bertujuan...",
-    "pilihan": {
-      "A": "menghapuskan seluruh bentuk sekolah swasta dan madrasah agar pendidikan terpusat di sekolah negeri",
-      "B": "mengurangi alokasi anggaran pendidikan dalam APBN dari 20% menjadi 10% demi efisiensi fiskal",
-      "C": "menjamin keberlanjutan pendidikan anak hingga jenjang menengah atas/kejuruan serta mencegah angka putus sekolah karena faktor ekonomi",
-      "D": "mewajibkan seluruh lulusan sekolah menengah atas untuk langsung bekerja di perusahaan milik negara",
-      "E": "menggantikan sistem penilaian ujian sekolah dengan seleksi masuk perguruan tinggi secara serentak"
-    },
-    "jawaban": "C",
-    "pembahasan": "Setelah Wajib Belajar 9 Tahun (SD–SMP) dan program BOS pada era sebelumnya, pemerintah meluncurkan Program Indonesia Pintar (KIP) dan Wajib Belajar 12 Tahun untuk memperluas akses pendidikan hingga jenjang SMA/SMK bagi keluarga kurang mampu."
-  },
-  {
-    "id": 141,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Cermati kutipan sumber primer berikut!\n\"Berhoeboeng dengan oesoel Badan Pekerdja Komite Nasional Poesat kepada Pemerintah, soepaja diberikan kesempatan kepada rakjat seloeas-loeasnja oentoek mendirikan partai-partai politik, dengan restriksi bahwa partai-partai itoe hendaknja memperkoeat perdjoeangan kita mempertahankan kemerdekaan dan mendjamin keamanan masjarakat... Pemerintah berharap soepaja partai-partai itoe telah tersoesoen, sebeloemnja dilangsoengkan pemilihan anggota Badan-badan Perwakilan Rakjat pada boelan Djanoeari 1946.\" (Maklumat Pemerintah, 3 November 1945).",
-    "pertanyaan": "Analisis kritis terhadap hubungan antara terbitnya Maklumat 3 November 1945 dengan Maklumat 14 November 1945 menunjukkan adanya transformasi ketatanegaraan yang paradoksal namun strategis pada awal kemerdekaan, yakni...",
-    "pilihan": {
-      "A": "pemerintah mengabaikan ketentuan sistem presidensial dalam UUD 1945 demi membangun citra demokrasi parlementer yang mampu memperoleh simpati dan pengakuan negara-negara Sekutu",
-      "B": "Wakil Presiden Mohammad Hatta mengambil alih seluruh kewenangan legislatif dari KNIP agar dapat membubarkan Partai Nasional Indonesia yang dianggap berhaluan fasis",
-      "C": "Presiden Sukarno sengaja menyerahkan kendali pemerintahan kepada Perdana Menteri Sutan Sjahrir untuk menghindari tuntutan pengadilan perang dari pihak Belanda",
-      "D": "pembentukan multipartai dimaksudkan untuk membatasi hak pilih rakyat daerah sehingga pemilihan umum Januari 1946 hanya diikuti oleh elite politik di Pulau Jawa",
-      "E": "perubahan struktur kabinet dilakukan atas desakan langsung panglima tentara Jepang agar proses pelucutan senjata berjalan tanpa hambatan"
-    },
-    "jawaban": "A",
-    "pembahasan": "Secara konstitusional UUD 1945 menganut sistem presidensial, namun Maklumat 3 dan 14 November 1945 mengubahnya menjadi sistem multipartai dan kabinet parlementer. Langkah pragmatis ini diambil untuk membantah propaganda Belanda dan Sekutu bahwa RI adalah negara fasis boneka Jepang, sekaligus memudahkan diplomasi oleh tokoh yang bersih dari kolaborasi Jepang seperti Sjahrir."
-  },
-  {
-    "id": 142,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Perhatikan dua fakta sejarah berikut!\nFakta 1: Pada 24 Agustus 1945, Kerajaan Belanda dan Inggris menandatangani Civil Affairs Agreement di Chequers yang menyerahkan administrasi sipil Hindia Belanda kepada NICA di bawah komando SEAC.\nFakta 2: Dalam Piagam Atlantik (1941) dan Piagam PBB (1945), Inggris berkomitmen menghormati hak setiap bangsa untuk menentukan nasib sendiri dan tidak melakukan perluasan wilayah.",
-    "pertanyaan": "Kontradiksi antara kedua fakta diplomatik di atas menjelaskan dilema posisi militer Inggris di Indonesia pada tahun 1945–1946, yang pada akhirnya mendorong Inggris untuk...",
-    "pilihan": {
-      "A": "membatalkan secara sepihak seluruh perjanjiannya dengan Kerajaan Belanda dan memasok persenjataan berat bagi Tentara Republik Indonesia",
-      "B": "mengambil peran sebagai mediator yang menekan Belanda dan Indonesia agar duduk di meja perundingan seperti pada Perundingan Linggarjati",
-      "C": "memperpanjang masa pendudukan tentaranya di Pulau Jawa hingga seluruh wilayah bekas Hindia Belanda kembali dikuasai sepenuhnya oleh NICA",
-      "D": "menyerahkan komando pasukan Sekutu di Asia Tenggara kepada tentara Australia agar Inggris terhindar dari kecaman Dewan Keamanan PBB",
-      "E": "mengakui kedaulatan Republik Indonesia secara de jure sebelum menarik seluruh pasukannya dari pelabuhan Tanjung Priok pada akhir 1945"
-    },
-    "jawaban": "B",
-    "pembahasan": "Inggris terjebak antara kewajiban perjanjian perang dengan Belanda (Civil Affairs Agreement) dan perlawanan sengit rakyat Indonesia serta tekanan opini internasional/Piagam PBB. Karena tidak ingin terjebak perang kolonial berkepanjangan pasca-PD II, Inggris melalui Lord Killearn berinisiatif menjembatani perundingan Indonesia–Belanda (Linggarjati) sebelum menarik pasukannya pada November 1946."
-  },
-  {
-    "id": 143,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Keberhasilan pasukan Indonesia dalam Palagan Ambarawa (November–Desember 1945) dan perlawanan di Surabaya memiliki pola keterkaitan antara pergeseran sikap awal pemerintah RI terhadap Sekutu dan eskalasi konflik bersenjata, yaitu...",
-    "pilihan": {
-      "A": "pemerintah RI sejak awal menolak pendaratan pasukan Inggris sehingga memaksa Sekutu melancarkan serangan udara ke kota-kota pedalaman",
-      "B": "pihak Sekutu melanggar kesepakatan gencatan senjata dengan membom markas besar TKR di Yogyakarta sebelum memasuki wilayah Jawa Tengah",
-      "C": "sikap kooperatif pemerintah daerah berubah menjadi perlawanan semesta setelah terbukti Sekutu membebaskan dan mempersenjatai tawanan Belanda untuk melucuti pejuang",
-      "D": "pasukan Jepang secara rahasia membantu taktik pengepungan Supit Udang milik Kolonel Soedirman guna membalas kekalahan mereka di Pasifik",
-      "E": "seluruh pertempuran tersebut dipicu oleh kegagalan delegasi Indonesia dalam meratifikasi hasil kesepakatan gencatan senjata di Jakarta"
-    },
-    "jawaban": "C",
-    "pembahasan": "Baik di Semarang/Ambarawa (Gubernur Wongsonegoro) maupun di Surabaya (Gubernur Suryo/drg. Mustopo), pihak RI awalnya menyambut baik dan membantu tugas kemanusiaan Sekutu. Konflik meledak ketika Sekutu/NICA ingkar janji dengan mempersenjatai eks tawanan perang Belanda dan mengeluarkan ultimatum pelucutan senjata pejuang."
-  },
-  {
-    "id": 144,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Jika membandingkan posisi teritorial dan politis Republik Indonesia dalam Perjanjian Linggarjati (1947) dan Perjanjian Renville (1948), dampak paling merugikan dari Perjanjian Renville bagi eksistensi RI adalah...",
-    "pilihan": {
-      "A": "hilangnya pengakuan de facto Belanda atas seluruh Pulau Sumatra dan beralihnya status Yogyakarta menjadi daerah istimewa di bawah Mahkota Belanda",
-      "B": "penghapusan secara permanen lembaga Tentara Nasional Indonesia dan peleburannya ke dalam pasukan keamanan federal di bawah komando perwira KNIL",
-      "C": "kewajiban pemerintah Republik Indonesia untuk membayar seluruh biaya operasi militer Belanda selama berlangsungnya Agresi Militer Pertama",
-      "D": "menyempitnya wilayah RI akibat garis demarkasi Van Mook serta keharusan menarik puluhan ribu pasukan TNI dari kantong gerilya di Jawa Barat dan Jawa Timur",
-      "E": "pembubaran kabinet parlementer dan larangan bagi delegasi Indonesia untuk menjalin komunikasi diplomatik dengan Komisi Tiga Negara"
-    },
-    "jawaban": "D",
-    "pembahasan": "Dalam Linggarjati, RI diakui secara de facto atas Jawa, Madura, dan Sumatra. Namun dalam Renville (1948), Belanda mempersempit wilayah RI melalui Garis Van Mook (hanya sebagian Jawa Tengah, Yogyakarta, dan sebagian Sumatra) serta memaksa 30.000 pasukan Siliwangi hijrah dari Jawa Barat."
-  },
-  {
-    "id": 145,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Keputusan Presiden Sukarno dan Wakil Presiden Hatta untuk tetap bertahan di Yogyakarta dan membiarkan diri ditawan Belanda pada 19 Desember 1948—sembari mengirim mandat pembentukan PDRI ke Bukittinggi—merupakan kalkulasi politik-diplomatik yang sangat cerdas karena...",
-    "pilihan": {
-      "A": "keberadaan Sukarno-Hatta di dalam kota Yogyakarta mencegah pesawat pengebom Belanda menghancurkan bangunan cagar budaya Keraton Yogyakarta",
-      "B": "penangkapan kepala negara yang berdaulat oleh Belanda memicu kecaman keras dunia internasional dan Resolusi DK PBB, sementara PDRI menjaga mata rantai pemerintahan tetap hidup",
-      "C": "jika ikut bergerilya di hutan, Presiden Sukarno tidak dapat menandatangani surat pengangkatan Syafruddin Prawiranegara sebagai Perdana Menteri RIS",
-      "D": "pihak Belanda telah menjanjikan akan segera mengadakan perundingan Konferensi Meja Bundar apabila pimpinan tertinggi RI bersedia menyerahkan diri",
-      "E": "Panglima Besar Jenderal Soedirman melarang pimpinan sipil mengikuti rute gerilya karena keterbatasan pasokan logistik dan obat-obatan di pedesaan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Strategi ganda ini membuat Belanda terpojok secara diplomatik di DK PBB (bahkan negara Eropa seperti Prancis berbalik mengecam Belanda karena menawan kepala negara), sementara eksistensi negara tetap sah secara konstitusional melalui PDRI di Bukittinggi dan gerilya TNI di bawah Jenderal Soedirman."
-  },
-  {
-    "id": 146,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Dalam perjalanan menuju terbentuknya kembali Negara Kesatuan Republik Indonesia (NKRI) pada 17 Agustus 1950, resistensi paling alot muncul dari Negara Sumatera Timur (NST) dan Negara Indonesia Timur (NIT) karena...",
-    "pilihan": {
-      "A": "kedua negara bagian tersebut memiliki konstitusi kerajaan otonom yang melarang penggabungan wilayah dengan pemerintahan di Pulau Jawa",
-      "B": "seluruh anggota parlemen di NST dan NIT diangkat langsung oleh Ratu Belanda sehingga tidak memiliki kewenangan mengambil keputusan politik",
-      "C": "elite birokrasi dan penguasa lokal di kedua negara bagian tersebut khawatir kehilangan hak istimewa politik serta posisi dominan dalam struktur negara kesatuan",
-      "D": "masyarakat di wilayah Sumatra Timur dan Indonesia Timur menolak penggunaan bahasa Indonesia sebagai bahasa resmi administrasi pemerintahan",
-      "E": "pemerintah Republik Indonesia di Yogyakarta menolak menanggung utang pembangunan infrastruktur yang telah dibuat oleh kedua negara bagian tersebut"
-    },
-    "jawaban": "C",
-    "pembahasan": "NST dan NIT merupakan negara bagian paling mapan bentukan van Mook yang dipimpin elite lokal/bangsawan pro-federalis yang khawatir kehilangan otonomi serta posisi politiknya jika melebur ke dalam NKRI, sehingga diperlukan lobi intensif Mosi Integral Natsir dan Konferensi Segitiga."
-  },
-  {
-    "id": 147,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "Perhatikan keterangan sumber sejarah berikut!\n\"Sebuah foto koleksi IPPHOS tahun 1949 di Arsip Nasional Republik Indonesia memperlihatkan sekelompok prajurit gerilya bersenjata berdiri siaga di pematang sawah mengawasi situasi sekitar, sementara di hadapan mereka para petani tetap bekerja memanen padi secara bergotong royong.\"",
-    "pertanyaan": "Inferensi historis yang paling komprehensif dari analisis sumber visual tersebut mengenai relasi sosial-militer selama Perang Kemerdekaan II adalah...",
-    "pilihan": {
-      "A": "tentara gerilya memaksa para petani menyerahkan seluruh hasil panen untuk membiayai pembelian senjata dari luar negeri",
-      "B": "aktivitas ekonomi pertanian di wilayah pedesaan lumpuh total akibat operasi pembersihan yang dilancarkan tentara Belanda",
-      "C": "terdapat simbiosis mutualisme dalam perang semesta, di mana rakyat menyediakan basis logistik pangan sementara tentara melindungi keamanan desa",
-      "D": "pasukan gerilya menggunakan lahan persawahan milik rakyat sebagai markas permanen setelah ditarik mundur dari kota-kota besar",
-      "E": "para petani pedesaan tidak terpengaruh sama sekali oleh situasi perang karena Belanda hanya menduduki wilayah perkotaan"
-    },
-    "jawaban": "C",
-    "pembahasan": "Foto tersebut membuktikan hakikat perang gerilya/perang semesta: keberlangsungan hidup pasukan TNI di pedesaan bergantung pada dukungan logistik pangan dari petani, sementara kehadiran pasukan gerilya menjaga rasa aman warga desa untuk tetap berproduksi."
-  },
-  {
-    "id": 148,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Jika dibandingkan dengan kebijakan bantuan ekonomi Marshall Plan oleh Amerika Serikat di Eropa Barat dan Molotov Plan oleh Uni Soviet di Eropa Timur, posisi Indonesia melalui Semangat Bandung (1955) dan Gerakan Non-Blok (1961) merepresentasikan strategi geopolitik berupa...",
-    "pilihan": {
-      "A": "penolakan mutlak terhadap segala bentuk bantuan teknologi maupun pinjaman keuangan dari negara-negara maju di kedua blok adidaya",
-      "B": "upaya negara-negara pascakolonial membangun otonomi politik luar negeri agar tidak dijadikan arena perang proksi maupun satelit ideologi adidaya",
-      "C": "pembentukan aliansi ekonomi tertutup khusus bagi negara-negara penghasil komoditas mentah di kawasan Asia dan Afrika",
-      "D": "kesepakatan untuk mendukung perluasan pengaruh Blok Timur di Asia Tenggara guna mengimbangi pakta pertahanan SEATO",
-      "E": "pengajuan usulan pembubaran Dewan Keamanan PBB karena dianggap hanya mewakili kepentingan negara-negara pemenang Perang Dunia II"
-    },
-    "jawaban": "B",
-    "pembahasan": "Marshall Plan dan Molotov Plan adalah instrumen penarikan negara ke dalam orbit Blok Barat atau Blok Timur. Melalui KAA 1955 (Dasasila Bandung poin ke-6) dan GNB 1961, Indonesia bersama negara Asia-Afrika menegaskan kemandirian politik agar tidak menjadi alat kepentingan negara besar."
-  },
-  {
-    "id": 149,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara ketidakstabilan politik era Demokrasi Liberal (1950–1959) dengan munculnya berbagai gerakan pergolakan daerah seperti DI/TII, PRRI, dan Permesta dapat dijelaskan melalui faktor struktural, yaitu...",
-    "pilihan": {
-      "A": "sering bergantinya kabinet di pusat menghambat perumusan kebijakan otonomi dan perimbangan keuangan pusat–daerah sehingga memicu kekecewaan daerah",
-      "B": "seluruh kabinet pada masa Demokrasi Liberal didominasi oleh Partai Komunis Indonesia yang menolak pembangunan di luar Pulau Jawa",
-      "C": "Undang-Undang Dasar Sementara 1950 melarang pemerintah daerah mengelola pendapatan asli daerah untuk pembangunan infrastruktur lokal",
-      "D": "presiden memiliki hak veto mutlak untuk membatalkan setiap program pembangunan yang diusulkan oleh parlemen dan kepala daerah",
-      "E": "pembubaran Badan Konstituante pada tahun 1955 menyebabkan kekosongan hukum tata negara di seluruh provinsi bekas negara bagian"
-    },
-    "jawaban": "A",
-    "pembahasan": "Jatuh-bangunnya tujuh kabinet dalam sembilan tahun masa Demokrasi Liberal membuat program pembangunan jangka panjang terbengkalai dan aspirasi otonomi serta perimbangan keuangan daerah penghasil devisa di luar Jawa tidak tertangani, sehingga memicu pergolakan."
-  },
-  {
-    "id": 150,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Meskipun konsep 'Nasionalisme, Islamisme, dan Marxisme' telah ditulis oleh Sukarno sejak tahun 1926, penerapannya dalam wujud Nasakom pada era Demokrasi Terpimpin justru melahirkan ketegangan politik yang tajam karena...",
-    "pilihan": {
-      "A": "seluruh partai politik berbasis agama menolak mengakui Pancasila sebagai dasar negara Republik Indonesia",
-      "B": "dalam praktiknya keseimbangan politik bergeser menguntungkan PKI sementara pesaing utamanya seperti Masyumi dan PSI dibubarkan",
-      "C": "tentara Angkatan Darat sepakat menjadikan ajaran Marxisme sebagai kurikulum wajib dalam pendidikan militer nasional",
-      "D": "Wakil Presiden Mohammad Hatta menggunakan konsep Nasakom untuk membatasi kewenangan eksekutif Presiden Sukarno",
-      "E": "negara-negara anggota Gerakan Non-Blok menjatuhkan sanksi diplomatik kepada Indonesia akibat penerapan ideologi Nasakom"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pada 1926 gagasan Sukarno ditujukan untuk menyatukan pergerakan melawan kolonialisme Belanda. Namun pada era Demokrasi Terpimpin (1959–1965), penerapan Nasakom diwarnai pembubaran Masyumi dan PSI serta menguatnya kedekatan politik Sukarno dengan PKI, yang memicu ketegangan segitiga antara Sukarno, TNI AD, dan PKI."
-  },
-  {
-    "id": 151,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Penghapusan bahasa Belanda dari kurikulum sekolah melalui UU No. 4 Tahun 1950 dan pemberlakuan bahasa Indonesia sejak kelas 1 Sekolah Rakyat memiliki dimensi politik kebudayaan yang mendalam pasca-KMB, yakni...",
-    "pilihan": {
-      "A": "menghapuskan seluruh mata pelajaran sejarah dunia agar peserta didik hanya mempelajari sejarah perjuangan lokal",
-      "B": "menggantikan seluruh tenaga pengajar lulusan sekolah guru zaman kolonial dengan tenaga sukarelawan dari luar negeri",
-      "C": "dekolonisasi sistem pendidikan untuk memutus stratifikasi sosial kolonial serta membangun identitas dan integrasi nasional",
-      "D": "menyesuaikan standar pendidikan nasional dengan sistem pendidikan negara-negara Blok Timur dalam Perang Dingin",
-      "E": "melarang penggunaan bahasa daerah di lingkungan sekolah dasar demi mempercepat penguasaan bahasa asing"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pada era kolonial, penguasaan bahasa Belanda menjadi penanda status sosial dan akses pendidikan elite (HIS/MULO/AMS). UU No. 4 Tahun 1950 mendemokratisasi dan mendekolonisasi pendidikan dengan menjadikan bahasa Indonesia sebagai pemersatu bangsa sambil tetap menghargai bahasa daerah di kelas 1–3."
-  },
-  {
-    "id": 152,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Kebijakan luar negeri Indonesia pada periode 1962–1965 yang ditandai dengan penyelenggaraan GANEFO, keluar dari keanggotaan IOC dan PBB, serta pembentukan poros Jakarta–Peking menunjukkan pergeseran orientasi politik luar negeri dari...",
-    "pilihan": {
-      "A": "aliansi militer formal dengan Amerika Serikat menjadi netralitas mutlak di bawah pengawasan Gerakan Non-Blok",
-      "B": "politik isolasi tertutup menjadi keterbukaan penuh terhadap investasi perusahaan multinasional Eropa Barat",
-      "C": "kerja sama regional Asia Tenggara menjadi ketergantungan ekonomi pada bantuan dana pampasan perang Jepang",
-      "D": "politik bebas aktif yang seimbang menjadi politik konfrontatif anti-imperialis (Nefo melawan Oldefo) yang condong ke Blok Timur",
-      "E": "diplomasi multilateral melalui Perserikatan Bangsa-Bangsa menjadi perundingan bilateral eksklusif dengan Kerajaan Belanda"
-    },
-    "jawaban": "D",
-    "pembahasan": "Pada akhir Demokrasi Terpimpin, doktrin Nefo (New Emerging Forces) melawan Oldefo (Old Established Forces) serta konfrontasi Malaysia membuat politik luar negeri Indonesia bergeser dari netralitas bebas aktif menjadi lebih radikal dan condong ke poros komunis Asia (Jakarta–Peking–Pyongyang)."
-  },
-  {
-    "id": 153,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Peralihan kekuasaan dari Presiden Sukarno ke Presiden Soeharto pada tahun 1966–1968 menunjukkan pola legitimasi politik yang khas pada awal Orde Baru, yaitu...",
-    "pilihan": {
-      "A": "pengambilalihan kekuasaan melalui deklarasi darurat militer yang membekukan seluruh fungsi MPRS dan DPR-GR",
-      "B": "pelaksanaan pemilihan umum dipercepat pada tahun 1967 yang diikuti oleh seluruh partai politik hasil Pemilu 1955",
-      "C": "penyerahan kedaulatan secara langsung di hadapan perwakilan Perserikatan Bangsa-Bangsa tanpa melalui sidang parlemen",
-      "D": "pembentukan pemerintahan koalisi antara pimpinan Angkatan Darat dengan tokoh-tokoh bekas Partai Masyumi dan PSI",
-      "E": "penggunaan instrumen konstitusional dan ketetapan MPRS secara bertahap (Supersemar, TAP MPRS IX/1966, Pejabat Presiden 1967, hingga Presiden penuh 1968)"
-    },
-    "jawaban": "E",
-    "pembahasan": "Berbeda dengan kudeta militer langsung, proses transisi Orde Baru ditempuh melalui mekanisme legal-formal bertahap di MPRS: pengukuhan Supersemar (1966), penolakan pidato Nawaksara dan pengangkatan Pejabat Presiden (1967), hingga pelantikan Presiden penuh (1968)."
-  },
-  {
-    "id": 154,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Meskipun pemerintahan Orde Baru mempopulerkan semboyan 'Ekonomi sebagai Panglima' untuk menggantikan 'Politik sebagai Panglima' era Sukarno, dalam kenyataannya kedua aspek tersebut saling berkelindan karena...",
-    "pilihan": {
-      "A": "stabilitas politik dan kontrol otoriter melalui Dwifungsi ABRI serta fusi partai dijadikan prasyarat utama untuk menjamin kelancaran investasi dan pembangunan ekonomi",
-      "B": "seluruh jabatan menteri ekonomi dalam Kabinet Pembangunan diserahkan sepenuhnya kepada perwira aktif Angkatan Darat tanpa melibatkan ekonom sipil",
-      "C": "pertumbuhan ekonomi yang pesat pada dekade 1970-an digunakan pemerintah untuk membiayai perluasan pengaruh politik Indonesia ke seluruh Asia Tenggara",
-      "D": "pemerintah Orde Baru melarang masuknya modal asing ke sektor pertambangan agar kedaulatan politik nasional tidak terganggu",
-      "E": "kebijakan anggaran berimbang mewajibkan setiap partai politik peserta pemilu menyetorkan dana pembangunan kepada negara"
-    },
-    "jawaban": "A",
-    "pembahasan": "Orde Baru meyakini pembangunan ekonomi hanya dapat berjalan jika stabilitas politik terjaga. Oleh karena itu, rekayasa politik (fusi partai, monoloyalitas PNS, Dwifungsi ABRI, pembatasan pers) diterapkan sebagai instrumen pengaman agenda pembangunan ekonomi."
-  },
-  {
-    "id": 155,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Peristiwa Malapetaka 15 Januari (Malari) tahun 1974 menjadi titik balik penting dalam hubungan antara gerakan mahasiswa dengan kekuasaan Orde Baru karena...",
-    "pilihan": {
-      "A": "berhasil memaksa pemerintah membubarkan lembaga Asisten Pribadi Presiden dan menghentikan seluruh investasi Jepang",
-      "B": "menandai berakhirnya bulan madu mahasiswa–militer angkatan 1966 serta memicu kebijakan represif negara seperti pembredelan pers dan NKK/BKK",
-      "C": "mendorong lahirnya koalisi terbuka antara mahasiswa Universitas Indonesia dengan kelompok oposisi Petisi 50 di parlemen",
-      "D": "mengakibatkan pembatalan rencana pelaksanaan Rencana Pembangunan Lima Tahun (Repelita) tahap kedua oleh Bappenas",
-      "E": "membuat pemerintah Orde Baru mengubah haluan politik luar negerinya kembali mendekat ke negara-negara Blok Timur"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pasca-Malari 1974, pemerintah Orde Baru memperketat kontrol terhadap kampus dan pers dengan membredel belasan media massa, menangkap aktivis mahasiswa, serta memberlakukan kebijakan Normalisasi Kehidupan Kampus/Badan Koordinasi Kemahasiswaan (NKK/BKK) pada 1978."
-  },
-  {
-    "id": 156,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Keberhasilan Orde Baru dalam mencatatkan pertumbuhan ekonomi rata-rata tinggi selama tiga dekade ternyata menyimpan kerentanan struktural yang terungkap saat krisis moneter 1997/1998, yaitu...",
-    "pilihan": {
-      "A": "ketergantungan mutlak anggaran negara pada sektor pertanian tradisional yang tidak tersentuh teknologi modern",
-      "B": "penolakan pemerintah Indonesia terhadap seluruh kerja sama perdagangan bebas di kawasan Asia Pasifik",
-      "C": "pembangunan ekonomi yang bertumpu pada konglomerasi elite dekat kekuasaan (KKN), utang swasta luar negeri tanpa lindung nilai, dan lemahnya pengawasan perbankan",
-      "D": "tingginya tingkat inflasi tahunan di atas 100% yang berlangsung terus-menerus sejak awal pelaksanaan Repelita I",
-      "E": "tidak adanya cadangan devisa negara akibat penghentian total kegiatan ekspor minyak bumi sejak tahun 1980"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pondasi ekonomi Orde Baru rapuh karena praktik kroniisme/KKN, alokasi kredit bank yang terkonsentrasi pada kelompok usaha tertentu, serta membengkaknya utang luar negeri swasta jangka pendek dalam dolar AS tanpa hedging."
-  },
-  {
-    "id": 157,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "Perhatikan kutipan pidato pengunduran diri Presiden Soeharto tanggal 21 Mei 1998 berikut!\n\"Namun demikian, kenyataan hingga hari ini menunjukkan Komite Reformasi tersebut tidak dapat terwujud karena tidak adanya tanggapan yang memadai terhadap rencana pembentukan komite tersebut... Oleh karena itu dengan memperhatikan ketentuan Pasal 8 UUD 1945, dan setelah dengan sungguh-sungguh memperhatikan pandangan pimpinan Dewan Perwakilan Rakyat dan pimpinan fraksi-fraksi yang ada di dalamnya, saya memutuskan untuk menyatakan berhenti dari jabatan saya sebagai Presiden Republik Indonesia.\"",
-    "pertanyaan": "Berdasarkan konteks historis dan isi kutipan pidato tersebut, faktor penentu terakhir yang memaksa Presiden Soeharto mengundurkan diri pada 21 Mei 1998 setelah upaya pembentukan Komite Reformasi gagal adalah...",
-    "pilihan": {
-      "A": "keluarnya putusan Mahkamah Agung yang membatalkan hasil Sidang Umum MPR bulan Maret 1998",
-      "B": "intervensi pasukan perdamaian internasional yang mengepung kompleks Istana Merdeka di Jakarta",
-      "C": "pemogokan massal seluruh pegawai negeri sipil di kementerian keuangan dan bank sentral",
-      "D": "hilangnya dukungan politik dan legitimasi akibat pendudukan gedung DPR/MPR oleh mahasiswa serta penolakan 14 menteri bidang ekonomi untuk bergabung dalam kabinet",
-      "E": "deklarasi pembentukan pemerintahan tandingan oleh tokoh-tokoh oposisi di Yogyakarta pada 20 Mei 1998"
-    },
-    "jawaban": "D",
-    "pembahasan": "Rencana Soeharto membentuk Komite Reformasi dan merombak Kabinet Pembangunan VII gagal total setelah 14 menteri bidang ekonomi (pimpinan Ginandjar Kartasasmita) menolak duduk di kabinet baru, sementara pimpinan DPR/MPR mendesak pengunduran diri dan mahasiswa menduduki gedung parlemen."
-  },
-  {
-    "id": 158,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Evaluasi kritis terhadap pelaksanaan agenda reformasi pendidikan sepanjang era Reformasi (dari masa B.J. Habibie hingga Joko Widodo) menunjukkan adanya pergeseran fokus kebijakan secara berkesinambungan, yaitu...",
-    "pilihan": {
-      "A": "dari desentralisasi pengelolaan sekolah di daerah kembali menuju sentralisasi kurikulum dan ujian nasional yang seragam",
-      "B": "dari penghapusan biaya pendidikan dasar menuju komersialisasi penuh seluruh jenjang pendidikan menengah dan tinggi",
-      "C": "dari fokus peningkatan kesejahteraan tenaga pendidik menuju pengurangan anggaran pendidikan dalam struktur APBN",
-      "D": "dari penguatan sekolah kejuruan dan vokasi menuju penutupan sekolah menengah kejuruan yang dinilai tidak produktif",
-      "E": "dari perluasan akses dan desentralisasi (Propenas 2000), jaminan konstitusional anggaran 20% dan BOS/Bidikmisi, hingga wajib belajar 12 tahun (KIP)"
-    },
-    "jawaban": "E",
-    "pembahasan": "Kebijakan pendidikan era Reformasi berkembang secara bertahap dan saling melengkapi: otonomi sekolah (UU No. 25/2000), kewajiban anggaran pendidikan 20% APBN/APBD (UU Sisdiknas 2003), realisasi 20% APBN beserta BOS/BSM/Bidikmisi (era SBY), hingga KIP Wajib Belajar 12 Tahun (era Jokowi)."
-  },
-  {
-    "id": 159,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Hubungan antara lahirnya UU No. 22 Tahun 1999 tentang Pemerintahan Daerah dengan dinamika politik lokal pada era Reformasi menunjukkan sisi positif sekaligus tantangan baru dalam tata kelola pemerintahan, yakni...",
-    "pilihan": {
-      "A": "daerah memiliki keleluasaan mengembangkan potensi lokal dan mempercepat pelayanan publik, namun di sisi lain muncul tantangan praktik korupsi di tingkat daerah serta konflik pemekaran wilayah",
-      "B": "pemerintah pusat kehilangan seluruh kewenangan dalam bidang pertahanan, keamanan, dan kebijakan moneter sehingga terjadi disintegrasi ekonomi nasional",
-      "C": "seluruh peraturan daerah yang diterbitkan oleh pemerintah kabupaten/kota tidak lagi tunduk pada hierarki peraturan perundang-undangan nasional",
-      "D": "pemilihan kepala daerah secara langsung berhasil menghapuskan sepenuhnya praktik politik uang dan dinasti politik di tingkat provinsi maupun kabupaten",
-      "E": "pendapatan asli daerah di seluruh provinsi di Indonesia meningkat secara merata tanpa memerlukan dana transfer perimbangan dari pemerintah pusat"
-    },
-    "jawaban": "A",
-    "pembahasan": "Otonomi daerah berhasil mengakhiri sentralisme ekstrem Orde Baru dan mendekatkan pelayanan publik kepada masyarakat, namun implementasinya juga menghadapi tantangan seperti desentralisasi korupsi, ego kedaerahan, dan ketidaksiapan fiskal sebagian daerah pemekaran."
-  },
-  {
-    "id": 160,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Keputusan Presiden B.J. Habibie memberikan opsi referendum kepada rakyat Timor Timur pada 30 Agustus 1999 merupakan langkah berisiko tinggi yang dilatarbelakangi oleh pertimbangan...",
-    "pilihan": {
-      "A": "tuntutan partai-partai politik baru hasil Pemilu 1999 agar anggaran negara tidak lagi dialokasikan untuk pembangunan di Timor Timur",
-      "B": "tekanan diplomasi internasional yang mengaitkan bantuan pemulihan krisis ekonomi Indonesia dengan penyelesaian demokratis isu HAM dan status Timor Timur",
-      "C": "kesepakatan rahasia antara pemerintah Indonesia dan Portugal untuk membagi wilayah Pulau Timor menjadi dua zona ekonomi khusus",
-      "D": "kegagalan pasukan TNI menjaga keamanan di perbatasan Nusa Tenggara Timur setelah dibubarkannya komando operasi militer",
-      "E": "rekomendasi Majelis Permusyawaratan Rakyat hasil Sidang Istimewa tahun 1998 yang memerintahkan pelepasan wilayah Timor Timur"
-    },
-    "jawaban": "B",
-    "pembahasan": "Di tengah krisis ekonomi berat dan kebutuhan dukungan finansial serta legitimasi demokrasi dari komunitas internasional, Habibie mengambil langkah diplomatik menawarkan dua opsi (otonomi khusus atau merdeka) guna menyelesaikan sengketa Timor Timur yang membebani diplomasi RI sejak 1975."
-  },
-  {
-    "id": 161,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Peran diplomasi multilateral di Dewan Keamanan PBB sejak Januari 1946 (diawali delegasi Ukraina dan Mesir) hingga Agustus 1947 (pidato Sutan Sjahrir) membuktikan bahwa strategi Indonesia mempertahankan kemerdekaan...",
-    "pilihan": {
-      "A": "sepenuhnya mengandalkan kekuatan negara-negara Blok Timur untuk memveto setiap usulan Kerajaan Belanda di PBB",
-      "B": "mengabaikan jalur perundingan bilateral dengan Belanda karena hanya mengakui keputusan yang dikeluarkan oleh Mahkamah Internasional",
-      "C": "memadukan perlawanan bersenjata di dalam negeri dengan lobi internasional agar konflik Indonesia–Belanda diakui sebagai sengketa antarnegara berdaulat",
-      "D": "berhasil memaksa Inggris dan Australia mengirimkan pasukan tempur untuk membantu TNI mengusir tentara Belanda dari Pulau Jawa",
-      "E": "menjadikan Keanggotaan penuh Indonesia di PBB sebagai syarat mutlak sebelum bersedia menandatangani Perjanjian Renville"
-    },
-    "jawaban": "C",
-    "pembahasan": "Perjuangan mempertahankan kemerdekaan berjalan di dua rel yang saling menopang: perlawanan fisik (menunjukkan RI masih bertahan) dan diplomasi di PBB dengan dukungan negara non-Eropa (India, Australia, Mesir, Tiongkok, Kolombia) sehingga sengketa RI–Belanda diakui sebagai masalah internasional."
-  },
-  {
-    "id": 162,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Analisis terhadap lukisan-lukisan periode revolusi seperti 'Persiapan Gerilya' karya Dullah (1949) dan 'Kawan-Kawan Revolusi' karya S. Sudjojono (1947) menunjukkan fungsi karya seni rupa sebagai sumber sejarah primer karena...",
-    "pilihan": {
-      "A": "seluruh lukisan tersebut dibuat atas pesanan resmi pemerintah Belanda untuk mendokumentasikan kekuatan militer TNI",
-      "B": "karya-karya tersebut menyajikan data statistik yang akurat mengenai jumlah korban jiwa dalam setiap pertempuran revolusi",
-      "C": "para pelukis menggunakan gaya abstrak murni sehingga pesan perjuangan hanya dapat dipahami oleh kalangan elite terpelajar",
-      "D": "lukisan-lukisan tersebut merekam atmosfer psikologis, solidaritas rakyat-pejuang, serta realitas sosial masa perang secara autentik dari saksi mata",
-      "E": "keberadaan lukisan tersebut menjadi bukti utama dalam sidang Dewan Keamanan PBB untuk membuktikan pelanggaran gencatan senjata oleh Belanda"
-    },
-    "jawaban": "D",
-    "pembahasan": "Para maestro seperti S. Sudjojono, Affandi, Dullah, dan Hendra Gunawan berada langsung di tengah kancah revolusi, sehingga lukisan mereka menjadi rekaman visual autentik tentang jiwa zaman (zeitgeist), solidaritas, dan kehidupan pejuang maupun rakyat."
-  },
-  {
-    "id": 163,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Polarisasi politik yang muncul pasca-Pemilu 1955 antara partai-partai berbasis ideologi nasionalis-sekuler (PNI, PKI) dengan partai-partai berbasis agama (Masyumi, NU) bermuara pada kemacetan sidang Badan Konstituante karena...",
-    "pilihan": {
-      "A": "seluruh anggota Konstituante menolak melakukan pemungutan suara sebelum pemerintah menumpas pemberontakan PRRI dan Permesta",
-      "B": "Presiden Sukarno melarang pembahasan rancangan undang-undang dasar baru sebelum dilaksanakan pemilihan umum ulang di luar Jawa",
-      "C": "tidak ada kubu yang berhasil mencapai kuorum suara dua pertiga dalam menentukan dasar negara antara Pancasila atau Islam",
-      "D": "Partai Nasional Indonesia dan Masyumi sepakat membubarkan Konstituante dan mengembalikan mandat penyusunan UUD kepada militer",
-      "E": "perbedaan pandangan mengenai sistem ekonomi terpimpin membuat sidang Konstituante diboikot oleh seluruh fraksi partai kecil"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dalam sidang-sidang Konstituante di Bandung, perdebatan dasar negara terbelah tajam antara kubu Pancasila dan kubu Islam. Setelah beberapa kali pemungutan suara, tidak satu pun kubu meraih mayoritas dua pertiga suara yang disyaratkan, sehingga memicu Dekrit Presiden 5 Juli 1959."
-  },
-  {
-    "id": 164,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara peristiwa Agresi Militer Belanda II (Desember 1948) dengan meletusnya proklamasi Negara Islam Indonesia (NII) oleh S.M. Kartosuwiryo pada 7 Agustus 1949 di Jawa Barat memperlihatkan dampak fatal dari...",
-    "pilihan": {
-      "A": "kesepakatan rahasia antara pimpinan laskar Hizbullah dengan pasukan Belanda untuk membagi wilayah kekuasaan di Jawa Barat",
-      "B": "penolakan Panglima Besar Jenderal Soedirman terhadap keberadaan pasukan gerilya DI/TII di wilayah pegunungan Jawa Tengah",
-      "C": "kegagalan Pemerintahan Darurat Republik Indonesia (PDRI) menjalin komunikasi diplomatik dengan negara-negara Timur Tengah",
-      "D": "terputusnya jaringan komunikasi dan kekosongan otoritas pusat di Jawa Barat setelah hijrahnya Divisi Siliwangi sehingga Kartosuwiryo menganggap RI telah tamat",
-      "E": "pembubaran seluruh laskar perjuangan berbasis Islam oleh pemerintah pusat sesaat sebelum penandatanganan Perjanjian Linggarjati"
-    },
-    "jawaban": "D",
-    "pembahasan": "Akibat hijrahnya Divisi Siliwangi (hasil Renville) dan kacaunya komunikasi saat Agresi Militer II ketika Yogyakarta diduduki Belanda, Kartosuwiryo mengira negara RI sudah bubar, lalu memproklamasikan NII dan bentrok dengan pasukan Siliwangi yang melakukan long march kembali ke Jawa Barat."
-  },
-  {
-    "id": 165,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Perbandingan antara aksi mahasiswa tahun 1966 (menuntut Tritura) dengan aksi mahasiswa tahun 1998 (menuntut Reformasi) menunjukkan persamaan sekaligus perbedaan mendasar dalam konstelasi kekuasaan politik, yakni...",
-    "pilihan": {
-      "A": "keduanya sama-sama dipicu oleh krisis ekonomi dan inflasi berat, namun pada 1966 mahasiswa berkoalisi dengan militer (TNI AD) menghadapi Presiden Sukarno sedangkan pada 1998 mahasiswa berhadapan langsung dengan rezim militeristik Orde Baru",
-      "B": "aksi mahasiswa 1966 sepenuhnya dipimpin oleh organisasi partai politik resmi di parlemen sedangkan aksi mahasiswa 1998 digerakkan oleh lembaga keuangan internasional",
-      "C": "gerakan mahasiswa 1966 bertujuan mempertahankan sistem Demokrasi Terpimpin sedangkan gerakan mahasiswa 1998 menuntut kembalinya sistem kabinet parlementer",
-      "D": "keduanya berhasil mengganti kepemimpinan nasional melalui mekanisme pemilihan umum dipercepat yang diselenggarakan dalam waktu kurang dari tiga bulan",
-      "E": "aksi mahasiswa 1966 berlangsung secara damai tanpa korban jiwa sedangkan aksi mahasiswa 1998 memicu perang saudara di seluruh wilayah Indonesia"
-    },
-    "jawaban": "A",
-    "pembahasan": "Baik gerakan 1966 maupun 1998 dipicu krisis ekonomi parah dan delegitimasi politik. Bedanya, pada 1966 KAMI/KAPPI bergerak sejalan dengan kepentingan TNI AD (Soeharto) menumbangkan pengaruh PKI dan Sukarno, sementara pada 1998 mahasiswa menuntut penghapusan Dwifungsi ABRI dan lengsernya Soeharto."
-  },
-  {
-    "id": 166,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Pembangunan sarana kesehatan dan pendidikan pada masa Orde Baru (seperti Puskesmas, Posyandu, KB, dan SD Inpres) di satu sisi meningkatkan indeks pembangunan manusia, namun di sisi lain juga berfungsi sebagai instrumen penegakan hegemoni negara karena...",
-    "pilihan": {
-      "A": "layanan kesehatan dan pendidikan gratis hanya diberikan kepada keluarga anggota partai pemerintah dan pegawai negeri sipil",
-      "B": "jaringan birokrasi pelayanan sosial hingga tingkat desa dimanfaatkan untuk mengontrol kepatuhan masyarakat serta memobilisasi dukungan politik bagi Orde Baru",
-      "C": "seluruh tenaga dokter dan guru di pedesaan diwajibkan menjalani pendidikan militer sebelum bertugas di daerah terpencil",
-      "D": "pemerintah melarang berdirinya rumah sakit dan sekolah swasta yang dikelola oleh organisasi kemasyarakatan dan keagamaan",
-      "E": "anggaran pembangunan fasilitas sosial tersebut seluruhnya berasal dari pungutan pajak tambahan yang dibebankan kepada petani desa"
-    },
-    "jawaban": "B",
-    "pembahasan": "Melalui jaringan birokrasi hingga tingkat desa (kepala desa, PKK, Posyandu, SD Inpres, monoloyalitas Korpri), negara hadir menyediakan layanan dasar sekaligus menanamkan ideologi pembangunan dan memastikan loyalitas politik warga terhadap pemerintah Orde Baru."
-  },
-  {
-    "id": 167,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Serangkaian bencana besar pada era Reformasi—seperti Tsunami Aceh (2004), Gempa Yogyakarta (2006), Erupsi Merapi (2010), dan Gempa-Likuefaksi Palu (2018)—mendorong transformasi kebijakan penanggulangan bencana di Indonesia dari...",
-    "pilihan": {
-      "A": "penanganan bencana yang diserahkan sepenuhnya kepada lembaga swadaya masyarakat asing menjadi operasi militer tertutup",
-      "B": "relokasi seluruh penduduk kawasan rawan bencana ke pulau-pulau tidak berpenghuni di wilayah Indonesia Timur",
-      "C": "pendekatan yang bersifat responsif-darurat semata menuju sistem manajemen penanggulangan bencana yang terlembaga (UU No. 24/2007 dan BNPB) serta berbasis mitigasi dan rekonstruksi adaptif",
-      "D": "penghapusan anggaran tanggap darurat di tingkat pemerintah daerah agar seluruh pendanaan terpusat di kementerian sosial",
-      "E": "pelarangan pembangunan kembali permukiman warga di wilayah pesisir pantai dan lereng gunung berapi aktif di seluruh Indonesia"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pelajaran dari bencana besar era Reformasi melahirkan UU No. 24 Tahun 2007 tentang Penanggulangan Bencana dan pembentukan BNPB/BPBD, menggeser paradigma dari sekadar tanggap darurat menjadi pengurangan risiko bencana (mitigasi), tata ruang adaptif, dan rekonstruksi berkelanjutan."
-  },
-  {
-    "id": 168,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Jika menelaah dinamika politik Indonesia sejak awal kemerdekaan (1945) hingga era Reformasi (pasc-1998), kesinambungan perjuangan generasi muda dan mahasiswa sebagai agen perubahan (agent of change) tampak paling jelas dalam peran mereka sebagai...",
-    "pilihan": {
-      "A": "pengendali langsung roda pemerintahan eksekutif setiap kali terjadi pergantian kepemimpinan nasional",
-      "B": "kekuatan tunggal yang menggantikan fungsi partai politik dan lembaga perwakilan rakyat dalam menyusun undang-undang",
-      "C": "kelompok penekan yang selalu berafiliasi dengan kekuatan militer untuk mengambil alih kekuasaan secara inkonstitusional",
-      "D": "kekuatan moral dan katalisator perubahan sosial-politik pada titik-titik krisis bangsa (1945, 1966, dan 1998)",
-      "E": "lembaga pengawas independen yang memiliki kewenangan hukum untuk memberhentikan pejabat negara yang melakukan korupsi"
-    },
-    "jawaban": "D",
-    "pembahasan": "Sepanjang sejarah kontemporer Indonesia—dari pemuda penyebar berita Proklamasi dan Tentara Pelajar (1945–1949), gerakan mahasiswa Tritura (1966), hingga gerakan mahasiswa Reformasi (1998)—kaum muda berperan konsisten sebagai kekuatan moral dan katalisator perubahan pada momentum kritis bangsa."
-  },
-  {
-    "id": 169,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Persetujuan Roem-Royen yang ditandatangani pada 7 Mei 1949 di Hotel Des Indes Jakarta sempat menuai kritik dari sebagian kalangan militer termasuk Jenderal Soedirman dan pimpinan PDRI Syafruddin Prawiranegara karena...",
-    "pilihan": {
-      "A": "persetujuan tersebut mengharuskan Republik Indonesia melepaskan seluruh wilayah Pulau Sumatra kepada negara bagian buatan Belanda",
-      "B": "delegasi Indonesia menyetujui pembubaran Tentara Nasional Indonesia sebelum Konferensi Meja Bundar dilaksanakan di Den Haag",
-      "C": "pihak Belanda menolak membebaskan Presiden Sukarno dan Wakil Presiden Hatta dari pengasingan mereka di Pulau Bangka",
-      "D": "persetujuan tersebut menghapuskan peran United Nations Commission for Indonesia (UNCI) sebagai mediator perundingan",
-      "E": "kesepakatan penghentian perang gerilya dan kembalinya pemerintah RI hanya ke wilayah Yogyakarta dinilai memperlemah posisi tawar gerilya TNI yang sedang menguat di lapangan"
-    },
-    "jawaban": "E",
-    "pembahasan": "Pimpinan PDRI dan TNI di lapangan merasa posisi militer RI sedang di atas angin pasca-Serangan Umum 1 Maret 1949 sehingga khawatir gencatan senjata dalam Roem-Royen memberi waktu Belanda konsolidasi dan hanya mengembalikan RI ke wilayah sempit sekitar Yogyakarta sebelum KMB."
-  },
-  {
-    "id": 170,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara kebijakan nasionalisasi perusahaan-perusahaan Belanda melalui UU No. 86 Tahun 1958 dengan tantangan pengelolaan ekonomi Indonesia pada awal dekade 1960-an adalah...",
-    "pilihan": {
-      "A": "pengambilalihan aset asing memperkuat kedaulatan ekonomi nasional, namun minimnya tenaga manajerial profesional dan politisasi manajemen BUMN memicu penurunan produktivitas",
-      "B": "seluruh perusahaan hasil nasionalisasi langsung dijual kepada investor swasta asing sehingga negara kehilangan sumber pendapatan utama",
-      "C": "keberhasilan nasionalisasi perusahaan Belanda langsung menghapuskan seluruh utang luar negeri Indonesia hasil Konferensi Meja Bundar",
-      "D": "pemerintah Belanda membalas kebijakan nasionalisasi dengan melancarkan agresi militer ketiga ke pelabuhan-pelabuhan utama di Pulau Jawa",
-      "E": "undang-undang nasionalisasi tersebut hanya berlaku bagi sektor perbankan sementara perkebunan dan transportasi tetap dikelola perusahaan Belanda"
-    },
-    "jawaban": "A",
-    "pembahasan": "Nasionalisasi perusahaan Belanda tahun 1958 memutus dominasi ekonomi kolonial dan melahirkan banyak BUMN strategis, namun karena kekurangan tenaga ahli manajerial berpengalaman serta penempatan pejabat berdasarkan pertimbangan politik/militer, efisiensi produksi sempat menurun."
-  },
-  {
-    "id": 171,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pertempuran Lima Hari Lima Malam di Palembang pada 1–5 Januari 1947 menunjukkan perubahan pola konflik bersenjata di luar Pulau Jawa setelah kepergian pasukan Sekutu pada November 1946, yaitu...",
-    "pilihan": {
-      "A": "tentara Jepang kembali mempersenjatai diri untuk merebut kilang minyak Plaju dan Sungai Gerong dari tangan pejuang Republik",
-      "B": "konflik bergeser menjadi konfrontasi langsung antara tentara Belanda dengan pasukan RI akibat pelanggaran garis demarkasi dan blokade ekonomi pelayaran menuju Singapura",
-      "C": "pemerintah Inggris mengirimkan armada angkatan lautnya untuk memaksa kedua belah pihak menandatangani Perjanjian Linggarjati di atas kapal perang",
-      "D": "terjadinya pemberontakan negara bagian Sumatera Selatan yang menuntut pemisahan diri dari pemerintahan pusat di Yogyakarta",
-      "E": "pasukan TRI di Sumatra Selatan melancarkan serangan mendadak ke markas Komisi Tiga Negara karena menolak hasil gencatan senjata"
-    },
-    "jawaban": "B",
-    "pembahasan": "Setelah Sekutu menyerahkan kekuasaan di Palembang kepada Belanda pada 7 November 1946, Belanda memblokade kapal-kapal dagang Palembang ke Singapura dan melanggar garis demarkasi pada akhir Desember 1946, memicu Perang 5 Hari 5 Malam (1–5 Januari 1947)."
-  },
-  {
-    "id": 172,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pengiriman surat mandat cadangan kepada Mr. A.A. Maramis di New Delhi, India bersamaan dengan mandat kepada Mr. Syafruddin Prawiranegara di Bukittinggi pada 19 Desember 1948 mencerminkan langkah antisipatif kabinet RI berupa...",
-    "pilihan": {
-      "A": "upaya memindahkan ibu kota negara secara permanen ke luar negeri apabila Belanda menguasai seluruh Pulau Jawa",
-      "B": "pembentukan dua pemerintahan kembar untuk membingungkan jaringan intelijen militer Belanda di Asia Tenggara",
-      "C": "jaminan kesinambungan eksistensi pemerintahan di pengasingan (government in exile) apabila PDRI di Sumatra juga gagal dibentuk atau dilumpuhkan Belanda",
-      "D": "penunjukan A.A. Maramis sebagai ketua delegasi Indonesia dalam perundingan Konferensi Meja Bundar di Den Haag",
-      "E": "pemberian kewenangan kepada pemerintah India untuk mengelola cadangan devisa Republik Indonesia selama masa perang gerilya"
-    },
-    "jawaban": "C",
-    "pembahasan": "Jika Syafruddin Prawiranegara di Bukittinggi gagal membentuk PDRI akibat serangan Belanda, mandat kedua kepada A.A. Maramis, dr. Sudarsono, dan L.N. Palar di New Delhi memastikan Republik Indonesia tetap memiliki pemerintahan darurat di pengasingan yang diakui secara diplomatik."
-  },
-  {
-    "id": 173,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keterlibatan pihak internasional dalam kemelut pergantian kekuasaan tahun 1965–1966 sebagaimana dianalisis oleh sejarawan Geoffrey Robinson dalam buku 'Musim Menjagal' berkaitan erat dengan dinamika geopolitik global saat itu, yaitu...",
-    "pilihan": {
-      "A": "upaya Perserikatan Bangsa-Bangsa untuk memulihkan sistem Demokrasi Liberal di Indonesia pascapembubaran Konstituante",
-      "B": "persaingan antara Jepang dan Tiongkok dalam memperebutkan hak pengelolaan dana pampasan perang di Asia Tenggara",
-      "C": "desakan negara-negara Gerakan Non-Blok agar Indonesia segera mengakhiri politik konfrontasi terhadap Federasi Malaysia",
-      "D": "strategi negara-negara Blok Barat dalam Perang Dingin yang memberikan dukungan logistik dan ekonomi untuk melenyapkan pengaruh PKI sebagai partai komunis nonpenguasa terbesar ketiga di dunia",
-      "E": "intervensi langsung pasukan Pakta Warsawa yang berusaha mempertahankan kedudukan Presiden Sukarno dari tekanan mahasiswa"
-    },
-    "jawaban": "D",
-    "pembahasan": "Geoffrey Robinson menganalisis bahwa peristiwa 1965–1966 tidak terjadi dalam ruang hampa domestik, melainkan dipengaruhi oleh konstelasi Perang Dingin di mana negara-negara Blok Barat berkepentingan menghentikan pengaruh PKI di Asia Tenggara."
-  },
-  {
-    "id": 174,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Kebijakan penyederhanaan partai politik tahun 1973 yang mengelompokkan partai-partai lama ke dalam dua kategori filosofis oleh Soeharto—yakni kelompok 'spiritual-material' (PPP) dan 'material-spiritual' (PDI)—bertujuan untuk...",
-    "pilihan": {
-      "A": "menghidupkan kembali tradisi debat ideologis seperti pada masa Demokrasi Parlementer dekade 1950-an",
-      "B": "memberikan ruang oposisi yang kuat bagi partai-partai Islam dan nasionalis untuk mengimbangi dominasi Golkar",
-      "C": "menghapuskan eksistensi Golongan Karya dari arena pemilihan umum agar kompetisi hanya berlangsung antarpartai ideologis",
-      "D": "mempersiapkan perubahan sistem pemerintahan Indonesia dari republik presidensial menjadi demokrasi parlementer",
-      "E": "meredam fragmentasi ideologi kepartaian yang dianggap menghambat stabilitas politik serta mengarahkan fokus masyarakat pada program pembangunan (depolitisasi)"
-    },
-    "jawaban": "E",
-    "pembahasan": "Soeharto menilai sistem multipartai ideologis era 1950-an memicu instabilitas politik. Dengan memfusikan partai ke dalam PPP (spiritual-material) dan PDI (material-spiritual) serta menempatkan Golkar sebagai kekuatan pembangunan, pemerintah mengendalikan kompetisi ideologis (deideologisasi)."
-  },
-  {
-    "id": 175,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Perbandingan antara Reformasi Birokrasi masa Presiden B.J. Habibie (1998–1999) dengan masa pemerintahan sesudahnya (seperti era Abdurrahman Wahid hingga Joko Widodo) menunjukkan bahwa agenda reformasi birokrasi berlangsung secara evolutif karena...",
-    "pilihan": {
-      "A": "pada masa awal transisi 1998 birokrasi masih kuat terikat jaringan politik Orde Baru sehingga pemisahan politik praktis, perampingan lembaga, dan sistem merit ASN baru dapat dibangun bertahap",
-      "B": "Undang-Undang Aparatur Sipil Negara sudah disahkan sejak tahun 1998 namun ditolak pelaksanaannya oleh seluruh pemerintah daerah otonom",
-      "C": "seluruh Pegawai Negeri Sipil pada masa Orde Baru diberhentikan secara massal pada tahun 1999 sehingga terjadi kekosongan administrasi negara",
-      "D": "pembubaran Departemen Penerangan dan Departemen Sosial oleh Presiden Abdurrahman Wahid memicu pemogokan seluruh aparatur sipil negara",
-      "E": "kebijakan otonomi daerah menghapuskan sepenuhnya kewenangan pemerintah pusat dalam menetapkan standar rekrutmen pegawai negeri"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pada masa transisi singkat Habibie, birokrasi masih lekat dengan warisan monoloyalitas Golkar. Reformasi birokrasi kemudian berkembang bertahap melalui netralitas PNS, restrukturisasi kementerian dan perampingan LNS, desentralisasi pemerintahan daerah, hingga lahirnya sistem merit dalam UU ASN 2014."
-  },
-  {
-    "id": 176,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Upaya diplomasi pemerintah RI di PBB pada tahun 1946–1949 memperlihatkan perbedaan sikap yang tajam antara blok negara-negara Eropa Barat dengan negara-negara non-Eropa di Dewan Keamanan PBB, yang disebabkan oleh...",
-    "pilihan": {
-      "A": "negara-negara non-Eropa memiliki perjanjian kerja sama pertahanan militer rahasia dengan Tentara Republik Indonesia",
-      "B": "negara-negara Eropa seperti Inggris, Prancis, dan Belgia masih memiliki wilayah koloni dan solidaritas sesama kekuatan imperialis Belanda, sedangkan negara non-Eropa seperti India dan Australia mendukung dekolonisasi",
-      "C": "negara-negara Eropa Barat menolak mengakui keabsahan Piagam PBB yang ditandatangani di San Francisco pada Juni 1945",
-      "D": "seluruh negara non-Eropa di Dewan Keamanan PBB merupakan anggota aktif Gerakan Non-Blok yang dipimpin oleh Indonesia",
-      "E": "Belanda memberikan konsesi pengelolaan perkebunan di Pulau Jawa kepada seluruh negara Eropa Barat yang mendukungnya di PBB"
-    },
-    "jawaban": "B",
-    "pembahasan": "Negara-negara kolonial Eropa di DK PBB awalnya membela Belanda karena khawatir kemerdekaan Indonesia memicu efek domino di koloni mereka (seperti Indochina Prancis dan Malaya Inggris), sebaliknya negara-negara yang memiliki kesamaan nasib antikolonial seperti India dan negara tetangga seperti Australia membela Indonesia."
-  },
-  {
-    "id": 177,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Jika menganalisis keterkaitan antara kondisi ekonomi pada akhir Demokrasi Terpimpin (1965) dengan masa akhir Orde Baru (1998), kesamaan pola krisis yang memicu keruntuhan legitimasi kedua rezim tersebut adalah...",
-    "pilihan": {
-      "A": "keduanya sama-sama disebabkan oleh jatuhnya harga minyak bumi dunia di bawah 10 dolar AS per barel",
-      "B": "keduanya bermula dari pembekuan seluruh bank swasta asing oleh lembaga Dana Moneter Internasional (IMF)",
-      "C": "krisis ekonomi berat dan anjloknya daya beli rakyat (hiperinflasi 1965 dan krisis moneter 1998) menjadi katalisator yang menyatukan gerakan mahasiswa dan masyarakat menuntut perubahan politik",
-      "D": "kedua krisis tersebut berhasil diatasi sepenuhnya melalui kebijakan pemotongan nilai mata uang (sanering) dalam waktu singkat",
-      "E": "keduanya terjadi akibat embargo perdagangan total yang dijatuhkan oleh negara-negara anggota ASEAN terhadap Indonesia"
-    },
-    "jawaban": "C",
-    "pembahasan": "Dalam sejarah Indonesia kontemporer, krisis ekonomi yang menghantam kebutuhan pokok rakyat (hiperinflasi 600% pada 1965–1966 dan anjloknya rupiah dari Rp2.500 ke Rp16.000 pada 1997–1998) meruntuhkan legitimasi penguasa dan memicu gelombang aksi mahasiswa (Tritura 1966 dan Reformasi 1998)."
-  },
-  {
-    "id": 178,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Penilaian historis terhadap pemerintahan Orde Baru sering kali bersifat ambivalen (memiliki dua sisi yang kontras), karena di satu sisi berhasil mencapai stabilitas serta pembangunan fisik, namun di sisi lain meninggalkan persoalan struktural berupa...",
-    "pilihan": {
-      "A": "tingginya angka buta aksara dan menurunnya jumlah sekolah dasar di wilayah luar Pulau Jawa",
-      "B": "terisolasinya Indonesia dari kerja sama regional Asia Tenggara dan lembaga keuangan internasional",
-      "C": "ketidakmampuan negara memenuhi kebutuhan beras nasional sehingga harus mengimpor pangan sepanjang dekade 1980-an",
-      "D": "sentralisasi kekuasaan yang otoriter, pembatasan kebebasan berpendapat dan pers, mengakarnya praktik KKN, serta kesenjangan pembangunan pusat–daerah",
-      "E": "fragmentasi sistem kepartaian yang menyebabkan pergantian kabinet berlangsung setiap beberapa bulan sekali"
-    },
-    "jawaban": "D",
-    "pembahasan": "Warisan Orde Baru memiliki dua wajah: keberhasilan stabilitas, swasembada beras 1984, KB, Puskesmas, dan SD Inpres, namun dibayar mahal dengan otoritarianisme, Dwifungsi ABRI, pembungkaman pers/oposisi, praktik KKN, dan sentralisme yang memicu tuntutan Reformasi 1998."
-  },
-  {
-    "id": 179,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Hubungan kausal antara jatuhnya nilai tukar rupiah pada krisis moneter 1997/1998 (dari Rp2.500 menjadi Rp16.000 per dolar AS) dengan gelombang kebangkrutan perusahaan dan pemutusan hubungan kerja di Indonesia dijelaskan oleh mekanisme ekonomi berupa...",
-    "pilihan": {
-      "A": "penghapusan seluruh tarif bea masuk ekspor komoditas pertanian ke pasar Amerika Serikat dan Eropa",
-      "B": "keputusan Bank Indonesia menaikkan nilai cadangan emas negara sehingga likuiditas perbankan meningkat tajam",
-      "C": "penghentian total seluruh transaksi perdagangan menggunakan mata uang rupiah di pasar domestik",
-      "D": "kewajiban seluruh perusahaan swasta nasional untuk melunasi pajak pembangunan lima tahun di muka",
-      "E": "membengkaknya beban utang luar negeri swasta dalam dolar AS berkali lipat serta mahalnya bahan baku impor di tengah anjloknya daya beli masyarakat"
-    },
-    "jawaban": "E",
-    "pembahasan": "Ketika rupiah terdepresiasi tajam terhadap dolar AS, nilai kewajiban utang luar negeri perusahaan swasta nasional dan biaya impor bahan baku industri melonjak hingga lebih dari lima kali lipat, sementara suku bunga perbankan melambung tinggi sehingga banyak perusahaan kolaps dan melakukan PHK massal."
-  },
-  {
-    "id": 180,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Perubahan sistem politik Indonesia dari era Orde Baru menuju era Reformasi yang ditandai dengan kebebasan mendirikan partai politik, pemilu langsung, kebebasan pers, serta otonomi daerah menuntut prasyarat penting agar demokrasi berjalan sehat, yaitu...",
-    "pilihan": {
-      "A": "penguatan supremasi hukum, literasi politik warga negara, serta akuntabilitas lembaga publik agar kebebasan tidak bergeser menjadi praktik politik uang, oligarki, maupun disinformasi",
-      "B": "pengembalian fungsi kontrol media massa kepada pemerintah agar pemberitaan mengenai kinerja pejabat negara tetap seragam",
-      "C": "pembatasan kembali hak pilih masyarakat di daerah terpencil hingga tingkat pendidikan dasar selesai dilaksanakan",
-      "D": "penyerahan kewenangan pengawasan pemilihan umum kepada aparatur militer guna menjamin ketertiban di tempat pemungutan suara",
-      "E": "pengurangan jumlah partai politik peserta pemilu menjadi maksimal dua partai melalui ketetapan presiden"
-    },
-    "jawaban": "A",
-    "pembahasan": "Kebebasan politik dan berekspresi di era Reformasi merupakan capaian besar demokrasi, namun membutuhkan penegakan hukum yang adil, literasi digital/politik warga, serta tata kelola pemerintahan yang bersih agar terhindar dari politik uang, polarisasi hoaks, dan penyalahgunaan wewenang."
-  },
-  {
-    "id": 181,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Pembentukan Markas Pertahanan Pelajar (MPP) oleh Ikatan Pelajar Indonesia yang kemudian dilebur menjadi Brigade 17 TNI di bawah Markas Besar Komando Djawa (MBKD) saat Agresi Militer II menunjukkan bahwa...",
-    "pilihan": {
-      "A": "pemerintah Republik Indonesia mewajibkan seluruh siswa sekolah menengah meninggalkan bangku pendidikan secara permanen selama masa revolusi",
-      "B": "kalangan pelajar terpelajar mampu mengorganisasi diri dari gerakan solidaritas sipil menjadi satuan tempur terstruktur dalam sistem pertahanan semesta",
-      "C": "tentara reguler TNI mengalami kekurangan perwira pimpinan sehingga seluruh komando daerah militer diserahkan kepada pemimpin pelajar",
-      "D": "organisasi pelajar di Yogyakarta menolak bergabung dengan angkatan perang resmi karena mempertahankan status sebagai laskar independen",
-      "E": "pasukan Tentara Pelajar hanya bertugas di bidang penerangan dan jurnalistik tanpa pernah terlibat dalam pertempuran garis depan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Pelajar tidak hanya berjuang di bidang pendidikan dan propaganda, tetapi juga membentuk satuan bersenjata terdisiplin (Tentara Pelajar/TGP/TRIP) yang diintegrasikan ke dalam Brigade 17 TNI di bawah MBKD pada masa perang gerilya."
-  },
-  {
-    "id": 182,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Rangkaian permintaan maaf resmi dari pihak Belanda—mulai dari veteran tahun 1988, PM Bernard Bot (2005), Dubes Tjeerd de Zwaan untuk Rawagede dan Sulawesi Selatan (2011–2013), Raja Willem-Alexander (2020), hingga PM Mark Rutte (2022)—memiliki makna penting dalam hubungan sejarah kedua bangsa, yaitu...",
-    "pilihan": {
-      "A": "menghapuskan seluruh catatan peristiwa perang kemerdekaan tahun 1945–1949 dari buku teks pelajaran sejarah di Indonesia dan Belanda",
-      "B": "mengubah status tanggal Proklamasi Kemerdekaan Indonesia dalam hukum tata negara Kerajaan Belanda menjadi tahun 1949",
-      "C": "pengakuan moral dan historis atas kekerasan ekstrem kolonial di masa revolusi yang membuka ruang rekonsiliasi serta pelurusan memori sejarah bersama",
-      "D": "kewajiban pemerintah Indonesia untuk mengembalikan seluruh aset perusahaan Belanda yang dinasionalisasi pada tahun 1958",
-      "E": "pembentukan pengadilan pidana internasional baru untuk mengadili seluruh keluarga keturunan tentara KNIL di Belanda"
-    },
-    "jawaban": "C",
-    "pembahasan": "Permintaan maaf bertahap dari pemerintah dan Raja Belanda (serta putusan pengadilan Den Haag) merupakan pengakuan atas kekerasan kolonial ekstrem periode 1945–1949 yang sebelumnya kerap ditutupi istilah 'aksi polisionil', sehingga penting bagi keadilan korban dan rekonsiliasi historis."
-  },
-  {
-    "id": 183,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Jika membandingkan perolehan kursi empat partai besar pada Pemilu DPR 29 September 1955 dengan hasil Pemilu Konstituante Desember 1955, dinamika peta kekuatan politik nasional saat itu memperlihatkan bahwa...",
-    "pilihan": {
-      "A": "Partai Komunis Indonesia berhasil menggeser posisi PNI dan Masyumi sebagai pemenang suara terbanyak di Majelis Konstituante",
-      "B": "seluruh calon perseorangan gagal memperoleh kursi baik di Dewan Perwakilan Rakyat maupun di Majelis Konstituante",
-      "C": "Nahdlatul Ulama bergabung secara struktural dengan Masyumi sehingga menciptakan mayoritas mutlak partai berbasis Islam",
-      "D": "kekuatan politik terpolarisasi secara ketat pada empat partai utama (PNI, Masyumi, NU, PKI) yang mencerminkan aliran ideologi besar masyarakat Indonesia",
-      "E": "partai-partai kecil berhaluan sosialis mendominasi perolehan kursi di wilayah luar Pulau Jawa sehingga mengimbangi pengaruh PNI"
-    },
-    "jawaban": "D",
-    "pembahasan": "Baik di DPR maupun Konstituante, empat besar partai (PNI, Masyumi, NU, PKI) mendominasi perolehan kursi dan merepresentasikan polarisasi aliran politik utama (nasionalis sekuler, Islam modernis, Islam tradisionalis, dan komunis)."
-  },
-  {
-    "id": 184,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Penyelesaian pemberontakan DI/TII di Aceh pada Desember 1962 melalui Musyawarah Kerukunan Rakyat Aceh memberikan pelajaran penting dalam resolusi konflik internal bangsa dibandingkan pendekatan militer semata, yaitu...",
-    "pilihan": {
-      "A": "pemberian kemerdekaan penuh bagi wilayah Aceh untuk mengatur hubungan luar negerinya sendiri di luar pemerintah pusat",
-      "B": "pengangkatan seluruh pimpinan pasukan DI/TII Aceh menjadi pejabat tinggi di lingkungan Kementerian Pertahanan di Jakarta",
-      "C": "penyerahan seluruh pengelolaan ladang minyak dan gas alam di Aceh kepada organisasi masyarakat sipil tanpa pengawasan pusat",
-      "D": "penghapusan status provinsi di seluruh wilayah Pulau Sumatra agar tidak terjadi kecemburuan antarwilayah",
-      "E": "pemulihan status Daerah Istimewa Aceh dalam bidang agama, adat, dan pendidikan disertai dialog bermartabat mampu meredam konflik berkepanjangan"
-    },
-    "jawaban": "E",
-    "pembahasan": "Konflik DI/TII Aceh mereda secara damai setelah pemerintah pusat memberikan status Daerah Istimewa Aceh (otonomi di bidang agama, peradatan, dan pendidikan) dan menggelar Musyawarah Kerukunan Rakyat Aceh pada Desember 1962."
-  },
-  {
-    "id": 185,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Keberhasilan penyelenggaraan Asian Games IV (1962) dan GANEFO (1963) pada masa Demokrasi Terpimpin maupun perolehan penghargaan swasembada beras FAO (1984) pada masa Orde Baru menunjukkan kesamaan fungsi pencapaian tersebut bagi pemerintah yang berkuasa, yakni...",
-    "pilihan": {
-      "A": "sebagai instrumen diplomasi dan legitimasi internasional yang memperkuat wibawa kepemimpinan nasional di mata dunia maupun rakyat",
-      "B": "sebagai bukti keberhasilan penerapan sistem ekonomi pasar bebas tanpa campur tangan kebijakan pemerintah",
-      "C": "sebagai syarat utama yang ditetapkan Dewan Keamanan PBB agar Indonesia dapat diterima menjadi anggota tidak tetap",
-      "D": "sebagai hasil langsung dari kerja sama bantuan dana pampasan perang dengan pemerintah Jepang pasca-Perang Dunia II",
-      "E": "sebagai upaya mengalihkan perhatian masyarakat dari kegagalan pelaksanaan pemilihan umum legislatif"
-    },
-    "jawaban": "A",
-    "pembahasan": "Baik prestasi olahraga internasional (Asian Games IV dan GANEFO) di era Sukarno maupun swasembada beras (FAO 1984) di era Soeharto digunakan sebagai sarana diplomasi publik dan sumber legitimasi politik nasional maupun internasional."
-  },
-  {
-    "id": 186,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Perubahan nama istilah 'departemen' menjadi 'kementerian' serta pembentukan berbagai lembaga negara baru pascaamandemen UUD 1945 (seperti Mahkamah Konstitusi, Komisi Yudisial, dan DPD) merefleksikan semangat reformasi ketatanegaraan untuk...",
-    "pilihan": {
-      "A": "mengembalikan sistem pemerintahan Indonesia ke bentuk kabinet parlementer seperti yang berlaku pada periode 1950–1959",
-      "B": "memperkuat mekanisme saling mengawasi dan mengimbangi (checks and balances) antarcabang kekuasaan serta mencegah pemusatan kekuasaan eksekutif",
-      "C": "memusatkan kembali kewenangan pengujian undang-undang dan penyelesaian sengketa pemilu di tangan presiden",
-      "D": "menghapuskan peran Dewan Perwakilan Rakyat dalam proses penyusunan anggaran pendapatan dan belanja negara",
-      "E": "menyeragamkan struktur birokrasi pemerintahan pusat dan daerah di bawah kendali satu kementerian koordinator"
-    },
-    "jawaban": "B",
-    "pembahasan": "Amandemen UUD 1945 (1999–2002) dan reformasi kelembagaan bertujuan mengakhiri kekuasaan eksekutif yang terlalu dominan (executive heavy) di era Orde Baru dengan membangun sistem checks and balances melalui MK, KY, DPD, KPU independen, dan pembatasan masa jabatan presiden."
-  },
-  {
-    "id": 187,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Tindakan warga Surabaya menyobek pamflet udara Sekutu pada akhir Agustus 1945 sebagaimana dicatat dalam memoar Suhario Padmodiwiryo menunjukkan jurang persepsi psikologis yang tajam antara pihak Indonesia dan Sekutu-Belanda, yaitu...",
-    "pilihan": {
-      "A": "rakyat Surabaya mengira pamflet tersebut disebarkan oleh tentara Jepang untuk menunda penyerahan senjata kepada BKR",
-      "B": "isi pamflet tersebut memuat tuntutan pembayaran ganti rugi perang yang harus ditanggung oleh pemerintah daerah Jawa Timur",
-      "C": "Belanda dan Sekutu masih memandang Indonesia sebagai wilayah koloni yang menunggu pemulihan administrasi Hindia Belanda, sementara rakyat sudah berjiwa merdeka",
-      "D": "pemerintah Republik Indonesia di Jakarta melarang seluruh warga membaca pengumuman resmi yang dikeluarkan oleh panglima SEAC",
-      "E": "pamflet udara tersebut ditulis dalam bahasa Jepang sehingga menimbulkan kesalahpahaman di kalangan pemuda pelabuhan"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pamflet udara Sekutu/Belanda memerintahkan rakyat tenang karena Belanda akan memulihkan kondisi seperti sebelum perang. Bagi rakyat yang telah memproklamasikan kemerdekaan pada 17 Agustus 1945, instruksi tersebut adalah penghinaan yang menyulut kemarahan."
-  },
-  {
-    "id": 188,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara peristiwa pembebasan Irian Barat (Trikora 1961) dengan perkembangan politik dalam negeri Indonesia pada masa Demokrasi Terpimpin adalah...",
-    "pilihan": {
-      "A": "isu pembebasan Irian Barat dimanfaatkan untuk menyatukan seluruh partai politik agar segera melaksanakan pemilihan umum ulang",
-      "B": "keberhasilan diplomasi Irian Barat menyebabkan Presiden Sukarno membubarkan Partai Komunis Indonesia pada tahun 1962",
-      "C": "seluruh anggaran proyek pembangunan stadion Asian Games dialihkan untuk membeli kapal perang dari negara Blok Barat",
-      "D": "mobilisasi massa dan militer dalam kampanye Trikora memperkuat posisi politik Presiden Sukarno sekaligus memperbesar peran TNI dan PKI di panggung nasional",
-      "E": "penyerahan Irian Barat kepada Indonesia melalui UNTEA dilakukan atas syarat penghapusan konsep Nasakom dari haluan negara"
-    },
-    "jawaban": "D",
-    "pembahasan": "Kampanye Trikora menjadi isu pemersatu nasional yang meningkatkan otoritas Sukarno sebagai Pemimpin Besar Revolusi, memperbesar anggaran dan peran politik-militer TNI, serta dimanfaatkan PKI untuk memobilisasi massa dan menuntut persenjataan."
-  },
-  {
-    "id": 189,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Jika membandingkan program transmigrasi pada masa Hindia Belanda (kolonisasi 1905), masa Sukarno, dan masa Orde Baru (Repelita I–VI), kekhasan pelaksanaan transmigrasi pada era Orde Baru terletak pada...",
-    "pilihan": {
-      "A": "penghentian total pemindahan penduduk dari Pulau Jawa dan pengalihan fokus pada urbanisasi ke kota-kota besar",
-      "B": "pelaksanaan program yang sepenuhnya diserahkan kepada lembaga swadaya masyarakat internasional tanpa keterlibatan departemen",
-      "C": "pengaturan yang hanya menyasar kalangan pegawai negeri sipil dan purnawirawan tentara untuk ditempatkan di wilayah perbatasan",
-      "D": "penghapusan program pembukaan lahan pertanian baru karena transmigrasi diarahkan ke sektor pertambangan lepas pantai",
-      "E": "integrasi terstruktur dalam perencanaan Repelita yang dipadukan dengan penyebaran teknologi pertanian padi serta pembangunan infrastruktur desa baru di luar Jawa"
-    },
-    "jawaban": "E",
-    "pembahasan": "Pada era Orde Baru, transmigrasi menjadi bagian integral Repelita I–VI yang dikaitkan langsung dengan perluasan areal pertanian pangan (mendukung swasembada beras), pemerataan kependudukan, dan pengembangan wilayah baru di luar Jawa."
-  },
-  {
-    "id": 190,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Analisis terhadap evolusi kebijakan bantuan pendidikan dari masa Orde Baru hingga era Reformasi menunjukkan bahwa program Bantuan Operasional Sekolah (BOS) dan sekolah gratis SD–SMP yang digulirkan pada masa Presiden Susilo Bambang Yudhoyono bertujuan mengatasi persoalan utama berupa...",
-    "pilihan": {
-      "A": "tingginya angka anak putus sekolah akibat beban biaya operasional dan pungutan SPP di sekolah negeri maupun swasta pascakrisis ekonomi",
-      "B": "kekurangan gedung sekolah dasar di wilayah perkotaan akibat pesatnya pertumbuhan penduduk pasca-Reformasi",
-      "C": "penolakan pemerintah daerah otonom untuk mengalokasikan anggaran belanja pegawai bagi guru honorer",
-      "D": "rendahnya minat lulusan sekolah menengah atas untuk melanjutkan pendidikan ke perguruan tinggi kejuruan",
-      "E": "penghapusan sistem ujian nasional sebagai standar kelulusan peserta didik di jenjang pendidikan dasar"
-    },
-    "jawaban": "A",
-    "pembahasan": "Krisis ekonomi 1998 sempat melonjakkan angka putus sekolah. Melalui realisasi 20% APBN pendidikan dan penyaluran dana BOS (2005), beban biaya operasional sekolah dan SPP siswa SD–SMP ditanggung negara sehingga akses pendidikan dasar dapat dinikmati seluruh lapisan masyarakat."
-  },
-  {
-    "id": 191,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Tindakan Sri Sultan Hamengku Buwono IX menyediakan Yogyakarta sebagai ibu kota perjuangan RI pada Januari 1946 serta memberikan dukungan dana operasional pemerintahan menunjukkan peran strategis kerajaan lokal dalam Revolusi Nasional, yaitu...",
-    "pilihan": {
-      "A": "upaya mempertahankan sistem pemerintahan monarki absolut di tengah pembentukan negara republik kesatuan",
-      "B": "integrasi sukarela kekuasaan tradisional ke dalam kedaulatan Republik Indonesia yang menyelamatkan kelangsungan pusat pemerintahan nasional",
-      "C": "penolakan terhadap pembentukan Komite Nasional Indonesia Daerah di seluruh wilayah Jawa Tengah dan Yogyakarta",
-      "D": "kesepakatan rahasia dengan pihak Sekutu agar wilayah Kesultanan Yogyakarta dijadikan zona netral bebas dari pertempuran",
-      "E": "pengambilalihan seluruh kewenangan kabinet oleh pemimpin daerah selama Presiden Sukarno berada dalam pengasingan"
-    },
-    "jawaban": "B",
-    "pembahasan": "Amanat 5 September 1945 yang menyatakan Kesultanan Yogyakarta adalah bagian dari RI serta dukungan wilayah, logistik, dan dana dari Sultan HB IX menjadi penopang utama bertahannya pusat pemerintahan RI saat Jakarta diduduki Sekutu dan NICA."
-  },
-  {
-    "id": 192,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Kegagalan upaya pengesahan Undang-Undang Perkawinan yang berpihak pada hak perempuan sepanjang dekade 1950-an hingga baru terwujud pada tahun 1974 mencerminkan...",
-    "pilihan": {
-      "A": "kurangnya perhatian organisasi-organisasi perempuan seperti Perwari dan Kowani terhadap isu hukum keluarga",
-      "B": "larangan dari Dewan Konstituante untuk membahas rancangan undang-undang sosial sebelum masalah dasar negara selesai",
-      "C": "kompleksitas tarik-menarik kepentingan ideologis, keagamaan, dan politik antara kelompok perempuan progresif dengan fraksi partai konservatif di parlemen",
-      "D": "penolakan Presiden Sukarno terhadap seluruh usulan yang diajukan oleh Komisi Nikah, Talak, dan Rujuk",
-      "E": "ketiadaan perwakilan perempuan dalam keanggotaan Dewan Perwakilan Rakyat hasil Pemilihan Umum tahun 1955"
-    },
-    "jawaban": "C",
-    "pembahasan": "Meskipun organisasi perempuan aktif mendesak melalui Komisi NTR sejak 1950-an, perdebatan tajam mengenai aturan poligami, batas usia nikah, dan hukum agama antarfraksi partai membuat RUU Perkawinan tertunda hingga akhirnya disahkan melalui kompromi politik pada UU No. 1 Tahun 1974."
-  },
-  {
-    "id": 193,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Jika menganalisis dampak jangka panjang dari kebijakan 'Oil Boom' tahun 1970-an terhadap struktur ekonomi Indonesia pada dekade 1980-an, pemerintah Orde Baru terpaksa melakukan reformasi kebijakan ekonomi melalui deregulasi ekspor nonmigas dan finansial karena...",
-    "pilihan": {
-      "A": "cadangan minyak bumi di seluruh wilayah Indonesia telah habis dieksploitasi pada akhir tahun 1982",
-      "B": "organisasi negara-negara pengekspor minyak (OPEC) mengeluarkan Indonesia dari keanggotaan tetapnya",
-      "C": "lembaga keuangan internasional melarang Indonesia menjual minyak mentah ke pasar Jepang dan Amerika Serikat",
-      "D": "anjloknya harga minyak dunia pada awal 1980-an menunjukkan bahaya ketergantungan APBN pada penerimaan migas sehingga perlu diversifikasi ekonomi",
-      "E": "seluruh kilang pengolahan minyak nasional mengalami kerusakan berat akibat aksi sabotase selama peristiwa Malari"
-    },
-    "jawaban": "D",
-    "pembahasan": "Setelah menikmati kelimpahan devisa migas pada 1973–1979, jatuhnya harga minyak dunia pada awal 1980-an memaksa pemerintah Orde Baru melakukan penyesuaian struktural dengan mendorong ekspor nonmigas (manufaktur/tekstil) serta deregulasi perbankan."
-  },
-  {
-    "id": 194,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara kasus pembunuhan aktivis buruh Marsinah pada tahun 1993 dengan lahirnya UU No. 13 Tahun 2003 tentang Ketenagakerjaan pada era Reformasi menunjukkan bahwa...",
-    "pilihan": {
-      "A": "seluruh perusahaan industri di Indonesia dilarang mempekerjakan tenaga kerja kontrak sejak diberlakukannya undang-undang tersebut",
-      "B": "pengadilan hak asasi manusia di era Reformasi telah membatalkan seluruh keputusan pengupahan yang dibuat pada masa Orde Baru",
-      "C": "serikat pekerja tunggal bentukan Orde Baru (SPSI) dibubarkan secara paksa oleh pemerintah dan digantikan oleh kementerian perburuhan",
-      "D": "negara menyerahkan sepenuhnya penyelesaian perselisihan hubungan industrial kepada lembaga arbitrase internasional",
-      "E": "tragedi pelanggaran HAM dan represi militer terhadap gerakan buruh masa Orde Baru menjadi momentum koreksi hukum untuk menjamin kebebasan berserikat dan perlindungan pekerja"
-    },
-    "jawaban": "E",
-    "pembahasan": "Tragedi Marsinah menjadi simbol penindasan hak buruh oleh pendekatan keamanan era Orde Baru. Di era Reformasi, negara meratifikasi konvensi ILO, menjamin kebebasan serikat buruh (UU No. 21/2000), dan mengesahkan UU Ketenagakerjaan No. 13/2003 serta SJSN/BPJS."
-  },
-  {
-    "id": 195,
-    "tingkat": "sulit",
-    "bab": "Bab 1: Perjuangan Mempertahankan Kemerdekaan",
-    "narasi": "",
-    "pertanyaan": "Peran wartawan dan surat kabar nasional pada masa awal kemerdekaan—seperti harian Asia Raya dan Merdeka—memiliki fungsi krusial dalam pembentukan opini publik dan legitimasi negara, yakni...",
-    "pilihan": {
-      "A": "menyebarluaskan teks Proklamasi, keputusan sidang PPKI, dan maklumat pemerintah ke berbagai lapisan masyarakat serta menandingi propaganda pers Belanda",
-      "B": "menggantikan fungsi Komite Nasional Indonesia Pusat dalam merumuskan undang-undang dasar sementara negara",
-      "C": "menjadi satu-satunya sumber pendanaan operasional bagi perjalanan delegasi diplomasi Indonesia menuju markas PBB",
-      "D": "mengatur jadwal pergerakan pasukan Tentara Keamanan Rakyat dalam melakukan pelucutan senjata tentara Jepang",
-      "E": "menerbitkan surat izin resmi bagi kapal-kapal dagang asing yang hendak berlabuh di pelabuhan Jawa dan Sumatra"
-    },
-    "jawaban": "A",
-    "pembahasan": "Pers nasional seperti Asia Raya (edisi 18 Agustus 1945) dan Berita Repoeblik Indonesia berperan vital menyebarluaskan kabar kemerdekaan, hasil sidang PPKI, serta maklumat pemerintah ke seluruh penjuru tanah air untuk membangun kesadaran bernegara."
-  },
-  {
-    "id": 196,
-    "tingkat": "sulit",
-    "bab": "Bab 2: Demokrasi Liberal hingga Demokrasi Terpimpin",
-    "narasi": "",
-    "pertanyaan": "Jika mencermati dampak Perang Dingin terhadap dinamika politik internal Indonesia antara tahun 1948 hingga 1965, terlihat adanya pergeseran sikap Amerika Serikat terhadap Indonesia yang didorong oleh kalkulasi strategis, yaitu...",
-    "pilihan": {
-      "A": "mendukung penuh kampanye Indonesia merebut Irian Barat sejak tahun 1950 tanpa mempertimbangkan kepentingan Kerajaan Belanda",
-      "B": "semula menekan Belanda demi RI setelah penumpasan PKI Madiun 1948, namun kemudian khawatir pada era Demokrasi Terpimpin ketika Sukarno mendekat ke poros komunis dan PKI",
-      "C": "memberikan bantuan pembangunan Stadion Utama Senayan untuk mengimbangi pengaruh ekonomi Uni Soviet di Asia Tenggara",
-      "D": "menjadikan Indonesia sebagai markas utama pakta pertahanan SEATO guna membendung revolusi komunis di Tiongkok",
-      "E": "menolak mengakui hasil Pemilihan Umum 1955 karena Partai Nasional Indonesia memperoleh suara lebih besar daripada Masyumi"
-    },
-    "jawaban": "B",
-    "pembahasan": "Dalam logika Perang Dingin (containment policy), AS mendukung RI pada 1948–1949 karena RI menumpas PKI di Madiun, namun pada akhir 1950-an hingga 1965 hubungan AS–Indonesia menegang seiring menguatnya pengaruh PKI dan poros Jakarta–Peking."
-  },
-  {
-    "id": 197,
-    "tingkat": "sulit",
-    "bab": "Bab 3: Indonesia Masa Orde Baru",
-    "narasi": "",
-    "pertanyaan": "Keterkaitan antara pidato Presiden Soeharto di Pekanbaru dan Cijantung pada tahun 1980 dengan lahirnya Petisi 50 menunjukkan titik krusial dalam perjalanan demokrasi era Orde Baru, yaitu...",
-    "pilihan": {
-      "A": "keberhasilan kelompok oposisi memaksa pemerintah membubarkan Golongan Karya sebelum Pemilu 1982",
-      "B": "kesepakatan antara ABRI dan partai-partai politik untuk menghapuskan asas tunggal Pancasila dari anggaran dasar organisasi",
-      "C": "penolakan para tokoh pendiri bangsa dan purnawirawan terhadap tafsir tunggal penguasa atas Pancasila yang digunakan untuk membungkam kritik politik",
-      "D": "dukungan terbuka dari tokoh-tokoh nasional terhadap rencana perpanjangan masa jabatan presiden tanpa melalui sidang MPR",
-      "E": "peralihan kendali pemerintahan sementara dari Presiden Soeharto kepada Wakil Presiden Sri Sultan Hamengku Buwono IX"
-    },
-    "jawaban": "C",
-    "pembahasan": "Pidato Soeharto tahun 1980 yang mengidentikkan kritik terhadap pemerintah sebagai sikap anti-Pancasila memicu protes 50 tokoh bangsa (Petisi 50) yang menilai Pancasila disalahgunakan untuk melanggengkan kekuasaan."
-  },
-  {
-    "id": 198,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Bencana gempa bumi, tsunami, dan likuefaksi yang melanda Kota Palu, Sigi, dan Donggala pada 28 September 2018 memberikan pembelajaran strategis dalam perencanaan tata ruang wilayah di era Reformasi, yaitu...",
-    "pilihan": {
-      "A": "penghapusan seluruh kawasan permukiman di sepanjang garis pantai Pulau Sulawesi tanpa penyediaan hunian pengganti",
-      "B": "pengalihan seluruh kewenangan izin mendirikan bangunan di daerah rawan gempa dari pemerintah daerah kepada kementerian pertahanan",
-      "C": "penghentian sementara seluruh pembangunan infrastruktur transportasi di wilayah Indonesia Timur hingga sepuluh tahun ke depan",
-      "D": "pentingnya pemetaan zona rawan bencana geologis (sesar aktif dan potensi likuefaksi) sebagai dasar wajib dalam penetapan rencana tata ruang wilayah dan konstruksi bangunan",
-      "E": "penyerahan pengelolaan dana rekonstruksi pascabencana sepenuhnya kepada perusahaan asuransi swasta internasional"
-    },
-    "jawaban": "D",
-    "pembahasan": "Fenomena likuefaksi di Petobo dan Balaroa saat gempa Palu 2018 menegaskan urgensi integrasi peta mikrozonasi bencana geologis ke dalam Rencana Tata Ruang Wilayah (RTRW) serta standar bangunan tahan gempa."
-  },
-  {
-    "id": 199,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Jika membandingkan sistem pemilihan anggota legislatif pada Pemilu 1955, pemilu masa Orde Baru (1971–1997), dan pemilu masa Reformasi (sejak 2004), perubahan paling mendasar pada era Reformasi yang memperkuat kedaulatan pemilih adalah...",
-    "pilihan": {
-      "A": "penghapusan sistem perwakilan berimbang dan penerapan sistem distrik tunggal di seluruh provinsi Indonesia",
-      "B": "pemberian jatah kursi khusus di Dewan Perwakilan Rakyat bagi perwakilan tentara dan kepolisian tanpa melalui pemungutan suara",
-      "C": "penetapan nomor urut calon legislatif oleh pimpinan pusat partai politik sebagai penentu mutlak perolehan kursi",
-      "D": "penyelenggaraan pemilihan umum yang kembali dikelola oleh panitia pemilihan di bawah kendali Menteri Dalam Negeri",
-      "E": "penerapan sistem proporsional terbuka serta penghapusan fraksi TNI/Polri di parlemen sehingga seluruh wakil rakyat dipilih langsung oleh pemilih"
-    },
-    "jawaban": "E",
-    "pembahasan": "Pada era Reformasi, pemilu diselenggarakan oleh komisi independen (KPU), fraksi TNI/Polri di DPR dihapuskan (sejak 2004), dan sistem proporsional daftar terbuka memberi hak kepada pemilih untuk mencoblos langsung nama calon anggota legislatif pilihannya."
-  },
-  {
-    "id": 200,
-    "tingkat": "sulit",
-    "bab": "Bab 4: Indonesia Masa Reformasi",
-    "narasi": "",
-    "pertanyaan": "Refleksi menyeluruh atas perjalanan sejarah Indonesia dari masa Revolusi Kemerdekaan (1945), Demokrasi Liberal dan Terpimpin (1950–1966), Orde Baru (1966–1998), hingga era Reformasi menunjukkan bahwa tantangan utama dalam merawat demokrasi dan persatuan bangsa adalah...",
-    "pilihan": {
-      "A": "menjaga keseimbangan antara stabilitas pembangunan ekonomi, pemerataan keadilan sosial pusat–daerah, supremasi hukum, dan kebebasan warga negara yang bertanggung jawab",
-      "B": "menyerahkan seluruh kendali pemerintahan kepada kekuatan militer setiap kali terjadi perlambatan pertumbuhan ekonomi global",
-      "C": "membatasi kebebasan pers dan partisipasi politik masyarakat agar program pembangunan infrastruktur dapat berjalan tanpa kritik",
-      "D": "mengembalikan sistem pemerintahan terpusat di ibu kota negara untuk menghindari perbedaan kebijakan antarprovinsi",
-      "E": "mengutamakan pertumbuhan ekonomi makro semata tanpa memperhatikan aspek perlindungan hak asasi manusia dan kelestarian lingkungan"
-    },
-    "jawaban": "A",
-    "pembahasan": "Lintasan sejarah Indonesia membuktikan bahwa stabilitas tanpa demokrasi dan keadilan memicu otoritarianisme (Orde Baru/Terpimpin), sedangkan kebebasan tanpa supremasi hukum dan pemerataan kesejahteraan memicu instabilitas (Liberal/ekses Reformasi). Keseimbangan keduanya adalah kunci ketahanan bangsa."
-  }
-]
+  "mataPelajaran": "Sejarah",
+  "jenjang": "SMA/MA Kelas XII",
+  "totalSoal": 200,
+  "distribusiTingkat": {
+    "mudah": 0,
+    "menengah": 140,
+    "sulit": 60
+  },
+  "soal": [
+    {
+      "id": 1,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "Peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945 di Jalan Pegangsaan Timur No. 56 Jakarta terjadi satu kali dalam lintasan ruang dan waktu sehingga tidak dapat diulang secara identik. Namun, ketika peristiwa tersebut direkonstruksi dalam berbagai karya historiografi seperti buku 'Sekitar Proklamasi' karya Mohammad Hatta maupun tulisan sejarawan akademik lainnya, pemilihan fakta, fokus analisis, serta gaya penceritaan dipengaruhi oleh sudut pandang penulisnya.",
+      "pertanyaan": "Berdasarkan bacaan tersebut, perbedaan mendasar antara kedudukan peristiwa Proklamasi 17 Agustus 1945 dengan buku 'Sekitar Proklamasi' karya Mohammad Hatta dalam kajian ilmu sejarah terletak pada dimensi...",
+      "pilihan": {
+        "A": "sejarah sebagai sumber primer lisan dengan sejarah sebagai artefak benda peninggalan masa revolusi",
+        "B": "sejarah sebagai ilmu yang memiliki metode penelitian empiris dengan sejarah sebagai seni yang mengutamakan imajinasi",
+        "C": "sejarah dalam ruang lingkup lokal dengan sejarah dalam ruang lingkup nasional yang bersifat sinkronis",
+        "D": "sejarah yang mengalami pengulangan pola dengan sejarah yang mengalami kesinambungan kelembagaan",
+        "E": "sejarah sebagai peristiwa yang bersifat objektif dan unik dengan sejarah sebagai kisah yang bersifat subjektif"
+      },
+      "jawaban": "E",
+      "pembahasan": "Peristiwa Proklamasi 17 Agustus 1945 adalah sejarah sebagai peristiwa (histoire-réalité) yang terjadi sekali (einmalig) dan objektif, sedangkan karya tulis tentangnya merupakan sejarah sebagai kisah (histoire-récit) yang dipengaruhi latar belakang serta sudut pandang penulis."
+    },
+    {
+      "id": 2,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "Dalam pembaruan historiografi Indonesia modern, sejarawan Sartono Kartodirdjo menegaskan bahwa kajian sejarah tidak boleh berhenti pada narasi kronologis tokoh-tokoh besar (history from above), melainkan perlu meminjam konsep-konsep ilmu sosial seperti sosiologi, antropologi, dan ekonomi untuk membedah struktur sosial, mentalitas, serta kausalitas berlapis di balik suatu peristiwa.",
+      "pertanyaan": "Gagasan pembaruan historiografi yang dikemukakan Sartono Kartodirdjo pada narasi tersebut menunjukkan peran sejarah sebagai ilmu yang menerapkan pendekatan...",
+      "pilihan": {
+        "A": "naratif sastra dengan menonjolkan keindahan gaya bahasa di atas verifikasi bukti empiris lapangan",
+        "B": "multidimensional dengan memadukan ilmu bantu sosial untuk menjelaskan gejala sejarah secara menyeluruh",
+        "C": "antiquarian dengan mengutamakan pengumpulan benda-benda kuno tanpa perlu analisis kausalitas",
+        "D": "heuristik tunggal dengan hanya mengandalkan arsip resmi pemerintah kolonial sebagai sumber mutlak",
+        "E": "kronologis murni dengan membatasi kajian hanya pada urutan tahun terjadinya peristiwa politik besar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Sartono Kartodirdjo mempelopori pendekatan multidimensional dalam ilmu sejarah, yakni penggunaan konsep dan teori ilmu-ilmu sosial (sosiologi, antropologi, ekonomi) agar analisis sejarah melampaui sekadar kronologi peristiwa politik."
+    },
+    {
+      "id": 3,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "Perkembangan arsitektur masjid kuno di Jawa pada abad ke-15 hingga ke-16 seperti Masjid Agung Demak dan Menara Kudus memperlihatkan atap tumpang bersusun dan struktur bata berundak yang mewarisi tradisi bangunan suci masa Hindu-Buddha sekaligus punden berundak praaksara, meskipun fungsi utamanya telah bertransformasi menjadi pusat ibadah dan dakwah Islam.",
+      "pertanyaan": "Fenomena arsitektur masjid kuno pada bacaan tersebut mencerminkan keterkaitan dua konsep perubahan waktu dalam sejarah, yaitu...",
+      "pilihan": {
+        "A": "perubahan revolusioner struktur pemerintahan dan pengulangan sistem kasta masyarakat",
+        "B": "kesinambungan tradisi budaya lokal dan perubahan fungsi sosial-religius masyarakat",
+        "C": "kemunduran teknologi bangunan tradisional dan penghapusan total unsur budaya pra-Islam",
+        "D": "perkembangan perdagangan maritim antarpulau dan terputusnya memori kolektif masyarakat",
+        "E": "pengulangan peristiwa politik masa lampau dan stagnasi kebudayaan masyarakat pesisir"
+      },
+      "jawaban": "B",
+      "pembahasan": "Atap tumpang dan struktur berundak memperlihatkan kesinambungan bentuk arsitektur pra-Islam, sementara peralihan fungsinya menjadi tempat ibadah Islam menunjukkan terjadinya perubahan sosial-budaya di masyarakat."
+    },
+    {
+      "id": 4,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Sejarawan Roeslan Abdulgani mengibaratkan ilmu sejarah sebagai penglihatan tiga dimensi yang meliputi masa lampau, masa kini, dan masa depan. Makna filosofis dari konsep waktu tersebut bagi kehidupan berbangsa adalah...",
+      "pilihan": {
+        "A": "waktu dalam sejarah berjalan melingkar sehingga setiap generasi pasti mengalami tragedi yang persis sama",
+        "B": "peristiwa masa depan dapat diramalkan secara pasti apabila seluruh catatan masa lalu disusun ulang secara kronologis",
+        "C": "masyarakat modern harus mengulang kembali seluruh tatanan kehidupan masa lampau demi menjaga kemurnian jati diri",
+        "D": "kajian sejarah hanya bermanfaat bagi kalangan akademisi untuk melestarikan arsip-arsip kenegaraan yang sudah usang",
+        "E": "pengalaman masa lalu menjadi pijakan kritis untuk memahami realitas hari ini dan merancang arah kebijakan masa depan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep waktu dalam sejarah bersifat berkesinambungan: pemahaman atas masa lampau membantu masyarakat menafsirkan kondisi masa kini secara bijak dan menentukan langkah antisipatif untuk masa depan."
+    },
+    {
+      "id": 5,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam memahami suatu peristiwa sejarah secara utuh, unsur manusia, ruang, dan waktu memiliki kedudukan yang saling mengikat karena...",
+      "pilihan": {
+        "A": "unsur ruang dan waktu hanya berfungsi sebagai pelengkap estetika dalam penulisan karya biografi tokoh-tokoh nasional",
+        "B": "waktu menjadi satu-satunya penentu kebenaran fakta sejarah meskipun pelaku dan lokasi peristiwanya tidak dapat dibuktikan",
+        "C": "manusia berperan sebagai subjek sekaligus objek peristiwa yang bergerak dalam batas lokasi geografis dan kurun waktu tertentu",
+        "D": "manusia dapat mengubah hukum alam di suatu ruang wilayah sehingga batasan periodisasi waktu tidak lagi diperlukan",
+        "E": "ruang geografis menentukan seluruh keputusan politik manusia tanpa dipengaruhi perkembangan teknologi maupun zaman"
+      },
+      "jawaban": "C",
+      "pembahasan": "Tiga unsur pokok sejarah adalah manusia (pelaku/penggerak), ruang (tempat terjadinya peristiwa), dan waktu (kapan peristiwa berlangsung dan berkembang). Ketiganya tidak dapat dipisahkan dalam rekonstruksi sejarah."
+    },
+    {
+      "id": 6,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Sejarah dikategorikan sebagai seni dalam tahap penulisan (historiografi) karena seorang sejarawan dituntut memiliki kemampuan...",
+      "pilihan": {
+        "A": "penyusunan dialog imajiner antar-tokoh tanpa perlu melakukan kritik ekstern maupun intern terhadap arsip",
+        "B": "penghapusan analisis sebab-akibat yang rumit supaya karya sejarah mudah dibaca layaknya novel populer",
+        "C": "pengabaian terhadap sumber tertulis apabila sumber lisan lebih selaras dengan selera estetika penulisnya",
+        "D": "intuisi, imajinasi historis yang terkendali oleh fakta, emosi yang empatik, serta gaya bahasa yang komunikatif",
+        "E": "rekayasa alur cerita fiktif agar kisah tokoh-tokoh masa lalu terasa dramatis dan menarik minat pembaca"
+      },
+      "jawaban": "D",
+      "pembahasan": "Menurut Wilhelm Dilthey dan George Macaulay Trevelyan, sejarah sebagai seni menuntut intuisi, imajinasi berbasis fakta, emosi/empati historis, dan gaya bahasa yang hidup tanpa mengorbankan objektivitas metode ilmiah."
+    },
+    {
+      "id": 7,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Penggunaan konsep diakronis sangat penting dalam menyusun kronologi Revolusi Kemerdekaan Indonesia tahun 1945–1949 karena cara berpikir ini menekankan pada...",
+      "pilihan": {
+        "A": "penilaian moral terhadap tindakan para tokoh politik berdasarkan standar hukum internasional masa kini",
+        "B": "perbandingan sistem pemerintahan antarnegara di kawasan Asia Tenggara dalam satu dekade yang sama",
+        "C": "penelusuran proses perkembangan peristiwa secara memanjang dalam dimensi waktu dari satu tahap ke tahap berikutnya",
+        "D": "pengelompokan artefak peninggalan perang berdasarkan bahan pembuatannya tanpa memperhatikan urutan tahun",
+        "E": "pembedahan struktur sosial-ekonomi masyarakat pada satu titik waktu tertentu secara mendalam dan melebar"
+      },
+      "jawaban": "C",
+      "pembahasan": "Berpikir diakronis (dia = melampaui, chronos = waktu) memanjang dalam waktu tetapi menyempit dalam ruang, sehingga sangat efektif untuk melacak urutan kronologis dan proses perubahan peristiwa dari waktu ke waktu."
+    },
+    {
+      "id": 8,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Apabila seorang peneliti sejarah mengkaji struktur pelapisan sosial, pola distribusi pangan, dan dinamika pasar di Kota Yogyakarta khusus pada tahun 1948, pendekatan berpikir yang paling dominan digunakan adalah...",
+      "pilihan": {
+        "A": "sinkronis karena menganalisis berbagai aspek kehidupan masyarakat secara melebar dalam ruang pada waktu yang terbatas",
+        "B": "teleologis karena memandang seluruh peristiwa tahun 1948 sebagai takdir mutlak yang tidak dapat diubah",
+        "C": "anakronis karena menerapkan ukuran nilai ekonomi modern pada situasi masyarakat masa perang kemerdekaan",
+        "D": "diakronis karena menelusuri asal-usul berdirinya Kesultanan Yogyakarta sejak Perjanjian Giyanti tahun 1755",
+        "E": "genealogis karena memfokuskan penelitian semata-mata pada silsilah keluarga bangsawan keraton"
+      },
+      "jawaban": "A",
+      "pembahasan": "Berpikir sinkronis (syn = dengan, chronos = waktu) meluas dalam ruang tetapi terbatas dalam waktu, lazim dipakai dalam ilmu-ilmu sosial untuk membedah struktur dan fungsi berbagai aspek masyarakat pada satu kurun waktu tertentu."
+    },
+    {
+      "id": 9,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Kenaikan harga kebutuhan pokok yang memicu gelombang demonstrasi mahasiswa pada tahun 1966 dan kembali terjadi dalam krisis moneter tahun 1998 sering dijadikan contoh konsep pengulangan dalam sejarah. Makna yang tepat dari konsep pengulangan tersebut adalah...",
+      "pilihan": {
+        "A": "pelaku, lokasi, serta tuntutan politik tahun 1966 terulang secara identik tanpa ada perbedaan konteks pada tahun 1998",
+        "B": "sejarah bersifat deterministik sehingga setiap tiga puluh tahun sekali suatu negara pasti mengalami pergantian rezim",
+        "C": "peristiwa sejarah tidak memiliki unsur kebaruan karena seluruh tindakan manusia telah ditentukan oleh siklus alam",
+        "D": "generasi tahun 1998 sengaja meniru seluruh strategi aksi tahun 1966 tanpa mempertimbangkan situasi ekonomi global",
+        "E": "pola gejala krisis sosial-politik yang serupa muncul kembali pada zaman berbeda, bukan peristiwa yang berulang secara persis"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dalam ilmu sejarah, yang berulang bukanlah peristiwanya (karena peristiwa bersifat einmalig/unik), melainkan pola atau fenomena sosial-politiknya (seperti krisis ekonomi yang memicu gerakan protes mahasiswa)."
+    },
+    {
+      "id": 10,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Perubahan bentuk alat komunikasi masyarakat Indonesia dari telegram dan surat pos pada pertengahan abad ke-20 menjadi telepon genggam pintar berbasis internet pada awal abad ke-21 merupakan contoh konsep...",
+      "pilihan": {
+        "A": "regresi karena kemajuan perangkat digital justru menghilangkan kemampuan masyarakat dalam berbahasa tulis",
+        "B": "perkembangan karena terjadi transformasi teknologi dari bentuk sederhana menuju bentuk yang lebih kompleks",
+        "C": "kesinambungan karena seluruh perangkat komunikasi lama tetap dipertahankan sebagai sarana utama birokrasi",
+        "D": "stagnasi karena fungsi dasar penyampaian informasi antarindividu tidak mengalami peningkatan kualitas layanan",
+        "E": "pengulangan karena masyarakat modern kembali menggunakan sistem penyampaian pesan jarak jauh seperti masa kerajaan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep perkembangan dalam sejarah merujuk pada keadaan di mana masyarakat bergerak berturut-turut dari satu bentuk ke bentuk lain yang lebih kompleks akibat inovasi ilmu pengetahuan dan teknologi."
+    },
+    {
+      "id": 11,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam tahap kritik sumber (verifikasi) pada metode penelitian sejarah, seorang peneliti membandingkan isi surat kabar terbitan tahun 1945 dengan catatan harian pelaku sejarah untuk menguji kejujuran dan konsistensi informasi di dalamnya. Langkah tersebut dinamakan...",
+      "pilihan": {
+        "A": "heuristik karena mengumpulkan berbagai jejak peninggalan tertulis dari berbagai lembaga arsip",
+        "B": "historiografi karena merangkai fakta-fakta teruji menjadi sebuah kisah sejarah yang sistematis",
+        "C": "kritik ekstern karena memeriksa keaslian jenis kertas, tinta, serta cap stempel dokumen",
+        "D": "interpretasi karena menafsirkan makna tersembunyi di balik simbol-simbol bahasa yang digunakan",
+        "E": "kritik intern karena menilai kredibilitas dan kesahihan substansi isi sumber sejarah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kritik intern berfokus pada pengujian kredibilitas atau keandalan isi informasi di dalam sumber (dengan membandingkan antar-sumber), sedangkan kritik ekstern menguji keaslian fisik luar sumber."
+    },
+    {
+      "id": 12,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Ciri utama yang membedakan sejarah sebagai ilmu dari karya sastra bertema sejarah (novel sejarah) adalah...",
+      "pilihan": {
+        "A": "ilmu sejarah tidak memerlukan penafsiran penulis sehingga seluruh buku sejarah memiliki kesimpulan yang seragam",
+        "B": "novel sejarah selalu ditulis berdasarkan dokumen resmi negara sedangkan ilmu sejarah berasal dari cerita rakyat",
+        "C": "sejarah bersifat empiris, memiliki objek kajian aktivitas manusia masa lalu, serta terikat pada metode verifikasi fakta",
+        "D": "novel sejarah memiliki generalisasi hukum yang bersifat universal layaknya rumus-rumus dalam ilmu fisika",
+        "E": "sejarah bebas menggunakan tokoh rekaan untuk memperkuat pesan moral yang ingin disampaikan kepada generasi muda"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sejarah sebagai ilmu memiliki ciri empiris (berdasarkan pengalaman/bukti nyata), memiliki objek, memiliki teori, memiliki metode penelitian ilmiah (heuristik, kritik, interpretasi, historiografi), serta generalisasi terbatas."
+    },
+    {
+      "id": 13,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Pembagian periodisasi sejarah Indonesia menjadi Masa Praaksara, Masa Hindu-Buddha, Masa Islam, Masa Kolonial, dan Masa Kemerdekaan disusun oleh para sejarawan dengan tujuan utama untuk...",
+      "pilihan": {
+        "A": "membatasi ruang lingkup penelitian sejarah agar tidak bersinggungan dengan kajian arkeologi dan antropologi",
+        "B": "menunjukkan bahwa kebudayaan pada periode sebelumnya selalu musnah ketika periode baru dimulai",
+        "C": "mempermudah pemahaman dan analisis terhadap ciri khas perubahan sosial-budaya pada setiap babakan waktu",
+        "D": "memisahkan secara kaku hubungan sebab-akibat antarperistiwa sehingga setiap zaman berdiri sendiri",
+        "E": "menyeragamkan seluruh sejarah lokal di berbagai daerah Nusantara agar mengikuti alur sejarah Pulau Jawa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Periodisasi adalah pembabakan waktu dalam sejarah berdasarkan kriteria tertentu (politik, sosial, budaya) guna menyederhanakan dan mempermudah pemahaman atas dinamika perubahan tiap zaman."
+    },
+    {
+      "id": 14,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Ketika seorang peneliti melakukan kritik ekstern terhadap naskah kuno berbahan kertas Eropa bertahun 1825, aspek utama yang harus diperiksa terlebih dahulu adalah...",
+      "pilihan": {
+        "A": "relevansi pesan moral naskah tersebut terhadap pembangunan karakter generasi muda pada masa kini",
+        "B": "keaslian fisik naskah seperti tanda air kertas (watermark), jenis tinta, gaya tulisan, dan usia materialnya",
+        "C": "latar belakang ideologi penulis naskah serta keberpihakannya dalam konflik antara keraton dan pemerintah kolonial",
+        "D": "motivasi psikologis penyalin naskah ketika menceritakan kekalahan pasukan di medan pertempuran",
+        "E": "kesesuaian angka kerugian perang yang tercatat di dalam naskah dengan laporan keuangan resmi di Belanda"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kritik ekstern bertujuan membuktikan autentisitas (keaslian fisik) sumber sejarah melalui pemeriksaan material kertas, tinta, stempel, jenis aksara, dan penanggalan fisiknya."
+    },
+    {
+      "id": 15,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Pernyataan bahwa 'sejarah itu objektif sebagai peristiwa, tetapi subjektif sebagai kisah' memiliki implikasi metodologis bagi pembaca karya sejarah, yaitu...",
+      "pilihan": {
+        "A": "pembaca sebaiknya menolak seluruh buku sejarah karena tidak ada satu pun tulisan yang memuat kebenaran fakta",
+        "B": "kajian sejarah lisan dari pelaku peristiwa tidak memiliki nilai ilmiah karena selalu dipengaruhi daya ingat individu",
+        "C": "pembaca perlu membandingkan berbagai sumber dan perspektif historiografi agar memperoleh pemahaman yang berimbang",
+        "D": "hanya buku sejarah yang diterbitkan oleh lembaga resmi pemerintah yang boleh dianggap bebas dari unsur subjektivitas",
+        "E": "sejarawan tidak diperbolehkan melakukan interpretasi fakta agar tulisannya tetap netral seperti laporan statistik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Karena sejarah sebagai kisah melibatkan proses seleksi dan interpretasi sejarawan, membandingkan berbagai perspektif historiografi (multi-perspektif) membantu pembaca mendekati objektivitas peristiwa."
+    },
+    {
+      "id": 16,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Sejarah memiliki kegunaan instruktif dan edukatif bagi peserta didik. Wujud nyata dari kegunaan edukatif mempelajari sejarah perjuangan bangsa adalah...",
+      "pilihan": {
+        "A": "terbentuknya keyakinan bahwa konflik sosial di masyarakat hanya dapat diselesaikan melalui kekuatan bersenjata",
+        "B": "munculnya sikap etnosentrisme yang menganggap kebudayaan daerah sendiri jauh lebih unggul daripada daerah lain",
+        "C": "kemampuan menghafal seluruh tanggal lahir tokoh dan tahun perjanjian internasional tanpa memahami konteksnya",
+        "D": "keterampilan teknis dalam merestorasi bangunan cagar budaya dan mengelola laboratorium arkeologi nasional",
+        "E": "tumbuhnya kesadaran kritis, empati sosial, serta kebijaksanaan dalam menyikapi persoalan kebangsaan masa kini"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kegunaan edukatif sejarah (historia magistra vitae) terletak pada pembentukan kearifan, kesadaran historis, dan kemampuan mengambil pelajaran moral-sosial dari pengalaman masa lalu."
+    },
+    {
+      "id": 17,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam hierarki sumber sejarah berdasarkan sifatnya, rekaman pidato asli Presiden Sukarno pada 17 Agustus 1945 dan teks proklamasi tulisan tangan yang disimpan di Arsip Nasional termasuk sumber primer karena...",
+      "pilihan": {
+        "A": "telah diterjemahkan ke dalam berbagai bahasa asing sehingga dapat diakses oleh peneliti di seluruh dunia",
+        "B": "memuat ringkasan berbagai pendapat para pengamat politik luar negeri mengenai situasi kemerdekaan Indonesia",
+        "C": "telah melalui proses analisis, penyuntingan bahasa, dan penafsiran oleh para sejarawan beberapa dekade kemudian",
+        "D": "disusun dalam bentuk buku teks pelajaran sekolah untuk memudahkan pemahaman generasi penerus bangsa",
+        "E": "dihasilkan langsung pada saat peristiwa berlangsung oleh pelaku atau saksi mata yang terlibat secara langsung"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sumber primer adalah kesaksian langsung dari seorang saksi dengan mata kepala sendiri atau alat mekanis/dokumen yang hadir pada peristiwa itu terjadi (sezaman dengan peristiwa)."
+    },
+    {
+      "id": 18,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Konsep perubahan cepat (revolusi) dan perubahan lambat (evolusi) dalam sejarah dapat diamati melalui perbandingan peristiwa berikut, yaitu...",
+      "pilihan": {
+        "A": "pembangunan Jalan Raya Pos oleh Daendels dibandingkan dengan pemberlakuan Undang-Undang Agraria pada tahun 1870",
+        "B": "pergantian Kabinet Natsir ke Kabinet Sukiman dibandingkan dengan pelaksanaan Pemilihan Umum pertama pada tahun 1955",
+        "C": "Proklamasi Kemerdekaan Indonesia 1945 yang mengubah status negara secara mendadak dibandingkan peralihan pola hidup berburu ke bercocok tanam",
+        "D": "peralihan sistem pemerintahan Orde Lama ke Orde Baru dibandingkan dengan terbitnya Dekrit Presiden pada tanggal 5 Juli 1959",
+        "E": "berakhirnya masa pendudukan Jepang di Indonesia dibandingkan dengan penyerahan kedaulatan melalui Konferensi Meja Bundar"
+      },
+      "jawaban": "C",
+      "pembahasan": "Proklamasi Kemerdekaan merupakan perubahan politik yang berlangsung cepat dan mendasar (revolusi), sedangkan peralihan budaya berburu-meramu menuju bercocok tanam berlangsung bertahap selama ribuan tahun (evolusi)."
+    },
+    {
+      "id": 19,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Generalisasi dalam ilmu sejarah berbeda dari generalisasi dalam ilmu alam (nomotetis) karena ilmu sejarah bersifat idiografis, artinya...",
+      "pilihan": {
+        "A": "menghasilkan rumus kausalitas universal yang berlaku sama pada setiap masyarakat di seluruh belahan dunia",
+        "B": "berusaha melukiskan dan menjelaskan peristiwa tertentu yang unik dalam ruang dan waktu tertentu tanpa merumuskan hukum mutlak",
+        "C": "membatasi kajian hanya pada riwayat hidup individu tertentu tanpa mengaitkannya dengan kondisi masyarakat luas",
+        "D": "menganggap bahwa setiap peristiwa sejarah terjadi secara kebetulan tanpa memiliki faktor penyebab yang rasional",
+        "E": "menolak penggunaan data kuantitatif seperti statistik perdagangan dan demografi dalam menganalisis masa lalu"
+      },
+      "jawaban": "B",
+      "pembahasan": "Ilmu sejarah bersifat idiografis (menggambarkan hal-hal yang khas/unik dalam ruang dan waktu tertentu), sehingga generalisasinya bersifat terbatas dan kontekstual, bukan hukum universal mutlak."
+    },
+    {
+      "id": 20,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Seorang mahasiswa sejarah menemukan dua buku biografi tentang tokoh yang sama dengan penilaian yang bertolak belakang. Sikap ilmiah yang tepat dalam tahap interpretasi adalah...",
+      "pilihan": {
+        "A": "menghilangkan bagian peristiwa yang kontroversial supaya alur cerita biografi tampak harmonis dan tanpa cela",
+        "B": "menggunakan pandangan pribadi sebagai tolok ukur tunggal untuk menyalahkan salah satu penulis biografi",
+        "C": "melakukan sintesis fakta secara objektif dengan menelusuri sumber-sumber primer yang mendasari kedua penafsiran tersebut",
+        "D": "memilih buku yang paling populer di masyarakat agar tulisan yang dihasilkan mendapat dukungan luas dari pembaca",
+        "E": "menggabungkan seluruh pendapat kedua penulis tersebut secara mentah tanpa memeriksa keabsahan datanya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dalam tahap interpretasi (analisis dan sintesis), sejarawan harus merujuk kembali pada fakta-fakta terverifikasi dari sumber primer dan menghindari bias subjektif yang berlebihan."
+    },
+    {
+      "id": 21,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Tradisi pemilihan kepala desa melalui musyawarah mufakat yang tetap bertahan sejak masa kerajaan kuno, masa kolonial, hingga era reformasi merupakan contoh konkret dari konsep...",
+      "pilihan": {
+        "A": "anakronisme budaya karena memaksakan tata cara tradisional ke dalam sistem hukum modern",
+        "B": "perubahan struktural yang menghapuskan seluruh nilai gotong royong dalam masyarakat pedesaan",
+        "C": "perkembangan teknologi administrasi yang menggantikan peran tokoh adat dalam pengambilan keputusan",
+        "D": "pengulangan konflik kekuasaan yang menghambat modernisasi pemerintahan di tingkat lokal",
+        "E": "kesinambungan kelembagaan sosial yang beradaptasi dengan perubahan sistem politik nasional"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kesinambungan terjadi ketika suatu lembaga, kebiasaan, atau pola budaya lama tetap diadopsi dan diteruskan lintas periode meskipun sistem politik di tingkat atas berganti."
+    },
+    {
+      "id": 22,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Ketika seorang guru mengajak siswa mengunjungi Museum Benteng Vredeburg untuk mengamati diorama perjuangan mempertahankan kemerdekaan, kegiatan tersebut sekaligus menunjukkan kegunaan sejarah dari segi...",
+      "pilihan": {
+        "A": "dogmatis dan doktriner karena mewajibkan pengunjung menerima satu versi tafsir tunggal tanpa diskusi",
+        "B": "prediktif dan spekulatif karena memungkinkan pengunjung meramalkan situasi keamanan negara di masa depan",
+        "C": "ekonomis dan komersial karena melatih siswa menghitung nilai jual benda-benda antik peninggalan perang",
+        "D": "rekreatif dan inspiratif karena menghadirkan pengalaman estetis sekaligus membangkitkan semangat keteladanan",
+        "E": "administratif dan yuridis karena memberikan legitimasi hukum atas batas-batas wilayah negara"
+      },
+      "jawaban": "D",
+      "pembahasan": "Selain edukatif dan instruktif, sejarah memiliki guna rekreatif (memberikan kesenangan estetis mengunjungi situs/museum) dan inspiratif (menggugah semangat juang dan keteladanan)."
+    },
+    {
+      "id": 23,
+      "tingkat": "menengah",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam ilmu sejarah, istilah 'anakronisme' merupakan kesalahan fatal yang harus dihindari dalam penulisan historiografi karena merujuk pada...",
+      "pilihan": {
+        "A": "pemanfaatan disiplin ilmu arkeologi dan filologi untuk membaca prasasti berbahasa Jawa Kuno",
+        "B": "penyusunan urutan peristiwa secara terbalik dari masa kini menuju masa lampau dalam kajian sejarah tematis",
+        "C": "penulisan sejarah lokal yang memusatkan perhatian pada dinamika masyarakat pesisir di luar Pulau Jawa",
+        "D": "penempatan suatu peristiwa, tokoh, objek, atau gagasan pada kurun waktu yang tidak sesuai dengan kenyataan sejarahnya",
+        "E": "penggunaan sumber lisan dari saksi sejarah yang berusia lanjut untuk melengkapi kekurangan arsip tertulis"
+      },
+      "jawaban": "D",
+      "pembahasan": "Anakronisme adalah ketidaksesuaian kronologis, misalnya menggambarkan tokoh abad ke-15 menggunakan istilah atau teknologi yang baru muncul pada abad ke-20."
+    },
+    {
+      "id": 24,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "Dalam pembaruan historiografi Indonesia modern, sejarawan Sartono Kartodirdjo menegaskan bahwa kajian sejarah tidak boleh berhenti pada narasi kronologis tokoh-tokoh besar (history from above), melainkan perlu meminjam konsep-konsep ilmu sosial seperti sosiologi, antropologi, dan ekonomi untuk membedah struktur sosial, mentalitas, serta kausalitas berlapis di balik suatu peristiwa.",
+      "pertanyaan": "Perubahan paradigma penulisan sejarah Indonesia dari pendekatan kolonialsentris dan istanasentris menuju Indonesiasentris pada dekade 1950–1960-an memiliki konsekuensi epistemologis yang mendalam, yaitu...",
+      "pilihan": {
+        "A": "menempatkan rakyat dan aktor lokal sebagai subjek aktif pembentuk sejarah dengan memanfaatkan metode interdisipliner ilmu sosial",
+        "B": "mengganti seluruh istilah bahasa Belanda dalam arsip lama dengan istilah bahasa daerah tanpa melakukan verifikasi fakta",
+        "C": "menghilangkan analisis struktur ekonomi global agar sejarah Indonesia terlihat berdiri terpisah dari dinamika dunia",
+        "D": "menolak seluruh bukti dokumenter yang ditulis oleh pegawai Hindia Belanda karena dianggap tidak memiliki nilai historis",
+        "E": "memusatkan penulisan sejarah nasional semata-mata pada kisah kepahlawanan tokoh-tokoh militer di ibu kota negara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Historiografi Indonesiasentris yang digagas dalam Seminar Sejarah Nasional I (1957) dan dikembangkan Sartono Kartodirdjo menempatkan masyarakat Indonesia sebagai pelaku utama sejarah serta menggunakan ilmu bantu sosial untuk mengungkap dinamika dari dalam (history from within)."
+    },
+    {
+      "id": 25,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam perdebatan filsafat sejarah mengenai hubungan antara struktur dan agensi (peran individu), seorang sejarawan yang meneliti jatuhnya suatu rezim otoriter tidak cukup hanya menyoroti pidato pemimpin oposisi. Analisis yang lebih komprehensif menuntut perpaduan antara...",
+      "pilihan": {
+        "A": "kajian sinkronis atas krisis struktur ekonomi-politik yang mematangkan situasi dan kajian diakronis atas momentum tindakan aktor",
+        "B": "penggunaan kritik ekstern terhadap naskah pidato dan penolakan terhadap data statistik inflasi maupun pengangguran",
+        "C": "penghapusan peran individu dalam sejarah dan penekanan tunggal pada faktor perubahan iklim geografis jangka panjang",
+        "D": "pengumpulan biografi seluruh pejabat pemerintahan dan pengabaian terhadap kondisi sosial ekonomi masyarakat bawah",
+        "E": "penerapan hukum pengulangan siklus peradaban tanpa mempertimbangkan kekhasan konteks lokal dan zaman"
+      },
+      "jawaban": "A",
+      "pembahasan": "Peristiwa besar lahir dari interaksi antara kondisi struktural (yang dianalisis secara sinkronis) dan tindakan/keputusan aktor manusia dalam lintasan waktu (diakronis)."
+    },
+    {
+      "id": 26,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Sejarah lisan (oral history) semakin diakui sebagai metode penting dalam historiografi kontemporer Indonesia terutama untuk menulis sejarah kelompok marjinal, namun metode ini menuntut kehati-hatian ekstra dalam tahap kritik sumber karena...",
+      "pilihan": {
+        "A": "keterangan saksi mata yang disampaikan secara lisan tidak pernah dapat diverifikasi menggunakan arsip tertulis maupun foto",
+        "B": "wawancara dengan pelaku sejarah cenderung menghasilkan data kuantitatif yang terlalu kaku untuk dinarasikan",
+        "C": "ingatan narasumber rentan mengalami seleksi psikologis, bias pengalaman masa kini, serta distorsi jarak waktu dengan peristiwa",
+        "D": "sejarah lisan hanya berlaku untuk peristiwa yang terjadi sebelum dikenalnya sistem aksara di suatu wilayah kebudayaan",
+        "E": "sumber lisan otomatis gugur validitasnya apabila narasumber memiliki keterlibatan emosional dengan peristiwa tersebut"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dalam sejarah lisan, memori manusia bersifat rekonstruktif dan dapat dipengaruhi kondisi psikologis maupun situasi sosial saat wawancara dilakukan, sehingga wajib dikoroborasi (uji silang) dengan sumber lain."
+    },
+    {
+      "id": 27,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Konsep 'longue durée' (jangka panjang) yang diperkenalkan Mazhab Annales dalam ilmu sejarah mengkritik historiografi peristiwa (histoire événementielle) karena kajian yang terlalu berfokus pada peristiwa politik jangka pendek cenderung...",
+      "pilihan": {
+        "A": "menempatkan faktor geografis sebagai penentu mutlak yang meniadakan kebebasan bertindak manusia",
+        "B": "mengabaikan struktur mendalam seperti perubahan demografi, iklim, mentalitas kolektif, dan pola ekonomi yang bergerak lambat",
+        "C": "mengutamakan kajian sejarah kebudayaan masyarakat pedesaan dibandingkan dinamika diplomasi antarnegara",
+        "D": "menghasilkan generalisasi yang terlalu luas sehingga mengaburkan urutan tanggal terjadinya pertempuran dan perjanjian",
+        "E": "terlalu bergantung pada bukti-bukti arkeologis daripada memanfaatkan arsip surat kabar harian yang terbit sejaman"
+      },
+      "jawaban": "B",
+      "pembahasan": "Fernand Braudel dan Mazhab Annales menekankan struktur jangka panjang (geografi, ekonomi, demografi, mentalitas) sebagai fondasi yang membatasi sekaligus memungkinkan terjadinya peristiwa politik jangka pendek."
+    },
+    {
+      "id": 28,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Mengapa dua sejarawan yang meneliti kumpulan arsip primer yang identik mengenai Peristiwa Rengasdengklok dapat menghasilkan dua narasi historiografi yang berbeda penekanannya?",
+      "pilihan": {
+        "A": "Perbedaan tahun penerbitan buku secara otomatis mengubah status fakta keras (hard facts) menjadi opini fiktif",
+        "B": "Tahap heuristik dalam ilmu sejarah membolehkan penulis menambah atau mengurangi fakta demi menjaga keharmonisan narasi",
+        "C": "Proses interpretasi dipengaruhi oleh kerangka teoretis, pertanyaan penelitian, latar belakang kultural, serta sudut pandang tiap sejarawan",
+        "D": "Ilmu sejarah tidak mengenal standar verifikasi sumber sehingga kebenaran sebuah karya hanya ditentukan oleh gaya bahasanya",
+        "E": "Arsip primer pada masa revolusi tidak memiliki kepastian tanggal sehingga setiap peneliti bebas menentukan kronologinya sendiri"
+      },
+      "jawaban": "C",
+      "pembahasan": "Fakta sejarah tidak berbicara sendiri; sejarawan melakukan seleksi dan interpretasi berdasarkan kerangka konseptual, sudut pandang, serta pertanyaan penelitian yang diajukan."
+    },
+    {
+      "id": 29,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "Peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945 di Jalan Pegangsaan Timur No. 56 Jakarta terjadi satu kali dalam lintasan ruang dan waktu sehingga tidak dapat diulang secara identik. Namun, ketika peristiwa tersebut direkonstruksi dalam berbagai karya historiografi seperti buku 'Sekitar Proklamasi' karya Mohammad Hatta maupun tulisan sejarawan akademik lainnya, pemilihan fakta, fokus analisis, serta gaya penceritaan dipengaruhi oleh sudut pandang penulisnya.",
+      "pertanyaan": "Apabila sejarawan hendak menyusun kajian yang memadukan sejarah sebagai peristiwa, ilmu, dan seni secara proporsional mengenai Peristiwa Proklamasi 1945, batas tegas yang membedakan imajinasi historis dengan fiksi sastra adalah...",
+      "pilihan": {
+        "A": "imajinasi historis hanya boleh digunakan pada bagian pendahuluan buku sebelum memasuki bab analisis dokumen resmi",
+        "B": "fiksi sastra wajib menyertakan catatan kaki arsip primer sedangkan karya sejarah cukup mengandalkan alur dramatis",
+        "C": "fiksi sastra selalu berorientasi pada peristiwa politik kenegaraan sedangkan karya sejarah berfokus pada kehidupan pribadi",
+        "D": "imajinasi historis berfungsi menjembatani celah antar-fakta terverifikasi secara logis tanpa melampaui batas bukti empiris",
+        "E": "imajinasi historis bebas menciptakan tokoh pendamping fiktif asalkan latar tempat dan tanggal peristiwanya tetap akurat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Imajinasi historis bukanlah khayalan bebas seperti novel, melainkan kemampuan membayangkan situasi masa lalu secara logis dan empatik yang tetap dikendalikan ketat oleh bukti-bukti empiris."
+    },
+    {
+      "id": 30,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam memahami dinamika perubahan sosial di Indonesia, pemisahan mutlak antara pendekatan diakronis dan sinkronis sering kali menyulitkan penjelasan sejarah yang utuh. Integrasi keduanya menghasilkan analisis yang kuat karena...",
+      "pilihan": {
+        "A": "analisis sinkronis menggantikan kebutuhan akan kronologi tahun sehingga peristiwa dapat disusun berdasarkan tema estetika",
+        "B": "kajian sejarah lokal cukup menggunakan pendekatan sinkronis sementara sejarah dunia wajib menggunakan pendekatan diakronis",
+        "C": "pendekatan diakronis bertugas menguji keaslian fisik dokumen sedangkan pendekatan sinkronis bertugas menerbitkan hasil penelitian",
+        "D": "penggabungan keduanya menghilangkan unsur subjektivitas penulis sehingga sejarah berubah menjadi ilmu eksakta",
+        "E": "penjelasan kausalitas gerak waktu (diakronis) diperdalam oleh pemetaan relasi antar-struktur sosial pada tiap simpul perubahan (sinkronis)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Perpaduan diakronis (melacak alur perubahan lintas waktu) dan sinkronis (membedah struktur sosial pada momen tertentu) menjadikan rekonstruksi sejarah utuh secara kronologis maupun struktural."
+    },
+    {
+      "id": 31,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Dalam historiografi tradisional Indonesia seperti babad, hikayat, dan tambo, unsur mitos dan genealogis yang menghubungkan penguasa dengan tokoh-tokoh supranatural sering ditemukan. Sikap metodologis sejarawan modern terhadap sumber semacam ini adalah...",
+      "pilihan": {
+        "A": "mengubah alur cerita babad tersebut agar sesuai dengan logika hukum positif yang berlaku pada masa kini",
+        "B": "memperlakukannya secara kritis untuk menangkap alam pikiran, legitimasi politik, serta nilai budaya masyarakat zamannya",
+        "C": "menerima seluruh kisah supranatural di dalamnya sebagai fakta empiris yang terjadi secara harfiah di masa lampau",
+        "D": "menjadikannya satu-satunya sumber utama tanpa perlu membandingkannya dengan prasasti maupun berita asing",
+        "E": "menolaknya secara keseluruhan dari khazanah penelitian sejarah karena tidak memenuhi standar objektivitas modern"
+      },
+      "jawaban": "B",
+      "pembahasan": "Naskah tradisional seperti babad tetap bernilai historis apabila dikritisi: meskipun mengandung unsur mitos untuk legitimasi raja, isinya mencerminkan mentalitas, struktur sosial, dan budaya zamannya."
+    },
+    {
+      "id": 32,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Kausalitas dalam sejarah mengenal perbedaan antara 'sebab umum' (general causes) dan 'sebab khusus' (trigger/immediate cause). Kesalahan analisis sering muncul apabila peneliti menyamakan keduanya, sebab...",
+      "pilihan": {
+        "A": "sebab umum selalu berasal dari faktor luar negeri sedangkan sebab khusus selalu bersumber dari konflik internal keluarga penguasa",
+        "B": "sebab khusus merupakan satu-satunya faktor yang menentukan berhasil atau gagalnya suatu gerakan perubahan sosial",
+        "C": "sebab khusus hanyalah pemicu sesaat yang tidak akan meledakkan peristiwa besar tanpa akumulasi kondisi struktural dari sebab umum",
+        "D": "sebab khusus memiliki dampak jangka panjang berabad-abad sedangkan sebab umum hanya berlaku pada hari terjadinya peristiwa",
+        "E": "sebab umum dapat dibuktikan melalui sumber primer tertulis sedangkan sebab khusus hanya berasal dari desas-desus lisan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sebab umum adalah kondisi struktural yang terakumulasi dalam jangka panjang, sedangkan sebab khusus (casus belli/trigger) adalah peristiwa pemicu langsung yang menyulut ledakan sejarah."
+    },
+    {
+      "id": 33,
+      "tingkat": "sulit",
+      "bab": "Pengantar & Konsep Dasar Sejarah",
+      "narasi": "",
+      "pertanyaan": "Pernyataan bahwa 'setiap generasi menulis kembali sejarahnya sendiri' (every generation writes its own history) menunjukkan hubungan dinamis antara masa lalu dan masa kini, yaitu...",
+      "pilihan": {
+        "A": "pertanyaan dan keprihatinan zaman yang dihadapi setiap generasi mendorong penemuan bukti baru serta penafsiran ulang atas masa lalu",
+        "B": "karya-karya sejarawan generasi terdahulu otomatis menjadi tidak berlaku secara ilmiah setelah melewati kurun waktu satu generasi",
+        "C": "kebenaran sejarah bersifat relatif mutlak sehingga tidak ada standar metodologis yang dapat membedakan fakta dengan propaganda",
+        "D": "fakta-fakta masa lalu dapat diubah sesuka hati oleh generasi baru agar sesuai dengan kepentingan politik penguasa yang sedang menjabat",
+        "E": "perkembangan teknologi digital menghapus kebutuhan generasi muda untuk membaca arsip-arsip fisik peninggalan masa lampau"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap generasi memiliki tantangan zaman dan perkembangan metodologi baru yang memicu pertanyaan historis segar serta reinterpretasi kritis atas jejak masa lalu berdasarkan bukti yang ada."
+    },
+    {
+      "id": 34,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Pada kala Pleistosen, penurunan suhu bumi secara global memicu meluasnya lapisan es di kutub sehingga permukaan air laut surut hingga lebih dari 100 meter di bawah permukaan laut saat ini. Akibatnya, wilayah Indonesia bagian barat menyatu dengan daratan Asia membentuk Paparan Sunda, sedangkan wilayah timur menyatu dengan Benua Australia membentuk Paparan Sahul sebelum kembali terpisah oleh laut dangkal pada kala Holosen.",
+      "pertanyaan": "Berdasarkan bacaan tersebut, dampak ekologis utama dari terbentuknya Paparan Sunda dan Paparan Sahul pada masa Pleistosen terhadap keanekaragaman hayati Nusantara adalah...",
+      "pilihan": {
+        "A": "berubahnya seluruh ekosistem hutan hujan tropis di Kalimantan dan Sumatra menjadi gurun pasir yang tandus akibat penurunan suhu",
+        "B": "terputusnya jalur migrasi manusia purba dari daratan Asia Tenggara menuju Pulau Jawa hingga berakhirnya zaman es pada kala Holosen",
+        "C": "tenggelamnya seluruh pulau-pulau di bagian tengah Nusantara sehingga tidak ditemukan jejak kehidupan manusia purba di Sulawesi dan Nusa Tenggara",
+        "D": "menyatunya seluruh kepulauan Indonesia menjadi satu daratan tunggal sehingga semua jenis fauna menyebar merata dari Sumatra hingga Papua",
+        "E": "terjadinya persebaran fauna tipe Asiatis di wilayah barat dan tipe Australis di wilayah timur yang dipisahkan kawasan peralihan Wallacea"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paparan Sunda menghubungkan Indonesia barat dengan Asia (fauna Asiatis), Paparan Sahul menghubungkan Indonesia timur dengan Australia (fauna Australis), sementara kawasan tengah (Wallacea) tetap dipisahkan laut dalam sehingga melahirkan fauna endemik peralihan."
+    },
+    {
+      "id": 35,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Situs Sangiran di lembah Bengawan Solo menyimpan lapisan stratigrafi lengkap dari formasi Pucangan (Pleistosen Bawah) hingga formasi Kabuh (Pleistosen Tengah). Di situs ini ditemukan fosil Meganthropus palaeojavanicus dan berbagai varian Homo erectus bersama alat-alat batu sederhana berupa kapak perimbas (chopper), alat serpih (flake), serta tulang hewan buruan yang menunjukkan adaptasi awal terhadap lingkungan terbuka.",
+      "pertanyaan": "Temuan perkakas batu berupa kapak perimbas dan alat serpih di sekitar fosil hominin di Situs Sangiran menunjukkan bahwa manusia purba pada kala Pleistosen...",
+      "pilihan": {
+        "A": "sudah mengenal teknik peleburan logam perunggu untuk membuat senjata berburu dan peralatan upacara pemujaan roh",
+        "B": "membangun permukiman menetap dengan sistem irigasi persawahan teratur di sepanjang bantaran Sungai Bengawan Solo",
+        "C": "menggunakan teknik mengasah dan mengupam batu hingga mengilap untuk menghasilkan beliung persegi berukuran besar",
+        "D": "telah memiliki kemampuan teknologi sederhana untuk mengolah bahan buruan dan bertahan hidup dalam kelompok kecil yang berpindah-pindah",
+        "E": "mengembangkan tradisi tulis-menulis di atas lempengan batu untuk mencatat hasil perburuan kelompoknya setiap musim"
+      },
+      "jawaban": "D",
+      "pembahasan": "Perkakas batu paleolitik (kapak perimbas, alat serpih) masih dibuat secara kasar dengan teknik pemangkasan sederhana, mencerminkan tingkat teknologi berburu dan meramu tingkat awal (food gathering) yang nomaden."
+    },
+    {
+      "id": 36,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Peralihan dari masa berburu dan mengumpulkan makanan tingkat lanjut (Mesolitikum) menuju masa bercocok tanam (Neolitikum) menandai revolusi kebudayaan penting dalam kehidupan masyarakat praaksara Nusantara. Manusia mulai menetap dalam perkampungan semi-permanen, memproduksi gerabah, mengasah beliung persegi maupun kapak lonjong hingga halus, serta mengembangkan sistem pembagian kerja sederhana.",
+      "pertanyaan": "Perubahan pola hunian dari nomaden menjadi sedenter (menetap) pada masa Neolitikum membawa konsekuensi besar terhadap organisasi sosial masyarakat praaksara, yaitu...",
+      "pilihan": {
+        "A": "munculnya sistem gotong royong, kepemimpinan berbasis musyawarah (primus inter pares), serta spesialisasi pekerjaan sederhana",
+        "B": "berakhirnya aktivitas perdagangan tukar-menukar (barter) antarkelompok karena setiap keluarga mampu memenuhi seluruh kebutuhannya",
+        "C": "hilangnya seluruh tradisi kepercayaan terhadap kekuatan alam dan roh leluhur karena masyarakat telah menguasai teknologi pertanian",
+        "D": "terbentuknya struktur kerajaan besar dengan sistem birokrasi tertulis dan pemungutan pajak tetap di setiap wilayah pesisir",
+        "E": "meningkatnya ketergantungan penuh masyarakat pada hasil kerang laut sehingga meninggalkan kawasan pedalaman yang subur"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kehidupan menetap (sedenter) pada masa bercocok tanam memicu tumbuhnya perkampungan, pembagian kerja antara laki-laki dan perempuan, serta pemilihan pemimpin kelompok melalui prinsip primus inter pares."
+    },
+    {
+      "id": 37,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kepulauan Indonesia terletak di pertemuan tiga lempeng tektonik utama dunia (Indo-Australia, Eurasia, dan Pasifik). Pengaruh kondisi geologis tersebut terhadap pembentukan dan kehidupan awal di Nusantara adalah...",
+      "pilihan": {
+        "A": "stabilnya garis pantai seluruh kepulauan Nusantara sejak era Mesozoikum tanpa pernah mengalami perubahan tinggi muka air laut",
+        "B": "terbentuknya gugusan pulau vulkanik dengan tanah yang subur sekaligus tingginya aktivitas gempa bumi dan letusan gunung api",
+        "C": "tidak ditemukannya mineral logam maupun batuan vulkanik sehingga manusia praaksara kesulitan membuat perkakas",
+        "D": "terbentuknya dataran es abadi di seluruh pegunungan Pulau Jawa dan Sumatra sepanjang kala Holosen hingga masa modern",
+        "E": "terisolasinya seluruh kepulauan Indonesia dari jalur pelayaran samudra sehingga tidak pernah disinggahi gelombang migrasi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pertemuan tiga lempeng tektonik membentuk rangkaian pegunungan lipatan dan busur gunung api (Ring of Fire) yang menghasilkan tanah vulkanik subur sekaligus rawan bencana tektonik-vulkanik."
+    },
+    {
+      "id": 38,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Fosil manusia purba yang ditemukan oleh Eugene Dubois di Trinil, Ngawi pada tahun 1891 diberi nama Pithecanthropus erectus (kini diklasifikasikan sebagai Homo erectus) karena memiliki ciri morfologi utama berupa...",
+      "pilihan": {
+        "A": "rahang sangat besar dan tebal tanpa dagu yang menandakan pola makan khusus tumbuh-tumbuhan keras saja",
+        "B": "kerangka tubuh kerdil dengan tinggi di bawah satu meter yang hanya ditemukan di gua-gua kapur Pulau Flores",
+        "C": "tulang tengkorak tipis tanpa tonjolan kening yang disertai bekal kubur berupa perhiasan emas dan manik-manik kaca",
+        "D": "volume otak mencapai 1.500 cc dengan dagu yang menonjol serta dahi vertikal menyerupai manusia modern",
+        "E": "struktur tulang paha yang menunjukkan kemampuan berjalan tegak dengan volume otak sekitar 750–1.000 cc"
+      },
+      "jawaban": "E",
+      "pembahasan": "Temuan atap tengkorak dan tulang paha (femur) oleh Eugene Dubois di Trinil membuktikan spesies ini sudah berjalan tegak (erectus) dengan kapasitas otak transisi sekitar 900 cc."
+    },
+    {
+      "id": 39,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Dalam kajian asal-usul nenek moyang bangsa Indonesia, Teori Out of Taiwan menjelaskan bahwa penutur bahasa Austronesia bermigrasi ke Nusantara sekitar 2000 SM dengan membawa kebudayaan Neolitikum berupa...",
+      "pilihan": {
+        "A": "beliung persegi, gerabah berhias slip merah, serta keterampilan pelayaran menggunakan perahu bercadik",
+        "B": "teknik pengecoran logam perunggu dengan metode bivalve dan pembuatan nekara tipe Pejeng",
+        "C": "kapak perimbas dan alat serpih yang dibuat dari batu kalsedon tanpa melalui proses pengasahan",
+        "D": "kapak genggam Sumatra (pebble), lukisan cap tangan di dinding gua, serta tradisi tinggal di abris sous roche",
+        "E": "aksara Pallawa dan bahasa Sanskerta yang digunakan untuk menulis prasasti kerajaan di tepi sungai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gelombang migrasi penutur Austronesia dari Formosa (Taiwan) membawa tradisi Neolitikum seperti beliung persegi, tembikar berhias slip merah, domestikasi tanaman/hewan, dan teknologi perahu bercadik."
+    },
+    {
+      "id": 40,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Perbedaan jalur persebaran kebudayaan kapak lonjong dan beliung persegi di Nusantara pada masa Neolitikum memberikan petunjuk arkeologis mengenai...",
+      "pilihan": {
+        "A": "perbedaan tingkat kecerdasan antara masyarakat yang tinggal di wilayah pegunungan dengan masyarakat di daerah pesisir pantai",
+        "B": "ketersediaan bahan baku logam timah dan tembaga yang hanya melimpah di kepulauan Maluku dan Nusa Tenggara",
+        "C": "pengaruh langsung kebudayaan Dinasti Han dari Tiongkok terhadap teknologi pertanian sawah basah di Pulau Papua",
+        "D": "larangan adat bagi masyarakat di bagian timur Nusantara untuk melakukan interaksi dagang dengan penduduk di Pulau Jawa",
+        "E": "arah kedatangan gelombang migrasi leluhur melalui jalur timur (Filipina–Sulawesi–Maluku–Papua) dan jalur barat (Semenanjung Malaya–Sumatra–Jawa)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Beliung persegi banyak tersebar di Indonesia bagian barat (jalur barat), sedangkan kapak lonjong tersebar di Indonesia bagian timur seperti Sulawesi Utara, Maluku, dan Papua (jalur timur)."
+    },
+    {
+      "id": 41,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Bukti arkeologis berupa tumpukan kulit kerang dan siput yang memfosil setinggi beberapa meter di pesisir timur Sumatra (kjokkenmoddinger) menunjukkan bahwa masyarakat masa Mesolitikum...",
+      "pilihan": {
+        "A": "mulai hidup semi-menetap di tepi pantai dengan mengandalkan sumber daya laut serta menggunakan kapak genggam Sumatra (pebble)",
+        "B": "meninggalkan aktivitas berburu hewan darat sepenuhnya karena seluruh wilayah Sumatra terendam air laut",
+        "C": "menggunakan cangkang kerang sebagai alat tukar resmi dalam sistem perdagangan antar-kerajaan di Selat Malaka",
+        "D": "telah menguasai sistem pelayaran lintas samudra hingga ke pesisir Madagaskar untuk memperdagangkan hasil laut",
+        "E": "membangun monumen pemujaan roh nenek moyang dari tumpukan cangkang kerang sebagai pengganti batu megalitik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kjokkenmoddinger (sampah dapur) merupakan bukit kerang hasil konsumsi masyarakat Mesolitikum yang bermukim semi-sedenter di pesisir dan menggunakan perkakas seperti pebble dan pipisan."
+    },
+    {
+      "id": 42,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Lukisan dinding gua di kawasan Maros-Pangkep (Sulawesi Selatan) dan Sangkulirang-Mangkalihat (Kalimantan Timur) yang menampilkan gambar babirusa serta cap telapak tangan berlatar merah berfungsi tidak sekadar sebagai hiasan, melainkan...",
+      "pilihan": {
+        "A": "media pembelajaran resmi bagi anak-anak di dalam gua untuk menghafal jenis-jenis tanaman pangan yang beracun",
+        "B": "catatan silsilah keluarga kepala suku yang ditulis menggunakan simbol piktograf sebelum masuknya aksara India",
+        "C": "peta navigasi pelayaran antarpulau yang menunjukkan rute perdagangan rempah-rempah menuju kepulauan Maluku",
+        "D": "tanda batas wilayah kekuasaan antar-kerajaan agraris yang saling memperebutkan lahan pertanian subur",
+        "E": "medium ritual magis-religius untuk memohon keberhasilan berburu, perlindungan roh, serta penanda identitas kelompok"
+      },
+      "jawaban": "E",
+      "pembahasan": "Seni cadas (rock art) pada masa berburu tingkat lanjut berkaitan erat dengan kepercayaan awal (animisme-dinamisme), ritual kesuksesan berburu, penolak bala, dan solidaritas komunitas."
+    },
+    {
+      "id": 43,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Pada masa perundagian (zaman logam), teknik pembuatan benda-benda perunggu seperti nekara, moko, dan kapak corong dilakukan dengan dua cara utama, yaitu bivalve dan a cire perdue. Keunggulan teknik bivalve dibandingkan a cire perdue adalah...",
+      "pilihan": {
+        "A": "cetakan tanah liat dapat dihancurkan setelah logam dingin sehingga menghasilkan hiasan ukiran relief yang sangat rumit",
+        "B": "cetakan batu yang terdiri dari dua bagian tangkup dapat digunakan berulang kali untuk menghasilkan bentuk benda yang seragam",
+        "C": "proses peleburan bijih besi tidak memerlukan suhu tinggi sehingga dapat dikerjakan di dalam rumah tangga biasa",
+        "D": "pengrajin tidak perlu membuat model awal benda karena cairan perunggu langsung dituang ke dalam lubang tanah",
+        "E": "benda logam yang dihasilkan memiliki bobot jauh lebih ringan dan tidak mudah berkarat meskipun terendam air laut"
+      },
+      "jawaban": "B",
+      "pembahasan": "Teknik bivalve (setangkup) memakai cetakan batu yang bisa dibuka-tutup dan dipakai berulang kali, sedangkan a cire perdue (cetakan lilin) hanya sekali pakai karena cetakan tanah liatnya dipecah."
+    },
+    {
+      "id": 44,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Tradisi pendirian bangunan megalitik seperti menhir, dolmen, punden berundak, dan sarkofagus pada akhir masa Neolitikum hingga masa perundagian mencerminkan berkembangnya sistem kepercayaan yang berpusat pada...",
+      "pilihan": {
+        "A": "keyakinan bahwa setiap benda logam memiliki kekuatan gaib yang mampu menolak serangan wabah penyakit menular",
+        "B": "pemujaan terhadap arwah nenek moyang yang diyakini memengaruhi kesuburan tanaman dan kesejahteraan masyarakat yang masih hidup",
+        "C": "upacara pembakaran jenazah secara massal agar roh orang yang meninggal segera menyatu dengan alam semesta",
+        "D": "penghormatan terhadap dewa-dewa Trimurti yang ajarannya dibawa langsung oleh para pendeta dari India Selatan",
+        "E": "penyembahan terhadap penguasa kerajaan yang dianggap sebagai titisan dewa matahari di dunia fana"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kebudayaan megalitik berakar kuat pada pemujaan arwah leluhur (ancestor worship): menhir sebagai tugu pemujaan, dolmen sebagai meja sesaji, sarkofagus sebagai peti kubur batu, dan punden berundak sebagai tempat suci."
+    },
+    {
+      "id": 45,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Ditemukannya nekara perunggu tipe Heger I di berbagai wilayah Nusantara seperti Sumatra, Jawa, Bali, hingga Kepulauan Kei memberikan bukti penting mengenai...",
+      "pilihan": {
+        "A": "adanya jaringan pertukaran budaya dan pelayaran maritim antarpulau yang terhubung dengan pusat kebudayaan Dong Son di Vietnam",
+        "B": "keseragaman bahasa daerah yang digunakan oleh seluruh penduduk pesisir dari ujung barat hingga timur Indonesia",
+        "C": "penaklukan militer secara langsung oleh kerajaan-kerajaan dari daratan Indocina terhadap seluruh kepulauan Nusantara",
+        "D": "penggunaan nekara sebagai alat ukur volume beras dalam sistem pemungutan upeti kerajaan agraris di pedalaman",
+        "E": "dominasi perdagangan logam mulia emas dan perak yang dikendalikan oleh para pedagang dari Semenanjung Arab"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nekara tipe Heger I berasal dari tradisi Dong Son (Vietnam Utara) dan tersebar luas di sepanjang jalur pelayaran Nusantara, menunjukkan interaksi maritim dan jaringan pertukaran antarkawasan."
+    },
+    {
+      "id": 46,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Konsep 'local genius' (kearifan lokal) yang dikemukakan H.G. Quaritch Wales menjelaskan bahwa masyarakat praaksara Nusantara telah memiliki sepuluh kemampuan dasar sebelum datangnya pengaruh Hindu-Buddha, salah satunya adalah...",
+      "pilihan": {
+        "A": "pencetakan mata uang koin emas dan perak sebagai alat pembayaran resmi di seluruh pelabuhan dagang",
+        "B": "penguasaan teknologi pertanian sawah basah beserta sistem pengaturan irigasi dan astronomi pelayaran",
+        "C": "pembangunan candi-candi batu berelief cerita Ramayana dan Mahabharata di kompleks pegunungan",
+        "D": "penerapan sistem pemerintahan monarki absolut berdasarkan konsep dewaraja yang diwariskan turun-temurun",
+        "E": "penggunaan aksara Pallawa untuk menyusun kitab hukum adat serta perjanjian dagang internasional"
+      },
+      "jawaban": "B",
+      "pembahasan": "Menurut J.L.A. Brandes (yang diperkuat konsep local genius), sebelum pengaruh India masuk, masyarakat Nusantara sudah menguasai bercocok tanam padi bersawah, pelayaran/astronomi, gamelan, wayang, batik, dan pengerjaan logam."
+    },
+    {
+      "id": 47,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Dalam penguburan masyarakat praaksara pada masa perundagian yang ditemukan di situs Gilimanuk (Bali) dan Plawangan (Jawa Tengah), jenazah sering disertai bekal kubur berupa periuk gerabah, manik-manik, dan perkakas logam. Praktik ini menunjukkan keyakinan bahwa...",
+      "pilihan": {
+        "A": "roh orang yang meninggal akan menempuh perjalanan menuju alam arwah sehingga membutuhkan perlengkapan seperti di dunia",
+        "B": "status sosial seseorang di masyarakat ditentukan sepenuhnya oleh ukuran peti batu yang dipesan sebelum ia wafat",
+        "C": "seluruh harta benda milik pribadi harus dimusnahkan agar tidak memicu persengketaan warisan di antara keturunannya",
+        "D": "benda-benda logam yang telah disentuh oleh orang meninggal dianggap membawa kesialan bagi anggota keluarga yang masih hidup",
+        "E": "penguburan di dalam tempayan besar hanya diperuntukkan bagi para tawanan perang yang gugur di medan pertempuran"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tradisi bekal kubur (grave goods) mencerminkan keyakinan akan kehidupan setelah mati di alam arwah, di mana perlengkapan sehari-hari maupun simbol status dibutuhkan oleh roh yang meninggal."
+    },
+    {
+      "id": 48,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Sistem pertanian tebang-bakar (huma) yang diterapkan masyarakat praaksara pada awal masa bercocok tanam memiliki keterbatasan ekologis yang mendorong mereka untuk...",
+      "pilihan": {
+        "A": "meninggalkan kegiatan pertanian dan kembali bergantung sepenuhnya pada perburuan hewan liar di dalam gua-gua kapur",
+        "B": "berpindah membuka ladang baru setelah kesuburan tanah berkurang sebelum akhirnya mengembangkan sistem persawahan menetap",
+        "C": "mengimpor bahan pangan pokok dari daratan Asia karena seluruh hutan di Nusantara berubah menjadi padang ilalang",
+        "D": "membangun bendungan beton raksasa di muara sungai besar untuk menahan masuknya air laut ke lahan pertanian",
+        "E": "membatasi jumlah penduduk desa melalui larangan menikah bagi pemuda yang belum memiliki lahan persawahan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pertanian ladang (huma) mengandalkan abu pembakaran hutan sebagai pupuk alami sehingga kesuburannya cepat menurun dan memaksa perpindahan lahan, hingga akhirnya ditemukan sistem sawah irigasi yang memungkinkan permukiman permanen."
+    },
+    {
+      "id": 49,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Fosil Homo soloensis yang ditemukan di Ngandong (lembah Bengawan Solo) dan Homo wajakensis yang ditemukan di Tulungagung memiliki arti penting dalam paleoantropologi Indonesia karena...",
+      "pilihan": {
+        "A": "membuktikan bahwa kepulauan Indonesia tidak pernah dihuni oleh spesies manusia purba sebelum kedatangan bangsa Austronesia",
+        "B": "memperlihatkan bahwa manusia purba di Nusantara berasal dari migrasi langsung penduduk Benua Amerika melalui Samudra Pasifik",
+        "C": "menunjukkan kemunduran kapasitas volume otak manusia purba akibat perubahan iklim ekstrem pada akhir masa Pleistosen",
+        "D": "menunjukkan fase evolusi manusia purba yang lebih maju dan mendekati ciri anatomis manusia modern (Homo sapiens)",
+        "E": "menjadi bukti satu-satunya bahwa manusia purba di Pulau Jawa telah mengenal aksara dan seni arsitektur candi batu"
+      },
+      "jawaban": "D",
+      "pembahasan": "Homo soloensis dan Homo wajakensis memiliki kapasitas otak lebih besar (sekitar 1.100–1.300 cc) dan struktur tengkorak yang lebih maju dibanding Homo erectus awal, menjadikannya bagian penting kajian evolusi menuju Homo sapiens."
+    },
+    {
+      "id": 50,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kelompok undagi pada masa akhir praaksara menempati kedudukan sosial yang terhormat di dalam masyarakat karena...",
+      "pilihan": {
+        "A": "keahlian teknis tinggi dalam peleburan dan penempaan logam tidak dimiliki oleh setiap orang sehingga bersifat eksklusif",
+        "B": "undang-undang adat mewajibkan setiap kepala suku menyerahkan seperempat hasil panen kepada para pengrajin gerabah",
+        "C": "mereka bertugas memimpin pasukan perang kerajaan untuk menaklukkan wilayah-wilayah penghasil rempah di luar pulau",
+        "D": "mereka menguasai jalur perdagangan sutra dari Tiongkok hingga ke pelabuhan-pelabuhan di pesisir utara Pulau Jawa",
+        "E": "kelompok undagi merupakan satu-satunya golongan yang berhak memimpin upacara keagamaan di atas punden berundak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Undagi adalah golongan tukang/pengrajin ahli (terutama logam, perahu, dan bangunan) yang memiliki keterampilan khusus diwariskan secara terbatas, sehingga dihormati dalam struktur sosial desa."
+    },
+    {
+      "id": 51,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Bentuk punden berundak dari masa megalitik memiliki pengaruh yang sangat kuat terhadap perkembangan arsitektur keagamaan di Indonesia pada masa berikutnya, yang tampak pada...",
+      "pilihan": {
+        "A": "penggunaan menara pengawas berbahan kayu jati di setiap pelabuhan dagang untuk memantau kapal asing",
+        "B": "penggunaan kubah setengah lingkaran berbahan marmer putih pada bangunan ibadah di pesisir utara Pulau Jawa",
+        "C": "pembuatan ruang bawah tanah berlapis logam untuk menyimpan pusaka kerajaan dan naskah-naskah keagamaan",
+        "D": "struktur bertingkat pada Candi Borobudur dan kompleks Candi Sukuh serta atap tumpang masjid kuno Nusantara",
+        "E": "penerapan gaya arsitektur pilar Yunani klasik pada bangunan istana kerajaan-kerajaan maritim di Sumatra"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep punden berundak (semakin tinggi tingkatan semakin suci) berakulturasi kuat dengan arsitektur Hindu-Buddha seperti Candi Borobudur dan Candi Sukuh, bahkan berlanjut pada arsitektur masjid kuno."
+    },
+    {
+      "id": 52,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Perbedaan mendasar antara alat-alat kebudayaan Pacitan dan kebudayaan Ngandong pada masa Paleolitikum terletak pada...",
+      "pilihan": {
+        "A": "fungsi alat Pacitan sebagai perlengkapan upacara pemujaan arwah, sedangkan alat Ngandong khusus digunakan untuk bercocok tanam padi",
+        "B": "lokasi temuan Pacitan yang berada di gua-gua pesisir pantai, sedangkan alat Ngandong seluruhnya ditemukan di puncak gunung berapi",
+        "C": "dominasi kapak perimbas dan kapak genggam dari batu besar di Pacitan, sedangkan Ngandong banyak menghasilkan alat serpih kecil serta perkakas tulang dan tanduk",
+        "D": "pembuat alat Pacitan berasal dari ras Mongoloid modern, sedangkan pembuat alat Ngandong berasal dari pendatang Eropa kuno",
+        "E": "penggunaan teknik mengasah batu hingga halus di Pacitan, sedangkan Ngandong sudah memanfaatkan teknik peleburan logam perunggu"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kebudayaan Pacitan didominasi alat batu inti kasar (chopper, kapak genggam), sedangkan kebudayaan Ngandong dicirikan oleh alat serpih (flake) berukuran kecil serta alat dari tulang dan tanduk rusa."
+    },
+    {
+      "id": 53,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Moko yang ditemukan di Pulau Alor (Nusa Tenggara Timur) merupakan variasi lokal dari nekara perunggu yang dalam kehidupan masyarakat setempat memiliki fungsi sosial-budaya sebagai...",
+      "pilihan": {
+        "A": "wadah penyimpanan air suci dalam upacara pembakaran jenazah bagi kalangan bangsawan kerajaan",
+        "B": "mas kawin (belis) dalam upacara perkawinan adat serta simbol status sosial dan kekayaan keluarga",
+        "C": "alat musik pengiring tarian perang yang hanya boleh dibunyikan ketika terjadi gerhana matahari",
+        "D": "senjata lempar jarak jauh yang digunakan prajurit pesisir untuk menghalau serangan bajak laut",
+        "E": "alat ukur berat barang dagangan rempah-rempah yang diperjualbelikan dengan pedagang dari Tiongkok"
+      },
+      "jawaban": "B",
+      "pembahasan": "Moko (nekara berukuran lebih kecil dan ramping) di Pulau Alor berfungsi sebagai alat tukar bernilai tinggi, simbol status sosial, dan mas kawin (belis) hingga masa modern."
+    },
+    {
+      "id": 54,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Penguasaan teknik pelayaran dan pengetahuan astronomi sederhana oleh nenek moyang bangsa Indonesia pada masa praaksara dibuktikan oleh...",
+      "pilihan": {
+        "A": "penerapan sistem asuransi pelayaran bagi para pedagang yang kehilangan muatan akibat badai di perairan Nusantara",
+        "B": "pembangunan mercusuar batu bertingkat di sepanjang Selat Sunda dan Selat Malaka untuk memandu kapal pada malam hari",
+        "C": "penggunaan kompas magnetik berbahan baja dan peta laut berskala modern yang diimpor dari pelabuhan-pelabuhan di Laut Tengah",
+        "D": "pembentukan angkatan laut tetap yang bertugas mengawal seluruh kapal dagang melintasi Samudra Hindia hingga ke Afrika",
+        "E": "kemampuan melintasi samudra menggunakan perahu bercadik dengan memanfaatkan arah angin musim dan rasi bintang sebagai penunjuk arah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Inovasi perahu bercadik (outrigger canoe) serta pembacaan rasi bintang (seperti bintang Biduk Selatan/Pari) dan pola angin musim memungkinkan pelayaran jarak jauh melintasi kepulauan."
+    },
+    {
+      "id": 55,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Penggunaan istilah 'masa praaksara' dinilai jauh lebih tepat oleh para sejarawan dan arkeolog dibandingkan istilah 'prasejarah' karena...",
+      "pilihan": {
+        "A": "istilah prasejarah hanya berlaku untuk penelitian geologi mengenai pembentukan kerak bumi sebelum munculnya makhluk hidup",
+        "B": "seluruh masyarakat di kepulauan Nusantara sebenarnya sudah mengenal sistem aksara sebelum kedatangan kebudayaan dari India",
+        "C": "aksara bukanlah penanda penting dalam perkembangan peradaban manusia dibandingkan dengan penemuan perkakas dari logam",
+        "D": "manusia yang belum mengenal tulisan tetap memiliki sejarah, kebudayaan, serta dinamika kehidupan yang dapat direkonstruksi dari artefak",
+        "E": "kehidupan manusia sebelum mengenal tulisan tidak mengalami perubahan budaya sedikit pun sehingga tidak perlu diteliti"
+      },
+      "jawaban": "D",
+      "pembahasan": "Praaksara berarti 'sebelum mengenal tulisan'. Manusia pada masa ini tetap bersejarah (memiliki aktivitas, teknologi, dan budaya), sehingga istilah 'prasejarah' (seolah belum punya sejarah) kurang tepat."
+    },
+    {
+      "id": 56,
+      "tingkat": "menengah",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Domestikasi hewan seperti anjing, babi, dan ayam serta budidaya tanaman umbi-umbian dan padi pada masa Neolitikum berdampak langsung pada...",
+      "pilihan": {
+        "A": "munculnya surplus ekspor bahan makanan ke wilayah daratan Tiongkok dan India sejak ribuan tahun sebelum Masehi",
+        "B": "meningkatnya kepastian ketersediaan bahan pangan sehingga mendorong pertumbuhan populasi dan stabilitas permukiman",
+        "C": "berkurangnya kebutuhan masyarakat akan peralatan gerabah karena makanan tidak lagi dimasak maupun disimpan",
+        "D": "terbentuknya sistem monokultur perkebunan besar yang dikelola oleh tenaga kerja upahan di setiap pulau",
+        "E": "menghilangnya seluruh aktivitas perburuan dan penangkapan ikan di wilayah pesisir maupun pedalaman Nusantara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Domestikasi tumbuhan dan hewan mengubah manusia dari konsumen alam (food gathering) menjadi produsen pangan (food producing), sehingga pasokan makanan lebih terjamin dan populasi meningkat."
+    },
+    {
+      "id": 57,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Pada kala Pleistosen, penurunan suhu bumi secara global memicu meluasnya lapisan es di kutub sehingga permukaan air laut surut hingga lebih dari 100 meter di bawah permukaan laut saat ini. Akibatnya, wilayah Indonesia bagian barat menyatu dengan daratan Asia membentuk Paparan Sunda, sedangkan wilayah timur menyatu dengan Benua Australia membentuk Paparan Sahul sebelum kembali terpisah oleh laut dangkal pada kala Holosen.",
+      "pertanyaan": "Penemuan fosil Homo floresiensis di Gua Liang Bua, Flores—yang berada di kawasan Wallacea dan tidak pernah terhubung langsung dengan Paparan Sunda maupun Paparan Sahul—menimbulkan implikasi penting bagi kajian migrasi manusia purba, yaitu...",
+      "pilihan": {
+        "A": "Homo floresiensis merupakan keturunan langsung penutur bahasa Austronesia yang datang dari Taiwan menggunakan perahu bercadik modern",
+        "B": "seluruh kepulauan Nusa Tenggara sebenarnya pernah menyatu dengan Benua Australia sehingga migrasi berlangsung sepenuhnya melalui jalur darat",
+        "C": "manusia purba di Pulau Flores tidak pernah membuat perkakas batu karena seluruh kebutuhan hidupnya dipenuhi dari hasil laut dangkal",
+        "D": "kawasan Wallacea memiliki iklim kutub selama zaman es sehingga menghambat pertumbuhan fisik seluruh mamalia darat di Pulau Flores",
+        "E": "hominin purba telah memiliki kemampuan menyeberangi selat laut dalam sejak kala Pleistosen sekaligus mengalami proses adaptasi pulau (insular dwarfism)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Flores selalu terpisah oleh laut dalam (kawasan Wallacea), sehingga keberadaan hominin di sana membuktikan kemampuan penyeberangan laut purba dan fenomena evolusi pengerdilan pulau (insular dwarfism)."
+    },
+    {
+      "id": 58,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Perdebatan ilmiah antara Teori Out of Taiwan dan Teori Out of Sundaland dalam menjelaskan asal-usul leluhur bangsa Indonesia memperlihatkan bagaimana rekonstruksi masa praaksara bergantung pada sintesis lintas disiplin, sebab...",
+      "pilihan": {
+        "A": "kajian linguistik historis dan arkeologi Neolitikum mendukung migrasi dari utara, sedangkan analisis genetika mitokondria dan paleogeografi menunjukkan garis keturunan tua di Paparan Sunda",
+        "B": "kedua teori tersebut sepakat bahwa kepulauan Indonesia tidak berpenghuni sama sekali hingga memasuki abad pertama Masehi",
+        "C": "bukti arkeologis di Nusantara bertentangan sepenuhnya dengan seluruh temuan linguistik rumpun bahasa Austronesia di Pasifik",
+        "D": "teori Out of Taiwan hanya mengandalkan mitologi rakyat setempat sedangkan teori Out of Sundaland didasarkan pada prasasti batu bertulis",
+        "E": "analisis genetika modern membuktikan bahwa seluruh penduduk Indonesia saat ini berasal dari satu gelombang migrasi tunggal tanpa percampuran"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teori Out of Taiwan bertumpu kuat pada persebaran bahasa Austronesia dan arkeologi Neolitikum, sementara kajian genetika (mtDNA/kromosom Y) memperlihatkan komponen genetik tua penduduk asli Sundaland yang berbaur dengan pendatang."
+    },
+    {
+      "id": 59,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Peralihan dari masa berburu dan mengumpulkan makanan tingkat lanjut (Mesolitikum) menuju masa bercocok tanam (Neolitikum) menandai revolusi kebudayaan penting dalam kehidupan masyarakat praaksara Nusantara. Manusia mulai menetap dalam perkampungan semi-permanen, memproduksi gerabah, mengasah beliung persegi maupun kapak lonjong hingga halus, serta mengembangkan sistem pembagian kerja sederhana.",
+      "pertanyaan": "Mengapa peralihan dari pola hidup berburu-meramu menuju bercocok tanam (Revolusi Neolitik) di Nusantara tidak berlangsung secara serempak dan seragam di seluruh wilayah kepulauan?",
+      "pilihan": {
+        "A": "Bencana letusan gunung api purba memusnahkan seluruh populasi petani awal di Sumatra dan Kalimantan selama ribuan tahun",
+        "B": "Curah hujan di wilayah Indonesia bagian timur terlalu rendah sehingga tidak ada satu pun jenis tanaman pangan yang dapat dibudidayakan",
+        "C": "Masyarakat yang tinggal di gua-gua kapur menolak secara ideologis penggunaan perkakas batu yang telah diasah halus",
+        "D": "Penguasa kerajaan pusat di Pulau Jawa melarang penyebaran teknologi pertanian sawah ke wilayah luar Jawa demi mempertahankan monopoli pangan",
+        "E": "Variasi kondisi geografis, ketersediaan sumber daya alam lokal, serta intensitas kontak antarkelompok membuat beberapa komunitas tetap mempertahankan ekonomi berburu-meramu sambil berinteraksi dengan komunitas agraris"
+      },
+      "jawaban": "E",
+      "pembahasan": "Perkembangan teknologi praaksara tidak bersifat linear-seragam: faktor ekologi lokal, isolasi geografis, dan pola adaptasi membuat corak Mesolitikum, Neolitikum, hingga Perundagian sering hidup berdampingan dan saling bertukar."
+    },
+    {
+      "id": 60,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Temuan kerangka manusia masa Mesolitikum di Gua Pawon (Bandung) dan Gua Braholo (Gunungkidul) dalam posisi terlipat (flexed burial) disertai taburan hematit merah memberikan petunjuk penting mengenai...",
+      "pilihan": {
+        "A": "pengaruh langsung upacara pembakaran jenazah dari tradisi Weda India yang telah masuk ke pedalaman Jawa sejak 8.000 tahun lalu",
+        "B": "hukuman adat bagi anggota kelompok yang melanggar aturan pembagian hasil buruan di lingkungan permukiman gua",
+        "C": "praktik pengawetan mumi dengan bahan kimia mineral agar kerangka tetap utuh untuk dipajang di pintu masuk gua",
+        "D": "keterbatasan ruang di dalam gua kapur sehingga masyarakat terpaksa melipat tubuh jenazah tanpa disertai makna simbolis apa pun",
+        "E": "perkembangan kesadaran spiritual awal tentang kematian dan kelahiran kembali yang disertai ritual penghormatan jenazah sebelum munculnya bangunan megalitik besar"
+      },
+      "jawaban": "E",
+      "pembahasan": "Penguburan terlipat (menyerupai posisi janin dalam rahim) dengan taburan oker/hematit merah melambangkan darah/kehidupan dan harapan kelahiran kembali di alam arwah."
+    },
+    {
+      "id": 61,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kajian komparatif terhadap arsitektur megalitik di Nias, Sumba, Toraja, dan Ngada (Flores) menunjukkan bahwa tradisi megalitik di Indonesia tidak berhenti sebagai artefak mati masa lampau, melainkan...",
+      "pilihan": {
+        "A": "dipertahankan semata-mata atas instruksi pemerintah kolonial Hindia Belanda sebagai objek wisata budaya bagi wisatawan asing",
+        "B": "menunjukkan bahwa masyarakat di wilayah-wilayah tersebut tidak pernah mengalami kontak budaya dengan dunia luar hingga abad ke-21",
+        "C": "berubah fungsi sepenuhnya menjadi benteng pertahanan militer untuk menghadapi serangan pasukan kolonial Eropa pada abad ke-19",
+        "D": "berlanjut sebagai tradisi megalitik hidup (living megalithic tradition) yang terintegrasi dengan struktur adat, status sosial, dan ritual penghormatan leluhur",
+        "E": "berfungsi sebagai pusat administrasi pemungutan pajak tanah bagi kerajaan-kerajaan maritim di kawasan timur Indonesia"
+      },
+      "jawaban": "D",
+      "pembahasan": "Indonesia merupakan salah satu pusat 'tradisi megalitik yang masih berlanjut' (living megalithic tradition), di mana pendirian batu besar tetap hidup dalam upacara adat di Nias, Sumba, Toraja, dan Flores."
+    },
+    {
+      "id": 62,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Mengapa kemunculan masa perundagian tidak serta-merta menghapus penggunaan alat-alat dari batu, tulang, dan gerabah dalam kehidupan sehari-hari masyarakat praaksara?",
+      "pilihan": {
+        "A": "Masyarakat praaksara belum menemukan cara mengasah mata pisau logam sehingga perkakas logam hanya berfungsi sebagai hiasan dinding",
+        "B": "Para undagi dilarang oleh kepala suku untuk membuat peralatan pertanian dari logam agar masyarakat tidak meninggalkan tradisi lama",
+        "C": "Kualitas ketajaman alat-alat dari perunggu jauh lebih rendah dibandingkan kapak perimbas batu sehingga tidak layak dipakai untuk bekerja",
+        "D": "Seluruh benda logam yang dibuat di Nusantara wajib diekspor ke Vietnam sebagai upeti kepada pusat kebudayaan Dong Son",
+        "E": "Bahan baku logam (bijih tembaga dan timah) terbatas pada wilayah tertentu dan proses pembuatannya mahal sehingga alat logam lebih banyak digunakan untuk fungsi ritual, simbol status, dan perkakas khusus"
+      },
+      "jawaban": "E",
+      "pembahasan": "Keterbatasan sumber bijih logam dan mahalnya produksi membuat perkakas batu dan gerabah tetap dipakai luas untuk kebutuhan harian, sedangkan logam bernilai tinggi untuk upacara, prestise, dan kerja spesialis."
+    },
+    {
+      "id": 63,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Penanggalan radiometrik mutakhir terhadap lukisan figuratif dan cap tangan di Leang Tedongnge dan Leang Bulu Sipong 4 (Maros-Pangkep) yang berusia lebih dari 44.000 tahun mengubah pemahaman sejarah seni dunia karena...",
+      "pilihan": {
+        "A": "membuktikan bahwa penutur bahasa Austronesia sudah bermukim di Sulawesi Selatan sejak 40.000 tahun sebelum Masehi",
+        "B": "menunjukkan bahwa manusia purba Homo erectus telah mampu melukis kisah mitologi kompleks sebelum punah pada kala Pleistosen",
+        "C": "membuktikan bahwa seni cadas figuratif tertua di dunia tidak hanya berkembang di gua-gua Eropa seperti Lascaux dan Altamira, melainkan juga di kepulauan Nusantara",
+        "D": "menjadi bukti bahwa teknik peleburan pigmen logam sintetis telah dikuasai oleh penghuni gua di Sulawesi pada zaman es",
+        "E": "menunjukkan bahwa Pulau Sulawesi merupakan asal mula seluruh peradaban tulis-menulis yang menyebar ke Mesir dan Mesopotamia"
+      },
+      "jawaban": "C",
+      "pembahasan": "Penanggalan uranium-seri di Maros-Pangkep (>44.000 tahun lalu) membuktikan Homo sapiens awal di Nusantara telah memiliki kemampuan kognitif simbolik dan seni figuratif setua atau lebih tua dari Eropa."
+    },
+    {
+      "id": 64,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "Situs Sangiran di lembah Bengawan Solo menyimpan lapisan stratigrafi lengkap dari formasi Pucangan (Pleistosen Bawah) hingga formasi Kabuh (Pleistosen Tengah). Di situs ini ditemukan fosil Meganthropus palaeojavanicus dan berbagai varian Homo erectus bersama alat-alat batu sederhana berupa kapak perimbas (chopper), alat serpih (flake), serta tulang hewan buruan yang menunjukkan adaptasi awal terhadap lingkungan terbuka.",
+      "pertanyaan": "Dalam rekonstruksi paleoekologi Situs Sangiran, perubahan lapisan geologi dari endapan rawa-rawa hitam (Formasi Pucangan) menjadi endapan sungai dan vulkanik (Formasi Kabuh) berkorelasi erat dengan...",
+      "pilihan": {
+        "A": "kedatangan gelombang pedagang dari India yang mendirikan pelabuhan-pelabuhan dagang di sepanjang aliran sungai purba",
+        "B": "dimulainya sistem pertanian irigasi teknis oleh masyarakat Neolitikum yang membendung aliran Sungai Bengawan Solo",
+        "C": "berakhirnya seluruh aktivitas vulkanik di Pulau Jawa sehingga tanah berubah menjadi gurun pasir yang miskin nutrisi",
+        "D": "tenggelamnya seluruh Pulau Jawa ke dasar samudra sehingga seluruh populasi manusia purba punah secara serentak pada Pleistosen Tengah",
+        "E": "pergeseran lingkungan dari rawa pesisir menuju padang rumput terbuka dan hutan jarang yang mendorong perkembangan variasi morfologi serta strategi adaptasi Homo erectus"
+      },
+      "jawaban": "E",
+      "pembahasan": "Perubahan fasies geologi Pucangan ke Kabuh mencerminkan transisi lingkungan dari rawa/laguna menjadi daratan fluvial-sabana, memicu adaptasi lokomosi, pola makan, dan teknologi batu Homo erectus."
+    },
+    {
+      "id": 65,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Sistem kepemimpinan 'primus inter pares' yang berkembang dalam komunitas desa praaksara menjadi fondasi penting bagi kebudayaan politik tradisional Nusantara karena...",
+      "pilihan": {
+        "A": "kekuasaan kepala suku bersifat mutlak dan tidak dapat dikritik oleh dewan tetua adat meskipun melanggar norma bersama",
+        "B": "sistem ini menghapuskan seluruh bentuk pembagian kerja di dalam masyarakat sehingga setiap warga memiliki tugas yang identik",
+        "C": "jabatan pemimpin hanya diberikan kepada pendatang asing yang membawa teknologi persenjataan logam dari luar pulau",
+        "D": "pemimpin dipilih berdasarkan keunggulan kualitas pribadi, kearifan, dan kemampuan melindungi kelompok melalui kesepakatan bersama, bukan semata pewarisan darah absolut",
+        "E": "pemilihan pemimpin dilakukan melalui pemungutan suara tertulis yang dicatat di atas lempengan tembaga oleh juru tulis desa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Primus inter pares (yang utama di antara sesama) menekankan legitimasi berbasis kapabilitas, kharisma, dan konsensus komunitas—nilai dasar yang berlanjut dalam tradisi musyawarah desa."
+    },
+    {
+      "id": 66,
+      "tingkat": "sulit",
+      "bab": "Kehidupan Masa Praaksara di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Keterkaitan antara penguasaan astronomi (ilmu perbintangan), pranata mangsa, dan kehidupan agraris-maritim masyarakat praaksara Nusantara membuktikan bahwa...",
+      "pilihan": {
+        "A": "kalender solar modern telah digunakan secara seragam di seluruh kepulauan Nusantara sejak masa berburu tingkat awal",
+        "B": "masyarakat praaksara telah mengimpor instrumen observatorium bintang dari peradaban Babilonia melalui jalur sutra darat",
+        "C": "pengetahuan sains praktis lahir dari pengamatan empiris berulang terhadap siklus alam untuk menentukan jadwal tanam padi serta musim pelayaran yang aman",
+        "D": "aktivitas pelayaran dan pertanian sepenuhnya bergantung pada ramalan mistis tanpa didasari pengamatan cuaca dan arah angin",
+        "E": "pengamatan rasi bintang hanya dilakukan oleh kaum wanita untuk menentukan waktu pembuatan gerabah dan tenunan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pembacaan rasi bintang (seperti Waluku/Orion untuk mulai membajak sawah dan Biduk Selatan untuk pelayaran) merupakan kearifan sains empiris masyarakat Nusantara."
+    },
+    {
+      "id": 67,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Tujuh buah yupa bertuliskan aksara Pallawa dan bahasa Sanskerta yang ditemukan di Muara Kaman, hulu Sungai Mahakam, menjadi sumber tertulis tertua di Nusantara sekitar abad ke-4 Masehi. Prasasti tersebut mencatat silsilah penguasa Kerajaan Kutai dari Kudungga, Aswawarman yang dijuluki Wangsakerta, hingga Raja Mulawarman yang menyelenggarakan upacara kurban emas melimpah serta menghadiahkan 20.000 ekor sapi kepada para brahmana di tempat suci Waprakeswara.",
+      "pertanyaan": "Berdasarkan informasi pada Prasasti Yupa tersebut, bukti nyata terjadinya proses akulturasi antara kebudayaan lokal Kutai dan pengaruh Hindu dari India tampak pada...",
+      "pilihan": {
+        "A": "penerapan sistem pemerintahan demokrasi desa di mana para brahmana dipilih langsung oleh rakyat melalui pemungutan suara",
+        "B": "pembangunan candi-candi batu andesit raksasa di muara Sungai Mahakam yang dipimpin langsung oleh arsitek dari Dinasti Gupta",
+        "C": "nama penguasa awal Kudungga yang masih bercorak asli Nusantara, sementara keturunannya Aswawarman dan Mulawarman menggunakan nama berunsur Sanskerta serta ritual Weda",
+        "D": "penggunaan aksara Jawa Kuno dan bahasa Melayu Kuno untuk mencatat perjanjian perdagangan maritim dengan Kerajaan Sriwijaya",
+        "E": "penghapusan seluruh adat istiadat lokal di Kalimantan Timur dan penggantiannya dengan sistem kasta ketat seperti di India Utara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kudungga merupakan nama asli lokal (belum berbudaya India), sedangkan putra dan cucunya (Aswawarman dan Mulawarman) telah mengadopsi nama Sanskerta dan melaksanakan upacara Vratyastoma/kurban Weda."
+    },
+    {
+      "id": 68,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Kedudukan Kerajaan Sriwijaya di tepi Selat Malaka menjadikannya simpul utama perdagangan maritim internasional yang menghubungkan pedagang dari India, Timur Tengah, dan Tiongkok sejak abad ke-7 Masehi. Selain menguasai jalur pelayaran melalui armada laut yang kuat, Sriwijaya juga berkembang menjadi pusat pembelajaran agama Buddha Mahayana yang dikunjungi peziarah Tiongkok seperti I-Tsing sebelum melanjutkan perjalanan ke Nalanda.",
+      "pertanyaan": "Faktor geografis dan politis yang mendukung keberhasilan Kerajaan Sriwijaya mempertahankan hegemoni maritimnya selama beberapa abad adalah...",
+      "pilihan": {
+        "A": "penguasaan jalur pelayaran Selat Malaka dan Selat Sunda yang ditopang armada laut kuat serta diplomasi aktif dengan Tiongkok dan India",
+        "B": "penerapan sistem monopoli darat melalui pembangunan jaringan jalan raya pos yang menghubungkan seluruh wilayah Sumatra",
+        "C": "penutupan seluruh pelabuhan di pesisir Sumatra bagi pedagang asing agar komoditas rempah hanya dikonsumsi di dalam negeri",
+        "D": "pengembangan pertanian sawah beririgasi teknis di pedalaman pegunungan sebagai komoditas ekspor utama ke Timur Tengah",
+        "E": "pemindahan ibu kota kerajaan secara berkala ke Pulau Jawa guna menguasai seluruh produksi beras Kerajaan Mataram Kuno"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sriwijaya adalah kerajaan maritim (thalassocracy) yang bertumpu pada posisi strategis di Selat Malaka, kekuatan armada laut, serta hubungan dagang-diplomatik dengan Tiongkok dan India."
+    },
+    {
+      "id": 69,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Setelah Raja Airlangga membagi Kerajaan Kahuripan menjadi Janggala dan Panjalu (Kediri) dengan bantuan Mpu Bharada untuk mencegah perang saudara, Kerajaan Kediri justru tumbuh menjadi kekuatan maritim dan agraris yang makmur pada abad ke-12. Pada masa pemerintahan Raja Jayabaya, kehidupan kesusastraan Jawa Kuno mencapai puncak kejayaan melalui penggubahan kakawin Bharatayuddha oleh Mpu Sedah dan Mpu Panuluh.",
+      "pertanyaan": "Keputusan Raja Airlangga membagi Kerajaan Kahuripan menjadi Janggala dan Panjalu (Kediri) seperti dikisahkan pada bacaan tersebut dilatarbelakangi oleh...",
+      "pilihan": {
+        "A": "upaya mencegah perang saudara antara kedua putranya setelah putri mahkota Sanggramawijaya Tunggadewi memilih menjadi pertapa",
+        "B": "perintah langsung dari Kaisar Tiongkok agar kekuasaan maritim di bagian timur Pulau Jawa tidak menjadi terlalu dominan",
+        "C": "desakan militer dari armada Kerajaan Sriwijaya yang berhasil menduduki pelabuhan-pelabuhan dagang di pesisir utara Jawa Timur",
+        "D": "perbedaan agama resmi yang dianut oleh masyarakat di wilayah pesisir dengan masyarakat di kawasan pedalaman Jawa Timur",
+        "E": "kegagalan sistem irigasi Sungai Brantas sehingga wilayah kerajaan harus dipecah agar lebih mudah mengelola distribusi pangan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Putri mahkota Sanggramawijaya menolak takhta dan memilih menjadi pertapa (Dewi Kilisuci), sehingga Airlangga membagi kerajaan menjadi Janggala dan Panjalu untuk menghindari perebutan takhta di antara dua putranya."
+    },
+    {
+      "id": 70,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Pada masa pemerintahan Raja Kertanegara (1268–1292), Kerajaan Singhasari melancarkan politik ekspansi Cakrawala Mandala Dwipantara untuk membendung ancaman perluasan kekuasaan Dinasti Yuan di bawah Kaisar Kubilai Khan. Salah satu wujud kebijakan tersebut adalah pengiriman Ekspedisi Pamalayu ke Sumatera guna menjalin persekutuan strategis dengan Kerajaan Melayu Dharmasraya.",
+      "pertanyaan": "Tujuan geopolitik utama Raja Kertanegara mengirimkan Ekspedisi Pamalayu ke Sumatera pada tahun 1275 adalah...",
+      "pilihan": {
+        "A": "membangun benteng pertahanan diplomatik dan militer di Selat Malaka untuk menahan ekspansi kekaisaran Mongol di bawah Kubilai Khan",
+        "B": "memindahkan pusat pemerintahan Kerajaan Singhasari dari pedalaman Jawa Timur ke tepi Sungai Batanghari",
+        "C": "membuka lahan perkebunan lada berskala besar yang dikelola langsung oleh para bangsawan dari istana Tumapel",
+        "D": "memaksa Kerajaan Melayu Dharmasraya menyerahkan seluruh armada kapalnya untuk menyerang kerajaan-kerajaan di India Selatan",
+        "E": "menghancurkan seluruh pusat studi agama Buddha di Pulau Sumatra agar ajaran Hindu Siwa menjadi satu-satunya agama resmi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Melalui konsep Cakrawala Mandala Dwipantara, Kertanegara menjalin aliansi dengan Melayu Dharmasraya (dengan mengirimkan arca Amoghapasa) guna membendung ancaman invasi Mongol dari utara."
+    },
+    {
+      "id": 71,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Teori Arus Balik yang dikemukakan oleh F.D.K. Bosch memberikan koreksi penting terhadap teori-teori masuknya pengaruh Hindu-Buddha sebelumnya karena menekankan bahwa...",
+      "pilihan": {
+        "A": "kaum brahmana India diundang khusus oleh kepala suku Nusantara untuk menggantikan seluruh sistem hukum adat yang berlaku",
+        "B": "para prajurit kasta Ksatria dari India menaklukkan kerajaan-kerajaan lokal di Nusantara melalui ekspedisi militer besar-besaran",
+        "C": "bangsa Indonesia berperan aktif mempelajari ajaran agama dan budaya ke India lalu menyebarkannya kembali setelah pulang ke tanah air",
+        "D": "golongan Sudra yang melarikan diri dari peperangan di India Selatan mendirikan koloni-koloni baru di pedalaman Kalimantan",
+        "E": "pedagang kasta Waisya menetap dan menikahi perempuan setempat sehingga kebudayaan India menyebar secara pasif di pesisir"
+      },
+      "jawaban": "C",
+      "pembahasan": "Teori Arus Balik menempatkan masyarakat Nusantara sebagai subjek aktif (clerks/pelajar dan peziarah) yang belajar langsung ke pusat-pusat ilmu di India (seperti Nalanda) dan membawa pulang pengetahuan tersebut."
+    },
+    {
+      "id": 72,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Prasasti Tugu yang dikeluarkan oleh Raja Purnawarman dari Kerajaan Tarumanegara memuat informasi penting mengenai kebijakan pembangunan infrastruktur ekonomi berupa...",
+      "pilihan": {
+        "A": "pendirian benteng pertahanan batu di sepanjang pesisir utara Jawa Barat untuk menahan serangan armada laut Kerajaan Sriwijaya",
+        "B": "pembangunan kompleks candi Buddha terbesar di Asia Tenggara yang dikelilingi ribuan arca dan stupa batu",
+        "C": "pembangunan pelabuhan samudra berkapasitas ratusan kapal di Teluk Jakarta untuk memonopoli perdagangan lada dari Sumatra",
+        "D": "penggalian saluran Sungai Gomati dan Candrabhaga sepanjang sekitar 11–12 kilometer untuk mengatasi banjir dan mengairi lahan pertanian",
+        "E": "pembuatan jalan raya berbatu yang menghubungkan pusat istana Tarumanegara dengan kerajaan-kerajaan di Jawa Tengah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Prasasti Tugu mencatat penggalian saluran Candrabhaga dan Gomati dalam waktu 21 hari yang diakhiri selamatan pemberian 1.000 ekor sapi kepada para brahmana—bukti perhatian serius pada pengendalian banjir dan irigasi."
+    },
+    {
+      "id": 73,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kehidupan keagamaan di Kerajaan Mataram Kuno pada abad ke-8 hingga ke-9 Masehi menunjukkan tingkat toleransi yang tinggi antara Dinasti Sanjaya (bercorak Hindu Siwa) dan Dinasti Syailendra (bercorak Buddha Mahayana), yang dibuktikan oleh...",
+      "pilihan": {
+        "A": "pernikahan politik antara Rakai Pikatan dan Pramodawardhani serta pembangunan candi-candi Hindu dan Buddha secara berdampingan",
+        "B": "pembagian wilayah Pulau Jawa secara permanen di mana umat Hindu dilarang memasuki wilayah bagian selatan",
+        "C": "pengiriman seluruh pendeta kedua dinasti ke luar Pulau Jawa untuk menyebarkan agama ke kepulauan Maluku",
+        "D": "penghapusan upacara keagamaan di lingkungan keraton agar tidak memicu persaingan di antara para pendeta istana",
+        "E": "peleburan seluruh kitab suci Hindu dan Buddha menjadi satu kitab hukum kerajaan yang berlaku wajib bagi seluruh rakyat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernikahan Rakai Pikatan (Sanjaya) dan Pramodawardhani (Syailendra) mempererat harmoni kedua dinasti, tercermin dari berdirinya Candi Prambanan (Hindu) dan Candi Plaosan/Borobudur (Buddha) yang saling mendukung."
+    },
+    {
+      "id": 74,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Pemindahan pusat pemerintahan Kerajaan Mataram Kuno dari Jawa Tengah ke Jawa Timur oleh Mpu Sindok pada abad ke-10 Masehi didorong oleh faktor alam dan geopolitik berupa...",
+      "pilihan": {
+        "A": "serangan mendadak pasukan Kesultanan Demak yang berhasil menguasai seluruh pelabuhan dagang di pesisir utara Jawa Tengah",
+        "B": "letusan dahsyat Gunung Merapi yang merusak ibu kota dan lahan pertanian serta terbukanya peluang perdagangan maritim di muara Sungai Brantas",
+        "C": "kekeringan berkepanjangan akibat surutnya aliran Sungai Bengawan Solo sehingga seluruh sawah tidak dapat diairi",
+        "D": "perintah dari para brahmana agar pusat kerajaan dipindahkan mendekati Gunung Semeru sebagai pusat pemujaan dewa",
+        "E": "pemberontakan besar para petani pedalaman yang menolak kewajiban kerja bakti membangun kompleks Candi Prambanan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Erupsi besar Gunung Merapi (sekitar 928/929 M) yang meluluhlantakkan pusat Mataram di Jawa Tengah serta prospek subur dan strategisnya lembah Sungai Brantas mendorong Mpu Sindok memindahkan pusat kerajaan ke Jawa Timur."
+    },
+    {
+      "id": 75,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Prasasti Karang Berahi, Prasasti Kota Kapur, dan Prasasti Telaga Batu yang dikeluarkan oleh Kerajaan Sriwijaya memiliki persamaan fungsi politik yang sangat penting, yaitu...",
+      "pilihan": {
+        "A": "mencatat silsilah lengkap raja-raja Dinasti Syailendra yang memerintah di Pulau Sumatra maupun Pulau Jawa",
+        "B": "berisi perjanjian perdamaian antara Kerajaan Sriwijaya dan Kerajaan Chola setelah berakhirnya konflik maritim di Selat Malaka",
+        "C": "berisi kutukan keras bagi siapa saja yang berkhianat kepada kedatuan Sriwijaya guna menjaga loyalitas daerah taklukan dan aparat birokrasi",
+        "D": "mencatat daftar tarif bea cukai bagi setiap kapal dagang asing yang berlabuh di pelabuhan Palembang dan Jambi",
+        "E": "mengumumkan pembebasan pajak tanah bagi seluruh desa perdikan (sima) yang merawat bangunan suci agama Buddha"
+      },
+      "jawaban": "C",
+      "pembahasan": "Prasasti-prasasti persumpahan (sapatha) Sriwijaya berisi ancaman kutukan bagi pejabat, anggota keluarga raja, maupun penguasa daerah yang memberontak terhadap Sriwijaya."
+    },
+    {
+      "id": 76,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Keruntuhan Kerajaan Kediri pada tahun 1222 dalam Pertempuran Ganter dipicu oleh konflik internal antara Raja Kertajaya dan kaum brahmana, yang kemudian dimanfaatkan oleh...",
+      "pilihan": {
+        "A": "Raden Wijaya yang bekerja sama dengan pasukan Mongol untuk merebut kembali takhta peninggalan leluhurnya",
+        "B": "Jayakatwang, adipati Gelang-Gelang yang melancarkan serangan mendadak saat pasukan istana sedang bertugas di luar pulau",
+        "C": "Balaputradewa yang melarikan diri dari Pulau Jawa dan menghimpun kekuatan maritim baru di Kerajaan Sriwijaya",
+        "D": "Ken Arok, akuwu Tumapel yang menyatukan kekuatan kaum brahmana untuk menggulingkan Kediri dan mendirikan Kerajaan Singhasari",
+        "E": "Mpu Gandring yang menghasut para prajurit istana agar menolak perintah perang melawan kerajaan-kerajaan di pesisir"
+      },
+      "jawaban": "D",
+      "pembahasan": "Perseteruan Raja Kertajaya yang menuntut disembah oleh kaum brahmana membuat para brahmana meminta perlindungan kepada Ken Arok di Tumapel, yang berujung pada kemenangan Ken Arok di Ganter (1222)."
+    },
+    {
+      "id": 77,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Sumpah Palapa yang diucapkan Mahapatih Gajah Mada pada tahun 1336 di hadapan Ratu Tribhuwana Tunggadewi menjadi tonggak strategi geopolitik Kerajaan Majapahit karena bertujuan...",
+      "pilihan": {
+        "A": "mewajibkan seluruh penduduk di kepulauan Nusantara memeluk agama Hindu Siwa sebagai satu-satunya agama yang sah",
+        "B": "memindahkan seluruh penduduk Pulau Bali dan Sumatra ke Pulau Jawa untuk memperluas lahan pertanian padi",
+        "C": "menghapuskan seluruh kerajaan lokal di luar Pulau Jawa dan mengganti semua penguasa daerah dengan pejabat dari Trowulan",
+        "D": "menyatukan wilayah-wilayah Nusantara di bawah naungan kemaharajaan Majapahit sebagai satu kesatuan jaringan politik dan maritim",
+        "E": "memutus hubungan diplomatik dan perdagangan dengan kekaisaran Tiongkok demi melindungi industri kerajinan lokal"
+      },
+      "jawaban": "D",
+      "pembahasan": "Sumpah Palapa merupakan tekad Gajah Mada untuk mempersatukan wilayah Nusantara (dari Gurun, Seram, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, hingga Tumasik) di bawah hegemoni Majapahit."
+    },
+    {
+      "id": 78,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kemajuan ekonomi Kerajaan Majapahit pada abad ke-14 bertumpu pada keseimbangan dua sektor utama, yaitu...",
+      "pilihan": {
+        "A": "peternakan kuda perang di Pulau Madura dan penjualan senjata api meriam kepada kerajaan-kerajaan di Semenanjung Malaya",
+        "B": "pertambangan bijih besi di pegunungan Tengger dan industri tekstil sutra yang diekspor ke wilayah Eropa Barat",
+        "C": "pertanian sawah beririgasi teratur di lembah Sungai Brantas dan perdagangan maritim antar-pelabuhan di Tuban, Gresik, dan Canggu",
+        "D": "pemungutan upeti dari seluruh kerajaan di daratan India dan Tiongkok serta monopoli perdagangan budak di Asia Tenggara",
+        "E": "eksploitasi perkebunan kopi dan teh di dataran tinggi Dieng yang dikelola langsung oleh para pejabat keraton"
+      },
+      "jawaban": "C",
+      "pembahasan": "Majapahit memadukan kekuatan agraris (surplus beras dari pedalaman lembah Brantas) dengan kekuatan maritim (pelabuhan dagang Tuban, Gresik, Surabaya, dan pelabuhan sungai Canggu)."
+    },
+    {
+      "id": 79,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Dalam tata kelola pemerintahan dan hukum pada masa Kerajaan Majapahit, eksistensi konsep 'Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa' yang ditulis Mpu Tantular dalam Kakawin Sutasoma mencerminkan...",
+      "pilihan": {
+        "A": "peraturan perpajakan yang menyamakan tarif upeti antara petani di pedalaman dengan pedagang asing di pelabuhan",
+        "B": "strategi militer untuk menggabungkan pasukan darat dan armada laut dalam menaklukkan kerajaan-kerajaan di luar Nusantara",
+        "C": "doktrin keseragaman bahasa dan adat istiadat yang mewajibkan seluruh daerah taklukan meninggalkan tradisi lokalnya",
+        "D": "semangat toleransi dan harmoni antara pemeluk agama Hindu Siwa dan agama Buddha yang hidup berdampingan di bawah perlindungan negara",
+        "E": "larangan keras bagi pejabat kerajaan untuk merangkap jabatan keagamaan di dalam lingkungan birokrasi istana"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ungkapan Mpu Tantular dalam Kakawin Sutasoma bermakna 'berbeda-beda tetapi tetap satu jua, tidak ada kebenaran/agama yang mendua', merujuk pada kerukunan umat Siwa dan Buddha di Majapahit."
+    },
+    {
+      "id": 80,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Salah satu faktor internal utama yang mempercepat kemunduran Kerajaan Majapahit sepeninggal Hayam Wuruk dan Gajah Mada adalah...",
+      "pilihan": {
+        "A": "invasi militer besar-besaran yang dilancarkan oleh armada laut Kerajaan Sriwijaya dari Pulau Sumatra ke pelabuhan Gresik",
+        "B": "pemindahan seluruh pusat perdagangan maritim ke pantai selatan Pulau Jawa sehingga pelabuhan utara menjadi sepi",
+        "C": "terjadinya perang saudara perebutan takhta (Perang Paregreg) antara Wikramawardhana dan Bhre Wirabhumi yang melemahkan kontrol pusat atas daerah",
+        "D": "bencana tsunami raksasa yang menenggelamkan seluruh ibu kota Trowulan beserta seluruh arsip dan lumbung pangan kerajaan",
+        "E": "penolakan kaum petani untuk menanam padi akibat pemberlakuan pajak tanah yang terlalu tinggi oleh pejabat istana"
+      },
+      "jawaban": "C",
+      "pembahasan": "Perang Paregreg (1404–1406) menguras sumber daya ekonomi dan militer Majapahit, melemahkan ikatan daerah-daerah vazal, serta mempercepat kebangkitan bandar-bandar dagang Islam di pesisir."
+    },
+    {
+      "id": 81,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Status 'tanah sima' (perdikan) yang sering disebutkan dalam prasasti-prasasti masa Mataram Kuno hingga Majapahit merupakan anugerah raja kepada suatu desa atau lembaga keagamaan yang berisi...",
+      "pilihan": {
+        "A": "pembebasan dari kewajiban membayar pajak kepada kerajaan dengan syarat hasilnya digunakan untuk memelihara bangunan suci atau kepentingan umum",
+        "B": "penyerahan hak penuh kepada penguasa lokal untuk membentuk pasukan tentara pribadi dan memisahkan diri dari kerajaan",
+        "C": "larangan bagi pedagang dari luar daerah untuk memasuki wilayah desa maupun melakukan transaksi jual beli di pasar setempat",
+        "D": "kewajiban bagi penduduk desa tersebut untuk menyediakan tenaga kerja paksa tanpa batas waktu dalam proyek pembangunan istana",
+        "E": "pemberian hak monopoli perdagangan garam dan besi di seluruh wilayah pesisir utara Pulau Jawa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penetapan sima (swatantra) membebaskan wilayah tertentu dari pungutan pajak pusat (mangilala drwya haji) agar masyarakat setempat merawat candi, asrama, bendungan, atau penyeberangan sungai."
+    },
+    {
+      "id": 82,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Pengaruh kebudayaan Hindu-Buddha dalam bidang sistem pemerintahan di Nusantara tampak jelas pada pergeseran konsep kepemimpinan dari 'primus inter pares' menjadi...",
+      "pilihan": {
+        "A": "sistem republik konstitusional di mana kekuasaan raja dibatasi oleh lembaga perwakilan rakyat daerah",
+        "B": "pemilihan kepala negara secara periodik setiap lima tahun sekali oleh golongan pedagang dan pemilik tanah",
+        "C": "sistem federasi desa-desa otonom yang tidak memiliki pusat kekuasaan maupun aturan hukum tertulis",
+        "D": "pemerintahan teokrasi yang dipimpin langsung oleh dewan pendeta asing tanpa keterlibatan bangsawan lokal",
+        "E": "konsep monarki turun-temurun yang dilegitimasi oleh kultus dewaraja bahwa raja merupakan titisan dewa di dunia"
+      },
+      "jawaban": "E",
+      "pembahasan": "Masuknya pengaruh India mengubah struktur kepala suku menjadi raja dengan legitimasi sakral (dewaraja), silsilah dinasti, dan birokrasi kerajaan yang terstruktur."
+    },
+    {
+      "id": 83,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Perbedaan fungsi utama antara candi bercorak Hindu dan candi bercorak Buddha di Indonesia dapat diamati pada...",
+      "pilihan": {
+        "A": "candi Hindu hanya boleh dikunjungi oleh golongan kasta Sudra, sedangkan candi Buddha tertutup bagi masyarakat umum",
+        "B": "candi Hindu umumnya berfungsi sebagai tempat pendharmaan (pemuliaan arwah raja yang diidentikkan dengan dewa), sedangkan candi Buddha berfungsi sebagai tempat pemujaan dan pembelajaran dharma",
+        "C": "candi Hindu tidak memiliki relief cerita pada dindingnya, sedangkan seluruh permukaan candi Buddha dipenuhi tulisan prasasti berbahasa Melayu",
+        "D": "candi Hindu selalu dibangun di tepi pantai menggunakan batu bata merah, sedangkan candi Buddha hanya dibangun di puncak gunung memakai kayu jati",
+        "E": "candi Hindu berfungsi sebagai benteng pertahanan militer kerajaan, sedangkan candi Buddha digunakan sebagai istana tempat tinggal keluarga raja"
+      },
+      "jawaban": "B",
+      "pembahasan": "Candi Hindu (seperti Prambanan, Jago, Singhasari) erat dengan fungsi pendharmaan raja/arca perwujudan dewa, sementara candi Buddha (seperti Borobudur, Mendut, Kalasan) merupakan bangunan suci pemujaan dan biara/tempat meditasi."
+    },
+    {
+      "id": 84,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Serangan Kerajaan Chola dari India Selatan di bawah Raja Rajendra Chola I pada tahun 1025 berdampak signifikan terhadap kekuatan Kerajaan Sriwijaya karena...",
+      "pilihan": {
+        "A": "melumpuhkan armada laut Sriwijaya, menawan Raja Sanggramawijayatunggawarman, serta memecah monopoli perdagangan di Selat Malaka",
+        "B": "menghancurkan seluruh bangunan candi di pedalaman Pulau Jawa dan memaksa pemindahan pusat pemerintahan ke Kalimantan",
+        "C": "memutus jalur perdagangan rempah-rempah antara kepulauan Maluku dengan pelabuhan-pelabuhan di pesisir utara Jawa",
+        "D": "menjadikan Pulau Sumatra sebagai provinsi langsung di bawah kekaisaran India selama lebih dari tiga abad",
+        "E": "menghentikan seluruh aktivitas penyebaran agama Buddha di Asia Tenggara dan menggantinya dengan agama Islam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Serangan mendadak Chola tahun 1025 merusak pusat-pusat pelabuhan Sriwijaya dan menawan rajanya, sehingga kendali monopoli Sriwijaya atas Selat Malaka melemah drastis."
+    },
+    {
+      "id": 85,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kitab Negarakertagama karya Mpu Prapanca (1365) memiliki nilai historis yang sangat tinggi bagi rekonstruksi sejarah Kerajaan Majapahit karena memuat informasi terperinci mengenai...",
+      "pilihan": {
+        "A": "peraturan tertulis mengenai pembagian warisan tanah bagi rakyat jelata di seluruh desa perdikan Majapahit",
+        "B": "daftar lengkap tarif bea cukai barang impor dari Eropa dan Timur Tengah yang masuk melalui pelabuhan Tuban",
+        "C": "silsilah raja-raja Kerajaan Kutai dan Tarumanegara sejak abad keempat hingga runtuhnya Kerajaan Mataram Kuno",
+        "D": "struktur birokrasi istana, wilayah pengaruh Nusantara, perjalanan keliling Raja Hayam Wuruk, serta tata upacara keagamaan kerajaan",
+        "E": "teknik pembuatan kapal jung raksasa dan strategi perang laut melawan armada ekspedisi Dinasti Ming dari Tiongkok"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kakawin Desawarnana (Negarakertagama) gubahan Mpu Prapanca menjadi sumber primer utama yang melukiskan masa keemasan Hayam Wuruk, tata kota Majapahit, wilayah mancanegara, dan upacara Sraddha."
+    },
+    {
+      "id": 86,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Penggunaan aksara Pallawa dan bahasa Sanskerta pada prasasti-prasasti awal di Nusantara (Kutai dan Tarumanegara) secara bertahap mengalami proses lokalisasi menjadi...",
+      "pilihan": {
+        "A": "sistem sandi rahasia yang hanya dipahami oleh kalangan panglima perang dan utusan diplomatik luar negeri",
+        "B": "bahasa Mandarin klasik yang menjadi bahasa pengantar utama dalam seluruh karya sastra kakawin di Jawa Timur",
+        "C": "aksara Kawi (Jawa Kuno) serta bahasa Jawa Kuno dan Melayu Kuno yang lebih mencerminkan struktur bahasa serta identitas masyarakat Nusantara",
+        "D": "aksara Arab Pegon dan huruf Latin yang digunakan dalam administrasi surat-menyurat perdagangan antar-kerajaan pesisir",
+        "E": "aksara piktograf bergambar hewan yang dipahat di dinding gua-gua kapur sebagai pengganti sistem penulisan fonetik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Aksara Pallawa berkembang secara lokal menjadi aksara Kawi/Jawa Kuno, sementara bahasa Sanskerta memperkaya kosakata bahasa Melayu Kuno dan Jawa Kuno dalam prasasti maupun sastra."
+    },
+    {
+      "id": 87,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Peristiwa Bubat pada tahun 1357 yang melibatkan Kerajaan Majapahit dan Kerajaan Sunda dilatarbelakangi oleh...",
+      "pilihan": {
+        "A": "serangan mendadak armada laut Sunda terhadap kapal-kapal dagang Majapahit yang sedang berlabuh di Pelabuhan Gresik",
+        "B": "perbedaan penafsiran status pernikahan Dyah Pitaloka dengan Hayam Wuruk, di mana Gajah Mada menuntutnya sebagai tanda takluk Kerajaan Sunda",
+        "C": "perebutan hak monopoli penjualan lada hitam dengan para pedagang dari Kekaisaran Tiongkok di Selat Sunda",
+        "D": "persengketaan batas wilayah pertambangan emas di sepanjang aliran Sungai Citarum antara pedagang Sunda dan Majapahit",
+        "E": "penolakan Kerajaan Sunda terhadap pengiriman utusan dakwah agama Hindu Siwa dari Trowulan ke wilayah Pakuan Pajajaran"
+      },
+      "jawaban": "B",
+      "pembahasan": "Raja Sunda Linggabuana mengantar putrinya Dyah Pitaloka sebagai pengantin sederajat, namun Gajah Mada menuntut penyerahan putri tersebut sebagai tanda takluk Sunda kepada Majapahit sehingga memicu pertempuran di Lapangan Bubat."
+    },
+    {
+      "id": 88,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Dalam kehidupan sastra pada masa Hindu-Buddha, epos Ramayana dan Mahabharata dari India tidak sekadar diterjemahkan secara harfiah, melainkan digubah menjadi karya kakawin dan lakon wayang dengan menyisipkan...",
+      "pilihan": {
+        "A": "tokoh-tokoh punakawan (Semar, Gareng, Petruk, Bagong) serta nilai-nilai falsafah dan latar geografis khas Nusantara",
+        "B": "nama-nama gubernur jenderal bangsa Eropa yang mulai berdatangan ke kepulauan penghasil rempah-rempah",
+        "C": "ajaran hukum dagang internasional yang mengatur transaksi antara pedagang India dan penguasa pelabuhan Jawa",
+        "D": "catatan teknis mengenai cara pembuatan senjata api dan meriam perunggu untuk mempertahankan ibu kota kerajaan",
+        "E": "kritik terbuka terhadap sistem pemerintahan monarki agar digantikan oleh sistem pemilihan kepala negara langsung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penggubahan epik India ke dalam sastra dan seni pertunjukan wayang Nusantara menunjukkan daya serap kreatif (lokalisasi) dengan menambahkan tokoh punakawan dan falsafah lokal."
+    },
+    {
+      "id": 89,
+      "tingkat": "menengah",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Keberadaan bandar-bandar dagang internasional seperti Barus di pantai barat Sumatra pada masa Sriwijaya sangat terkenal di dunia kuno karena komoditas unggulannya berupa...",
+      "pilihan": {
+        "A": "keramik porselen biru-putih yang diekspor hingga ke pelabuhan-pelabuhan dagang di Laut Mediterania",
+        "B": "kain sutra tenunan halus yang bersaing langsung dengan produk tekstil dari kawasan lembah Sungai Kuning",
+        "C": "kapur barus (kamper) dan kemenyan berkualitas tinggi yang sangat diminati pedagang dari Timur Tengah, India, dan Tiongkok",
+        "D": "baja tempaan dan meriam perunggu yang menjadi senjata utama pasukan berkuda di wilayah Asia Tengah",
+        "E": "gula pasir kristal dan kopi arabika yang ditanam secara luas di perkebunan pegunungan Bukit Barisan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Barus (Fansur) termasyhur sejak abad ke-7 sebagai penghasil kamper (kapur barus) dan kemenyan yang dicari pedagang Arab, Persia, India, dan Tiongkok."
+    },
+    {
+      "id": 90,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Konsep negara 'mandala' yang dikemukakan sejarawan O.W. Wolters sangat relevan untuk menjelaskan struktur kekuasaan kerajaan-kerajaan besar seperti Sriwijaya dan Majapahit karena...",
+      "pilihan": {
+        "A": "seluruh wilayah taklukan diperintah langsung oleh gubernur militer pusat dengan menghapuskan seluruh penguasa lokal beserta hukum adatnya",
+        "B": "batas wilayah antar-kerajaan ditentukan melalui patok perbatasan permanen yang diawasi pasukan penjaga perbatasan sepanjang tahun",
+        "C": "kerajaan-kerajaan di Nusantara menerapkan sistem pemisahan kekuasaan eksekutif, legislatif, dan yudikatif secara modern",
+        "D": "kekuasaan raja sepenuhnya bergantung pada dukungan parlemen kaum pedagang sehingga keputusan perang harus mendapat persetujuan rakyat",
+        "E": "kekuasaan pusat memancar secara konsentris ke wilayah pinggiran melalui ikatan loyalitas, upeti, dan prestise spiritual tanpa batas teritorial kaku seperti negara modern"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dalam sistem mandala (lingkaran kekuasaan), kontrol pusat paling kuat di inti kerajaan dan melemah di pinggiran (mancanegara/vazal), diikat melalui aliansi pernikahan, pengakuan spiritual, dan upeti."
+    },
+    {
+      "id": 91,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Kedudukan Kerajaan Sriwijaya di tepi Selat Malaka menjadikannya simpul utama perdagangan maritim internasional yang menghubungkan pedagang dari India, Timur Tengah, dan Tiongkok sejak abad ke-7 Masehi. Selain menguasai jalur pelayaran melalui armada laut yang kuat, Sriwijaya juga berkembang menjadi pusat pembelajaran agama Buddha Mahayana yang dikunjungi peziarah Tiongkok seperti I-Tsing sebelum melanjutkan perjalanan ke Nalanda.",
+      "pertanyaan": "Mengapa Sriwijaya tidak meninggalkan kompleks candi batu megah di pusat ibu kotanya di Palembang seperti halnya Mataram Kuno di Jawa Tengah, meskipun sama-sama merupakan kerajaan Buddha yang makmur?",
+      "pilihan": {
+        "A": "Seluruh penduduk Sriwijaya hidup berpindah-pindah di atas perahu tanpa pernah membangun permukiman permanen di daratan",
+        "B": "Pemerintah Kerajaan Sriwijaya mengalokasikan seluruh pendapatan cukai pelabuhan untuk membiayai pembangunan candi di Pulau Jawa",
+        "C": "Karakter ekonomi maritim yang menginvestasikan kekayaan pada armada kapal dan jaringan dagang, kelangkaan batu andesit di dataran rendah rawa Sumatra, serta penggunaan material kayu dan bata",
+        "D": "Ajaran agama Buddha Mahayana yang dianut masyarakat Sriwijaya melarang keras pendirian bangunan suci maupun pembuatan arca keagamaan",
+        "E": "Seluruh bangunan candi batu di kota Palembang dibongkar oleh para pedagang Tiongkok untuk dijadikan pemberat kapal dagang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Selain faktor ekologis-geologis (dataran aluvial/rawa Palembang miskin batu andesit sehingga bangunan memakai kayu/bata seperti kompleks Muaro Jambi), orientasi maritim Sriwijaya berfokus pada armada dan jaringan pelabuhan."
+    },
+    {
+      "id": 92,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Analisis terhadap struktur relief Candi Borobudur—yang terbagi atas Kamadhatu, Rupadhatu, dan Arupadhatu—memperlihatkan sintesis filosofis yang mendalam antara kosmologi Buddha Mahayana dengan tradisi lokal Nusantara, yaitu...",
+      "pilihan": {
+        "A": "penerapan gaya arsitektur stupa Persia kuno yang menghilangkan seluruh unsur hiasan flora dan fauna asli Pulau Jawa",
+        "B": "visualisasi rute pelayaran armada laut Dinasti Syailendra dalam menaklukkan kerajaan-kerajaan maritim di kawasan Selat Malaka",
+        "C": "penggambaran sistem kasta masyarakat India yang memisahkan ruang ibadah bangsawan di puncak candi dan rakyat jelata di bagian dasar",
+        "D": "penghapusan simbol-simbol ajaran Buddha agar bangunan candi dapat difungsikan sekaligus sebagai istana tempat tinggal raja",
+        "E": "perpaduan konsep pencapaian nirwana melalui tahapan kesadaran spiritual dengan struktur punden berundak megalitik yang memuliakan tingkatan kesucian dari bawah ke puncak"
+      },
+      "jawaban": "E",
+      "pembahasan": "Borobudur memadukan tiga alam kosmologi Buddha (Kamadhatu, Rupadhatu, Arupadhatu) ke dalam wujud punden berundak berteras sepuluh khas Nusantara."
+    },
+    {
+      "id": 93,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Keberadaan perkampungan pedagang asing dan sistem mata uang standar seperti koin emas-perak (masa/kupang) pada era Mataram Kuno hingga Majapahit menunjukkan bahwa perekonomian Jawa kuno...",
+      "pilihan": {
+        "A": "bergantung sepenuhnya pada impor beras dari daratan India karena lahan pertanian di Pulau Jawa mengalami kegagalan panen",
+        "B": "sepenuhnya meninggalkan sistem barter tradisional bahkan hingga ke pasar-pasar desa terpencil di kawasan pegunungan",
+        "C": "dikuasai secara mutlak oleh para pedagang Eropa yang mendirikan kantor dagang permanen di muara Sungai Brantas",
+        "D": "telah mengalami monetisasi parsial dan terintegrasi dalam jaringan perdagangan maritim internasional dari Samudra Hindia hingga Laut Tiongkok Selatan",
+        "E": "melarang penggunaan mata uang logam di dalam transaksi lokal agar seluruh emas disimpan di perbendaharaan keraton"
+      },
+      "jawaban": "D",
+      "pembahasan": "Penemuan koin emas/perak standar (seperti koin 'ma' beraksara Nagari dan kepeng Tiongkok) menunjukkan berkembangnya monetisasi pasar dan integrasi Jawa dalam perdagangan Asia."
+    },
+    {
+      "id": 94,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "Pada masa pemerintahan Raja Kertanegara (1268–1292), Kerajaan Singhasari melancarkan politik ekspansi Cakrawala Mandala Dwipantara untuk membendung ancaman perluasan kekuasaan Dinasti Yuan di bawah Kaisar Kubilai Khan. Salah satu wujud kebijakan tersebut adalah pengiriman Ekspedisi Pamalayu ke Sumatera guna menjalin persekutuan strategis dengan Kerajaan Melayu Dharmasraya.",
+      "pertanyaan": "Keberanian Raja Kertanegara menolak utusan Kaisar Mongol Kubilai Khan (Meng-chi) pada tahun 1289 sekaligus menyatukan sekte Siwa dan Buddha (Siwa-Buddha Tantrayana) mencerminkan strategi politik...",
+      "pilihan": {
+        "A": "penghapusan seluruh jabatan militer di lingkungan istana karena pertahanan kerajaan sepenuhnya diserahkan kepada kaum pendeta",
+        "B": "konsolidasi kekuatan spiritual-ideologis di dalam negeri guna memperkuat legitimasi kekuasaan menghadapi ancaman hegemoni kekaisaran global Mongol",
+        "C": "upaya memutus seluruh jalur perdagangan rempah-rempah antara Nusantara dengan pelabuhan-pelabuhan di daratan Asia Timur",
+        "D": "penyerahan kedaulatan Kerajaan Singhasari kepada Kerajaan Melayu Dharmasraya agar terhindar dari serangan langsung armada Tiongkok",
+        "E": "pengalihan pusat ekonomi kerajaan dari pertanian sawah menjadi pertambangan perak di pedalaman Pulau Kalimantan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Sinkretisme Siwa-Buddha (Tantrayana) dipakai Kertanegara untuk memadukan kekuatan magis-religius guna memperkokoh integrasi kerajaan menghadapi ancaman ekspansi Kubilai Khan."
+    },
+    {
+      "id": 95,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Mengapa peranan perempuan bangsawan dalam struktur kekuasaan kerajaan-kerajaan Hindu-Buddha di Jawa—seperti Pramodawardhani, Tribhuwana Tunggadewi, dan Suhita—dapat tampil sebagai penguasa tertinggi maupun penentu legitimasi dinasti?",
+      "pilihan": {
+        "A": "Hukum kasta dari India mewajibkan setiap kerajaan di Asia Tenggara dipimpin oleh seorang ratu apabila raja sebelumnya wafat tanpa meninggalkan saudara laki-laki",
+        "B": "Tradisi masyarakat pedalaman Pulau Jawa menerapkan sistem matriarki mutlak yang meniadakan peran laki-laki dalam struktur birokrasi",
+        "C": "Para pedagang asing dari Tiongkok dan Arab hanya bersedia menandatangani perjanjian dagang apabila dipimpin langsung oleh seorang penguasa perempuan",
+        "D": "Sistem kekerabatan bilateral khas Nusantara menghormati garis keturunan ibu maupun ayah sehingga perempuan memiliki hak waris dan otoritas politik yang kuat",
+        "E": "Kaum laki-laki bangsawan pada masa itu dilarang memegang jabatan pemerintahan karena hanya difokuskan pada tugas-tugas keagamaan di pertapaan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kultur bilateral Nusantara memberi kedudukan tinggi pada perempuan dalam pewarisan takhta dan legitimasi dinasti (seperti pernikahan Ken Dedes, Pramodawardhani, hingga pemerintahan Tribhuwana Tunggadewi)."
+    },
+    {
+      "id": 96,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Kemunculan kitab hukum 'Kutaramanawa Dharmasastra' pada masa Kerajaan Majapahit menunjukkan tingkat perkembangan peradaban hukum yang maju karena...",
+      "pilihan": {
+        "A": "menghapuskan seluruh bentuk hukuman denda dan menggantinya dengan sistem pemenjaraan modern di setiap ibu kota kabupaten",
+        "B": "mengadaptasi kitab hukum Hindu Manawadharmasastra ke dalam norma adat lokal Nusantara untuk mengatur pidana, perdata, utang-piutang, serta tata peradilan kerajaan",
+        "C": "menyamakan seluruh aturan hukum adat dari Sumatra hingga Papua tanpa mempertimbangkan kekhasan budaya masing-masing daerah",
+        "D": "memberikan kekebalan hukum mutlak kepada seluruh anggota keluarga raja dan pejabat tinggi apabila melakukan tindak pidana",
+        "E": "menyerahkan kewenangan mengadili sengketa perdagangan internasional sepenuhnya kepada para konsul pedagang asing"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kutaramanawa memadukan tradisi hukum Hindu klasik dengan kearifan hukum adat Jawa kuno untuk memberikan kepastian peradilan di wilayah Majapahit."
+    },
+    {
+      "id": 97,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Analisis geohistoris terhadap jatuhnya pusat-pusat kekuasaan Hindu-Buddha di pedalaman Jawa pada akhir abad ke-15 hingga awal abad ke-16 memperlihatkan pergeseran pusat gravitasi politik dan ekonomi Nusantara, yaitu...",
+      "pilihan": {
+        "A": "penghapusan sistem pertanian sawah basah di Pulau Jawa karena seluruh penduduk beralih menjadi nelayan dan pembuat kapal",
+        "B": "pemusatan kembali seluruh kekuatan militer dan ekonomi di wilayah pedalaman Kalimantan Timur sebagai penerus tradisi Kerajaan Kutai",
+        "C": "berpindahnya pusat dinamika ekonomi-politik dari kerajaan agraris pedalaman menuju kota-kota pelabuhan maritim di pesisir utara Jawa dan Selat Malaka yang terhubung dengan jaringan dagang Islam",
+        "D": "kembalinya seluruh masyarakat pesisir ke kawasan pegunungan pedalaman akibat naiknya permukaan air laut yang menenggelamkan seluruh kota pelabuhan",
+        "E": "terhentinya total aktivitas perdagangan rempah-rempah di Samudra Hindia akibat peperangan berkepanjangan antara Tiongkok dan India"
+      },
+      "jawaban": "C",
+      "pembahasan": "Melemahnya pusat agraris pedalaman (Majapahit) beriringan dengan bangkitnya bandar-bandar maritim Islam (Malaka, Demak, Gresik, Tuban, Banten) yang mengendalikan arus niaga rempah."
+    },
+    {
+      "id": 98,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Dalam memahami kritik terhadap 'Teori Kolonisasi' yang dikemukakan R.C. Majumdar dan N.J. Krom mengenai proses Indianisasi di Asia Tenggara, sejarawan modern menolak anggapan bahwa Nusantara adalah wilayah pasif yang dijajah secara budaya oleh India karena...",
+      "pilihan": {
+        "A": "tidak ditemukan satu pun peninggalan arca maupun prasasti bercorak Hindu-Buddha di seluruh kepulauan Indonesia hingga abad ke-15",
+        "B": "masyarakat Nusantara telah menganut ajaran agama Islam secara menyeluruh sebelum terjadinya kontak perdagangan dengan India",
+        "C": "seluruh kerajaan di India Utara pada abad ke-4 Masehi berada di bawah kekuasaan politik dan militer kemaharajaan Sriwijaya",
+        "D": "bahasa Sanskerta dan aksara Pallawa tidak pernah digunakan dalam dokumen resmi maupun karya sastra kerajaan-kerajaan di Pulau Jawa",
+        "E": "unsur budaya India hanya diserap secara selektif oleh elite lokal untuk memperkuat legitimasi kekuasaan sambil tetap mempertahankan struktur sosial, bahasa, dan kepercayaan asli Nusantara"
+      },
+      "jawaban": "E",
+      "pembahasan": "Proses Indianisasi bukanlah kolonisasi politik maupun penghapusan budaya lokal, melainkan adopsi selektif oleh penguasa lokal (lokalisasi/akulturasi) sesuai kebutuhan masyarakat Nusantara."
+    },
+    {
+      "id": 99,
+      "tingkat": "sulit",
+      "bab": "Masa Hindu-Buddha di Indonesia",
+      "narasi": "",
+      "pertanyaan": "Hubungan diplomatik yang erat antara Kerajaan Sriwijaya dan Dinasti Pala di Benggala (India)—seperti tercatat dalam Prasasti Nalanda (860 M) mengenai pembangunan biara bagi pelajar Sriwijaya oleh Raja Balaputradewa—membuktikan bahwa...",
+      "pilihan": {
+        "A": "Dinasti Pala mengendalikan seluruh jalur perdagangan timah dan lada di Selat Malaka melalui utusan-utusan biara di Sumatra",
+        "B": "bahasa Melayu Kuno ditetapkan sebagai bahasa resmi administrasi pemerintahan di seluruh wilayah kekuasaan Dinasti Pala",
+        "C": "jaringan intelektual dan diplomasi keagamaan antar-kerajaan Buddha di Asia bersifat timbal balik dengan posisi Sriwijaya yang setara dan terhormat",
+        "D": "pendidikan agama Buddha di Palembang mengalami kemunduran total sehingga seluruh biksu harus dipindahkan secara permanen ke India",
+        "E": "Kerajaan Sriwijaya merupakan daerah jajahan langsung Dinasti Pala yang wajib mengirimkan pelajar sebagai sandera politik setiap tahun"
+      },
+      "jawaban": "C",
+      "pembahasan": "Prasasti Nalanda menunjukkan Raja Devapaladewa (Dinasti Pala) membebaskan pajak lima desa untuk membiayai biara yang didirikan Balaputradewa dari Suwarnadwipa (Sriwijaya)—bukti diplomasi setara lintas samudra."
+    },
+    {
+      "id": 100,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Jatuhnya Konstantinopel ke tangan Kesultanan Turki Utsmani pada tahun 1453 mendorong bangsa-bangsa Eropa mencari jalur pelayaran langsung menuju kepulauan penghasil rempah-rempah di Asia Timur dan Nusantara. Ekspedisi penjelajahan samudra yang dipelopori Portugis dan Spanyol dilandasi perpaduan semangat ekonomi, kejayaan politik, serta misi penyebaran agama yang dikenal sebagai semboyan Gold, Glory, dan Gospel.",
+      "pertanyaan": "Berdasarkan bacaan tersebut, jatuhnya Konstantinopel pada tahun 1453 memicu lahirnya era penjelajahan samudra bangsa-bangsa Eropa terutama karena...",
+      "pilihan": {
+        "A": "seluruh gudang penyimpanan komoditas rempah di kota Venesia dan Genoa terbakar akibat peperangan melawan pasukan Mongol",
+        "B": "bangsa-bangsa Eropa mengalami kekurangan tenaga kerja pertanian sehingga memerlukan koloni baru di kawasan Asia Tenggara",
+        "C": "Paus di Roma memerintahkan penghentian seluruh hubungan perdagangan dengan pedagang dari kawasan Timur Tengah dan Afrika Utara",
+        "D": "Kesultanan Turki Utsmani melarang seluruh kapal dagang Eropa melintasi Samudra Atlantik menuju Benua Amerika dan Afrika Selatan",
+        "E": "terputusnya akses langsung dan mahalnya harga rempah-rempah di jalur perdagangan Laut Tengah mendorong pencarian rute maritim langsung ke sumbernya di Asia"
+      },
+      "jawaban": "E",
+      "pembahasan": "Penguasaan Konstantinopel oleh Turki Utsmani menghambat jalur niaga darat-laut Mediterania dan melonjakkan harga rempah di Eropa, mendorong Portugis dan Spanyol mencari jalur laut langsung ke Timur."
+    },
+    {
+      "id": 101,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Untuk mempertahankan monopoli perdagangan cengkih dan pala di Kepulauan Maluku pada abad ke-17, VOC menjalankan pengawasan ketat terhadap para penguasa lokal dan petani rempah. Apabila ditemukan tanaman rempah yang ditanam di luar kuota yang ditetapkan kompeni atau terjadi transaksi dengan pedagang asing di luar VOC, kompeni segera mengerahkan armada bersenjata untuk menghancurkan tanaman serta menghukum penduduk setempat.",
+      "pertanyaan": "Tindakan represif VOC yang dideskripsikan dalam bacaan tersebut dikenal dalam sejarah kolonial sebagai kebijakan...",
+      "pilihan": {
+        "A": "landrente (sistem sewa tanah bagi petani penggarap) dan preangerstelsel (kewajiban menanam kopi di wilayah Priangan)",
+        "B": "contingenten (pajak hasil bumi wajib) dan verplichte leverantien (penyerahan wajib hasil pertanian dengan harga yang ditetapkan kompeni)",
+        "C": "cultuurprocenten (bonus persentase bagi pejabat pemungut hasil tanam) dan batig slot (kebijakan surplus anggaran negeri induk)",
+        "D": "ekstirpasi (penebangan pohon rempah berlebih) dan pelayaran Hongi (patroli bersenjata untuk memberantas penyelundupan rempah)",
+        "E": "poenale sanctie (hukuman pidana bagi kuli kontrak) dan koeli ordonnantie (peraturan kerja perkebunan di Sumatra Timur)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Untuk menjaga harga rempah tetap tinggi di pasar Eropa dan mencegah perdagangan bebas, VOC menerapkan ekstirpasi (pemusnahan tanaman rempah) dan pelayaran Hongi menggunakan perahu kora-kora bersenjata."
+    },
+    {
+      "id": 102,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Kebijakan Tanam Paksa (Cultuurstelsel) yang dicetuskan Gubernur Jenderal Johannes van den Bosch pada tahun 1830 berhasil menyelamatkan kas Kerajaan Belanda dari kebangkrutan dan membiayai pembangunan infrastruktur di negeri induk. Namun, bagi rakyat pedesaan di Jawa, pelaksanaan sistem ini menimbulkan penderitaan berkepanjangan akibat penyitaan lahan sawah melebihi batas ketentuan, beban kerja rodi yang berat, serta kegagalan panen tanaman pangan.",
+      "pertanyaan": "Berdasarkan bacaan mengenai Cultuurstelsel tersebut, ketimpangan paling tajam antara aturan normatif dan praktik di lapangan yang menyengsarakan petani Jawa adalah...",
+      "pilihan": {
+        "A": "petani dibayar menggunakan mata uang kertas yang tidak berlaku di pasar-pasar lokal sehingga tidak mampu membeli kebutuhan sandang",
+        "B": "seluruh petani di Pulau Jawa dipaksa berpindah ke pulau-pulau di luar Jawa untuk membuka perkebunan tebu dan nila milik swasta asing",
+        "C": "tanaman pangan seperti padi dilarang ditanam secara total di seluruh keresidenan di Jawa selama tiga puluh tahun berturut-turut",
+        "D": "lahan yang disita untuk tanaman ekspor sering melebihi seperlima tanah desa, waktu kerja melebihi 66 hari, dan petani tetap menanggung kegagalan panen",
+        "E": "pemerintah kolonial menghapuskan seluruh jabatan bupati tradisional sehingga tidak ada lagi perantara antara petani dan pejabat Belanda"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dalam praktiknya, ketentuan Tanam Paksa dilanggar berat: hingga setengah bahkan seluruh lahan subur dipakai untuk tanaman wajib, kerja melebihi batas, tanah tetap dikenai pajak, dan risiko gagal panen ditanggung petani."
+    },
+    {
+      "id": 103,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Sejak diberlakukannya Undang-Undang Agraria dan Undang-Undang Gula pada tahun 1870, Hindia Belanda memasuki era Politik Pintu Terbuka yang membuka jalan bagi masuknya modal swasta Eropa ke sektor perkebunan dan pertambangan. Di sisi lain, praktik eksploitasi buruh perkebunan di Sumatra Timur melalui aturan Koeli Ordonnantie beserta sanksi poenale sanctie memicu kritik tajam dari kaum etis di parlemen Belanda.",
+      "pertanyaan": "Perubahan mendasar dalam sistem eksploitasi ekonomi kolonial di Hindia Belanda setelah diberlakukannya Undang-Undang Agraria tahun 1870 adalah...",
+      "pilihan": {
+        "A": "pembubaran perusahaan-perusahaan perkebunan swasta dan pengambilalihan kembali seluruh aset oleh maskapai dagang VOC",
+        "B": "ditutupnya seluruh pelabuhan di Hindia Belanda bagi investor non-Belanda guna mencegah persaingan perdagangan internasional",
+        "C": "beralihnya monopoli negara melalui Tanam Paksa menuju liberalisme ekonomi yang memberi hak sewa jangka panjang (erfpacht) bagi modal swasta asing",
+        "D": "penghapusan seluruh jenis pajak tanah dan kerja rodi bagi penduduk pedesaan di Pulau Jawa maupun luar Jawa",
+        "E": "dikembalikannya seluruh tanah perkebunan kepada petani pribumi untuk dikelola secara mandiri melalui koperasi desa"
+      },
+      "jawaban": "C",
+      "pembahasan": "UU Agraria 1870 membuka era Politik Pintu Terbuka: pengusaha swasta asing diizinkan menyewa tanah hingga 75 tahun (hak erfpacht) sementara kepemilikan tanah rakyat secara formal dilindungi dari penjualan ke asing."
+    },
+    {
+      "id": 104,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Kedatangan armada Spanyol di bawah pimpinan Sebastian del Cano ke Kepulauan Maluku pada tahun 1521 memicu konflik geopolitik dengan Portugis yang sebelumnya telah bersekutu dengan Ternate. Konflik kedua bangsa Iberia ini akhirnya diselesaikan melalui...",
+      "pilihan": {
+        "A": "Traktat London tahun 1824 yang menukar wilayah kekuasaan Spanyol di Maluku dengan pos perdagangan Portugis di Semenanjung Malaya",
+        "B": "Perjanjian Tordesillas tahun 1494 yang membagi wilayah Samudra Hindia menjadi jalur perdagangan eksklusif bagi Inggris dan Belanda",
+        "C": "Kapitulasi Tuntang tahun 1811 yang menyerahkan seluruh benteng pertahanan Portugis di Ambon kepada armada laut Spanyol",
+        "D": "Perjanjian Saragosa tahun 1529 yang menetapkan Maluku tetap berada dalam lingkup kekuasaan Portugis sedangkan Spanyol menguasai Filipina",
+        "E": "Perjanjian Bongaya tahun 1667 yang mewajibkan kedua negara membagi hasil monopoli cengkih secara merata di pelabuhan Makassar"
+      },
+      "jawaban": "D",
+      "pembahasan": "Perjanjian Saragosa (22 April 1529) memperjelas garis batas pengaruh di belahan timur: Portugis berhak atas wilayah Maluku, sementara Spanyol bergerak ke utara menguasai Filipina."
+    },
+    {
+      "id": 105,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Serangan besar-besaran Sultan Agung dari Kesultanan Mataram terhadap kedudukan VOC di Batavia pada tahun 1628 dan 1629 mengalami kegagalan terutama disebabkan oleh...",
+      "pilihan": {
+        "A": "kekurangan jumlah prajurit darat Mataram dibandingkan pasukan bayaran VOC yang didatangkan langsung dari Eropa",
+        "B": "jarak logistik yang sangat jauh, pembakaran lumbung-lumbung pangan Mataram di Tegal dan Cirebon oleh VOC, serta keunggulan persenjataan laut kompeni",
+        "C": "perjanjian perdamaian rahasia yang ditandatangani oleh panglima perang Mataram dengan Gubernur Jenderal Jan Pieterszoon Coen",
+        "D": "pengkhianatan para bupati pesisir utara Jawa yang berbalik memihak pasukan Portugis untuk menyerang ibu kota Plered",
+        "E": "wabah bencana letusan Gunung Merapi yang memaksa seluruh pasukan Mataram kembali ke pedalaman sebelum tiba di Batavia"
+      },
+      "jawaban": "B",
+      "pembahasan": "Faktor utama kegagalan serangan Sultan Agung ke Batavia adalah jalur suplai logistik yang panjang, penghancuran lumbung beras di Tegal/Cirebon oleh mata-mata VOC, wabah penyakit, dan keunggulan artileri/kapal VOC."
+    },
+    {
+      "id": 106,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Pada akhir abad ke-18, Vereenigde Oostindische Compagnie (VOC) mengalami kebangkrutan dan resmi dibubarkan oleh pemerintah Belanda pada 31 Desember 1799. Faktor internal utama yang menyebabkan keruntuhan VOC adalah...",
+      "pilihan": {
+        "A": "habisnya seluruh persediaan tanaman rempah-rempah di kepulauan Maluku akibat perubahan iklim ekstrem",
+        "B": "praktik korupsi yang merajalela di kalangan pejabat VOC, tingginya biaya perang dan administrasi wilayah, serta lilitan utang yang sangat besar",
+        "C": "keberhasilan armada laut Kerajaan Aceh dan Banten merebut pusat perdagangan VOC di kota Amsterdam",
+        "D": "penolakan parlemen Belanda untuk memperpanjang hak oktroi karena masyarakat Eropa tidak lagi mengonsumsi rempah-rempah",
+        "E": "pengambilalihan seluruh saham VOC oleh perusahaan dagang Inggris (EIC) melalui pasar modal di London"
+      },
+      "jawaban": "B",
+      "pembahasan": "Korupsi sistematis pegawai VOC (hingga muncul julukan Vergaan Onder Corruptie), beban biaya militer mempertahankan monopoli, persaingan EIC Inggris, dan utang menumpuk membuat VOC bangkrut pada 1799."
+    },
+    {
+      "id": 107,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Tugas utama Herman Willem Daendels ketika diangkat sebagai Gubernur Jenderal Hindia Belanda pada tahun 1808 oleh Raja Louis Napoleon adalah...",
+      "pilihan": {
+        "A": "menyerahkan wilayah kekuasaan Belanda di Pulau Jawa dan Maluku secara damai kepada pemerintah Kerajaan Inggris",
+        "B": "menghapuskan seluruh bentuk kerja rodi dan feodalisme bupati agar petani Jawa dapat mengelola tanah secara mandiri",
+        "C": "membangun sekolah-sekolah kedokteran dan teknik bagi pemuda pribumi sebagai wujud balas budi kerajaan",
+        "D": "menerapkan sistem perdagangan bebas bagi seluruh kapal dagang Inggris dan Amerika Serikat yang singgah di Batavia",
+        "E": "mempertahankan Pulau Jawa dari ancaman serangan Inggris sekaligus membenahi sistem birokrasi dan pertahanan kolonial"
+      },
+      "jawaban": "E",
+      "pembahasan": "Karena Belanda saat itu dikuasai Prancis (musuh Inggris), Daendels dikirim untuk membentengi Pulau Jawa dari invasi Inggris (membangun Jalan Raya Pos Anyer–Panarukan, pabrik senjata, dan merombak birokrasi)."
+    },
+    {
+      "id": 108,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Kebijakan utama Thomas Stamford Raffles di bidang ekonomi selama masa pemerintahan Inggris di Hindia Belanda (1811–1816) adalah pemberlakuan sistem sewa tanah (landrente) yang dilandasi pemikiran bahwa...",
+      "pilihan": {
+        "A": "perdagangan komoditas ekspor harus dimonopoli sepenuhnya oleh maskapai dagang Inggris tanpa melibatkan pedagang lokal",
+        "B": "seluruh tanah merupakan milik pemerintah sehingga petani wajib membayar pajak sewa tanah secara tunai berdasarkan tingkat kesuburan lahan",
+        "C": "para bupati memiliki hak mutlak atas seluruh hasil panen rakyat dan berwenang menetapkan tarif pajak sesuai adat setempat",
+        "D": "sistem mata uang logam harus dihapuskan dan diganti dengan pembayaran pajak dalam bentuk tenaga kerja paksa",
+        "E": "petani dibebaskan dari segala jenis pajak apabila bersedia menyerahkan seperlima lahannya untuk ditanami kopi dan tebu"
+      },
+      "jawaban": "B",
+      "pembahasan": "Raffles memperkenalkan landrente (pajak tanah) dengan asumsi negara sebagai pemilik tanah (domain verklaring versi awal) dan menghapus penyerahan wajib/kerja rodi, meski pelaksanaannya terhambat keterbatasan uang tunai di desa."
+    },
+    {
+      "id": 109,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perang Diponegoro (1825–1830) menjadi salah satu perlawanan terbesar yang nyaris menguras habis keuangan pemerintah kolonial Belanda. Selain krisis moral dan intervensi Belanda dalam urusan internal Keraton Yogyakarta, sebab khusus yang menyulut pecahnya perang tersebut adalah...",
+      "pilihan": {
+        "A": "penutupan pelabuhan-pelabuhan dagang di pesisir selatan Pulau Jawa bagi kapal-kapal dagang milik bangsawan keraton",
+        "B": "penangkapan mendadak seluruh anggota keluarga Keraton Yogyakarta oleh pasukan Jenderal De Kock saat upacara Grebeg",
+        "C": "pemasangan patok-patok pembangunan jalan oleh pihak Belanda yang melintasi tanah makam leluhur Pangeran Diponegoro di Tegalrejo tanpa izin",
+        "D": "penghapusan jabatan patih dan penunjukan pejabat berkebangsaan Inggris sebagai kepala pemerintahan di Yogyakarta",
+        "E": "pemberlakuan kewajiban tanam paksa tanaman nila dan tembakau di seluruh wilayah kesultanan Yogyakarta dan Surakarta"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sebab khusus Perang Jawa adalah pemasangan patok proyek jalan oleh Residen Smissaert dan Patih Danurejo IV melintasi tanah dan makam leluhur Pangeran Diponegoro di Tegalrejo tanpa persetujuan beliau."
+    },
+    {
+      "id": 110,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perang Padri di Sumatra Barat (1821–1837) mengalami perubahan karakter konflik yang sangat signifikan pada fase akhir perlawanan karena...",
+      "pilihan": {
+        "A": "Tuanku Imam Bonjol menandatangani perjanjian damai permanen yang menjadikan Minangkabau sebagai wilayah merdeka",
+        "B": "kaum Padri dan kaum Adat bersatu melalui Plakat Puncak Pato untuk bersama-sama melawan intervensi militer kolonial Belanda",
+        "C": "pasukan Inggris dari Bengkulu datang membantu kaum Padri mengusir tentara Belanda dari seluruh wilayah Minangkabau",
+        "D": "kaum Adat memindahkan pusat pemerintahan Kerajaan Pagaruyung ke wilayah Aceh untuk menghindari pajak kolonial",
+        "E": "pemerintah kolonial Belanda menghapuskan seluruh pos militer di dataran tinggi Minangkabau akibat tekanan parlemen"
+      },
+      "jawaban": "B",
+      "pembahasan": "Semula konflik internal antara kaum Padri (ulama pembaru) dan kaum Adat, namun campur tangan Belanda menyadarkan kedua pihak hingga bersatu lewat Sumpah Satie Bukit Marapalam/Plakat Puncak Pato melawan kolonialisme."
+    },
+    {
+      "id": 111,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Hak Tawan Karang yang menjadi pemicu utama pecahnya Perang Puputan di Bali pada pertengahan abad ke-19 adalah...",
+      "pilihan": {
+        "A": "hak tradisional raja-raja Bali untuk menyita kapal-kapal asing beserta seluruh muatannya yang terdampar di perairan wilayah kerajaannya",
+        "B": "larangan keras bagi seluruh penduduk Bali untuk menjual komoditas beras dan ternak kepada pedagang dari luar pulau",
+        "C": "hak penguasa lokal untuk menangkap dan memperbudak awak kapal Eropa yang berlabuh tanpa izin di pelabuhan Buleleng",
+        "D": "kewajiban kapal-kapal dagang Belanda untuk membayar pajak upeti emas setiap kali melintasi Selat Bali dan Selat Lombok",
+        "E": "wewenang dewan pendeta Hindu Bali untuk menutup seluruh jalur pelayaran di bagian selatan kepulauan Nusa Tenggara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hak Tawan Karang memberi wewenang raja-raja Bali menyita kapal karam/terdampar di pesisirnya. Penolakan raja-raja Bali (terutama Buleleng pimpinan I Gusti Ketut Jelantik) menghapus hak ini memicu ekspedisi militer Belanda."
+    },
+    {
+      "id": 112,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Lamanya perlawanan rakyat Aceh melawan ekspansi militer kolonial Belanda (1873–1904) membuat pemerintah Hindia Belanda menugaskan orientalis Dr. C. Snouck Hurgronje untuk melakukan penelitian sosiologis-antropologis. Rekomendasi strategis utama Snouck Hurgronje kepada pemerintah kolonial adalah...",
+      "pilihan": {
+        "A": "memecah belah persatuan masyarakat Aceh dengan merangkul golongan bangsawan (uleebalang) dan menindak tegas golongan ulama yang memimpin perlawanan",
+        "B": "menerapkan sistem Tanam Paksa lada hitam di seluruh wilayah pesisir Aceh untuk membiayai pengeluaran perang kolonial",
+        "C": "menghentikan seluruh operasi militer di Aceh dan menyerahkan kembali kedaulatan pelabuhan Sabang kepada Kesultanan Aceh",
+        "D": "memindahkan seluruh penduduk pedalaman Aceh ke Pulau Jawa melalui program transmigrasi massal",
+        "E": "mengundang armada laut Kesultanan Turki Utsmani sebagai mediator perundingan perdamaian antara Belanda dan Aceh"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dalam karyanya 'De Atjehers', Snouck Hurgronje menyarankan politik devide et impera antara uleebalang (pemimpin adat/sekuler yang dapat diajak kompromi) dan ulama (pemimpin perlawanan ideologis yang harus ditumpas secara militer)."
+    },
+    {
+      "id": 113,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Traktat London tahun 1824 yang ditandatangani antara Kerajaan Inggris dan Kerajaan Belanda berdampak langsung pada pembagian ruang geopolitik di Asia Tenggara, yaitu...",
+      "pilihan": {
+        "A": "Inggris memperoleh hak monopoli perdagangan rempah-rempah di Kepulauan Maluku sebagai imbalan atas penyerahan Pulau Jawa kepada Belanda",
+        "B": "Inggris dan Belanda membentuk armada angkatan laut gabungan untuk menutup Selat Malaka bagi seluruh kapal dagang Asia",
+        "C": "Belanda menyerahkan pos-posnya di India dan Semenanjung Malaya (termasuk Malaka) kepada Inggris, sementara Inggris menyerahkan Bengkulu dan menarik klaim atas Sumatra kepada Belanda",
+        "D": "kedua negara sepakat menjadikan Kesultanan Aceh sebagai wilayah protektorat bersama yang bebas dari pungutan bea cukai",
+        "E": "Belanda melepaskan seluruh hak penguasaan atas bagian utara Pulau Kalimantan dan menyerahkannya kepada maskapai dagang Spanyol"
+      },
+      "jawaban": "C",
+      "pembahasan": "Traktat London 1824 membagi wilayah pengaruh: Inggris menguasai Semenanjung Malaya (Singapura, Malaka) dan India, sedangkan Belanda menguasai Sumatra (Bengkulu diserahkan Inggris) dan kepulauan di selatan Singapura."
+    },
+    {
+      "id": 114,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Dampak tidak terduga dari pelaksanaan program edukasi dalam kebijakan Politik Etis sejak awal abad ke-20 bagi kelangsungan kekuasaan kolonial Belanda di Indonesia adalah...",
+      "pilihan": {
+        "A": "meningkatnya hasil produksi perkebunan swasta secara drastis sehingga seluruh defisit keuangan Hindia Belanda tertutup dalam waktu singkat",
+        "B": "berakhirnya perbedaan status hukum antara golongan Eropa, Timur Asing, dan Bumiputra di seluruh pengadilan kolonial",
+        "C": "lahirnya golongan cendekiawan bumiputra yang memiliki kesadaran kritis atas penindasan kolonial dan mempelopori lahirnya organisasi pergerakan nasional",
+        "D": "berhasilnya rencana pemerintah kolonial menjadikan seluruh rakyat pribumi sebagai pegawai administrasi yang setia mutlak kepada Ratu Belanda",
+        "E": "hilangnya seluruh tradisi kebudayaan daerah di Nusantara karena digantikan oleh gaya hidup modern bangsa Eropa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pendidikan Barat memang didesain kolonial untuk mencetak tenaga administrasi murah, tetapi justru menjadi 'senjata makan tuan' dengan melahirkan kaum terpelajar penggerak kesadaran nasionalisme (Budi Utomo, Sarekat Islam, Indische Partij, dll.)."
+    },
+    {
+      "id": 115,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Kegagalan mayoritas perlawanan kerajaan-kerajaan lokal di Nusantara terhadap kekuasaan kolonial Barat sebelum abad ke-20 disebabkan oleh kelemahan mendasar berupa...",
+      "pilihan": {
+        "A": "larangan adat yang melarang pasukan kerajaan melakukan taktik perang gerilya di kawasan pegunungan dan hutan lebat",
+        "B": "tidak adanya dukungan sama sekali dari kalangan ulama dan rakyat pedesaan terhadap para pemimpin perlawanan lokal",
+        "C": "sifat perjuangan yang masih bersifat kedaerahan, bergantung pada kharisma satu pemimpin, serta kalah dalam organisasi dan teknologi persenjataan modern",
+        "D": "ketergantungan penuh seluruh kerajaan Nusantara pada pasokan bahan pangan yang diimpor oleh kapal-kapal dagang Eropa",
+        "E": "kesepakatan seluruh penguasa lokal untuk menyerahkan kedaulatan wilayahnya demi memperoleh perlindungan dari ancaman Tiongkok"
+      },
+      "jawaban": "C",
+      "pembahasan": "Perlawanan sebelum abad ke-20 masih bersifat lokal/kedaerahan, belum terkoordinasi secara nasional, sangat bertumpu pada figur pemimpin tunggal, sehingga mudah dipatahkan politik adu domba Belanda."
+    },
+    {
+      "id": 116,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Novel 'Max Havelaar' (1860) yang ditulis oleh Eduard Douwes Dekker dengan nama pena Multatuli mengguncang opini publik di Eropa karena mengungkap...",
+      "pilihan": {
+        "A": "kekejaman para pedagang rempah-rempah Inggris terhadap penduduk asli di kepulauan Banda pada masa monopoli VOC",
+        "B": "kegagalan sistem pendidikan sekolah desa dalam memberantas buta huruf di wilayah perkebunan tembakau Deli",
+        "C": "persaingan tidak sehat antara pengusaha perkebunan swasta Jerman dan Prancis dalam memperebutkan lahan sewa di Jawa Timur",
+        "D": "praktik pemerasan berlapis terhadap petani di Lebak, Banten, yang dilakukan oleh sistem kolonial Belanda bersama pejabat feodal lokal dalam era Tanam Paksa",
+        "E": "rencana pemberontakan bersenjata yang disiapkan oleh kaum terpelajar pribumi di kota Batavia dan Surabaya"
+      },
+      "jawaban": "D",
+      "pembahasan": "Melalui kisah Saijah dan Adinda, Multatuli membeberkan ketidakadilan Tanam Paksa dan kolusi antara birokrasi kolonial dengan bupati lokal yang merampas kerbau dan hasil kerja petani Lebak."
+    },
+    {
+      "id": 117,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perlawanan rakyat Maluku pada tahun 1817 yang dipimpin oleh Thomas Matulessy (Pattimura) beserta Martha Christina Tiahahu dilatarbelakangi oleh...",
+      "pilihan": {
+        "A": "rencana pemerintah kolonial memindahkan seluruh penduduk Pulau Saparua ke perkebunan kelapa sawit di Sumatra Utara",
+        "B": "pemberlakuan pajak kendaraan bermotor dan bea cukai barang impor di seluruh pelabuhan Kepulauan Maluku",
+        "C": "kekhawatiran rakyat atas kembalinya praktik monopoli rempah-rempah, kerja wajib pelayaran Hongi, serta pemecatan guru-guru sekolah dan tentara lokal oleh Belanda",
+        "D": "persengketaan batas wilayah perairan antara nelayan Pulau Haruku dengan armada kapal dagang kesultanan Ternate",
+        "E": "penolakan penduduk Ambon terhadap pembangunan benteng pertahanan baru yang didirikan oleh pasukan Inggris di Pulau Saparua"
+      },
+      "jawaban": "C",
+      "pembahasan": "Setelah peralihan dari Inggris kembali ke Belanda (1817), rakyat Maluku menolak kembalinya monopoli cengkih, kerja rodi, uang kertas yang tidak laku, serta pengurangan tenaga guru dan serdadu lokal."
+    },
+    {
+      "id": 118,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perjanjian Giyanti yang ditandatangani pada 13 Februari 1755 merupakan bukti nyata keberhasilan politik adu domba (devide et impera) VOC di Jawa karena mengakibatkan...",
+      "pilihan": {
+        "A": "penyerahan seluruh wilayah pesisir utara Pulau Jawa kepada Kerajaan Inggris sebagai kompensasi bantuan militer dalam perang saudara",
+        "B": "penyatuan kembali seluruh kerajaan kecil di Pulau Jawa di bawah kepemimpinan tunggal Pangeran Mangkubumi",
+        "C": "berakhirnya seluruh kekuasaan dinasti Mataram dan berdirinya pemerintahan langsung Gubernur Jenderal VOC di pedalaman Jawa",
+        "D": "terpecahnya wilayah Kesultanan Mataram Islam menjadi Kasunanan Surakarta di bawah Pakubuwono III dan Kesultanan Yogyakarta di bawah Hamengkubuwono I",
+        "E": "penghapusan sistem feodalisme keraton dan pembagian tanah kerajaan secara merata kepada seluruh petani penggarap"
+      },
+      "jawaban": "D",
+      "pembahasan": "Perjanjian Giyanti (1755) membelah Mataram menjadi Kasunanan Surakarta dan Kesultanan Yogyakarta (kemudian disusul Perjanjian Salatiga 1757 yang melahirkan Mangkunegaran), sehingga kekuatan politik Jawa melemah."
+    },
+    {
+      "id": 119,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Strategi 'Benteng Stelsel' yang diterapkan Jenderal Hendrik Merkus de Kock untuk mematahkan perlawanan gerilya Pangeran Diponegoro bekerja dengan cara...",
+      "pilihan": {
+        "A": "menggunakan kapal-kapal perang uap di sepanjang sungai besar untuk membombardir markas pertahanan gerilyawan di puncak gunung",
+        "B": "menghancurkan seluruh jembatan dan jalan raya di pedalaman Jawa Tengah agar pasukan berkuda Diponegoro tidak dapat berpindah tempat",
+        "C": "membangun jaringan benteng-benteng kecil yang saling terhubung di setiap wilayah yang berhasil direbut guna mempersempit ruang gerak dan memutus suplai logistik gerilyawan",
+        "D": "memberikan hak otonomi penuh kepada setiap kepala desa yang bersedia menyerahkan anggota pasukan gerilya kepada pemerintah kolonial",
+        "E": "memusatkan seluruh pasukan Belanda di dalam satu benteng raksasa di kota Batavia sambil memblokade seluruh pelabuhan di pantai utara Jawa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Benteng Stelsel mendirikan pos-pos pertahanan berjejaring di tiap daerah yang dikuasai serta pasukan gerak cepat (colonne), sehingga ruang manuver gerilya Diponegoro semakin terjepit."
+    },
+    {
+      "id": 120,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Peraturan 'Koeli Ordonnantie' dan ketentuan 'Poenale Sanctie' yang diberlakukan pada masa perkembangan perkebunan swasta di Sumatra Timur pada akhir abad ke-19 sangat merugikan pekerja kontrak karena...",
+      "pilihan": {
+        "A": "mengharuskan setiap buruh perkebunan membeli lahan tempat tinggal mereka sendiri dengan harga yang ditentukan perusahaan",
+        "B": "menetapkan bahwa kontrak kerja hanya berlaku selama tiga bulan tanpa adanya perpanjangan maupun jaminan kesehatan",
+        "C": "melarang para pekerja kontrak berkomunikasi menggunakan bahasa daerah mereka selama berada di lingkungan perkebunan",
+        "D": "memberikan wewenang kepada pemilik perkebunan untuk menjatuhkan hukuman pidana berat bagi kuli yang melarikan diri atau dianggap melanggar kontrak kerja",
+        "E": "mewajibkan seluruh buruh perkebunan menyerahkan separuh upahnya kepada pemerintah kolonial sebagai dana jaminan hari tua"
+      },
+      "jawaban": "D",
+      "pembahasan": "Poenale Sanctie memberi hak kepada majikan perkebunan untuk menghukum secara pidana (penjara/denda/kerja paksa) buruh kontrak yang kabur atau menolak bekerja sebelum kontrak usai."
+    },
+    {
+      "id": 121,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perjuangan Sultan Hasanuddin dari Kesultanan Gowa-Tallo dalam mempertahankan kebebasan pelayaran maritim di kawasan timur Indonesia akhirnya dipaksa berhenti melalui Perjanjian Bongaya (1667) yang isinya sangat merugikan Gowa, antara lain...",
+      "pilihan": {
+        "A": "VOC memperoleh hak monopoli perdagangan di Makassar, berhak mendirikan benteng, dan Gowa harus melepaskan daerah-daerah kekuasaannya seperti Bone",
+        "B": "Kesultanan Gowa-Tallo diwajibkan memindahkan seluruh pusat kerajaannya ke Pulau Ambon di bawah pengawasan langsung gubernur VOC",
+        "C": "VOC bersedia membayar ganti rugi perang kepada Kesultanan Gowa atas hancurnya armada kapal pinisi selama pengepungan kota",
+        "D": "seluruh pedagang Eropa selain Belanda diberikan kebebasan penuh bertransaksi di pelabuhan Somba Opu tanpa dikenai bea cukai",
+        "E": "armada laut Kerajaan Bone digabungkan dengan pasukan Kesultanan Gowa untuk menyerang pos perdagangan Portugis di Timor"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perjanjian Bongaya (1667) memaksa Gowa mengakui monopoli VOC, menghancurkan benteng kecuali Benteng Rotterdam (Ujung Pandang), mengusir pedagang Eropa non-Belanda, dan mengakui kemerdekaan Bone pimpinan Arung Palakka."
+    },
+    {
+      "id": 122,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Pembangunan jaringan rel kereta api pertama di Hindia Belanda pada tahun 1867 yang menghubungkan Semarang dengan wilayah pedalaman Vorstenlanden (Surakarta dan Yogyakarta) terutama bertujuan untuk...",
+      "pilihan": {
+        "A": "memudahkan mobilitas wisata masyarakat pribumi antarkota di Pulau Jawa dengan tarif tiket yang disubsidi penuh oleh pemerintah",
+        "B": "mengurangi penggunaan tenaga hewan penarik gerobak demi menjaga kelestarian populasi ternak milik petani pedesaan",
+        "C": "menggantikan seluruh fungsi transportasi laut antar-pelabuhan di pesisir utara Jawa yang mulai mengalami pendangkalan",
+        "D": "mempercepat distribusi bantuan bahan pangan gratis ke daerah-daerah terpencil yang mengalami gagal panen akibat kemarau panjang",
+        "E": "mempercepat pengangkutan hasil perkebunan ekspor (gula, kopi, tembakau) dari pedalaman menuju pelabuhan ekspor di pesisir utara Jawa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Infrastruktur kereta api kolonial di Jawa dan Sumatra dibangun primarily untuk mengefisienkan pengangkutan komoditas perkebunan dan tambang dari daerah produksi pedalaman ke pelabuhan ekspor."
+    },
+    {
+      "id": 123,
+      "tingkat": "menengah",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Pelaksanaan program emigrasi (transmigrasi) dalam kerangka Politik Etis pada awal abad ke-20 (seperti pemindahan penduduk dari Kedu, Jawa Tengah ke Gedong Tataan, Lampung pada tahun 1905) dalam praktiknya lebih banyak melayani kepentingan modal kolonial karena...",
+      "pilihan": {
+        "A": "seluruh transmigran langsung diangkat menjadi pegawai negeri sipil dengan hak kepemilikan lahan perkebunan seluas ratusan hektare",
+        "B": "pemindahan penduduk diarahkan untuk menyediakan tenaga kerja murah bagi pembukaan perkebunan-perkebunan besar di luar Pulau Jawa",
+        "C": "lokasi tujuan transmigrasi hanya dipusatkan di wilayah perkotaan industri yang sudah memiliki fasilitas lengkap",
+        "D": "program tersebut dirancang khusus untuk memindahkan para tokoh pergerakan nasional agar jauh dari pusat aktivitas politik di Batavia",
+        "E": "pemerintah kolonial melarang para transmigran menanam tanaman pangan agar bergantung sepenuhnya pada beras impor"
+      },
+      "jawaban": "B",
+      "pembahasan": "Begitu pula irigasi yang lebih mengairi perkebunan tebu swasta, program emigrasi (kolonisasi) dalam Politik Etis banyak dimanfaatkan untuk memasok buruh murah bagi perkebunan di Sumatra."
+    },
+    {
+      "id": 124,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Penerapan kebijakan 'Rust en Orde' (ketenteraman dan ketertiban) serta pembentukan pengadilan khusus 'Landraad' dan pembagian stratifikasi hukum kolonial (Golongan Eropa, Timur Asing, dan Bumiputra) berdasarkan Pasal 163 Indische Staatsregeling berdampak struktural terhadap masyarakat Indonesia, yaitu...",
+      "pilihan": {
+        "A": "menghapuskan seluruh peran lembaga peradilan adat di daerah luar Jawa dan menggantinya dengan sistem juri seperti di Inggris",
+        "B": "memberikan hak istimewa kepada golongan bumiputra untuk mengadili pelanggaran hukum yang dilakukan oleh warga negara Eropa",
+        "C": "melembagakan diskriminasi rasial dalam hukum, ekonomi, dan pendidikan yang memosisikan kaum bumiputra sebagai warga kelas tiga di tanah airnya sendiri",
+        "D": "menjamin kesetaraan kedudukan seluruh penduduk Hindia Belanda di hadapan pengadilan tanpa memandang latar belakang ras maupun status sosial",
+        "E": "mempercepat proses asimilasi sosial antara pejabat kolonial dan masyarakat pedesaan sehingga perbedaan kelas sosial menghilang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Politik hukum kolonial membagi penduduk dalam tiga kasta hukum (Eropa, Timur Asing, Bumiputra) dengan perbedaan pengadilan, hak sipil, akses pendidikan, hingga tarif upah—yang membangkitkan kesadaran anti-kolonial."
+    },
+    {
+      "id": 125,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Kebijakan Tanam Paksa (Cultuurstelsel) yang dicetuskan Gubernur Jenderal Johannes van den Bosch pada tahun 1830 berhasil menyelamatkan kas Kerajaan Belanda dari kebangkrutan dan membiayai pembangunan infrastruktur di negeri induk. Namun, bagi rakyat pedesaan di Jawa, pelaksanaan sistem ini menimbulkan penderitaan berkepanjangan akibat penyitaan lahan sawah melebihi batas ketentuan, beban kerja rodi yang berat, serta kegagalan panen tanaman pangan.",
+      "pertanyaan": "Kajian sejarah ekonomi modern oleh sejumlah sejarawan seperti Clifford Geertz ('involusi pertanian') dan Robert Elson menunjukkan dampak paradoksal dari sistem Tanam Paksa terhadap masyarakat pedesaan Jawa, yaitu...",
+      "pilihan": {
+        "A": "terbentuknya kelas borjuasi petani pribumi yang mandiri dan mampu bersaing langsung dengan perusahaan perkebunan swasta Eropa di pasar dunia",
+        "B": "meningkatnya diversifikasi industri pengolahan hasil pertanian di tingkat desa sehingga Pulau Jawa menjadi pusat manufaktur Asia",
+        "C": "beralihnya kepemilikan seluruh tanah komunal desa menjadi tanah hak milik individual yang bebas diperjualbelikan kepada investor asing",
+        "D": "terjadinya monetisasi pedesaan dan pertumbuhan populasi yang cepat tetapi dibarengi penyeragaman struktur sosial desa serta kemiskinan yang terbagi rata tanpa akumulasi modal lokal",
+        "E": "menurunnya angka kelahiran penduduk Pulau Jawa secara drastis sehingga terjadi kelangkaan tenaga kerja di seluruh sektor pertanian"
+      },
+      "jawaban": "D",
+      "pembahasan": "Tanam Paksa memperkenalkan uang tunai ke desa dan memicu lonjakan penduduk, namun karena surplus modal disedot ke Belanda, desa mengalami 'involusi' (pembagian kemiskinan yang semakin padat tanpa kemajuan produktivitas per kapita)."
+    },
+    {
+      "id": 126,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Mengapa sistem kooptasi elite tradisional (indirect rule) melalui bupati dan kepala adat menjadi pilar vital bagi keberlangsungan pemerintahan kolonial Belanda di Nusantara?",
+      "pilihan": {
+        "A": "Pemerintah kolonial yang terbatas jumlah personel Eropanya memanfaatkan legitimasi feodal dan loyalitas tradisional rakyat terhadap penguasa lokal untuk memungut pajak serta mengerahkan tenaga kerja",
+        "B": "Undang-undang dasar Kerajaan Belanda melarang warga negara Eropa memegang jabatan administratif di wilayah pedalaman jajahan",
+        "C": "Para bupati di seluruh Nusantara memiliki kekuatan militer yang jauh lebih modern daripada tentara KNIL sehingga Belanda terpaksa tunduk pada perintah mereka",
+        "D": "Penguasa tradisional diberi kewenangan penuh untuk menolak setiap kebijakan ekonomi yang merugikan kesejahteraan petani di wilayahnya",
+        "E": "Sistem pemerintahan tidak langsung memungkinkan setiap bupati menjalin perjanjian perdagangan bebas dengan negara-negara pesaing Belanda"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dengan biaya birokrasi rendah, Belanda mempertahankan struktur feodal (Bupati/Regent) sebagai kepanjangan tangan (pangreh praja) yang memiliki wibawa kultural untuk memobilisasi pajak dan kerja rodi rakyat."
+    },
+    {
+      "id": 127,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Keterkaitan antara Revolusi Industri di Eropa, pembukaan Terusan Suez pada tahun 1869, dan pemberlakuan Politik Pintu Terbuka di Hindia Belanda pada tahun 1870 memperlihatkan pergeseran karakter imperialisme Barat dari...",
+      "pilihan": {
+        "A": "upaya pencarian jalur pelayaran menuju benua Amerika menjadi penutupan seluruh jalur pelayaran di Samudra Hindia",
+        "B": "imperialisme kuno berbasis monopoli dagang rempah-rempah menuju imperialisme modern berbasis investasi modal industri, kebutuhan bahan mentah pabrik, dan perluasan pasar",
+        "C": "kebijakan perdagangan bebas internasional menuju sistem merkantilisme tertutup yang hanya mengizinkan satu maskapai dagang negara",
+        "D": "eksploitasi sumber daya agraris pedalaman menuju penghapusan seluruh aktivitas pertambangan dan perkebunan di wilayah jajahan",
+        "E": "dominasi kekuasaan perusahaan swasta asing menuju pengambilalihan seluruh aset ekonomi oleh koperasi rakyat pribumi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Revolusi Industri membutuhkan bahan baku industri (karet, timah, minyak, gula, tembakau) dan pasar barang jadi, sementara Terusan Suez memangkas waktu pelayaran Eropa–Asia, mendorong liberalisasi modal 1870."
+    },
+    {
+      "id": 128,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Mengapa perlawanan Sisingamangaraja XII di Tanah Batak (1878–1907) memiliki dimensi politik sekaligus kultural-religius yang kuat terhadap ekspansi kekuasaan Belanda?",
+      "pilihan": {
+        "A": "Penetrasi kekuasaan kolonial beserta misi zending dipandang mengancam kedaulatan tatanan adat Parmalim, hukum tradisional bius, serta kemerdekaan wilayah Tapanuli",
+        "B": "Sisingamangaraja XII bersekutu dengan armada laut Portugis untuk merebut kembali kota pelabuhan Malaka dari tangan Belanda",
+        "C": "Pemerintah kolonial melarang penduduk Tanah Batak melakukan perdagangan garam dan hasil hutan dengan pedagang dari pesisir barat Sumatra",
+        "D": "Sisingamangaraja XII menuntut agar seluruh hasil perkebunan tembakau di Deli diserahkan sepenuhnya kepada kerajaan-kerajaan di pedalaman Toba",
+        "E": "Pasukan Belanda menghancurkan seluruh pelabuhan dagang milik Sisingamangaraja XII di sepanjang pesisir Selat Malaka"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bagi Sisingamangaraja XII, masuknya birokrasi kolonial dan zending di bawah perlindungan Belanda mengancam kedaulatan politik dan tatanan sosial-religius adat Batak (Parmalim)."
+    },
+    {
+      "id": 129,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Perubahan nama 'Nederlandsch-Indië' (Hindia Belanda) menjadi 'Indonesia' dalam wacana politik kaum pergerakan nasional pada dekade 1920-an—terutama oleh Perhimpunan Indonesia di Belanda—memiliki makna ideologis yang revolusioner karena...",
+      "pilihan": {
+        "A": "merupakan istilah administratif baru yang diusulkan oleh Gubernur Jenderal Hindia Belanda untuk mempermudah sensus penduduk tahun 1930",
+        "B": "mengadopsi nama kerajaan kuno dari masa Hindu-Buddha agar mendapat pengakuan diplomatik dari negara-negara di kawasan Asia Selatan",
+        "C": "menolak identitas geografis-kolonial ciptaan penjajah dan menegaskan eksistensi suatu entitas bangsa merdeka yang melampaui sekat-sekat kesukuan maupun kedaerahan",
+        "D": "menunjukkan kesediaan kaum terpelajar bumiputra untuk menjadi bagian otonom di dalam persemakmuran Kerajaan Belanda",
+        "E": "bertujuan memisahkan wilayah Pulau Jawa dan Sumatra dari kepulauan di bagian timur Nusantara dalam sistem pemerintahan federasi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Penggunaan nama 'Indonesia' oleh Perhimpunan Indonesia (Mohammad Hatta dkk.) menjadi simbol identitas nasional anticolonial yang menyatukan seluruh masyarakat Nusantara dalam satu cita-cita kemerdekaan."
+    },
+    {
+      "id": 130,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Pemberlakuan 'Wilde Scholen Ordonnantie' (Ordonansi Sekolah Liar) oleh pemerintah Hindia Belanda pada tahun 1932 dan perlawanan Ki Hadjar Dewantara melalui Taman Siswa menyingkap pertarungan ideologis di bidang pendidikan, yaitu...",
+      "pilihan": {
+        "A": "penolakan pemerintah kolonial terhadap pendirian sekolah kejuruan teknik karena dikhawatirkan mengurangi jumlah buruh perkebunan di luar Jawa",
+        "B": "upaya pemerintah kolonial mengontrol dan membatasi sekolah-sekolah partikelir nasionalis yang menanamkan semangat kemerdekaan dan kemandirian budaya di luar kurikulum kolonial",
+        "C": "kewajiban penggunaan bahasa daerah di seluruh jenjang perguruan tinggi yang ditentang oleh para tokoh pergerakan nasional",
+        "D": "persaingan perebutan dana subsidi pendidikan antara sekolah-sekolah misi keagamaan dengan sekolah negeri milik pemerintah pusat",
+        "E": "rencana penghapusan seluruh jenjang pendidikan dasar bagi anak-anak golongan Eropa dan Timur Asing di kota-kota besar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Ordonansi Sekolah Liar 1932 mewajibkan izin tertulis dan pengawasan ketat pemerintah terhadap sekolah swasta nasional (seperti Taman Siswa dan Muhammadiyah) yang dianggap menyebarkan benih nasionalisme; aksi protes Ki Hadjar Dewantara memaksa ordonansi itu dicabut pada 1933."
+    },
+    {
+      "id": 131,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "Jatuhnya Konstantinopel ke tangan Kesultanan Turki Utsmani pada tahun 1453 mendorong bangsa-bangsa Eropa mencari jalur pelayaran langsung menuju kepulauan penghasil rempah-rempah di Asia Timur dan Nusantara. Ekspedisi penjelajahan samudra yang dipelopori Portugis dan Spanyol dilandasi perpaduan semangat ekonomi, kejayaan politik, serta misi penyebaran agama yang dikenal sebagai semboyan Gold, Glory, dan Gospel.",
+      "pertanyaan": "Perbandingan strategi penguasaan wilayah antara Portugis pada abad ke-16 dengan VOC Belanda pada abad ke-17 di Nusantara memperlihatkan perbedaan struktural yang mencolok, yaitu...",
+      "pilihan": {
+        "A": "Portugis lebih bertumpu pada jaringan benteng pesisir (feitoria) dan kendali jalur laut tanpa ekspansi teritorial luas ke pedalaman, sedangkan VOC berkembang dari kongsi dagang menjadi penguasa teritorial yang mengintervensi suksesi kerajaan lokal",
+        "B": "Portugis dikelola sepenuhnya oleh pengusaha swasta mandiri tanpa dukungan raja, sedangkan VOC merupakan divisi militer resmi di bawah perintah langsung Parlemen Inggris",
+        "C": "Portugis melarang keras aktivitas penyebaran agama di seluruh pos dagangnya, sedangkan VOC menjadikan misi keagamaan sebagai tujuan utama berdirinya perusahaan",
+        "D": "Portugis berhasil menguasai seluruh kepulauan Nusantara selama tiga abad penuh, sedangkan VOC hanya bertahan selama dua puluh tahun di Kepulauan Maluku",
+        "E": "Portugis menerapkan sistem perkebunan swasta skala besar di pedalaman Pulau Jawa, sedangkan VOC hanya menyewa gudang-gudang kecil di pelabuhan Malaka"
+      },
+      "jawaban": "A",
+      "pembahasan": "Portugis membangun jaringan pos benteng maritim (Goa, Malaka, Ternate, Ambon, Timor), sedangkan VOC (dengan hak oktroi) bertransformasi dari kongsi dagang menjadi kekuatan teritorial-hegemonik di Jawa dan Nusantara."
+    },
+    {
+      "id": 132,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Depresi Ekonomi Besar (Malaise) dunia tahun 1929 berdampak sangat berat terhadap perekonomian Hindia Belanda pada dekade 1930-an karena...",
+      "pilihan": {
+        "A": "negara-negara di Eropa menghentikan seluruh ekspor bahan pangan pokok yang selama ini menjadi makanan utama penduduk Pulau Jawa",
+        "B": "pemerintah kolonial menaikkan tarif upah buruh perkebunan hingga tiga kali lipat untuk menjaga daya beli masyarakat pedesaan",
+        "C": "seluruh cadangan emas Bank Sentral Hindia Belanda hilang akibat kebangkrutan bursa saham di kota Batavia dan Surabaya",
+        "D": "terjadinya inflasi hiper hingga ratusan persen akibat pencetakan uang kertas tanpa batas oleh pemerintah kolonial",
+        "E": "ekonomi Hindia Belanda sangat bergantung pada ekspor komoditas primer perkebunan dan tambang sehingga anjloknya harga pasar dunia memicu pemutusan hubungan kerja massal dan deflasi tajam"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sebagai ekonomi berorientasi ekspor (gula, karet, kopi, teh, timah), anjloknya permintaan global saat Malaise 1929 meruntuhkan ekspor Hindia Belanda, menurunkan pendapatan negara, dan memperparah kemiskinan rakyat."
+    },
+    {
+      "id": 133,
+      "tingkat": "sulit",
+      "bab": "Kolonialisme dan Imperialisme Barat",
+      "narasi": "",
+      "pertanyaan": "Sumpah Pemuda pada tanggal 28 Oktober 1928 merupakan titik kulminasi transformasi strategi pergerakan nasional Indonesia dari periode awal kebangkitan (1908) menuju era nasionalisme modern karena...",
+      "pilihan": {
+        "A": "mengajukan petisi resmi kepada Liga Bangsa-Bangsa agar menjadikan Hindia Belanda sebagai wilayah mandat di bawah pengawasan Amerika Serikat",
+        "B": "menetapkan bahasa Belanda dan bahasa Jawa sebagai dua bahasa resmi yang wajib digunakan dalam seluruh rapat umum organisasi pemuda",
+        "C": "membubarkan seluruh partai politik yang bersifat non-kooperatif dan menggantinya dengan fraksi tunggal di dalam lembaga Volksraad",
+        "D": "meleburkan organisasi-organisasi pemuda kedaerahan dan keagamaan ke dalam satu komitmen kebangsaan yang bertumpu pada satu tanah air, satu bangsa, dan bahasa persatuan Indonesia",
+        "E": "menetapkan strategi perlawanan bersenjata serentak di seluruh ibu kota provinsi untuk mengusir tentara kolonial Belanda sebelum akhir tahun 1928"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kongres Pemuda II mengakhiri fragmentasi kedaerahan (Jong Java, Jong Sumatranen Bond, dll.) dengan menegaskan identitas kolektif nasional: satu nusa, satu bangsa, dan menjunjung bahasa persatuan bahasa Indonesia."
+    },
+    {
+      "id": 134,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "Setelah Panglima Tentara Hindia Belanda Letnan Jenderal Ter Poorten menandatangani kapitulasi tanpa syarat kepada Letnan Jenderal Hitoshi Imamura di Kalijati pada 8 Maret 1942, pemerintahan militer Jepang segera melakukan restrukturisasi politik dan sosial. Jepang melarang penggunaan bahasa Belanda, membubarkan organisasi politik lama, dan membentuk berbagai organisasi massa maupun semi-militer guna memobilisasi dukungan rakyat bagi kepentingan Perang Asia Timur Raya.",
+      "pertanyaan": "Berdasarkan bacaan tersebut, tujuan utama pemerintah militer Jepang membentuk berbagai organisasi semi-militer seperti Seinendan dan Keibodan di Indonesia adalah...",
+      "pilihan": {
+        "A": "mempersiapkan tenaga cadangan pemuda dan pembantu polisi untuk membantu pertahanan Jepang menghadapi serangan balik pasukan Sekutu",
+        "B": "melatih para pemuda Indonesia agar memiliki kemampuan profesional dalam mengelola pemerintahan negara merdeka setelah perang usai",
+        "C": "menggantikan seluruh fungsi pasukan reguler Angkatan Darat Jepang di garis depan pertempuran di Kepulauan Solomon dan Filipina",
+        "D": "meningkatkan keterampilan bertani dan mengolah lahan perkebunan ekspor di daerah-daerah terpencil di luar Pulau Jawa",
+        "E": "menyalurkan aspirasi politik para pemimpin partai nasionalis yang organisasi lamanya telah dibubarkan setelah Kapitulasi Kalijati"
+      },
+      "jawaban": "A",
+      "pembahasan": "Seinendan (barisan pemuda) dan Keibodan (barisan pembantu polisi) dibentuk sebagai cadangan kekuatan semi-militer untuk menjaga keamanan dalam negeri dan menopang kebutuhan perang Jepang."
+    },
+    {
+      "id": 135,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "Untuk menopang logistik perang di berbagai front Asia-Pasifik, pemerintah pendudukan Jepang mewajibkan petani menyerahkan sebagian besar hasil panen padinya kepada Kumiai dengan harga yang sangat rendah serta mengerahkan ratusan ribu tenaga kerja paksa (romusha). Akibatnya, wabah kelaparan dan penyakit melanda berbagai wilayah pedesaan di Jawa dan memicu perlawanan terbuka seperti perlawanan santri di Singaparna yang dipimpin K.H. Zainal Mustafa pada Februari 1944.",
+      "pertanyaan": "Perlawanan rakyat di Singaparna, Tasikmalaya pada Februari 1944 yang dipimpin K.H. Zainal Mustafa seperti disinggung pada bacaan tersebut dipicu tidak hanya oleh penderitaan ekonomi akibat setoran padi dan romusha, tetapi juga oleh...",
+      "pilihan": {
+        "A": "persengketaan batas tanah wakaf pesantren dengan proyek pembangunan pangkalan udara militer Jepang di Tasikmalaya",
+        "B": "pelarangan penggunaan aksara Arab dan penutupan seluruh masjid raya di wilayah Jawa Barat oleh pemerintah militer Jepang",
+        "C": "pembubaran organisasi Majelis Islam A'la Indonesia (MIAI) dan penangkapan seluruh pengurusnya di Jakarta",
+        "D": "rencana pemindahan seluruh santri pondok pesantren Sukamanah ke wilayah Kalimantan untuk membuka pertambangan batu bara",
+        "E": "penolakan keras terhadap kewajiban melakukan seikerei (membungkukkan badan ke arah matahari terbit/Tokyo) yang dinilai bertentangan dengan akidah Islam"
+      },
+      "jawaban": "E",
+      "pembahasan": "K.H. Zainal Mustafa menolak keras ritual seikerei (menghormati Kaisar Tenno Heika dengan membungkuk ke arah timur/matahari terbit) karena dianggap menyekutukan Tuhan, selain menentang penindasan romusha dan perampasan padi."
+    },
+    {
+      "id": 136,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "Terdesaknya posisi militer Jepang oleh pasukan Sekutu di front Pasifik pada akhir tahun 1944 mendorong Perdana Menteri Kuniaki Koiso mengeluarkan janji kemerdekaan bagi Indonesia di kelak kemudian hari. Sebagai tindak lanjut konkret di Jawa, Panglima Tentara Keenam Belas Letnan Jenderal Kumakichi Harada mengumumkan pembentukan Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI) pada 1 Maret 1945.",
+      "pertanyaan": "Latar belakang strategis dikeluarkannya Janji Koiso pada 7 September 1944 dan pembentukan BPUPKI pada 1 Maret 1945 oleh pemerintah Jepang adalah...",
+      "pilihan": {
+        "A": "desakan langsung dari Perserikatan Bangsa-Bangsa agar Jepang segera menyerahkan wilayah bekas jajahan Belanda kepada komisi perwalian internasional",
+        "B": "keberhasilan armada laut Jepang menguasai seluruh wilayah Australia dan Samudra Hindia sehingga masa transisi kemerdekaan dapat segera dimulai",
+        "C": "perjanjian perdamaian rahasia antara Kaisar Jepang dengan tokoh-tokoh gerakan bawah tanah Indonesia di Jakarta",
+        "D": "kedudukan militer Jepang semakin terdesak setelah jatuhnya Kepulauan Saipan ke tangan Sekutu sehingga Jepang membutuhkan simpati dan bantuan rakyat Indonesia",
+        "E": "berakhirnya kebutuhan Jepang akan bahan baku minyak bumi dan tenaga kerja dari wilayah Asia Tenggara"
+      },
+      "jawaban": "D",
+      "pembahasan": "Setelah kekalahan demi kekalahan di Pasifik (termasuk jatuhnya Saipan Juli 1944 yang mengancam daratan Jepang), PM Koiso menjanjikan kemerdekaan kelak kemudian hari guna mempertahankan dukungan rakyat Indonesia."
+    },
+    {
+      "id": 137,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Kegagalan Gerakan 3A (Nippon Cahaya Asia, Nippon Pelindung Asia, Nippon Pemimpin Asia) yang dipimpin Mr. Syamsuddin mendorong pemerintah pendudukan Jepang membubarkannya pada tahun 1943 dan menggantinya dengan...",
+      "pilihan": {
+        "A": "Majelis Syuro Muslimin Indonesia (Masyumi) sebagai wadah tunggal seluruh organisasi pemuda dan pelajar di Pulau Jawa",
+        "B": "Jawa Hokokai (Himpunan Kebaktian Rakyat Jawa) yang dipimpin langsung oleh panglima tertinggi tentara pendudukan Jepang",
+        "C": "Pusat Tenaga Rakyat (Putera) yang dipimpin tokoh nasionalis populer Empat Serangkai (Sukarno, Hatta, Ki Hadjar Dewantara, dan K.H. Mas Mansyur)",
+        "D": "Barisan Pelopor (Suishintai) yang bertugas khusus melatih keterampilan perang gerilya bagi para pegawai negeri sipil",
+        "E": "Angkatan Muda Indonesia yang beranggotakan para perwira tentara Pembela Tanah Air (PETA) di seluruh keresidenan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Gerakan 3A gagal menarik simpati rakyat karena dipimpin tokoh yang kurang populer dan terlalu menonjolkan propaganda Jepang; karena itu Jepang membentuk Putera (1943) dengan merangkul Empat Serangkai."
+    },
+    {
+      "id": 138,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Pembagian wilayah administrasi pemerintahan militer di Indonesia selama masa pendudukan Jepang menjadi tiga komando terpisah (Jawa-Madura di bawah Tentara XVI, Sumatra di bawah Tentara XXV, dan Indonesia Timur di bawah Armada Selatan II Angkatan Laut) bertujuan utama untuk...",
+      "pilihan": {
+        "A": "menyesuaikan pengelolaan setiap wilayah dengan kepentingan strategis-ekonomis militer Jepang serta mencegah koordinasi perlawanan nasional antar-pulau",
+        "B": "membagi wilayah jajahan secara adil antara Jepang dengan sekutunya Jerman dan Italia di kawasan Asia-Pasifik",
+        "C": "mempersiapkan terbentuknya negara serikat dengan tiga negara bagian yang otonom setelah Perang Asia Timur Raya berakhir",
+        "D": "mempermudah pelaksanaan pemilihan umum daerah untuk memilih anggota dewan perwakilan rakyat di tiap pulau",
+        "E": "menghormati perbedaan bahasa dan sistem hukum adat yang berlaku di masing-masing kepulauan Nusantara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pembagian komando Angkatan Darat (Jawa dan Sumatra dipisah) serta Angkatan Laut (Indonesia Timur kaya sumber daya mineral/minyak) disesuaikan dengan kebutuhan logistik perang dan membatasi komunikasi politik antarpulau."
+    },
+    {
+      "id": 139,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Perbedaan mendasar antara Heiho dan Pembela Tanah Air (PETA) sebagai organisasi militer bentukan Jepang di Indonesia terletak pada...",
+      "pilihan": {
+        "A": "Heiho dipimpin sepenuhnya oleh panglima berkebangsaan Indonesia, sedangkan seluruh komandan batalion PETA dijabat oleh perwira Angkatan Laut Jepang",
+        "B": "Heiho dibentuk setelah Proklamasi Kemerdekaan 1945, sedangkan PETA dibubarkan segera setelah Belanda menyerah di Kalijati",
+        "C": "Heiho hanya beranggotakan kaum bangsawan keraton di Pulau Jawa, sedangkan PETA merekrut anggota dari kalangan pekerja romusha di luar negeri",
+        "D": "Heiho merupakan prajurit pembantu yang langsung dimasukkan ke dalam kesatuan tentara Jepang dan dikirim ke medan perang luar negeri, sedangkan PETA adalah kesatuan tentara sukarela dengan perwira pribumi untuk pertahanan teritorial Indonesia",
+        "E": "Heiho bertugas khusus menjaga ketertiban lalu lintas di perkotaan, sedangkan PETA bertugas mengelola distribusi pangan di desa-desa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Heiho adalah bagian organik tentara Jepang (tanpa jenjang perwira bagi pribumi dan dikirim ke luar negeri seperti Burma), sedangkan PETA (atas usul Gatot Mangkupraja) merupakan tentara teritorial dengan komandan batalion (daidancho) dari tokoh Indonesia."
+    },
+    {
+      "id": 140,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Pemberontakan tentara PETA di Blitar pada tanggal 14 Februari 1945 yang dipimpin oleh Shodanco Supriyadi memiliki arti historis yang sangat penting bagi perjuangan kemerdekaan Indonesia karena...",
+      "pilihan": {
+        "A": "menunjukkan bahwa senjata dan pelatihan militer yang diberikan Jepang justru berbalik menjadi kekuatan perlawanan nasionalis untuk membela penderitaan rakyat",
+        "B": "mendorong pemerintah militer Jepang membubarkan seluruh organisasi pemuda dan menutup semua sekolah di Pulau Jawa",
+        "C": "mendapat dukungan persenjataan udara langsung dari armada pasukan Sekutu yang mendarat di pesisir selatan Blitar",
+        "D": "mengakibatkan dipindahkannya pusat pemerintahan tentara pendudukan Jepang dari kota Jakarta ke kota Bandung",
+        "E": "berhasil mengusir seluruh pasukan pendudukan Jepang dari wilayah Jawa Timur enam bulan sebelum proklamasi kemerdekaan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pemberontakan PETA Blitar (dipicu keprihatinan mendalam melihat kesengsaraan pekerja romusha dan kesewenang-wenangan Jepang) membuktikan kesadaran nasionalisme para prajurit PETA yang kelak menjadi tulang punggung TNI."
+    },
+    {
+      "id": 141,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Di balik penderitaan rakyat yang sangat berat, kebijakan pelarangan bahasa Belanda dan penggunaan bahasa Indonesia sebagai bahasa pengantar resmi di sekolah, kantor pemerintahan, serta media massa selama pendudukan Jepang membawa dampak positif jangka panjang berupa...",
+      "pilihan": {
+        "A": "hilangnya seluruh kosakata bahasa daerah dari pergaulan sehari-hari masyarakat di pedesaan Jawa maupun luar Jawa",
+        "B": "menurunnya angka buta huruf hingga nol persen di seluruh wilayah kepulauan Indonesia sebelum tahun 1945",
+        "C": "diterbitkannya seluruh buku teks perguruan tinggi dalam tiga bahasa sekaligus oleh lembaga kebudayaan Jepang",
+        "D": "meningkatnya kemampuan seluruh rakyat Indonesia dalam menguasai bahasa Jepang sebagai bahasa ilmu pengetahuan dan teknologi",
+        "E": "percepatan penyebaran, pembakuan, dan pemantapan fungsi bahasa Indonesia sebagai bahasa nasional dan bahasa persatuan di seluruh lapisan masyarakat"
+      },
+      "jawaban": "E",
+      "pembahasan": "Karena bahasa Jepang belum dikuasai luas dan bahasa Belanda dilarang keras, bahasa Indonesia dipakai secara masif di birokrasi, pendidikan, pers, dan sastra—mempercepat pemantapannya sebagai bahasa nasional."
+    },
+    {
+      "id": 142,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Kelompok gerakan bawah tanah pada masa pendudukan Jepang yang dipimpin oleh Sutan Sjahrir mengambil strategi perjuangan yang berbeda dari kelompok Sukarno-Hatta, yaitu...",
+      "pilihan": {
+        "A": "melarikan diri ke luar negeri untuk membentuk pemerintahan pelarian di Australia bersama pejabat bekas Hindia Belanda",
+        "B": "memimpin langsung pemberontakan petani di daerah pedesaan Jawa Barat untuk merebut gudang-gudang senjata Jepang",
+        "C": "bergabung ke dalam struktur pemerintahan Jawa Hokokai agar dapat menguasai anggaran keuangan pemerintah militer",
+        "D": "mengorganisasi serangan sabotase bom secara terbuka terhadap seluruh markas besar tentara Jepang di kota Jakarta setiap pekan",
+        "E": "menolak bekerja sama secara formal dengan Jepang, membangun jaringan kader pemuda terpelajar, serta memantau siaran radio Sekutu untuk membaca momentum kekalahan Jepang"
+      },
+      "jawaban": "E",
+      "pembahasan": "Strategi perjuangan dibagi dua: kooperatif taktis (Sukarno-Hatta memanfaatkan organisasi resmi Jepang untuk menjangkau massa) dan non-kooperatif bawah tanah (Sjahrir, Amir Sjarifuddin, kelompok Kaigun/Subardjo) yang menyiapkan jaringan kader dan memantau perkembangan Perang Dunia II."
+    },
+    {
+      "id": 143,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Dalam sidang pertama BPUPKI (29 Mei – 1 Juni 1945), tiga tokoh utama—Mohammad Yamin, Soepomo, dan Sukarno—menyampaikan gagasan mengenai dasar negara. Kontribusi monumental Ir. Sukarno dalam pidatonya pada tanggal 1 Juni 1945 adalah...",
+      "pilihan": {
+        "A": "membentuk panitia kecil beranggotakan delapan orang untuk merancang batang tubuh undang-undang dasar dalam waktu dua hari",
+        "B": "memilih presiden dan wakil presiden pertama Republik Indonesia secara aklamasi di hadapan pimpinan militer Jepang",
+        "C": "mengesahkan naskah Piagam Jakarta sebagai pembukaan resmi Undang-Undang Dasar Negara Republik Indonesia",
+        "D": "menetapkan bentuk negara serikat dengan pembagian delapan provinsi otonom di seluruh kepulauan Nusantara",
+        "E": "merumuskan lima sila dasar falsafah negara yang diberi nama Pancasila serta menawarkan konsep perasan menjadi Trisila dan Ekasila (Gotong Royong)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pada 1 Juni 1945, Sukarno menyampaikan pidato tentang dasar negara (philosophische grondslag) yang beliau namakan Pancasila atas saran seorang ahli bahasa."
+    },
+    {
+      "id": 144,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Panitia Sembilan yang dibentuk pada masa reses BPUPKI berhasil merumuskan naskah 'Piagam Jakarta' (Jakarta Charter) pada tanggal 22 Juni 1945 yang memuat kompromi penting antara golongan nasionalis sekuler dan golongan Islam mengenai...",
+      "pilihan": {
+        "A": "penetapan sistem pemerintahan parlementer dengan perdana menteri yang bertanggung jawab penuh kepada majelis permusyawaratan",
+        "B": "rumusan sila pertama ketuhanan yang diikuti anak kalimat kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya",
+        "C": "penghapusan seluruh syarat agama bagi calon presiden dan wakil presiden dalam batang tubuh undang-undang dasar",
+        "D": "penggabungan seluruh laskar perjuangan rakyat dan tentara PETA menjadi satu angkatan perang nasional",
+        "E": "pembagian wilayah teritorial negara Indonesia merdeka yang mencakup seluruh bekas jajahan Hindia Belanda dan Semenanjung Malaya"
+      },
+      "jawaban": "B",
+      "pembahasan": "Piagam Jakarta (22 Juni 1945) merupakan kesepakatan kompromi antara golongan kebangsaan dan golongan Islam mengenai dasar negara, yang kelak tujuh katanya diubah pada 18 Agustus 1945 demi menjaga persatuan nasional."
+    },
+    {
+      "id": 145,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Perbedaan sikap antara golongan tua (Sukarno-Hatta) dan golongan muda (Wikana, Chaerul Saleh, Soekarni) setelah mendengar berita kekalahan Jepang pada pertengahan Agustus 1945 yang berujung pada Peristiwa Rengasdengklok terletak pada...",
+      "pilihan": {
+        "A": "perbedaan pandangan mengenai bentuk negara antara republik kesatuan dengan kerajaan konstitusional",
+        "B": "keputusan apakah Indonesia akan menyatakan kemerdekaan penuh atau menerima status persemakmuran dari pasukan Sekutu",
+        "C": "pemilihan kota tempat pelaksanaan proklamasi antara kota Jakarta yang dijaga ketat Jepang atau kota Yogyakarta",
+        "D": "prosedur pelaksanaan proklamasi: golongan tua ingin merapatkannya melalui sidang PPKI agar terhindar dari pertumpahan darah, sedangkan golongan muda menuntut proklamasi segera dilakukan di luar mekanisme bentukan Jepang",
+        "E": "penentuan tokoh yang berhak membacakan teks proklamasi kemerdekaan di hadapan rakyat Jakarta"
+      },
+      "jawaban": "D",
+      "pembahasan": "Keduanya sepakat Indonesia harus segera merdeka, tetapi berbeda cara: golongan muda ingin proklamasi lepas sama sekali dari PPKI (bentukan Jepang) agar tidak dianggap hadiah Jepang, sedangkan golongan tua mempertimbangkan perhitungan taktis melalui PPKI."
+    },
+    {
+      "id": 146,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Alasan utama pemindahan sementara Ir. Sukarno dan Drs. Moh. Hatta ke Rengasdengklok pada dini hari tanggal 16 Agustus 1945 oleh golongan muda adalah...",
+      "pilihan": {
+        "A": "melaksanakan sidang darurat PPKI di luar kota Jakarta guna mengesahkan rancangan Undang-Undang Dasar Negara",
+        "B": "memulai perlawanan bersenjata dari markas tentara PETA Rengasdengklok untuk merebut stasiun radio dan gedung pemerintahan di Jakarta",
+        "C": "menghindari penangkapan oleh pasukan komando Sekutu yang telah mendarat di pelabuhan Tanjung Priok pada malam sebelumnya",
+        "D": "menunggu kedatangan utusan komando militer Jepang dari Saigon yang membawa surat penyerahan kedaulatan resmi",
+        "E": "menjauhkan kedua tokoh tersebut dari pengaruh dan tekanan pemerintah militer Jepang di Jakarta sekaligus mendesak agar proklamasi segera diproklamasikan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Rengasdengklok dipilih karena letaknya strategis di antara Jakarta–Cirebon dan memiliki garnisun PETA di bawah Shodanco Subeno, bertujuan menjauhkan Dwitunggal dari tekanan Jepang."
+    },
+    {
+      "id": 147,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Peranan Laksamana Muda Tadashi Maeda dalam proses perumusan teks Proklamasi Kemerdekaan Indonesia pada malam tanggal 16–17 Agustus 1945 sangat krusial karena...",
+      "pilihan": {
+        "A": "memerintahkan seluruh pasukan Angkatan Darat Jepang menyerahkan senjata api mereka kepada barisan pemuda di Lapangan Ikada",
+        "B": "menyediakan rumah dinasnya di Jalan Imam Bonjol No. 1 Jakarta sebagai tempat aman bagi para pemimpin Indonesia menyusun naskah proklamasi dengan jaminan keamanan dari Angkatan Laut Jepang",
+        "C": "menandatangani naskah proklamasi bersama Sukarno dan Hatta sebagai wakil resmi pemerintah kekaisaran Jepang",
+        "D": "menyiarkan langsung pembacaan teks proklamasi ke seluruh dunia melalui stasiun radio militer di markas besar Tokyo",
+        "E": "menyusun kalimat pertama teks proklamasi yang menyatakan pemindahan kekuasaan dari pemerintah Jepang kepada bangsa Indonesia"
+      },
+      "jawaban": "B",
+      "pembahasan": "Meskipun Angkatan Darat Jepang (Gunseikan) melarang perubahan status quo, Laksamana Maeda (perwira tinggi Kaigun/Angkatan Laut Jepang) bersimpati pada kemerdekaan Indonesia dan meminjamkan rumahnya yang memiliki imunitas diplomatik untuk perumusan teks proklamasi."
+    },
+    {
+      "id": 148,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Sistem 'Tonarigumi' (rukun tetangga) yang diperkenalkan pemerintah militer Jepang di Indonesia pada tahun 1944 pada awalnya dimaksudkan untuk mengawasi penduduk dan memobilisasi distribusi logistik perang, tetapi warisannya tetap dipertahankan hingga kini karena...",
+      "pilihan": {
+        "A": "menggantikan seluruh fungsi lembaga perwakilan rakyat daerah dalam menyusun peraturan pemerintahan kabupaten",
+        "B": "menjadi lembaga pemungut pajak penghasilan utama yang langsung disetorkan ke kas bank sentral negara",
+        "C": "berfungsi sebagai satuan tempur cadangan bersenjata di setiap kelurahan untuk menjaga perbatasan negara",
+        "D": "efektif memperkuat solidaritas sosial, gotong royong, dan koordinasi administrasi warga di tingkat lingkungan paling dasar",
+        "E": "mewajibkan setiap kepala keluarga melaporkan seluruh transaksi keuangan pribadinya kepada kepala desa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Tonarigumi (Rukun Tetangga/RT) merupakan warisan kelembagaan era Jepang yang diadaptasi menjadi wadah gotong royong, keamanan lingkungan, dan administrasi kependudukan terkecil di Indonesia."
+    },
+    {
+      "id": 149,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Kebijakan ekonomi perang Jepang yang disebut 'autarki' (kewajiban setiap daerah memenuhi kebutuhan logistik dan pangannya sendiri secara tertutup) menimbulkan dampak sosial-ekonomi yang parah di Indonesia berupa...",
+      "pilihan": {
+        "A": "penghapusan sistem mata uang kertas dan kembalinya penggunaan koin emas dalam seluruh transaksi perdagangan pasar",
+        "B": "surplus produksi tekstil nasional akibat penanaman kapas secara serentak di seluruh lahan persawahan Pulau Jawa",
+        "C": "berkembangnya industri manufaktur berat di setiap keresidenan yang menyerap seluruh tenaga kerja pedesaan",
+        "D": "meningkatnya ekspor hasil pertanian rakyat ke pasar internasional sehingga harga kebutuhan pokok di dalam negeri melonjak tajam",
+        "E": "terputusnya distribusi antardaerah sehingga wilayah yang kekurangan bahan pangan mengalami kelaparan akut sementara wilayah surplus tidak dapat mengirim bantuan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sistem autarki melarang lalu lintas barang/pangan antar-keresidenan guna memudahkan kontrol militer Jepang, yang justru memicu kelangkaan lokal dan kelaparan hebat."
+    },
+    {
+      "id": 150,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Perubahan sikap kalangan pemimpin nasionalis Indonesia terhadap kedatangan tentara Jepang pada awal tahun 1942 dibandingkan akhir tahun 1943 mencerminkan...",
+      "pilihan": {
+        "A": "penyesalan kaum pergerakan nasional atas jatuhnya pemerintahan kolonial Hindia Belanda yang dianggap jauh lebih demokratis",
+        "B": "pergeseran dari harapan bahwa Jepang adalah 'Saudara Tua' pembebas Asia dari kolonialisme Barat menjadi kesadaran bahwa Jepang adalah fasisme imperialis baru yang lebih eksploitatif",
+        "C": "keberhasilan penuh propaganda Gerakan 3A dalam meyakinkan rakyat bahwa Jepang akan segera memberikan kemerdekaan tanpa syarat",
+        "D": "dukungan penuh para petani terhadap kebijakan setoran wajib padi demi memenangkan Perang Asia Timur Raya",
+        "E": "kesepakatan seluruh organisasi massa untuk menghentikan perjuangan politik dan fokus pada kegiatan keagamaan semata"
+      },
+      "jawaban": "B",
+      "pembahasan": "Semula kedatangan Jepang disambut positif sebagai pembebas dari Belanda (ramalan Joyoboyo), namun realitas romusha, perampasan pangan, dan fasisme segera menyadarkan rakyat akan wajah asli imperialisme Jepang."
+    },
+    {
+      "id": 151,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Pembentukan 'Keimin Bunka Shidosho' (Pusat Kebudayaan) pada masa pendudukan Jepang berfungsi sebagai alat pengawasan sensor sekaligus sarana propaganda, namun para seniman nasionalis memanfaatkannya secara kreatif untuk...",
+      "pilihan": {
+        "A": "menerjemahkan seluruh karya sastra klasik Eropa ke dalam bahasa Jepang untuk diterbitkan di surat kabar militer",
+        "B": "menghapuskan seluruh bentuk kesenian tradisional daerah dan menggantinya dengan seni pertunjukan kabuki Jepang",
+        "C": "menggalang dana pembelian pesawat tempur bagi pasukan Sekutu yang berada di pangkalan militer Australia",
+        "D": "mengajukan petisi penolakan terhadap penggunaan bahasa Indonesia dalam pementasan sandiwara keliling",
+        "E": "menyelipkan pesan-pesan simbolis patriotisme dan harga diri bangsa di dalam karya lukis, sandiwara, dan kesusastraan di balik pengawasan ketat sensor Jepang"
+      },
+      "jawaban": "E",
+      "pembahasan": "Seniman seperti Chairil Anwar, Cornel Simanjuntak, Usmar Ismail, dan S. Sudjojono memanfaatkan ruang lembaga budaya tersebut untuk mematangkan ekspresi seni modern Indonesia sekaligus menyelipkan semangat kebangsaan."
+    },
+    {
+      "id": 152,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Dampak negatif kebijakan wajib tanam pohon jarak (ricinus) di berbagai lahan pertanian maupun pekarangan rumah penduduk pada masa pendudukan Jepang adalah...",
+      "pilihan": {
+        "A": "anjloknya harga komoditas karet dan kelapa sawit di pasar domestik akibat melimpahnya produksi minyak jarak",
+        "B": "menyempitnya lahan tanaman pangan utama karena minyak jarak diprioritaskan sebagai pelumas mesin pesawat tempur dan kendaraan militer Jepang",
+        "C": "terjadinya banjir bandang di wilayah pesisir akibat penebangan hutan bakau untuk diganti dengan perkebunan jarak",
+        "D": "menurunnya kesuburan tanah secara permanen sehingga seluruh lahan bekas tanaman jarak tidak dapat ditanami padi lagi",
+        "E": "keracunan massal yang menimpa ternak penduduk akibat mengonsumsi daun jarak yang ditanam di sepanjang jalan raya"
+      },
+      "jawaban": "B",
+      "pembahasan": "Minyak jarak dibutuhkan sebagai pelumas mesin militer Jepang; pemaksaan penanaman jarak di lahan produktif memperparah krisis pangan dan kelaparan."
+    },
+    {
+      "id": 153,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Peristiwa perlawanan rakyat di Cot Plieng, Aceh pada November 1942 yang dipimpin oleh seorang ulama muda bernama Tengku Abdul Jalil merupakan bukti bahwa...",
+      "pilihan": {
+        "A": "masyarakat Aceh menolak pembentukan organisasi Masyumi yang didirikan oleh pemerintah militer Jepang di Pulau Jawa",
+        "B": "pemerintah Jepang segera memberikan status daerah istimewa kepada Aceh setelah berakhirnya pertempuran di Cot Plieng",
+        "C": "pasukan Belanda masih bertahan di wilayah pedalaman Aceh dan memimpin langsung pertempuran melawan tentara Jepang",
+        "D": "pemberontakan di Aceh mendapat bantuan logistik senjata dari kapal selam Angkatan Laut Uni Soviet",
+        "E": "perlawanan bersenjata terhadap kesewenang-wenangan dan pemaksaan ritual Jepang sudah meletus sejak tahun pertama pendudukan Jepang di Indonesia"
+      },
+      "jawaban": "E",
+      "pembahasan": "Perlawanan Cot Plieng (10 November 1942) oleh Tengku Abdul Jalil menunjukkan bahwa resistensi rakyat terhadap penindasan dan pemaksaan seikerei Jepang muncul sejak awal pendudukan."
+    },
+    {
+      "id": 154,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Dalam proses penyusunan naskah Proklamasi Kemerdekaan di rumah Laksamana Maeda, usulan penting yang disampaikan oleh Soekarni mengenai penandatanganan naskah proklamasi adalah...",
+      "pilihan": {
+        "A": "naskah proklamasi tidak perlu ditandatangani secara tertulis melainkan cukup disahkan melalui siaran radio",
+        "B": "penandatanganan naskah ditunda hingga disetujui oleh perwakilan daerah dari luar Pulau Jawa dalam sidang berikutnya",
+        "C": "naskah proklamasi cukup ditandatangani oleh Ir. Sukarno dan Drs. Moh. Hatta atas nama bangsa Indonesia, bukan oleh seluruh anggota PPKI",
+        "D": "Laksamana Maeda dan Jenderal Nishimura diminta turut menandatangani naskah sebagai saksi resmi dari pihak Jepang",
+        "E": "seluruh tokoh golongan muda yang hadir di Rengasdengklok wajib membubuhkan tanda tangan sebagai bukti pengawal revolusi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Golongan muda keberatan jika seluruh anggota PPKI ikut menandatangani karena PPKI dianggap bentukan Jepang; Soekarni mengusulkan agar Sukarno-Hatta saja yang menandatangani 'atas nama bangsa Indonesia'."
+    },
+    {
+      "id": 155,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Perubahan bunyi kalimat kedua dalam naskah proklamasi dari konsep tulisan tangan Sukarno 'Hal-hal yang mengenai pemindahan kekuasaan dan lain-lain akan diselenggarakan dengan cara yang secermat-cermatnya...' menjadi 'Hal-hal yang mengenai pemindahan kekuasaan d.l.l., diselenggarakan dengan cara seksama dan dalam tempo yang sesingkat-singkatnya' disepakati untuk...",
+      "pilihan": {
+        "A": "menunda proses pembentukan alat-alat kelengkapan negara hingga kedatangan pasukan Sekutu di pelabuhan Jakarta",
+        "B": "menegaskan percepatan pengambilalihan kekuasaan secara nyata tanpa terikat prosedur berlarut-larut yang dapat dimanfaatkan Jepang maupun Sekutu",
+        "C": "menunjukkan bahwa pemindahan kekuasaan akan dilakukan secara bertahap selama kurun waktu lima tahun ke depan",
+        "D": "menyesuaikan gaya bahasa naskah proklamasi dengan tata bahasa resmi yang digunakan dalam surat-surat pemerintah militer Jepang",
+        "E": "menghindari penggunaan istilah politik yang dapat memicu perpecahan antara golongan nasionalis sekuler dan golongan agama"
+      },
+      "jawaban": "B",
+      "pembahasan": "Perubahan redaksi menjadi 'dengan cara seksama dan dalam tempo yang sesingkat-singkatnya' (atas usul Hatta/golongan muda) mempertegas urgensi tindakan cepat mengambil alih kekuasaan."
+    },
+    {
+      "id": 156,
+      "tingkat": "menengah",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Peran strategis golongan perempuan pada masa pendudukan Jepang melalui organisasi Fujinkai tampak pada...",
+      "pilihan": {
+        "A": "pengambilalihan seluruh jabatan kepala desa dan camat di Pulau Jawa selama para pria dikerahkan menjadi pekerja romusha",
+        "B": "keterlibatan dalam kegiatan sosial, pemberantasan buta huruf, dapur umum, serta palang merah yang kelak menjadi modal mobilisasi logistik pada masa revolusi fisik",
+        "C": "pengelolaan seluruh bank dan perusahaan perkebunan peninggalan Belanda yang disita oleh pemerintah militer Jepang",
+        "D": "pengiriman pasukan tempur perempuan secara langsung ke garis depan pertempuran di front Pasifik Selatan",
+        "E": "pembentukan partai politik perempuan yang duduk sebagai fraksi terbesar di dalam sidang-sidang BPUPKI"
+      },
+      "jawaban": "B",
+      "pembahasan": "Meskipun Fujinkai dibentuk Jepang untuk memobilisasi perempuan menopang perang, pengalaman berorganisasi, dapur umum, dan palang merah menjadi bekal penting kaum perempuan dalam Revolusi 1945."
+    },
+    {
+      "id": 157,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Analisis historis terhadap periode pendudukan Jepang (1942–1945) yang hanya berlangsung 3,5 tahun tetapi memicu perubahan sosial-politik yang jauh lebih cepat dibandingkan tiga abad kolonialisme Belanda menunjukkan bahwa...",
+      "pilihan": {
+        "A": "pemerintah militer Jepang secara sukarela menyerahkan seluruh persenjataan beratnya kepada pemerintah Republik Indonesia sebelum menyerah kepada Sekutu",
+        "B": "mobilisasi total masyarakat hingga ke tingkat desa, penghancuran mitos supremasi ras kulit putih, serta pelatihan militer pemuda meruntuhkan tatanan kolonial lama dan mematangkan kondisi revolusi",
+        "C": "kesejahteraan ekonomi petani pedesaan meningkat pesat selama pendudukan Jepang sehingga rakyat memiliki modal besar untuk membiayai kemerdekaan",
+        "D": "pemerintah Jepang membangun infrastruktur industri berat modern yang menjadikan Indonesia negara paling makmur di kawasan Asia Tenggara pada tahun 1945",
+        "E": "seluruh struktur feodalisme bupati dan bangsawan dihapuskan secara permanen dan digantikan oleh sistem demokrasi parlementer"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pendudukan Jepang menjadi 'katalisator revolusi': runtuhnya prestise Belanda dalam hitungan hari, politisasi/militerisasi pemuda hingga tingkat desa, serta kesengsaraan ekstrem menciptakan energi sosial siap meledak pada Agustus 1945."
+    },
+    {
+      "id": 158,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "Setelah Panglima Tentara Hindia Belanda Letnan Jenderal Ter Poorten menandatangani kapitulasi tanpa syarat kepada Letnan Jenderal Hitoshi Imamura di Kalijati pada 8 Maret 1942, pemerintahan militer Jepang segera melakukan restrukturisasi politik dan sosial. Jepang melarang penggunaan bahasa Belanda, membubarkan organisasi politik lama, dan membentuk berbagai organisasi massa maupun semi-militer guna memobilisasi dukungan rakyat bagi kepentingan Perang Asia Timur Raya.",
+      "pertanyaan": "Paradoks kebijakan pendudukan Jepang dalam merangkul dua kekuatan utama masyarakat Indonesia—golongan nasionalis sekuler (melalui Putera) dan golongan Islam (melalui pembentukan Masyumi serta pengaktifan Kantor Urusan Agama/Shumubu)—disebabkan oleh...",
+      "pilihan": {
+        "A": "upaya Jepang memobilisasi legitimasi agama untuk mengobarkan semangat Perang Suci melawan Sekutu Barat, namun pada saat bersamaan para tokoh nasionalis dan ulama memanfaatkannya untuk membangun jaringan akar rumput menuju kemerdekaan",
+        "B": "ketidaktahuan pimpinan militer Jepang mengenai pengaruh besar para ulama dan tokoh pergerakan nasional di kalangan masyarakat pedesaan",
+        "C": "keberhasilan Belanda dalam menghasut kedua golongan tersebut agar saling berperang memperebutkan kursi di dalam Chuo Sangi In",
+        "D": "perintah langsung dari markas besar tentara Jepang di Tokyo untuk segera menyerahkan administrasi sipil kepada partai-partai politik Indonesia",
+        "E": "kesamaan ideologi politik antara ajaran Shinto Kaisar Jepang dengan prinsip demokrasi konstitusional yang diperjuangkan kaum pergerakan nasional"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jepang mencoba memanfaatkan ulama dan nasionalis untuk memobilisasi massa (anti-Barat), namun kedua kelompok tersebut justru memanfaatkan ruang organisasi dan jaringan dakwah/propaganda untuk menanamkan kesadaran merdeka."
+    },
+    {
+      "id": 159,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Mengapa pengeboman Kota Hiroshima (6 Agustus 1945) dan Nagasaki (9 Agustus 1945) oleh Amerika Serikat serta masuknya Uni Soviet ke perang Asia Timur menciptakan situasi 'vacuum of power' (kekosongan kekuasaan) yang krusial di Indonesia?",
+      "pilihan": {
+        "A": "Perserikatan Bangsa-Bangsa menetapkan wilayah Indonesia sebagai zona netral internasional yang bebas dari kehadiran pasukan militer mana pun",
+        "B": "Jepang menyerah kepada Sekutu pada 15 Agustus 1945 sehingga kehilangan legitimasi sebagai penguasa baru, sementara pasukan Sekutu belum tiba di Indonesia untuk mengambil alih kekuasaan",
+        "C": "pemerintah kolonial Hindia Belanda langsung memproklamasikan berdirinya kembali negara federal di Jakarta pada tanggal 16 Agustus 1945",
+        "D": "seluruh tentara Jepang di Pulau Jawa ditarik pulang ke Tokyo pada malam tanggal 15 Agustus 1945 tanpa meninggalkan satu pun pejabat militer",
+        "E": "para anggota BPUPKI dan PPKI secara serentak membubarkan diri setelah mendengar berita kapitulasi Jepang di Samudra Pasifik"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kapitulasi Jepang (14/15 Agustus 1945) mengakhiri otoritas Jepang (yang diperintahkan Sekutu menjaga status quo), sementara pasukan Sekutu belum mendarat—celah waktu inilah yang dimanfaatkan bangsa Indonesia memproklamasikan kemerdekaan."
+    },
+    {
+      "id": 160,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Perdebatan mendalam dalam sidang BPUPKI mengenai bentuk negara (republik vs kerajaan), batas wilayah negara (bekas Hindia Belanda vs Malaya-Borneo Utara), dan dasar negara membuktikan bahwa para pendiri bangsa...",
+      "pilihan": {
+        "A": "mengalami perpecahan permanen sehingga gagal menghasilkan kesepakatan dasar mengenai rancangan undang-undang dasar",
+        "B": "hanya menyalin secara mentah konstitusi negara-negara Barat tanpa mempertimbangkan kemajemukan masyarakat Nusantara",
+        "C": "telah merancang fondasi filosofis, konstitusional, dan geopolitik negara Indonesia merdeka secara matang dan rasional jauh sebelum proklamasi dikumandangkan",
+        "D": "mengabaikan aspek hak asasi warga negara dan pembagian kekuasaan lembaga tinggi negara dalam perancangan konstitusi",
+        "E": "sepenuhnya mengikuti seluruh draf rancangan negara bagian yang disusun oleh pejabat administrasi militer Jepang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sidang BPUPKI menunjukkan kematangan intelektual para pendiri bangsa dalam berdebat secara demokratis dan menghasilkan kompromi bersejarah (Pancasila, Piagam Jakarta, dan rancangan UUD)."
+    },
+    {
+      "id": 161,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "Untuk menopang logistik perang di berbagai front Asia-Pasifik, pemerintah pendudukan Jepang mewajibkan petani menyerahkan sebagian besar hasil panen padinya kepada Kumiai dengan harga yang sangat rendah serta mengerahkan ratusan ribu tenaga kerja paksa (romusha). Akibatnya, wabah kelaparan dan penyakit melanda berbagai wilayah pedesaan di Jawa dan memicu perlawanan terbuka seperti perlawanan santri di Singaparna yang dipimpin K.H. Zainal Mustafa pada Februari 1944.",
+      "pertanyaan": "Eksploitasi tenaga kerja romusha yang menyasar jutaan penduduk desa di Jawa tidak hanya menimbulkan tragedi kemanusiaan akibat kematian tinggi, tetapi juga merusak struktur sosial-ekonomi pedesaan jangka panjang karena...",
+      "pilihan": {
+        "A": "hilangnya generasi tenaga kerja produktif laki-laki di desa menyebabkan terbengkalainya lahan pertanian, penurunan produksi pangan beruntun, dan disintegrasi keluarga",
+        "B": "berakhirnya sistem kepemilikan tanah komunal desa dan beralih menjadi perkebunan milik perusahaan swasta Jepang",
+        "C": "pemerintah Jepang membayar upah romusha menggunakan emas batangan dalam jumlah besar sehingga memicu hiperinflasi di tingkat desa",
+        "D": "seluruh bekas pekerja romusha yang kembali ke desa menolak bekerja di sektor pertanian dan memilih mendirikan pabrik-pabrik senjata",
+        "E": "terjadinya perpindahan seluruh pusat pemerintahan kabupaten dari daerah dataran rendah ke kawasan hutan belantara di pegunungan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pengerahan laki-laki usia produktif dari desa secara massal meruntuhkan kapasitas produksi pertanian desa, memicu kelaparan struktural, dan meninggalkan trauma sosial mendalam."
+    },
+    {
+      "id": 162,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Kedudukan 'Chuo Sangi In' (Dewan Pertimbangan Pusat) yang dibentuk Jepang pada tahun 1943 dengan Sukarno sebagai ketuanya memiliki ambivalensi politik yang tajam, yaitu...",
+      "pilihan": {
+        "A": "dibentuk atas perintah langsung pasukan Sekutu guna mengawasi proses pelucutan senjata tentara Jepang di Pulau Jawa",
+        "B": "berfungsi sebagai mahkamah tinggi yang berhak mengadili perwira Jepang atas pelanggaran hak asasi terhadap pekerja romusha",
+        "C": "secara formal hanya bertugas memberi jawaban atas pertanyaan pemerintah Jepang mengenai pengerahan rakyat, tetapi dimanfaatkan tokoh nasionalis sebagai forum komunikasi politik lintas daerah",
+        "D": "merupakan badan rahasia gerakan bawah tanah yang seluruh anggotanya menyamar sebagai pegawai kantor pos dan telegraf",
+        "E": "memiliki kewenangan legislatif penuh untuk membatalkan seluruh peraturan militer yang dikeluarkan oleh panglima tentara Jepang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Chuo Sangi In dirancang Jepang sebagai badan penasihat boneka (tidak boleh berinisiatif sendiri), tetapi dimanfaatkan oleh para pemimpin Indonesia untuk memelihara jaringan komunikasi nasional dan menyuarakan aspirasi rakyat."
+    },
+    {
+      "id": 163,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Pertemuan tiga tokoh nasionalis—Ir. Sukarno, Drs. Moh. Hatta, dan dr. Radjiman Wedyodiningrat—dengan Panglima Mandala Asia Tenggara Jepang Marsekal Hisaichi Terauchi di Dalat, Vietnam pada 12 Agustus 1945 menjadi titik krusial yang memicu ketegangan dengan golongan muda karena...",
+      "pilihan": {
+        "A": "golongan muda menuduh ketiga tokoh tersebut menerima bantuan dana dari pasukan Belanda untuk menunda proklamasi kemerdekaan",
+        "B": "Terauchi menjanjikan pemberian kemerdekaan kepada Indonesia melalui PPKI pada akhir Agustus 1945, sementara golongan muda yang mendengar kabar kekalahan Jepang menolak kemerdekaan yang berbau 'hadiah Jepang'",
+        "C": "ketiga tokoh nasionalis tersebut menandatangani perjanjian aliansi militer untuk mengirim pasukan Indonesia membantu Jepang mempertahankan Tokyo",
+        "D": "Terauchi secara tegas membatalkan Janji Koiso dan memerintahkan pembubaran PPKI sekembalinya ketiga tokoh tersebut ke Jakarta",
+        "E": "pertemuan di Dalat memutuskan bahwa wilayah Pulau Sumatra dan Kalimantan tidak akan dimasukkan ke dalam negara Indonesia merdeka"
+      },
+      "jawaban": "B",
+      "pembahasan": "Terauchi di Dalat menjanjikan kemerdekaan segera lewat PPKI (direncanakan 24 Agustus), namun Sjahrir dan golongan muda yang mengetahui Jepang sudah di ambang menyerah mendesak proklamasi segera di luar PPKI agar diakui Sekutu sebagai kemerdekaan murni."
+    },
+    {
+      "id": 164,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Pengalaman militer yang diperoleh puluhan ribu pemuda Indonesia melalui PETA, Heiho, Seinendan, dan Barisan Pelopor selama masa pendudukan Jepang menjadi faktor penentu keberhasilan mempertahankan kemerdekaan pasca-17 Agustus 1945 karena...",
+      "pilihan": {
+        "A": "memberikan keterampilan taktik tempur, kepemimpinan komando, dan disiplin organisasi militer yang segera bertransformasi menjadi BKR/TKR dan laskar rakyat",
+        "B": "pemerintah Jepang mewariskan secara resmi seluruh armada pesawat tempur dan kapal perang modern kepada pemerintah Republik Indonesia",
+        "C": "seluruh perwira Jepang bersedia menjadi panglima perang pasukan Indonesia untuk menghadapi kedatangan tentara Sekutu dan NICA",
+        "D": "senjata-senjata berat buatan Jepang memiliki amunisi cadangan yang mencukupi untuk peperangan terbuka selama sepuluh tahun",
+        "E": "pelatihan militer Jepang telah menyatukan seluruh laskar rakyat ke dalam satu komando terpusat sebelum teks proklamasi dibacakan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bekal pelatihan militer dan kepemimpinan dari PETA/Heiho (tokoh-tokoh seperti Sudirman, Supriyadi, Ahmad Yani, Gatot Subroto) menjadi modal teknis-organisatoris tak ternilai dalam pembentukan BKR/TKR."
+    },
+    {
+      "id": 165,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Mengapa penolakan Gunseikan Mayor Jenderal Otoshi Nishimura pada malam 16 Agustus 1945 untuk membantu pelaksanaan Proklamasi Kemerdekaan Indonesia justru mempercepat keputusan Sukarno-Hatta memproklamasikan kemerdekaan keesokan paginya?",
+      "pilihan": {
+        "A": "Nishimura mengancam akan menangkap seluruh anggota PPKI apabila pembacaan teks proklamasi tidak dilaksanakan sebelum pukul 10.00 pagi",
+        "B": "pertemuan dengan Nishimura menghasilkan kesepakatan rahasia bahwa tentara Jepang akan berpura-pura tidak mengetahui upacara proklamasi di Jalan Pegangsaan Timur",
+        "C": "sikap Nishimura memicu pemberontakan serentak seluruh batalion PETA di kota Jakarta pada tengah malam tanggal 16 Agustus 1945",
+        "D": "Pernyataan Nishimura bahwa Jepang harus menjaga 'status quo' atas perintah Sekutu membuktikan Jepang tidak lagi berwenang memberikan kemerdekaan sehingga Indonesia harus bertindak mandiri",
+        "E": "Nishimura menyerahkan kunci gudang senjata pusat di Jakarta kepada Sukarno dan Hatta sebagai tanda berakhirnya kekuasaan militer Jepang"
+      },
+      "jawaban": "D",
+      "pembahasan": "Setelah Nishimura menegaskan Jepang terikat perintah Sekutu menjaga status quo (tidak boleh mengubah keadaan politik), Sukarno-Hatta yakin tidak ada lagi harapan lewat prosedur Jepang dan segera merumuskan proklamasi di rumah Maeda."
+    },
+    {
+      "id": 166,
+      "tingkat": "sulit",
+      "bab": "Masa Pendudukan Jepang",
+      "narasi": "",
+      "pertanyaan": "Kajian perbandingan antara situasi pedesaan di Jawa dan di luar Jawa selama masa pendudukan Jepang menunjukkan bahwa tingkat pengerahan tenaga kerja dan eksploitasi pangan di Pulau Jawa jauh lebih intensif karena...",
+      "pilihan": {
+        "A": "iklim tropis di luar Pulau Jawa tidak memungkinkan budidaya tanaman padi maupun komoditas perkebunan strategis",
+        "B": "para penguasa lokal di luar Pulau Jawa menandatangani perjanjian bebas pajak dengan markas besar Angkatan Laut Jepang",
+        "C": "pemerintah militer Jepang memberlakukan sistem pemerintahan otonomi penuh di Sumatra dan Kalimantan tanpa pungutan hasil bumi",
+        "D": "Jawa memiliki kepadatan penduduk tinggi, infrastruktur transportasi darat yang lebih lengkap, serta dijadikan basis utama logistik dan pertahanan militer Jepang di kawasan selatan",
+        "E": "seluruh wilayah di luar Pulau Jawa telah berhasil direbut kembali oleh pasukan Sekutu sejak pertengahan tahun 1943"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawa yang padat penduduk dan berinfrastruktur lengkap menjadi pusat administrasi Tentara XVI sekaligus lumbung pasokan pangan dan tenaga kerja romusha utama bagi mesin perang Jepang."
+    },
+    {
+      "id": 167,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Sejak kembalinya Indonesia menjadi Negara Kesatuan Republik Indonesia pada 17 Agustus 1950 berdasarkan UUDS 1950, sistem pemerintahan dijalankan menurut prinsip Demokrasi Parlementer. Dalam kurun waktu sembilan tahun (1950–1959), terjadi tujuh kali pergantian kabinet karena koalisi partai-partai politik di parlemen sangat rapuh dan mudah dijatuhkan melalui mosi tidak percaya.",
+      "pertanyaan": "Berdasarkan bacaan tersebut, penyebab struktural utama seringnya terjadi pergantian kabinet pada masa Demokrasi Liberal (1950–1959) adalah...",
+      "pilihan": {
+        "A": "ketentuan dalam UUDS 1950 yang membatasi masa jabatan setiap perdana menteri maksimal selama dua belas bulan",
+        "B": "tidak adanya konstitusi tertulis yang mengatur pembagian kekuasaan antara lembaga eksekutif dan dewan perwakilan rakyat",
+        "C": "intervensi langsung negara-negara anggota Blok Barat dan Blok Timur yang membiayai pembubaran kabinet setiap satu tahun sekali",
+        "D": "kewenangan mutlak Presiden Sukarno dalam memberhentikan perdana menteri setiap kali kebijakan ekonomi kabinet tidak sejalan dengan keinginan istana",
+        "E": "sistem multipartai yang menghasilkan koalisi rapuh sehingga partai oposisi mudah mengajukan mosi tidak percaya di parlemen ketika terjadi perbedaan kepentingan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dalam sistem parlementer multipartai tanpa satu partai mayoritas mutlak, kabinet bertumpu pada koalisi rentan; ketika satu partai koalisi menarik dukungan atau terkena mosi tidak percaya parlemen, kabinet langsung jatuh."
+    },
+    {
+      "id": 168,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Pemilihan Umum 1955 yang dilaksanakan dalam dua tahap untuk memilih anggota DPR dan Dewan Konstituante menjadi tonggak penting sejarah demokrasi Indonesia karena berlangsung jujur, tertib, dan diikuti lebih dari 39 juta pemilih. Kendati demikian, munculnya empat kekuatan besar dengan basis ideologi yang saling berseberangan—PNI, Masyumi, NU, dan PKI—membuat sidang-sidang Konstituante mengalami kemacetan berkepanjangan dalam merumuskan dasar negara.",
+      "pertanyaan": "Berdasarkan bacaan mengenai Pemilu 1955 dan Dewan Konstituante tersebut, faktor utama yang menyebabkan Dewan Konstituante gagal menetapkan Undang-Undang Dasar baru hingga tahun 1959 adalah...",
+      "pilihan": {
+        "A": "kurangnya jumlah anggota Dewan Konstituante yang hadir dalam sidang akibat sebagian besar anggotanya terlibat pemberontakan daerah",
+        "B": "kegagalan pemerintah membiayai penyelenggaraan sidang-sidang Konstituante di Bandung akibat krisis hiperinflasi",
+        "C": "perdebatan ideologis yang berlarut-larut dan buntu mengenai dasar negara antara kelompok pendukung Pancasila dan kelompok pendukung dasar Islam",
+        "D": "penolakan Presiden Sukarno untuk melantik anggota Dewan Konstituante hasil pemilihan umum tahap kedua pada Desember 1955",
+        "E": "campur tangan Perserikatan Bangsa-Bangsa yang melarang perubahan terhadap naskah Undang-Undang Dasar Sementara tahun 1950"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pemungutan suara di Konstituante berulang kali gagal mencapai kuorum 2/3 suara untuk memutuskan dasar negara antara kubu Pancasila (PNI, PKI, dll.) dan kubu Islam (Masyumi, NU, dll.)."
+    },
+    {
+      "id": 169,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Perekonomian Indonesia pada dekade 1950-an menghadapi tekanan berat akibat defisit anggaran belanja negara, tingginya tingkat inflasi, serta masih kuatnya penguasaan perusahaan-perusahaan Belanda di sektor perbankan, perkebunan, dan perhubungan. Pemerintah meluncurkan sejumlah kebijakan seperti Pemotongan Nilai Uang (Gunting Syafruddin), Program Benteng untuk menumbuhkan kelas pengusaha pribumi, serta pembentukan Biro Perancang Negara.",
+      "pertanyaan": "Kebijakan 'Gunting Syafruddin' yang diluncurkan oleh Menteri Keuangan Syafruddin Prawiranegara pada Maret 1950 bertujuan mengatasi krisis keuangan negara dengan cara...",
+      "pilihan": {
+        "A": "mencetak uang kertas baru dalam jumlah besar untuk melunasi seluruh utang warisan Konferensi Meja Bundar kepada Kerajaan Belanda",
+        "B": "mengganti mata uang Rupiah dengan mata uang dolar Amerika dalam seluruh transaksi perdagangan ekspor-impor",
+        "C": "menghapuskan seluruh jenis pajak impor barang mewah agar harga kebutuhan pokok masyarakat segera turun drastis",
+        "D": "membekukan seluruh rekening tabungan milik perusahaan asing di De Javasche Bank tanpa memberikan ganti rugi apa pun",
+        "E": "memotong nilai tukar uang kertas bernominal Rp5,00 ke atas menjadi setengahnya guna menyedot kelebihan uang beredar dan menekan laju inflasi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Gunting Syafruddin (20 Maret 1950) memotong fisik uang kertas pecahan Rp5 ke atas: bagian kiri tetap berlaku bernilai setengahnya, sementara bagian kanan ditukar obligasi negara 3% guna mengurangi jumlah uang beredar dan mengisi kas negara."
+    },
+    {
+      "id": 170,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Kabinet Natsir (September 1950 – Maret 1951) sebagai kabinet pertama pada era Demokrasi Liberal memiliki prestasi penting di bidang diplomasi internasional berupa keberhasilan...",
+      "pilihan": {
+        "A": "membawa Indonesia diterima secara resmi sebagai anggota Perserikatan Bangsa-Bangsa (PBB) ke-60 pada tanggal 28 September 1950",
+        "B": "menyelenggarakan Konferensi Asia-Afrika di Bandung yang menghasilkan Dasa Sila Bandung",
+        "C": "melaksanakan pemilihan umum legislatif dan konstituante pertama di seluruh wilayah Indonesia",
+        "D": "menasionalisasi seluruh perusahaan perkebunan dan pertambangan milik Belanda melalui undang-undang",
+        "E": "menyelesaikan sengketa wilayah Irian Barat melalui penyerahan kedaulatan secara damai dari pihak Belanda"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kabinet Natsir berhasil memasukkan Indonesia sebagai anggota ke-60 PBB (28 September 1950) dan merancang Rencana Urgensi Perekonomian (Sumitro Plan), sebelum jatuh akibat mosi Hadikusumo mengenai pencabutan PP No. 39/1950 tentang DPRD."
+    },
+    {
+      "id": 171,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Kejatuhan Kabinet Sukiman (1951–1952) merupakan contoh nyata betapa sensitifnya pelaksanaan politik luar negeri bebas aktif Indonesia di tengah pusaran Perang Dingin, karena kabinet ini dijatuhkan setelah...",
+      "pilihan": {
+        "A": "pemerintah Indonesia memutus seluruh hubungan perdagangan ekspor karet dan timah dengan negara-negara Eropa Barat",
+        "B": "kabinet menandatangani perjanjian kerja sama pertahanan militer dengan Kerajaan Belanda untuk mengamankan wilayah Irian Barat",
+        "C": "pemerintah Indonesia menolak mengirimkan delegasi dalam sidang umum Perserikatan Bangsa-Bangsa di New York",
+        "D": "Menteri Luar Negeri Achmad Subardjo menandatangani perjanjian bantuan ekonomi dan militer Mutual Security Act (MSA) dengan Amerika Serikat yang dinilai memihak Blok Barat",
+        "E": "Perdana Menteri Sukiman membuka hubungan diplomatik rahasia dan membeli persenjataan berat dari Uni Soviet"
+      },
+      "jawaban": "D",
+      "pembahasan": "Penandatanganan MSA dengan Dubes AS Merle Cochran dinilai parlemen menyimpang dari politik luar negeri bebas aktif dan condong ke Blok Barat, memicu mosi tidak percaya yang menjatuhkan Kabinet Sukiman."
+    },
+    {
+      "id": 172,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Peristiwa 17 Oktober 1952 yang terjadi pada masa pemerintahan Kabinet Wilopo mencerminkan ketegangan serius antara pimpinan Angkatan Darat dan parlemen (DPR Sementara), karena kalangan militer menuntut...",
+      "pilihan": {
+        "A": "pengangkatan Kepala Staf Angkatan Darat menjadi perdana menteri untuk menggantikan sistem pemerintahan parlementer",
+        "B": "pembatalan seluruh hasil perjanjian Konferensi Meja Bundar dan dimulainya operasi militer terbuka ke wilayah Irian Barat",
+        "C": "pemindahan seluruh markas besar Angkatan Darat dari kota Jakarta ke wilayah pedalaman Jawa Tengah",
+        "D": "pembubaran parlemen sementara yang dianggap terlalu jauh mencampuri urusan internal restrukturisasi dan anggaran Kementerian Pertahanan",
+        "E": "pelarangan seluruh partai politik berhaluan nasionalis dan agama untuk mengikuti pemilihan umum pertama"
+      },
+      "jawaban": "D",
+      "pembahasan": "Peristiwa 17 Oktober 1952 dipicu campur tangan DPRS terhadap kebijakan reorganisasi/modernisasi TNI oleh Menteri Pertahanan Sultan Hamengkubuwono IX dan KSAD A.H. Nasution, sehingga militer mengarahkan moncong meriam ke Istana Merdeka mendesak pembubaran DPRS."
+    },
+    {
+      "id": 173,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Faktor utama yang menyebabkan berakhirnya masa tugas Kabinet Wilopo pada Juni 1953 adalah terjadinya krisis politik akibat...",
+      "pilihan": {
+        "A": "Peristiwa Tanjung Morawa di Sumatra Timur berupa bentrokan berdarah antara aparat kepolisian dengan petani penggarap lahan bekas konsesi perkebunan asing",
+        "B": "penolakan Presiden Sukarno terhadap pengangkatan pejabat gubernur Bank Indonesia yang baru dinasionalisasi",
+        "C": "kegagalan panitia penyelenggara dalam menyalurkan logistik kotak suara pemilihan umum ke wilayah Indonesia bagian timur",
+        "D": "kebijakan pemotongan nilai mata uang yang memicu demonstrasi besar-besaran buruh pelabuhan di Jakarta",
+        "E": "pecahnya pemberontakan PRRI/Permesta yang menuntut otonomi keuangan daerah di Sumatra dan Sulawesi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tragedi Tanjung Morawa (16 Maret 1953) menewaskan sejumlah petani penggarap saat pengosongan tanah konsesi tembakau Deli, memicu mosi tidak percaya dari Serikat Tani Indonesia (Sakri) yang menjatuhkan Kabinet Wilopo."
+    },
+    {
+      "id": 174,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Pencapaian monumental Kabinet Ali Sastroamidjojo I (1953–1955) yang mengangkat citra diplomasi Indonesia di mata dunia internasional adalah...",
+      "pilihan": {
+        "A": "keberhasilan menyelenggarakan Konferensi Asia-Afrika (KAA) di Bandung pada April 1955 yang dihadiri 29 negara dan melahirkan Dasa Sila Bandung",
+        "B": "keberhasilan melunasi seluruh pinjaman luar negeri Indonesia kepada lembaga keuangan internasional sebelum jatuh tempo",
+        "C": "berhasilnya perundingan bilateral dengan Belanda mengenai penyerahan kedaulatan atas wilayah Irian Barat secara menyeluruh",
+        "D": "ditetapkannya Jakarta sebagai markas besar tetap organisasi Gerakan Non-Blok yang beranggotakan ratusan negara",
+        "E": "terbentuknya persekutuan pertahanan militer negara-negara Asia Tenggara untuk membendung pengaruh Blok Timur"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kabinet Ali I sukses menyelenggarakan Konferensi Asia-Afrika (18–24 April 1955) di Gedung Merdeka Bandung yang menginspirasi gelombang dekolonisasi Asia-Afrika dan lahirnya Gerakan Non-Blok."
+    },
+    {
+      "id": 175,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Kabinet Burhanuddin Harahap (Agustus 1955 – Maret 1956) mencatat prestasi bersejarah dalam penguatan demokrasi prosedural di Indonesia karena berhasil...",
+      "pilihan": {
+        "A": "menyelenggarakan Pemilihan Umum pertama tahun 1955 secara aman, tertib, jujur, dan demokratis serta membubarkan Uni Indonesia-Belanda",
+        "B": "menetapkan Dekrit Presiden untuk kembali kepada Undang-Undang Dasar 1945 dan membubarkan Dewan Konstituante",
+        "C": "menyusun Rencana Pembangunan Lima Tahun pertama yang sepenuhnya dibiayai oleh dana pampasan perang Jepang",
+        "D": "menerapkan sistem ekonomi terpimpin dengan mengambil alih seluruh perusahaan perkebunan milik swasta asing",
+        "E": "meredam seluruh gerakan separatis di daerah melalui pembentukan dewan-dewan militer di Sumatra dan Sulawesi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kabinet Burhanuddin Harahap berhasil melaksanakan Pemilu 1955 (29 September untuk DPR dan 15 Desember untuk Konstituante) serta membatalkan Uni Indonesia-Belanda."
+    },
+    {
+      "id": 176,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Program Benteng yang digagas oleh Prof. Dr. Sumitro Djojohadikusumo pada awal dekade 1950-an bertujuan membangun struktur ekonomi nasional yang mandiri dengan cara...",
+      "pilihan": {
+        "A": "memberikan perlindungan lisensi impor khusus serta fasilitas kredit perbankan kepada pengusaha pribumi agar mampu bersaing dengan pengusaha asing",
+        "B": "melarang pengusaha keturunan Tionghoa dan Eropa melakukan aktivitas perdagangan eceran di wilayah ibu kota provinsi",
+        "C": "mewajibkan seluruh perusahaan swasta asing menyerahkan separuh sahamnya secara cuma-cuma kepada koperasi pegawai negeri",
+        "D": "membangun benteng-benteng pabean di seluruh pelabuhan perbatasan guna mencegah masuknya barang-barang impor dari luar negeri",
+        "E": "memusatkan seluruh kegiatan perdagangan ekspor komoditas perkebunan di bawah satu badan usaha milik negara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Program Benteng memberi proteksi lisensi impor dan kredit bagi pengusaha nasional (pribumi) agar tumbuh kelas pengusaha mandiri; namun program ini gagal karena banyak pengusaha pribumi hanya menjual lisensinya ('perusahaan aktentas')."
+    },
+    {
+      "id": 177,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Sistem ekonomi 'Ali-Baba' yang diperkenalkan Menteri Perekonomian Mr. Iskaq Tjokroadisurjo pada masa Kabinet Ali Sastroamidjojo I merupakan upaya memperbaiki kelemahan Program Benteng melalui...",
+      "pilihan": {
+        "A": "dorongan kerja sama kemitraan antara pengusaha pribumi ('Ali') yang memperoleh lisensi dan kredit pemerintah dengan pengusaha non-pribumi/Tionghoa ('Baba') yang berpengalaman dan bermodal",
+        "B": "pemberian subsidi ekspor yang sama besar antara perusahaan perkebunan Belanda dengan koperasi pertanian rakyat",
+        "C": "pengambilalihan paksa seluruh perusahaan ritel milik warga keturunan asing untuk diserahkan kepada veteran pejuang kemerdekaan",
+        "D": "pembentukan bank pembangunan khusus yang hanya melayani pembiayaan industri berat di kota-kota pelabuhan",
+        "E": "pembagian wilayah operasional perdagangan di mana pengusaha pribumi menguasai Pulau Jawa sedangkan pengusaha asing menguasai luar Jawa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sistem Ali-Baba menggalang kolaborasi pengusaha pribumi (Ali) dan non-pribumi/Tionghoa (Baba) untuk alih pengalaman manajemen dan modal, meski dalam praktik sering disalahgunakan menjadi sekadar peminjaman nama pribumi."
+    },
+    {
+      "id": 178,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Nasionalisasi De Javasche Bank menjadi Bank Indonesia berdasarkan Undang-Undang No. 11 Tahun 1953 memiliki arti strategis yang sangat vital bagi kedaulatan ekonomi Indonesia karena...",
+      "pilihan": {
+        "A": "memungkinkan pemerintah Indonesia membekukan seluruh aset perbankan negara-negara Eropa di kawasan Asia-Pasifik",
+        "B": "memberikan kendali penuh kepada pemerintah Indonesia atas kebijakan moneter, pencetakan mata uang, serta pengaturan kredit perbankan nasional yang sebelumnya dikuasai bank sirkulasi Belanda",
+        "C": "menghentikan seluruh peredaran uang kertas di dalam negeri dan menggantinya dengan sistem pembayaran berbasis emas",
+        "D": "menjadikan Indonesia sebagai pusat perdagangan valuta asing terbesar di kawasan Asia Tenggara",
+        "E": "menghapuskan seluruh utang luar negeri pemerintah Republik Indonesia kepada Kerajaan Belanda yang disepakati dalam Konferensi Meja Bundar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Sebelum dinasionalisasi menjadi Bank Indonesia (1 Juli 1953, dengan Sjafruddin Prawiranegara sebagai gubernur pertama), De Javasche Bank yang dimiliki pemegang saham Belanda masih memegang hak monopoli mencetak dan mengedarkan uang di Indonesia."
+    },
+    {
+      "id": 179,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Kabinet Djuanda (1957–1959) yang dibentuk sebagai zaken kabinet (kabinet ahli yang tidak terikat perimbangan partai politik) menorehkan tonggak sejarah kedaulatan teritorial Indonesia melalui Deklarasi Djuanda 13 Desember 1957 yang menegaskan bahwa...",
+      "pilihan": {
+        "A": "pemerintah pusat menyerahkan pengelolaan seluruh sumber daya perikanan laut kepada pemerintah daerah tingkat provinsi",
+        "B": "wilayah udara di atas perairan antarpulau Indonesia berstatus sebagai ruang udara bebas internasional",
+        "C": "seluruh jalur pelayaran internasional di Selat Malaka dan Selat Sunda ditutup bagi kapal-kapal dagang milik negara-negara Blok Barat",
+        "D": "batas laut teritorial setiap pulau di Indonesia ditetapkan sejauh 3 mil laut dari garis pantai surut sesuai ketentuan hukum kolonial tahun 1939",
+        "E": "segala perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau Indonesia merupakan bagian yang tidak terpisahkan dari kedaulatan wilayah NKRI (konsep Negara Kepulauan)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Deklarasi Djuanda (13 Desember 1957) mengubah aturan kolonial TZMKO 1939 (3 mil tiap pulau yang memisahkan laut antar-pulau menjadi laut bebas) menjadi prinsip Wawasan Nusantara/Negara Kepulauan (12 mil dari garis pangkal terluar)."
+    },
+    {
+      "id": 180,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Empat partai politik pemenang perolehan suara terbanyak dalam Pemilu DPR tahun 1955 secara berurutan adalah...",
+      "pilihan": {
+        "A": "Partai Nasional Indonesia (PNI), Masyumi, Nahdlatul Ulama (NU), dan Partai Komunis Indonesia (PKI)",
+        "B": "Nahdlatul Ulama (NU), Masyumi, Partai Syarikat Islam Indonesia (PSII), dan Parkindo",
+        "C": "Partai Nasional Indonesia (PNI), Partai Sosialis Indonesia (PSI), Masyumi, dan Partai Buruh",
+        "D": "Partai Komunis Indonesia (PKI), Partai Nasional Indonesia (PNI), Murba, dan Nahdlatul Ulama (NU)",
+        "E": "Masyumi, Partai Sosialis Indonesia (PSI), Partai Nasional Indonesia (PNI), dan Partai Katolik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Empat besar pemenang Pemilu 1955 adalah PNI (57 kursi), Masyumi (57 kursi, suara lebih sedikit dari PNI), NU (45 kursi), dan PKI (39 kursi)—mencerminkan polarisasi ideologi nasionalis, Islam, dan komunis."
+    },
+    {
+      "id": 181,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Munculnya gerakan PRRI (Pemerintah Revolusioner Republik Indonesia) di Sumatra dan Permesta di Sulawesi pada tahun 1957–1958 pada dasarnya berakar dari...",
+      "pilihan": {
+        "A": "kebijakan pemerintah pusat yang melarang kegiatan ekspor komoditas karet dan kopra dari pelabuhan-pelabuhan di luar Pulau Jawa",
+        "B": "ketidakpuasan pimpinan militer dan tokoh daerah luar Jawa terhadap ketimpangan alokasi pembangunan dan perimbangan keuangan pusat–daerah serta menguatnya pengaruh PKI di pusat",
+        "C": "penolakan masyarakat daerah terhadap pelaksanaan pemilihan umum pertama yang dianggap hanya menguntungkan partai-partai di Pulau Bali",
+        "D": "upaya pemerintah kolonial Belanda membentuk kembali negara-negara bagian bekas Republik Indonesia Serikat",
+        "E": "keinginan rakyat Sumatra dan Sulawesi untuk mendirikan negara-negara kecil yang terpisah sepenuhnya dari kerangka Negara Kesatuan Republik Indonesia"
+      },
+      "jawaban": "B",
+      "pembahasan": "PRRI/Permesta dipicu ketimpangan pembagian devisa ekspor daerah penghasil (Sumatra/Sulawesi) dengan pembangunan yang terpusat di Jawa, serta kekhawatiran atas makin dekatnya Sukarno dengan PKI."
+    },
+    {
+      "id": 182,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Pembatalan secara sepihak persetujuan Finansial dan Ekonomi (Finek) hasil Konferensi Meja Bundar oleh pemerintah Indonesia pada tahun 1956 dilatarbelakangi oleh...",
+      "pilihan": {
+        "A": "keberhasilan industri nasional Indonesia mengambil alih seluruh pangsa pasar barang manufaktur di kawasan Eropa Barat",
+        "B": "sikap keras kepala Belanda yang terus mengulur penyelesaian masalah Irian Barat serta ketimpangan perjanjian Finek yang sangat menguntungkan modal perusahaan Belanda",
+        "C": "berakhirnya masa berlaku perjanjian Konferensi Meja Bundar secara otomatis setelah genap berusia lima tahun",
+        "D": "kesepakatan rahasia antara pemerintah Indonesia dan Amerika Serikat untuk mengalihkan seluruh kontrak pertambangan kepada investor Amerika",
+        "E": "tekanan dari lembaga moneter internasional agar Indonesia segera membekukan seluruh aset perbankan asing di Jakarta"
+      },
+      "jawaban": "B",
+      "pembahasan": "Karena Belanda ingkar menyelesaikan status Irian Barat dan perjanjian Finek KMB mengikat Indonesia untuk melindungi kepentingan bisnis Belanda serta membayar utang KMB, kabinet Indonesia membatalkan Finek pada Februari 1956."
+    },
+    {
+      "id": 183,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Tindakan pengambilalihan dan nasionalisasi perusahaan-perusahaan milik Belanda (seperti KPM, perkebunan, bank, dan perusahaan listrik) pada tahun 1957–1958 melalui UU No. 86 Tahun 1958 merupakan kelanjutan dari...",
+      "pilihan": {
+        "A": "keberhasilan proyek pembangunan mercusuar yang membutuhkan lahan perkebunan luas di pusat kota Jakarta dan Surabaya",
+        "B": "perintah Dewan Konstituante untuk menghapuskan seluruh bentuk kepemilikan modal swasta dalam rancangan konstitusi baru",
+        "C": "tekanan pemerintah Uni Soviet sebagai syarat pencairan bantuan pembangunan kompleks olahraga Senayan",
+        "D": "kesepakatan pembelian saham secara sukarela antara pengusaha perkebunan Belanda dengan koperasi petani pedesaan",
+        "E": "aksi mogok buruh dan kampanye pembebasan Irian Barat setelah resolusi mengenai Irian Barat gagal memperoleh dukungan dua pertiga suara di Majelis Umum PBB"
+      },
+      "jawaban": "E",
+      "pembahasan": "Setelah diplomasi Irian Barat buntu di Sidang Umum PBB November 1957, gelombang aksi buruh mengambil alih perusahaan-perusahaan Belanda yang kemudian disahkan pemerintah menjadi BUMN lewat UU No. 86/1958."
+    },
+    {
+      "id": 184,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Konsepsi Presiden yang dikemukakan Ir. Sukarno pada 21 Februari 1957 menawarkan jalan keluar atas krisis instabilitas politik era Demokrasi Liberal berupa...",
+      "pilihan": {
+        "A": "penyerahan seluruh kekuasaan eksekutif kepada pimpinan Angkatan Darat hingga situasi keamanan daerah kembali pulih",
+        "B": "pembubaran seluruh partai politik peserta Pemilu 1955 dan pembentukan satu partai tunggal di bawah kepemimpinan presiden",
+        "C": "penyelenggaraan pemilihan umum ulang untuk mengganti anggota DPR yang dianggap gagal mengawasi kinerja kabinet",
+        "D": "pembentukan Kabinet Gotong Royong yang melibatkan seluruh partai besar termasuk PKI serta pembentukan Dewan Nasional yang beranggotakan golongan fungsional",
+        "E": "pengembalian bentuk negara Indonesia menjadi Republik Indonesia Serikat guna meredam tuntutan otonomi daerah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dalam Konsepsi Presiden 21 Februari 1957, Sukarno menilai demokrasi Barat ('demokrasi 50% + 1') tidak cocok bagi Indonesia dan mengusulkan Kabinet Kaki Empat (PNI, Masyumi, NU, PKI) serta Dewan Nasional dari golongan fungsional."
+    },
+    {
+      "id": 185,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Salah satu persoalan ekonomi klasik pada masa Demokrasi Liberal adalah tingginya defisit anggaran negara yang dipicu oleh...",
+      "pilihan": {
+        "A": "pembiayaan proyek-proyek olahraga internasional dan pembangunan stadion raksasa di seluruh ibu kota provinsi",
+        "B": "pengiriman bantuan hibah keuangan dalam jumlah besar kepada negara-negara baru merdeka di kawasan Afrika",
+        "C": "penghapusan seluruh jenis pajak ekspor dan bea masuk barang dagangan di seluruh pelabuhan internasional",
+        "D": "besarnya pengeluaran belanja keamanan untuk menumpas berbagai gangguan keamanan dalam negeri, pembengkakan birokrasi, serta ketergantungan penerimaan pada ekspor komoditas primer",
+        "E": "pemberian subsidi bahan bakar minyak dan listrik secara gratis bagi seluruh industri swasta asing di Indonesia"
+      },
+      "jawaban": "D",
+      "pembahasan": "Defisit APBN era 1950-an dipicu belanja militer/keamanan (menangani DI/TII, RMS, PRRI/Permesta), birokrasi besar pasca-penggabungan pegawai RIS-RI, utang KMB, dan fluktuasi harga ekspor bahan mentah."
+    },
+    {
+      "id": 186,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Perbedaan pola dukungan basis pemilih antara partai-partai besar dalam Pemilu 1955 memperlihatkan peta sosiologis-politik Indonesia saat itu, yaitu...",
+      "pilihan": {
+        "A": "partai-partai berbasis agama gagal memperoleh kursi sama sekali di Pulau Jawa karena seluruh pemilih mendukung partai nasionalis",
+        "B": "PNI hanya memperoleh dukungan dari kalangan pemilih di wilayah Indonesia Timur sementara NU mendominasi seluruh wilayah Sumatra",
+        "C": "PKI memenangkan suara mutlak di seluruh provinsi di luar Pulau Jawa sedangkan Masyumi hanya memperoleh suara di Jawa Tengah",
+        "D": "PNI, NU, dan PKI memperoleh dukungan dominan di Pulau Jawa, sedangkan Masyumi meraih suara mayoritas di wilayah luar Pulau Jawa seperti Sumatra, Kalimantan, dan Sulawesi",
+        "E": "seluruh partai politik memperoleh sebaran persentase suara yang merata secara identik di setiap provinsi dari Sabang hingga Merauke"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pemilu 1955 memperlihatkan polarisasi geografis-aliran: PNI, NU, dan PKI kuat di Jawa (terutama Jawa Tengah dan Jawa Timur), sedangkan Masyumi mendominasi luar Jawa dan Jawa Barat."
+    },
+    {
+      "id": 187,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Rencana Pembangunan Lima Tahun (RPLT) periode 1956–1960 yang disusun oleh Biro Perancang Negara di bawah pimpinan Ir. Djuanda mengalami hambatan serius dalam pelaksanaannya akibat...",
+      "pilihan": {
+        "A": "penolakan seluruh masyarakat pedesaan untuk terlibat dalam proyek pembangunan jalan raya dan irigasi pertanian",
+        "B": "ketidakstabilan politik akibat pergantian kabinet yang cepat, ketegangan hubungan Indonesia-Belanda, serta meletusnya pergolakan daerah PRRI/Permesta",
+        "C": "anjloknya harga beras dunia sehingga para petani di Pulau Jawa menghentikan kegiatan penanaman padi",
+        "D": "larangan dari Dewan Konstituante untuk menggunakan anggaran negara bagi pembangunan sektor industri dasar",
+        "E": "terjadinya surplus tenaga kerja terdidik yang tidak tertampung oleh proyek-proyek pembangunan infrastruktur"
+      },
+      "jawaban": "B",
+      "pembahasan": "RPLT 1956–1960 (pertama kali dirancang secara teknokratis oleh Biro Perancang Negara) tersendat pelaksanaannya karena krisis politik 1957–1958, pergolakan daerah, dan konfrontasi ekonomi dengan Belanda."
+    },
+    {
+      "id": 188,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Isi pokok Dekrit Presiden tanggal 5 Juli 1959 yang mengakhiri era Demokrasi Liberal sekaligus menandai dimulainya era Demokrasi Terpimpin adalah...",
+      "pilihan": {
+        "A": "pengambilalihan pimpinan seluruh lembaga peradilan oleh panglima angkatan perang dan pemberlakuan keadaan darurat militer",
+        "B": "pembentukan negara federasi baru dengan memberikan hak otonomi fiskal penuh kepada setiap daerah tingkat provinsi",
+        "C": "pembubaran seluruh partai politik peserta Pemilu 1955, penetapan presiden seumur hidup, dan pembentukan Kabinet Dwikora",
+        "D": "pembubaran Konstituante, berlakunya kembali UUD 1945 dan tidak berlakunya UUDS 1950, serta pembentukan MPRS dan DPAS",
+        "E": "penyelenggaraan pemilihan umum baru dalam waktu enam bulan serta pemindahan ibu kota negara ke luar Pulau Jawa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dekrit Presiden 5 Juli 1959 memuat tiga diktum utama: (1) menetapkan pembubaran Konstituante, (2) menetapkan UUD 1945 berlaku lagi dan UUDS 1950 tidak berlaku lagi, serta (3) pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya."
+    },
+    {
+      "id": 189,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Kebijakan 'Bandung Plan' yang dirumuskan oleh dr. Johannes Leimena dan dr. Abdoel Patah pada awal dekade 1950-an menjadi tonggak penting dalam sejarah kesehatan masyarakat Indonesia karena...",
+      "pilihan": {
+        "A": "memusatkan seluruh anggaran kesehatan nasional pada pembangunan rumah sakit khusus penyakit menular di kota Bandung",
+        "B": "menghapuskan seluruh bentuk pengobatan tradisional masyarakat desa dan menggantinya dengan klinik swasta berbayar",
+        "C": "mewajibkan seluruh dokter berkebangsaan asing meninggalkan Indonesia dalam waktu satu tahun setelah pengakuan kedaulatan",
+        "D": "mengintegrasikan pelayanan kesehatan kuratif (pengobatan di rumah sakit) dan preventif (pencegahan di pos kesehatan masyarakat) yang menjadi cikal bakal Puskesmas dan Posyandu",
+        "E": "memberikan jaminan asuransi kesehatan komersial kepada seluruh pekerja perkebunan swasta asing di luar Jawa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Bandung Plan (1951) memadukan aspek kuratif dan preventif yang menjangkau masyarakat akar rumput—konsep yang kemudian berkembang menjadi sistem Puskesmas dan Posyandu."
+    },
+    {
+      "id": 190,
+      "tingkat": "menengah",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Pemberlakuan Undang-Undang No. 4 Tahun 1950 tentang Dasar-Dasar Pendidikan dan Pengajaran di Sekolah pada masa Demokrasi Liberal menandai dekolonisasi sistem pendidikan nasional, salah satunya melalui kebijakan...",
+      "pilihan": {
+        "A": "pengambilalihan seluruh sekolah swasta berbasis keagamaan agar dikelola sepenuhnya oleh Kementerian Pendidikan",
+        "B": "pembatasan akses masuk perguruan tinggi negeri hanya bagi lulusan sekolah menengah yang berasal dari keluarga pejuang kemerdekaan",
+        "C": "penghapusan bahasa Belanda dari kurikulum sekolah serta penerapan bahasa Indonesia sebagai bahasa pengantar sejak Sekolah Rakyat hingga perguruan tinggi",
+        "D": "penghapusan mata pelajaran sejarah dunia dan geografi dari kurikulum sekolah lanjutan tingkat atas",
+        "E": "pemindahan seluruh kampus perguruan tinggi negeri dari Pulau Jawa ke wilayah Indonesia bagian timur"
+      },
+      "jawaban": "C",
+      "pembahasan": "UU No. 4 Tahun 1950 menghapuskan diskriminasi sistem sekolah kolonial, meniadakan pelajaran bahasa Belanda mulai 1951, menetapkan bahasa Indonesia sebagai bahasa pengantar utama, serta merintis wajib belajar 6 tahun."
+    },
+    {
+      "id": 191,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Sejak kembalinya Indonesia menjadi Negara Kesatuan Republik Indonesia pada 17 Agustus 1950 berdasarkan UUDS 1950, sistem pemerintahan dijalankan menurut prinsip Demokrasi Parlementer. Dalam kurun waktu sembilan tahun (1950–1959), terjadi tujuh kali pergantian kabinet karena koalisi partai-partai politik di parlemen sangat rapuh dan mudah dijatuhkan melalui mosi tidak percaya.",
+      "pertanyaan": "Evaluasi kritis terhadap berjalannya Demokrasi Liberal (1950–1959) menunjukkan bahwa kelemahan sistem ini bukanlah semata-mata karena konsep demokrasi parlementer itu sendiri, melainkan karena ketidaksesuaian antara desain kelembagaan dengan kondisi sosiologis bangsa saat itu, yaitu...",
+      "pilihan": {
+        "A": "pertumbuhan ekonomi Indonesia pada tahun 1950–1955 mengalami kemunduran total tanpa ada satu pun pencapaian di bidang diplomasi maupun pendidikan",
+        "B": "lembaga yudikatif memiliki wewenang untuk membubarkan kabinet setiap kali terjadi perbedaan pendapat di antara menteri ekonomi",
+        "C": "seluruh pemimpin partai politik pada masa itu tidak memiliki latar belakang pendidikan maupun pengalaman berorganisasi",
+        "D": "struktur masyarakat yang terfragmentasi tajam oleh politik aliran (ideologi nasionalis, agama, komunis) tanpa adanya ambang batas parlemen dan tradisi oposisi konstruktif memicu instabilitas eksekutif kronis",
+        "E": "konstitusi UUDS 1950 melarang pembentukan partai politik baru sehingga aspirasi masyarakat daerah tidak dapat tersalurkan ke parlemen"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dalam konsep 'politik aliran' (Clifford Geertz) dan kajian Herbert Feith ('The Decline of Constitutional Democracy in Indonesia'), fragmentasi ideologi yang tajam di parlemen tanpa ambang batas membuat koalisi rentan jatuh sebelum program kerja sempat berjalan."
+    },
+    {
+      "id": 192,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Herbert Feith dalam studinya yang klasik mengenai politik Indonesia dekade 1950-an membedakan dua tipe kepemimpinan utama yang saling bersaing memengaruhi arah kebijakan negara, yaitu 'administrators' (seperti Hatta dan Natsir) dan 'solidarity makers' (seperti Sukarno). Dinamika persaingan kedua tipe ini berdampak pada...",
+      "pilihan": {
+        "A": "keberhasilan penuh kedua kelompok tersebut dalam merampungkan perumusan konstitusi tetap di Dewan Konstituante sebelum tahun 1958",
+        "B": "penghapusan seluruh kebijakan nasionalisasi perusahaan asing karena dinilai menghambat masuknya investasi modal dari Eropa Barat",
+        "C": "pembubaran seluruh organisasi massa yang berafiliasi dengan partai politik sebelum pelaksanaan Pemilu 1955",
+        "D": "ketegangan antara pendekatan teknokratis yang mengutamakan stabilitas ekonomi-birokrasi dengan pendekatan mobilisasi massa revolusioner yang akhirnya menggeser sistem menuju Demokrasi Terpimpin",
+        "E": "terbentuknya kerja sama harmonis antara pemerintah pusat dan gerakan separatis daerah dalam mengelola anggaran pembangunan nasional"
+      },
+      "jawaban": "D",
+      "pembahasan": "Herbert Feith menjelaskan meredupnya kaum 'administrators' (rasional-teknokratis) dan menguatnya 'solidarity makers' (integratif-revolusioner) seiring krisis Irian Barat dan pergolakan daerah hingga lahirnya Demokrasi Terpimpin."
+    },
+    {
+      "id": 193,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Perekonomian Indonesia pada dekade 1950-an menghadapi tekanan berat akibat defisit anggaran belanja negara, tingginya tingkat inflasi, serta masih kuatnya penguasaan perusahaan-perusahaan Belanda di sektor perbankan, perkebunan, dan perhubungan. Pemerintah meluncurkan sejumlah kebijakan seperti Pemotongan Nilai Uang (Gunting Syafruddin), Program Benteng untuk menumbuhkan kelas pengusaha pribumi, serta pembentukan Biro Perancang Negara.",
+      "pertanyaan": "Mengapa berbagai kebijakan afirmatif ekonomi seperti Program Benteng dan sistem Ali-Baba pada era 1950-an gagal melahirkan kelas pengusaha industri pribumi yang tangguh dan mandiri?",
+      "pilihan": {
+        "A": "Seluruh komoditas barang impor dikenai tarif bea masuk sebesar seratus persen sehingga tidak laku dijual di pasar domestik",
+        "B": "Pemerintah kolonial Belanda masih memegang hak veto untuk membatalkan setiap izin usaha yang dikeluarkan Kementerian Perekonomian",
+        "C": "Kualitas barang-barang industri buatan pabrik pribumi jauh melampaui permintaan pasar dalam negeri sehingga terjadi kelebihan pasokan",
+        "D": "Para pengusaha pribumi dilarang oleh Bank Indonesia untuk mengajukan pinjaman modal kerja di atas satu juta rupiah",
+        "E": "Intervensi patronase politik partai dalam pembagian lisensi dan kredit melahirkan pemburu rente ('perusahaan aktentas') yang memilih menjual lisensi impor daripada membangun kapasitas produksi riil"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kegagalan Program Benteng disebabkan oleh lemahnya modal/pengalaman manajerial penerima lisensi serta praktik klientelisme partai politik, sehingga lisensi hanya diperjualbelikan untuk keuntungan instan ('aktentas')."
+    },
+    {
+      "id": 194,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "Pemilihan Umum 1955 yang dilaksanakan dalam dua tahap untuk memilih anggota DPR dan Dewan Konstituante menjadi tonggak penting sejarah demokrasi Indonesia karena berlangsung jujur, tertib, dan diikuti lebih dari 39 juta pemilih. Kendati demikian, munculnya empat kekuatan besar dengan basis ideologi yang saling berseberangan—PNI, Masyumi, NU, dan PKI—membuat sidang-sidang Konstituante mengalami kemacetan berkepanjangan dalam merumuskan dasar negara.",
+      "pertanyaan": "Kemacetan sidang Dewan Konstituante pada tahun 1959 yang akhirnya diputus melalui Dekrit Presiden 5 Juli 1959 memperlihatkan dilema konstitusional yang mendalam dalam sejarah ketatanegaraan Indonesia, yaitu...",
+      "pilihan": {
+        "A": "Konstituante sebenarnya telah menyepakati hampir 90% materi hak asasi manusia dan batang tubuh UUD, tetapi menemui jalan buntu pada soal dasar negara sehingga presiden menempuh tindakan ekstra-konstitusional atas dasar darurat negara",
+        "B": "seluruh anggota Dewan Konstituante sepakat membubarkan diri secara sukarela karena tidak mampu menyusun satu pasal pun mengenai struktur pemerintahan",
+        "C": "Mahkamah Agung mengeluarkan putusan hukum yang membatalkan hasil Pemilu 1955 karena ditemukan kecurangan sistematis di seluruh daerah pemilihan",
+        "D": "tentara asing dari negara-negara tetangga menduduki gedung sidang Konstituante di Bandung untuk memaksa pemberlakuan kembali UUD 1945",
+        "E": "Dekrit Presiden 5 Juli 1959 disahkan melalui referendum nasional yang diikuti oleh lebih dari sembilan puluh persen pemilih terdaftar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sejarah mencatat Konstituante telah merumuskan pasal-pasal HAM yang sangat progresif, namun gagal mencapai kuorum 2/3 soal dasar negara; keadaan darurat perang (SOB) dan usul KSAD Nasution mendorong Sukarno mengeluarkan Dekrit 5 Juli 1959 secara ekstra-konstitusional."
+    },
+    {
+      "id": 195,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Pengunduran diri Drs. Mohammad Hatta sebagai Wakil Presiden Republik Indonesia pada tanggal 1 Desember 1956 menandai pecahnya 'Dwitunggal' Sukarno-Hatta sekaligus berdampak politis yang serius karena...",
+      "pilihan": {
+        "A": "menyebabkan kekosongan jabatan kepala negara selama lebih dari dua tahun hingga terbentuknya Kabinet Djuanda",
+        "B": "hilangnya figur penyeimbang utama di tingkat pusat yang menjadi jembatan kepercayaan bagi tokoh-tokoh daerah di luar Jawa sehingga mempercepat akumulasi kekecewaan menuju PRRI/Permesta",
+        "C": "menghentikan seluruh proses perundingan pembatalan utang luar negeri Indonesia dengan pemerintah Kerajaan Belanda",
+        "D": "mengakibatkan dibatalkannya seluruh hasil pemilihan umum anggota Dewan Konstituante yang telah diselenggarakan pada Desember 1955",
+        "E": "memaksa pembubaran Partai Nasional Indonesia dan Masyumi dari struktur koalisi pemerintahan di parlemen"
+      },
+      "jawaban": "B",
+      "pembahasan": "Bagi masyarakat dan tokoh luar Jawa, Hatta adalah simbol representasi luar Jawa dan rasionalitas pemerintahan; mundurnya Hatta memutus jembatan psikologis-politis pusat–daerah dan memicu radikalisasi tuntutan daerah."
+    },
+    {
+      "id": 196,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Pemberlakuan keadaan darurat perang atau Staat van Oorlog en Beleg (SOB) oleh Presiden Sukarno pada Maret 1957—menyusul jatuhnya Kabinet Ali II dan meletusnya pergolakan daerah—mengubah keseimbangan kekuatan politik di Indonesia secara mendasar karena...",
+      "pilihan": {
+        "A": "memberikan landasan hukum bagi militer (khususnya Angkatan Darat) untuk masuk ke ranah politik, pemerintahan sipil, serta pengelolaan perusahaan-perusahaan Belanda yang dinasionalisasi",
+        "B": "memaksa seluruh partai politik pemenang Pemilu 1955 melebur menjadi satu front nasional di bawah pimpinan langsung Kepala Staf Angkatan Darat",
+        "C": "menghapuskan jabatan perdana menteri serta membatalkan seluruh perjanjian perdagangan internasional yang pernah ditandatangani kabinet sebelumnya",
+        "D": "membubarkan seluruh dewan perwakilan rakyat daerah dan menggantinya dengan komite-komite buruh dan tani di setiap kabupaten",
+        "E": "menyerahkan seluruh kewenangan penyusunan undang-undang dasar baru dari Dewan Konstituante kepada Mahkamah Militer Luar Biasa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Status SOB (darurat perang) sejak Maret 1957 menjadi titik balik masuknya TNI AD secara legal-formal dalam politik, pengawasan pers/partai, dan manajemen BUMN eks-Belanda (cikal bakal Dwifungsi ABRI)."
+    },
+    {
+      "id": 197,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Keberhasilan diplomasi Deklarasi Djuanda (1957) yang baru memperoleh pengakuan penuh hukum internasional melalui Konvensi Hukum Laut PBB (UNCLOS) tahun 1982 memperlihatkan bahwa kebijakan masa Demokrasi Liberal memiliki visi jangka panjang yang luar biasa karena...",
+      "pilihan": {
+        "A": "mengubah wilayah perairan antarpulau dari pemisah geografis yang rentan dilalui armada asing bebas menjadi ruang pemersatu kedaulatan teritorial, ekonomi, dan pertahanan Indonesia",
+        "B": "memberikan hak eksklusif kepada armada laut negara-negara besar untuk mendirikan pangkalan militer di perairan laut dalam Nusantara",
+        "C": "memperluas batas wilayah daratan Indonesia hingga mencakup seluruh kepulauan di kawasan Asia Tenggara bagian selatan",
+        "D": "mengalihkan seluruh sengketa perbatasan darat antarnegara kepada pengadilan arbitrase perdagangan internasional",
+        "E": "menghapuskan seluruh kewajiban kapal-kapal dagang asing untuk melapor saat melintasi alur laut kepulauan Indonesia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deklarasi Djuanda melipatgandakan luas wilayah kedaulatan RI dari sekitar 2 juta km² menjadi >5 juta km² dan menyatukan darat-laut sebagai satu kesatuan utuh (Wawasan Nusantara)."
+    },
+    {
+      "id": 198,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Mengapa pengambilalihan perusahaan-perusahaan Belanda pada akhir tahun 1957 meskipun memuaskan sentimen nasionalisme anti-kolonial justru menimbulkan guncangan manajemen dan penurunan produksi jangka pendek pada tahun 1958–1959?",
+      "pilihan": {
+        "A": "Perserikatan Bangsa-Bangsa menjatuhkan embargo ekonomi total terhadap seluruh komoditas ekspor hasil perkebunan Indonesia",
+        "B": "Pemerintah Indonesia menutup seluruh pelabuhan ekspor selama tiga tahun penuh untuk mengubah fungsi perkebunan menjadi lahan persawahan",
+        "C": "Eksodus mendadak ribuan tenaga manajer, insinyur, dan teknisi Belanda tidak segera dapat diimbangi oleh ketersediaan tenaga ahli teknis Indonesia serta terputusnya jaringan pemasaran ekspor tradisional di Eropa",
+        "D": "Seluruh pabrik dan perkebunan milik Belanda dibakar habis oleh pemiliknya sebelum meninggalkan wilayah kepulauan Indonesia",
+        "E": "Seluruh pekerja perkebunan menolak bekerja setelah perusahaan-perusahaan tersebut beralih status menjadi badan usaha milik negara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kepergian mendadak tenaga ahli teknis/manajerial Belanda serta pemutusan jalur pemasaran Amsterdam/Rotterdam menyebabkan turunnya efisiensi operasional dan produksi perkebunan serta pelayaran antarpulau (KPM) pada masa transisi."
+    },
+    {
+      "id": 199,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Dinamika gerakan perempuan Indonesia pada dekade 1950-an—mulai dari aksi menentang PP No. 19 Tahun 1952 tentang tunjangan pensiun poligami hingga perjuangan merumuskan RUU Perkawinan yang adil melalui Komisi NTR—membuktikan bahwa ruang kebebasan sipil era Demokrasi Liberal...",
+      "pilihan": {
+        "A": "menghapuskan seluruh perbedaan hukum perkawinan adat di berbagai daerah di Indonesia melalui keputusan presiden",
+        "B": "menghasilkan pengesahan Undang-Undang Perkawinan nasional secara mulus pada tahun 1956 tanpa ada perbedaan pandangan di parlemen",
+        "C": "memungkinkan masyarakat sipil dan organisasi perempuan mengartikulasikan hak-hak hukum serta kesetaraan gender secara terbuka dalam perdebatan publik dan parlemen",
+        "D": "menyatukan seluruh organisasi perempuan ke dalam satu organisasi tunggal di bawah kendali langsung kementerian penerangan",
+        "E": "membatasi partisipasi politik perempuan hanya pada kegiatan sosial rumah tangga tanpa hak memilih maupun dipilih dalam Pemilu 1955"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sebagaimana diuraikan dalam buku teks Sejarah Kelas XII, era 1950-an merupakan periode progresif gerakan perempuan (Perwari, Muslimat, Aisyiyah, Kowani, dll.) yang aktif memperjuangkan RUU Perkawinan dan berperan di KAA/Konferensi Perempuan Asia-Afrika 1958."
+    },
+    {
+      "id": 200,
+      "tingkat": "sulit",
+      "bab": "Masa Demokrasi Liberal / Parlementer (1950–1959)",
+      "narasi": "",
+      "pertanyaan": "Analisis terhadap hubungan antara konflik Perang Dingin global dengan dinamika politik dalam negeri Indonesia sepanjang tahun 1950–1959 memperlihatkan bahwa...",
+      "pilihan": {
+        "A": "Amerika Serikat dan Uni Soviet bekerja sama mendanai penyelenggaraan Pemilu 1955 dan pembangunan seluruh proyek infrastruktur di luar Jawa",
+        "B": "Indonesia sepenuhnya terisolasi dari pengaruh politik luar negeri sehingga seluruh dinamika kabinet murni ditentukan oleh persoalan lokal",
+        "C": "pemerintah Indonesia bergabung secara resmi ke dalam pakta pertahanan militer SEATO guna membendung pengaruh komunisme di Asia Tenggara",
+        "D": "Konferensi Asia-Afrika tahun 1955 bertujuan membentuk blok militer ketiga yang bersiap melancarkan perang terbuka terhadap negara-negara Eropa",
+        "E": "ketegangan Blok Barat dan Blok Timur memengaruhi jatuh bangunnya kabinet, memicu keterlibatan rahasia asing dalam pergolakan daerah PRRI/Permesta, sekaligus mendorong Indonesia mempelopori solidaritas Asia-Afrika sebagai jalan tengah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konstelasi Perang Dingin sangat memengaruhi Indonesia: dari polemik MSA (Kabinet Sukiman), penyelenggaraan KAA 1955 sebagai politik bebas aktif, hingga dukungan terselubung AS kepada PRRI/Permesta (terbukti dengan tertembaknya pilot CIA Allen Pope di Ambon pada Mei 1958)."
+    }
+  ]
 };
 
 // Export ES Module agar terbaca otomatis oleh dynamic import("./data-sejarah.js") di HTML
@@ -3229,4 +3229,4 @@ if (typeof window !== "undefined") {
   window.FULL_BANK_SEJARAH = dataSejarah.soal;
   window.bankSoalSejarahXII = dataSejarah;
   window.bankSoalSejarah = dataSejarah;
-}
+    }
