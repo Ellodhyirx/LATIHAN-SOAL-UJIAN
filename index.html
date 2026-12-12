@@ -1326,6 +1326,10 @@
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
+            <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran PJOK</strong>
+            Menu <strong>Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS PJOK Kelas XII: Permainan Bola Besar, Bola Kecil, Atletik Lari Jarak Pendek, Kebugaran Jasmani, Kesehatan &amp; Penanggulangan PMS, serta PBB) dan <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-pjok.js</code>.
+          </li>
+          <li>
             <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran Sejarah</strong>
             Menu <strong>Sejarah</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS Sejarah Kelas XII dari Pengantar Konsep Sejarah hingga Demokrasi Liberal 1950–1959) serta <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-sejarah.js</code>.
           </li>
@@ -1397,6 +1401,7 @@
       geografi: [],
       kewirausahaan: [],
       senibudaya: [],
+      pjok: [],
       bahasajawa: [],
       tkj_rbj: [],
       tkj_asj: [],
@@ -1417,6 +1422,7 @@
       { key: "geografi", path: "./data-geografi.js", exportKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi", "default"], windowKeys: ["FULL_BANK_GEOGRAFI", "bankSoalGeografiXII", "bankSoalGeografi"] },
       { key: "kewirausahaan", path: "./data-kewirausahaan.js", exportKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan", "default"], windowKeys: ["FULL_BANK_KEWIRAUSAHAAN", "bankSoalKewirausahaanXII", "bankSoalPKWU", "bankSoalKewirausahaan"] },
       { key: "senibudaya", path: "./data-senibudaya.js", exportKeys: ["FULL_BANK_SENIBUDAYA", "bankSoalSeniBudayaXII", "bankSoalSeniBudaya", "default"], windowKeys: ["FULL_BANK_SENIBUDAYA", "bankSoalSeniBudayaXII", "bankSoalSeniBudaya"] },
+      { key: "pjok", path: "./data-pjok.js", exportKeys: ["FULL_BANK_PJOK", "bankSoalPJOKXII", "bankSoalPJOK", "default"], windowKeys: ["FULL_BANK_PJOK", "bankSoalPJOKXII", "bankSoalPJOK"] },
       { key: "bahasajawa", path: "./data-bahasajawa.js", exportKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa", "default"], windowKeys: ["FULL_BANK_BAHASAJAWA", "bankSoalBahasaJawaXII", "bankSoalBahasaJawa"] },
       { key: "tkj_rbj", path: "./data-tkj-rbj.js", exportKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ", "default"], windowKeys: ["FULL_BANK_TKJ_RBJ", "bankSoalTKJ_RBJ", "bankSoalRBJ"] },
       { key: "tkj_asj", path: "./data-tkj-server.js", exportKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer", "default"], windowKeys: ["FULL_BANK_TKJ_ASJ", "FULL_BANK_TKJ_SERVER", "bankSoalTKJ_ASJ", "bankSoalAdminServer"] },
@@ -1566,7 +1572,7 @@
 
     const SUBJECT_LABELS = Object.fromEntries(SUBJECT_LIST_ORDERED.map(s => [s.key, s.label]));
 
-    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "sejarah", "senibudaya", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
+    const READY_SUBJECTS = new Set(["bindo", "bingwajib", "matematika", "paibp", "pancasila", "sejarah", "senibudaya", "pjok", "bing", "informatika", "sosiologi", "ekonomi", "geografi", "kewirausahaan", "bahasajawa", "tkj"]);
     let activeTkjKisiTab = "rbj";
     let activeTkjQuizTrack = "tkj_konsentrasi"; // 'tkj_konsentrasi' | 'tkj_pkkwu'
 
@@ -1759,7 +1765,7 @@
     };
 
     const APP_VERSION = "v3gamma";
-    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v3gamma_sejarah";
+    const LS_SEEN_VERSION_KEY = "sas_bing_seen_version_v3gamma_pjok";
     const LS_USER_KEY = "sas_bing_active_user_v1101b";
     const LS_SESSION_KEY = "sas_bing_autosave_v1101b";
     const LS_USERS_CACHE = "sas_bing_users_cache_v1101b";
@@ -2855,6 +2861,67 @@
       }
     ];
 
+    const KISI_PJOK_DATA = [
+      {
+        title: "1. Permainan Bola Besar (Sepak Bola, Bola Voli, Bola Basket, Bola Tangan)",
+        badge: "Lingkup Materi 1 • PG &amp; Uraian",
+        overview: "Menganalisis variasi dan kombinasi keterampilan gerak, pola penyerangan dan pertahanan, serta aturan permainan pada cabang olahraga bola besar.",
+        subpoints: [
+          "<strong>Sepak Bola:</strong> Teknik dasar mengoper (<em>passing</em>), mengontrol, menggiring (<em>dribbling</em>), dan menembak (<em>shooting</em>); strategi penguasaan bola, penciptaan dan pemanfaatan ruang kosong dalam penyerangan, penjagaan area (<em>zone marking</em>) maupun orang (<em>man-to-man</em>) dalam pertahanan, serta analisis aturan <em>offside</em> dan tendangan bebas.",
+          "<strong>Bola Voli:</strong> Pola penyerangan melalui variasi <em>smash</em> (frontal, <em>twist</em>, <em>dump</em>), formasi penyerangan (<code>4 Sm&ndash;2 Su</code>, <code>4 Sm&ndash;1 Su&ndash;1 U</code>, <code>5 Sm&ndash;1 Su</code>), serta peran <em>cover</em> penyerang; pola pertahanan bendungan (<em>blocking</em> 1, 2, dan 3 pemain) serta pertahanan daerah tengah dan belakang.",
+          "<strong>Bola Basket:</strong> Pola penyerangan tanpa bola (<em>off the ball</em>), serangan kilat (<em>fastbreak</em>), dan serangan berpola (<code>1-3-1</code>, <code>1-2-2</code>); pola pertahanan daerah (<em>zone defence</em> <code>2-1-2</code>, <code>2-3</code>, <code>3-2</code>) dan satu lawan satu (<em>man-to-man</em>); serta identifikasi pelanggaran seperti <em>double dribble</em> dan <em>travelling</em>.",
+          "<strong>Bola Tangan:</strong> Gerak spesifik lempar-tangkap dan tembakan (<em>jump shot</em>), taktik transisi menyerang ke bertahan, serta ketentuan batas area gawang (<em>goal area line</em>)."
+        ]
+      },
+      {
+        title: "2. Permainan Bola Kecil (Bulu Tangkis &amp; Tenis Meja)",
+        badge: "Lingkup Materi 2 • PG &amp; Uraian",
+        overview: "Mengevaluasi teknik pukulan serangan dan pertahanan, formasi taktis permainan ganda, serta peraturan pertandingan bulu tangkis dan tenis meja.",
+        subpoints: [
+          "<strong>Bulu Tangkis:</strong> Variasi pukulan serangan dan bertahan (<em>servis</em> panjang/pendek, <em>lob</em> serang/bertahan, <em>dropshot</em>, <em>drive</em>, <em>netting</em>, dan <em>smash</em>), penerapan formasi ganda (berdampingan/<em>side by side</em>, depan-belakang/<em>front and back</em>, serta berputar/<em>roulier</em>), serta aturan <em>service fault</em>, <em>let</em>, dan sistem <em>deuce</em>.",
+          "<strong>Tenis Meja:</strong> Teknik pukulan <em>forehand</em> dan <em>backhand</em> dengan variasi putaran (<em>topspin</em> untuk serangan, <em>chop</em>/bacokan untuk pertahanan bola rendah), strategi membaca kelemahan lawan dan menjaga konsistensi reli, serta peraturan servis sah, bola ulang (<em>let</em>), dan perhitungan poin <em>deuce</em>."
+        ]
+      },
+      {
+        title: "3. Atletik (Lari Jarak Pendek / Sprint)",
+        badge: "Lingkup Materi 3 • PG &amp; Uraian",
+        overview: "Menganalisis rangkaian gerak teknis lari jarak pendek mulai dari fase start jongkok, akselerasi, kecepatan maksimal, hingga teknik melewati garis finis.",
+        subpoints: [
+          "<strong>Fase Start Jongkok (<em>Crouch Start</em>):</strong> Pengaturan jarak balok start (<em>bunch</em>, <em>medium</em>, <em>elongated</em>), posisi tangan membentuk huruf V terbalik di belakang garis start, angkatan panggul lebih tinggi dari bahu saat aba-aba &ldquo;Siap&rdquo;, tolakan eksplosif saat aba-aba &ldquo;Ya&rdquo;/bunyi pistol, serta ketentuan diskualifikasi akibat curi start (<em>false start</em>).",
+          "<strong>Fase Akselerasi, Kecepatan Maksimal &amp; Finis:</strong> Kecondongan badan bertahap saat akselerasi awal, keserasian ayunan lengan (sudut siku &plusmn;90&deg;) dengan frekuensi dan panjang langkah pada fase <em>top speed</em>, serta teknik membusungkan dada atau menjatuhkan salah satu bahu ke depan (<em>dipping</em>) tepat di garis finis."
+        ]
+      },
+      {
+        title: "4. Kebugaran Jasmani",
+        badge: "Lingkup Materi 4 • PG &amp; Uraian",
+        overview: "Merancang program latihan peningkatan kebugaran jasmani terkait kesehatan dan keterampilan beserta pemantauan intensitas serta pemulihan otot.",
+        subpoints: [
+          "<strong>Komponen Kebugaran Terkait Kesehatan:</strong> Daya tahan jantung-paru/kardiorespirasi (<em>interval training</em>, lari lintas alam, tes lari 1200 m putra / 1000 m putri), kekuatan dan daya tahan otot (<em>leg press</em>, <em>chest press</em>, <em>pull over</em>, tes <em>pull-up</em>/gantung siku tekuk, <em>sit-up</em>), kelenturan (peregangan statis dan dinamis), serta komposisi tubuh melalui perhitungan Indeks Massa Tubuh (IMT).",
+          "<strong>Komponen Terkait Keterampilan &amp; Metode Latihan:</strong> Latihan kecepatan (lari akselerasi), kelincahan (<em>shuttle run</em>, <em>zig-zag</em>), dan daya ledak (<em>vertical jump</em>), penyusunan sirkuit latihan (<em>circuit training</em>), pengukuran zona latihan melalui denyut nadi maksimal (<code>220 &minus; usia</code>), serta penanganan nyeri otot pasca-latihan (<em>DOMS</em>) melalui pendinginan (<em>cooling down</em>) dan peregangan ringan."
+        ]
+      },
+      {
+        title: "5. Kesehatan, Gaya Hidup Sehat &amp; Penanggulangan PMS",
+        badge: "Lingkup Materi 5 &amp; 6 • PG &amp; Uraian",
+        overview: "Menerapkan pola hidup sehat seimbang, pergaulan remaja yang sehat bebas NAPZA, serta pencegahan dan penanggulangan Penyakit Menular Seksual (PMS).",
+        subpoints: [
+          "<strong>Gizi Seimbang &amp; Aktivitas Fisik:</strong> Penerapan pedoman gizi seimbang &ldquo;Isi Piringku&rdquo; (proporsi makanan pokok, lauk-pauk berprotein, sayuran, dan buah-buahan), pengaturan waktu istirahat, serta keseimbangan asupan energi dengan aktivitas fisik rutin.",
+          "<strong>Pergaulan Sehat &amp; Pencegahan NAPZA:</strong> Keterampilan komunikasi asertif dalam menolak tekanan negatif teman sebaya, serta analisis dampak fisik, psikis, dan sosial penyalahgunaan narkotika, psikotropika, dan zat adiktif lainnya (NAPZA) beserta upaya pencegahannya.",
+          "<strong>Pencegahan, Penanggulangan PMS &amp; PHBS:</strong> Identifikasi jenis dan komplikasi Penyakit Menular Seksual (PMS), langkah pencegahan utama (menjaga kesehatan reproduksi, menghindari pergaulan bebas, edukasi kesehatan), pentingnya pemeriksaan dan pengobatan medis hingga tuntas, serta keterkaitannya dengan Perilaku Hidup Bersih dan Sehat (PHBS)."
+        ]
+      },
+      {
+        title: "6. Peraturan Baris Berbaris (PBB)",
+        badge: "Lingkup Materi 7 • PG &amp; Uraian",
+        overview: "Memahami struktur aba-aba serta ketepatan mekanisme gerakan di tempat dan gerakan berjalan dalam Peraturan Baris Berbaris (PBB).",
+        subpoints: [
+          "<strong>Jenis &amp; Urutan Aba-Aba:</strong> Pembedaan fungsi dan intonasi antara aba-aba petunjuk, aba-aba peringatan, dan aba-aba pelaksanaan yang tegas dan jelas.",
+          "<strong>Gerakan di Tempat &amp; Gerakan Berjalan:</strong> Mekanisme putaran 90&deg; dengan tumpuan tumit kaki kanan dan ujung kaki kiri pada aba-aba &ldquo;Hadap Kanan &ndash; GERAK&rdquo;, posisi tangan dan jarak buka kaki selebar bahu pada sikap &ldquo;Istirahat di Tempat &ndash; GERAK&rdquo;, sikap kembali sempurna dari penghormatan pada aba-aba &ldquo;Tegak &ndash; GERAK&rdquo;, serta ayunan lengan 90&deg; ke depan dan hentakan kaki pada aba-aba &ldquo;Langkah Tegap &ndash; MAJU&rdquo;."
+        ]
+      }
+    ];
+
+
     window.renderKisiKisiContent = function() {
       const titleEl = document.getElementById("kisiHeaderTitle");
       const listEl = document.getElementById("kisiContentList");
@@ -2911,12 +2978,16 @@
       } else if (currentSubject === "geografi") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
         renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
+
       } else if (currentSubject === "sejarah") {
         titleEl.textContent = "KISI-KISI SAS SEJARAH KELAS XII";
         renderGroupedKisi(listEl, KISI_SEJARAH_DATA, false);
       } else if (currentSubject === "senibudaya") {
         titleEl.textContent = "KISI-KISI ASAS GANJIL SENI BUDAYA KELAS XII";
         renderGroupedKisi(listEl, KISI_SENIBUDAYA_DATA, false);
+      } else if (currentSubject === "pjok") {
+        titleEl.textContent = "KISI-KISI SAS PJOK KELAS XII";
+        renderGroupedKisi(listEl, KISI_PJOK_DATA, false);
       } else if (currentSubject === "bahasajawa") {
         titleEl.textContent = "KISI-KISI RESMI UJIAN • BAHASA JAWA";
         renderGroupedKisi(listEl, KISI_BAHASAJAWA_DATA, false);
@@ -3698,6 +3769,10 @@
       }
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "senibudaya") {
         const extracted = extractQuestionArrayFromExport(window.bankSoalSeniBudayaXII || window.FULL_BANK_SENIBUDAYA || window.bankSoalSeniBudaya);
+        if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
+      }
+      if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "pjok") {
+        const extracted = extractQuestionArrayFromExport(window.bankSoalPJOKXII || window.FULL_BANK_PJOK || window.bankSoalPJOK);
         if (extracted) { rawBank = extracted; LOADED_BANKS[subjectKey] = rawBank; }
       }
       if ((!Array.isArray(rawBank) || rawBank.length === 0) && subjectKey === "bahasajawa") {
@@ -4700,4 +4775,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-        </html>
+  </html>
