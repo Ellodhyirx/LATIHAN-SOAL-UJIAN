@@ -792,11 +792,31 @@
       color: #334155;
       line-height: 1.45;
     }
-    .update-list li strong {
+    .update-list li > strong:first-child {
       display: block;
       color: var(--text);
-      font-size: 13.2px;
-      margin-bottom: 2px;
+      font-size: 13.4px;
+      margin-bottom: 4px;
+    }
+    .update-list li strong {
+      color: var(--text);
+    }
+    .update-sublist {
+      list-style-type: lower-alpha;
+      margin-top: 6px;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .update-sublist li {
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      padding: 0;
+      font-size: 12.6px;
+      color: #334155;
+      line-height: 1.45;
     }
 
     /* Versi di pojok kanan bawah seperti game */
@@ -1326,36 +1346,28 @@
       <div class="update-modal-body">
         <ul class="update-list">
           <li>
-            <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran PJOK</strong>
-            Menu <strong>Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS PJOK Kelas XII: Permainan Bola Besar, Bola Kecil, Atletik Lari Jarak Pendek, Kebugaran Jasmani, Kesehatan &amp; Penanggulangan PMS, serta PBB) dan <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-pjok.js</code>.
+            <strong>1. Aktivasi Penuh Mata Pelajaran PJOK</strong>
+            Menu <strong>Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan:
+            <ol class="update-sublist">
+              <li><strong>Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS PJOK Kelas XII: Permainan Bola Besar, Bola Kecil, Atletik Lari Jarak Pendek, Kebugaran Jasmani, Kesehatan &amp; Penanggulangan PMS, serta PBB)</li>
+              <li><strong>Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal)</li>
+            </ol>
           </li>
           <li>
-            <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran Sejarah</strong>
-            Menu <strong>Sejarah</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS Sejarah Kelas XII dari Pengantar Konsep Sejarah hingga Demokrasi Liberal 1950–1959) serta <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-sejarah.js</code>.
+            <strong>2. Aktivasi Penuh Mata Pelajaran Sejarah</strong>
+            Menu <strong>Sejarah</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan:
+            <ol class="update-sublist">
+              <li><strong>Kisi-Kisi Resmi Ujian</strong> (6 materi pokok SAS Sejarah Kelas XII dari Pengantar Konsep Sejarah hingga Demokrasi Liberal 1950&ndash;1959)</li>
+              <li><strong>Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal)</li>
+            </ol>
           </li>
           <li>
-            <strong>Pembaruan v3gamma: Aktivasi Penuh Mata Pelajaran Seni Budaya</strong>
-            Menu <strong>Seni Budaya</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan <strong>1. Kisi-Kisi Resmi Ujian</strong> (50 indikator ASAS Ganjil Kelas XII dalam 4 cabang seni: Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater) serta <strong>2. Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal) yang terhubung otomatis dengan <code>data-senibudaya.js</code>.
-          </li>
-          <li>
-            <strong>1. Aktivasi Penuh Mata Pelajaran Kejuruan TKJ</strong>
-            Menu <strong>Teknik Komputer dan Jaringan (TKJ)</strong> kini aktif dengan struktur <strong>1. Kisi-Kisi Resmi Ujian</strong> dan <strong>2. Latihan Soal Tryout</strong>.
-          </li>
-          <li>
-            <strong>2. Tiga Kotak Kisi-Kisi Terintegrasi dalam Satu Halaman</strong>
-            Menyediakan tab kotak sejajar untuk <strong>Rancang Bangun Jaringan (RBJ)</strong>, <strong>Administrasi Sistem Jaringan</strong>, dan <strong>Projek Kreatif dan Kewirausahaan (PKKWU)</strong> dengan indikator materi terkelompok rapi.
-          </li>
-          <li>
-            <strong>3. Dua Pilihan Latihan Soal &amp; Sistem Pembagian Soal 50:50 Acak</strong>
-            Menu Latihan Soal TKJ dibagi menjadi <strong>Konsentrasi Keahlian TKJ</strong> (menggabungkan 50% bank soal RBJ dan 50% bank soal Administrasi Sistem Jaringan secara acak merata) serta <strong>Projek Kreatif dan Kewirausahaan (PKKWU)</strong>.
-          </li>
-          <li>
-            <strong>4. Tiga Slot Bank Soal Eksternal TKJ</strong>
-            Menyiapkan slot terpisah untuk <code>data-tkj-rbj.js</code>, <code>data-tkj-server.js</code>, dan <code>data-tkj-pkkwu.js</code> serta papan peringkat khusus per sub-menu TKJ.
-          </li>
-          <li>
-            <strong>5. Aktivasi Mata Pelajaran Ekonomi &amp; Bahasa Jawa</strong>
-            Menu <strong>Ekonomi</strong> (<code>data-ekonomi.js</code>) dan <strong>Bahasa Jawa</strong> (<code>data-bahasajawa.js</code>) kini aktif bersamaan lengkap dengan <strong>Kisi-Kisi Resmi Ujian</strong> serta <strong>Latihan Soal Tryout</strong>.
+            <strong>3. Aktivasi Penuh Mata Pelajaran Seni Budaya</strong>
+            Menu <strong>Seni Budaya</strong> pada kategori <strong>Mata Pelajaran Wajib</strong> kini aktif lengkap dengan:
+            <ol class="update-sublist">
+              <li><strong>Kisi-Kisi Resmi Ujian</strong> (50 indikator ASAS Ganjil Kelas XII dalam 4 cabang seni: Seni Rupa, Seni Musik, Seni Tari, dan Seni Teater)</li>
+              <li><strong>Latihan Soal Tryout</strong> (paket 30, 40, dan 50 soal)</li>
+            </ol>
           </li>
         </ul>
         <button class="btn-full" onclick="closeUpdateModal()">Mengerti &amp; Lanjutkan</button>
@@ -2861,6 +2873,63 @@
       }
     ];
 
+    window.renderKisiKisiContent = function() {
+      const titleEl = document.getElementById("kisiHeaderTitle");
+      const listEl = document.getElementById("kisiContentList");
+      const tkjTabsEl = document.getElementById("tkjKisiTabs");
+      if (!titleEl || !listEl) return;
+
+      if (tkjTabsEl) {
+        tkjTabsEl.classList.toggle("hidden", currentSubject !== "tkj");
+      }
+
+      if (currentSubject === "tkj") {
+        ["rbj", "asj", "pkkwu"].forEach(k => {
+          const btn = document.getElementById("tkj_tab_" + k);
+          if (btn) btn.classList.toggle("active", k === activeTkjKisiTab);
+        });
+
+        if (activeTkjKisiTab === "rbj") {
+          titleEl.textContent = "KISI-KISI PSAJ • RANCANG BANGUN JARINGAN (RBJ)";
+          renderGroupedKisi(listEl, KISI_TKJ_RBJ_DATA, false);
+        } else if (activeTkjKisiTab === "asj") {
+          titleEl.textContent = "KISI-KISI PSAJ • ADMINISTRASI SISTEM JARINGAN";
+          renderGroupedKisi(listEl, KISI_TKJ_ASJ_DATA, false);
+        } else {
+          titleEl.textContent = "KISI-KISI PSAJ • PROJEK KREATIF DAN KEWIRAUSAHAAN (PKKWU)";
+          renderGroupedKisi(listEl, KISI_TKJ_PKKWU_DATA, false);
+        }
+        return;
+      }
+
+      if (currentSubject === "bindo") {
+        titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
+        renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
+      } else if (currentSubject === "bingwajib") {
+        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII";
+        renderGroupedKisi(listEl, KISI_BINGWAJIB_DATA, false);
+      } else if (currentSubject === "paibp") {
+        titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
+        renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
+      } else if (currentSubject === "matematika") {
+        titleEl.textContent = "KISI-KISI SAS MATEMATIKA KELAS XI & XII (PAKET C)";
+        renderGroupedKisi(listEl, KISI_MATEMATIKA_DATA, false);
+      } else if (currentSubject === "pancasila") {
+        titleEl.textContent = "KISI-KISI ASAS 1 PENDIDIKAN PANCASILA KELAS XII (FASE F)";
+        renderGroupedKisi(listEl, KISI_PANCASILA_DATA, false);
+      } else if (currentSubject === "informatika") {
+        titleEl.textContent = "KISI-KISI ASAS GANJIL INFORMATIKA (POWERPOINT) KELAS XII";
+        renderGroupedKisi(listEl, KISI_INFORMATIKA_DATA, false);
+      } else if (currentSubject === "sosiologi") {
+        titleEl.textContent = "KISI-KISI SAS SOSIOLOGI KELAS XII (PAKET C)";
+        renderGroupedKisi(listEl, KISI_SOSIOLOGI_DATA, false);
+      } else if (currentSubject === "ekonomi") {
+        titleEl.textContent = "KISI-KISI UJIAN MATA PELAJARAN EKONOMI";
+        renderGroupedKisi(listEl, KISI_EKONOMI_DATA, false);
+      } else if (currentSubject === "geografi") {
+        titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
+        renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
+
     const KISI_PJOK_DATA = [
       {
         title: "1. Permainan Bola Besar (Sepak Bola, Bola Voli, Bola Basket, Bola Tangan)",
@@ -2920,64 +2989,6 @@
         ]
       }
     ];
-
-
-    window.renderKisiKisiContent = function() {
-      const titleEl = document.getElementById("kisiHeaderTitle");
-      const listEl = document.getElementById("kisiContentList");
-      const tkjTabsEl = document.getElementById("tkjKisiTabs");
-      if (!titleEl || !listEl) return;
-
-      if (tkjTabsEl) {
-        tkjTabsEl.classList.toggle("hidden", currentSubject !== "tkj");
-      }
-
-      if (currentSubject === "tkj") {
-        ["rbj", "asj", "pkkwu"].forEach(k => {
-          const btn = document.getElementById("tkj_tab_" + k);
-          if (btn) btn.classList.toggle("active", k === activeTkjKisiTab);
-        });
-
-        if (activeTkjKisiTab === "rbj") {
-          titleEl.textContent = "KISI-KISI PSAJ • RANCANG BANGUN JARINGAN (RBJ)";
-          renderGroupedKisi(listEl, KISI_TKJ_RBJ_DATA, false);
-        } else if (activeTkjKisiTab === "asj") {
-          titleEl.textContent = "KISI-KISI PSAJ • ADMINISTRASI SISTEM JARINGAN";
-          renderGroupedKisi(listEl, KISI_TKJ_ASJ_DATA, false);
-        } else {
-          titleEl.textContent = "KISI-KISI PSAJ • PROJEK KREATIF DAN KEWIRAUSAHAAN (PKKWU)";
-          renderGroupedKisi(listEl, KISI_TKJ_PKKWU_DATA, false);
-        }
-        return;
-      }
-
-      if (currentSubject === "bindo") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INDONESIA KELAS XII";
-        renderGroupedKisi(listEl, KISI_BINDO_GROUPED, true);
-      } else if (currentSubject === "bingwajib") {
-        titleEl.textContent = "KISI-KISI SAS BAHASA INGGRIS WAJIB KELAS XII";
-        renderGroupedKisi(listEl, KISI_BINGWAJIB_DATA, false);
-      } else if (currentSubject === "paibp") {
-        titleEl.textContent = "KISI-KISI ASAS PAIBP KELAS XII";
-        renderGroupedKisi(listEl, KISI_PAIBP_DATA, false);
-      } else if (currentSubject === "matematika") {
-        titleEl.textContent = "KISI-KISI SAS MATEMATIKA KELAS XI & XII (PAKET C)";
-        renderGroupedKisi(listEl, KISI_MATEMATIKA_DATA, false);
-      } else if (currentSubject === "pancasila") {
-        titleEl.textContent = "KISI-KISI ASAS 1 PENDIDIKAN PANCASILA KELAS XII (FASE F)";
-        renderGroupedKisi(listEl, KISI_PANCASILA_DATA, false);
-      } else if (currentSubject === "informatika") {
-        titleEl.textContent = "KISI-KISI ASAS GANJIL INFORMATIKA (POWERPOINT) KELAS XII";
-        renderGroupedKisi(listEl, KISI_INFORMATIKA_DATA, false);
-      } else if (currentSubject === "sosiologi") {
-        titleEl.textContent = "KISI-KISI SAS SOSIOLOGI KELAS XII (PAKET C)";
-        renderGroupedKisi(listEl, KISI_SOSIOLOGI_DATA, false);
-      } else if (currentSubject === "ekonomi") {
-        titleEl.textContent = "KISI-KISI UJIAN MATA PELAJARAN EKONOMI";
-        renderGroupedKisi(listEl, KISI_EKONOMI_DATA, false);
-      } else if (currentSubject === "geografi") {
-        titleEl.textContent = "KISI-KISI ASAS GANJIL GEOGRAFI KELAS XII (FASE F)";
-        renderGroupedKisi(listEl, KISI_GEOGRAFI_DATA, false);
 
       } else if (currentSubject === "sejarah") {
         titleEl.textContent = "KISI-KISI SAS SEJARAH KELAS XII";
@@ -4775,4 +4786,4 @@
     checkAutoUpdateNotification();
   </script>
 </body>
-  </html>
+              </html>
